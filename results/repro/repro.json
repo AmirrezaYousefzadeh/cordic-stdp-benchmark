@@ -1,0 +1,211 @@
+[
+ {
+  "paper": "Wu 2021",
+  "quantity": "average iterations of the fast CORDIC, 6 bit (Table I)",
+  "published": 2.27,
+  "ours": {
+   "nearest angle": 2.25,
+   "largest angle not exceeding": 2.88
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average iterations of the fast CORDIC, 8 bit (Table I)",
+  "published": 4.18,
+  "ours": {
+   "nearest angle": 2.94,
+   "largest angle not exceeding": 3.89
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average iterations of the fast CORDIC, 16 bit (Table I)",
+  "published": 7.88,
+  "ours": {
+   "nearest angle": 5.57,
+   "largest angle not exceeding": 7.86
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average iterations of the fast CORDIC, 24 bit (Table I)",
+  "published": 10.48,
+  "ours": {
+   "nearest angle": 8.13,
+   "largest angle not exceeding": 11.97
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average absolute error, conventional CORDIC, 4 bit (Fig. 7)",
+  "published": 0.197,
+  "ours": {
+   "as printed, double precision": 0.03911414534640598,
+   "with repeated iterations, double precision": 0.03911414534640598,
+   "as printed, n fraction bits": 0.11176416831043924,
+   "with repeated iterations, n fraction bits": 0.11176416831043924
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average absolute error, fast CORDIC, 4 bit (Fig. 7)",
+  "published": 0.0708,
+  "ours": {
+   "double precision, nearest": 0.027190204792884785,
+   "n fraction bits, nearest": 0.043012885298198224,
+   "double precision, noovershoot": 0.0352811634763099,
+   "n fraction bits, noovershoot": 0.04664962787902827
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average absolute error, conventional CORDIC, 6 bit (Fig. 7)",
+  "published": 0.0523,
+  "ours": {
+   "as printed, double precision": 0.010681671372022774,
+   "with repeated iterations, double precision": 0.01863779838840783,
+   "as printed, n fraction bits": 0.030237215098012235,
+   "with repeated iterations, n fraction bits": 0.029780792857076497
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average absolute error, fast CORDIC, 6 bit (Fig. 7)",
+  "published": 0.0421,
+  "ours": {
+   "double precision, nearest": 0.007829145651197847,
+   "n fraction bits, nearest": 0.01338597103980687,
+   "double precision, noovershoot": 0.009245516636769351,
+   "n fraction bits, noovershoot": 0.01450399318386394
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average absolute error, conventional CORDIC, 8 bit (Fig. 7)",
+  "published": 0.0174,
+  "ours": {
+   "as printed, double precision": 0.00339726915825839,
+   "with repeated iterations, double precision": 0.0045693707354290385,
+   "as printed, n fraction bits": 0.009890617967436488,
+   "with repeated iterations, n fraction bits": 0.009037586611240057
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average absolute error, fast CORDIC, 8 bit (Fig. 7)",
+  "published": 0.0105,
+  "ours": {
+   "double precision, nearest": 0.0018145736941980993,
+   "n fraction bits, nearest": 0.00621510398020838,
+   "double precision, noovershoot": 0.0022981146681062803,
+   "n fraction bits, noovershoot": 0.007136508832822454
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average absolute error, conventional CORDIC, 16 bit (Fig. 7)",
+  "published": 9.04e-05,
+  "ours": {
+   "as printed, double precision": 0.0009874222992432814,
+   "with repeated iterations, double precision": 3.5018304974403095e-05,
+   "as printed, n fraction bits": 0.0010352112513218057,
+   "with repeated iterations, n fraction bits": 6.0968797841016686e-05
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average absolute error, fast CORDIC, 16 bit (Fig. 7)",
+  "published": 8.51e-05,
+  "ours": {
+   "double precision, nearest": 7.149498822697733e-06,
+   "n fraction bits, nearest": 3.629777734505947e-05,
+   "double precision, noovershoot": 9.197568149052993e-06,
+   "n fraction bits, noovershoot": 4.776918601563285e-05
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average absolute error, conventional CORDIC, 24 bit (Fig. 7)",
+  "published": 5.08e-07,
+  "ours": {
+   "as printed, double precision": 0.0009782448983295478,
+   "with repeated iterations, double precision": 1.3956421373089975e-07,
+   "as printed, n fraction bits": 0.000978517650048827,
+   "with repeated iterations, n fraction bits": 3.059500599892776e-07
+  }
+ },
+ {
+  "paper": "Wu 2021",
+  "quantity": "average absolute error, fast CORDIC, 24 bit (Fig. 7)",
+  "published": 4.42e-07,
+  "ours": {
+   "double precision, nearest": 3.066890015191335e-08,
+   "n fraction bits, nearest": 2.1094285510708054e-07,
+   "double precision, noovershoot": 3.510908445368506e-08,
+   "n fraction bits, noovershoot": 3.199411376858944e-07
+  }
+ },
+ {
+  "paper": "Heidarpur 2019",
+  "quantity": "NRMSD of the exponential, n = 8, x from -1 to 0 (Fig. 10)",
+  "published": 0.00238,
+  "ours": {
+   "6 constants, exact constants, double precision": 0.009390733663665171,
+   "8 constants, exact constants, double precision": 0.002344451392482929,
+   "our unit, input on the 8-bit grid, 2-term constants, 8 output bits": 0.026339207523485942,
+   "our unit, input on the 8-bit grid, 3-term constants, 8 output bits": 0.0038360088672748528,
+   "our unit, input on the 8-bit grid, full constants, 8 output bits": 0.0018666708392328618
+  }
+ },
+ {
+  "paper": "Bahrami 2024",
+  "published": 1.14e-06,
+  "ours": {
+   "double precision, int() = floor": 1.1250559281285866e-06,
+   "double precision, int() = truncate": 0.001462794023862988
+  },
+  "quantity": "mean relative error of the Exp algorithm, n = 2 (Table 1)"
+ },
+ {
+  "paper": "Bahrami 2024",
+  "published": 1.26e-09,
+  "ours": {
+   "double precision, int() = floor": 1.2624197373856894e-09,
+   "double precision, int() = truncate": 0.0014622356410357773
+  },
+  "quantity": "mean relative error of the Exp algorithm, n = 4 (Table 1)"
+ },
+ {
+  "paper": "Bahrami 2024",
+  "published": 2e-14,
+  "ours": {
+   "double precision, int() = floor": 1.3027460907495512e-15,
+   "double precision, int() = truncate": 0.0014622350110936257
+  },
+  "quantity": "mean relative error of the Exp algorithm, n = 8 (Table 1)"
+ },
+ {
+  "paper": "Bahrami 2024",
+  "published": 0.00567,
+  "ours": {
+   "our unit with a 4-bit tail, guard 0": 0.24196428932902775,
+   "our unit with a 4-bit tail, guard 1": 0.18786816249900287,
+   "our unit with a 4-bit tail, guard 3": 0.18765008522423546,
+   "exactly rounded output with 8 fraction bits (lower bound for that format)": 0.18684178125147102,
+   "exactly rounded output with 12 fraction bits (lower bound for that format)": 0.009216897600164869,
+   "exactly rounded output with 16 fraction bits (lower bound for that format)": 0.0005942051352036396
+  },
+  "quantity": "mean relative error of the Exp hardware, 4 iterations, 3 + 8 bits (Table 7)"
+ },
+ {
+  "paper": "Sheng 2024",
+  "published": "9.043e-5 (conventional, 12 iterations), 5.502e-5 (proposed, 8)",
+  "quantity": "average absolute error, (8,16)-bit format; inputs not stated (Table II)",
+  "ours": {
+   "conventional, 8 iterations with repeats, double precision, inputs -1..1": 0.0045693707354290385,
+   "conventional, 12 iterations with repeats, double precision, inputs -1..1": 0.0002943995361738416,
+   "conventional, 16 iterations with repeats, double precision, inputs -1..1": 3.5018304974403095e-05,
+   "conventional, 16 iterations with repeats, 16 fraction bits, inputs -1..1": 6.0968797841016686e-05
+  }
+ }
+]
