@@ -1,6 +1,7 @@
 # Spec: exponential units, batch 2 (the methods of the surveyed papers)
 
-Status: draft 2, 2026-12-04 (draft 1 of 2026-11-13 was a proposal; this is what is implemented).
+Status: draft 3, 2026-12-04 (draft 1 of 2026-11-13 was a proposal; draft 2 is what is implemented; draft 3 adds the
+clarifications asked for by the independent test agent, marked "clarified").
 Implementation: `model/exp_units.py`. Tests: `tests/test_exp_units_batch2.py`, written by a separate agent from this
 spec only. Same formats, reference, error definition and rounding rules as batch 1 (`specs/exp_units.md`, draft 3,
 section 1): every unit computes y = e^(−n·c) for an integer input code n ≥ 0, the output code has Fo fraction bits
@@ -31,7 +32,11 @@ number of steps therefore depends on the input.
    - i = W − (p − 1) − b, limited to 1 ≤ i ≤ W. This is the power of two nearest to a/2^W: 2^−i.
    - if z ≥ 0: Y = (Y·E⁺_i) >> W and z = z − A_i; otherwise: Y = (Y·E⁻_i) >> W and z = z + A_i.
 4. **Output.** If q > Fo + 1 the output is 0. Otherwise y = rounding shift of Y by q + g, limited to [0, 2^Fo].
-5. With `return_iters=True` the function returns (y, steps), where steps is the number of steps made for each input.
+5. With `return_iters=True` the function returns the tuple (y, steps), where steps is an int64 array with the shape
+   of n: the number of steps made for each input. Clarified: the steps are made and counted for every input, also
+   when step 4 gives 0. `stop_bits`, `max_iters` and `tail_bits` are integers ≥ 0, and only None selects a default
+   (`stop_bits` = 0 gives T = 2^W; `max_iters` = 0 makes no step). The default limit W + 2 is a safety limit: the
+   loop needs fewer steps.
 
 **Relation to the papers.**
 - The step of Wu's Algorithm 2 is a micro-rotation followed by a multiplication with a stored scale factor. The
@@ -54,14 +59,15 @@ unit B3 unchanged.
    K_k = round(e^(−2^k·c)·2^W).
    - `csd_terms` = t (an integer ≥ 1): K_k is replaced by `spt_approx(K_k, t)`, a sum of at most t signed powers of
      two. This is a constant multiplication made of t shifted additions, as in Heidarpur et al.
-   - `spt_approx(v, t)`: acc = 0; repeat at most t times: r = v − acc; stop if r = 0; a = |r|;
+   - `spt_approx(v, t)` (v an integer scalar of any sign, t an integer ≥ 1 or None; returns a Python int):
+     acc = 0; repeat at most t times: r = v − acc; stop if r = 0; a = |r|;
      p = bit length of a minus 1; e = p + 1 if 2a ≥ 3·2^p, else e = p; acc = acc + sign(r)·2^e. The result is acc.
      With t = None the result is v.
 2. **Products.** Y = 2^W. For k = `tail_bits` … b−1 (least significant first): if bit k of n is 1,
    Y = (Y·K_k) >> W.
 3. **Tail** (`tail_bits` = tb > 0, Bahrami and Nazari): the lowest tb bits of n get no constants. Their value
    z = (n mod 2^tb)·c is applied last, as the first-order factor (1 − z):
-   - Ct = round(c·2^(W+P)); T = rounding shift of (n mod 2^tb)·Ct by P;
+   - P = `const_frac`; Ct = round(c·2^(W+P)); T = rounding shift of (n mod 2^tb)·Ct by P;
    - Y = Y − ((Y·T) >> W).
 4. **Output.** y = rounding shift of Y by g, limited to [0, 2^Fo].
 
@@ -82,7 +88,8 @@ unit B3 unchanged.
 - d = (Y + 2^(k−1)) >> k for "round",
 - d = (Y + 2^k − 1) >> k for "ceil" (new).
 
-`shift_decay_trace(k, steps, fo, guard, rounding)` accepts "ceil" as well.
+`shift_decay_trace(k, steps, fo, guard, rounding)` accepts "ceil" as well. Clarified: in `shift_decay_step`, Y ≥ 0
+and k ≥ 1 are Python or numpy integer scalars of any integer type, and the result is an integer.
 
 ## Properties (the tests check these)
 

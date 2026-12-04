@@ -99,15 +99,15 @@ def cordic_exp(n, c, fo, guard=3, iters=None, const_frac=16):
     return _out(_clamp(y, fo), n.shape)
 
 
-def spt_approx(v, terms):
-    """The integer v >= 0 approximated by `terms` signed powers of two, chosen greedily: at each step the power of
-    two nearest to the remaining difference (a tie between two powers goes to the larger one). terms=None: v itself.
-    This is how a constant is realised by a short shift-and-add network."""
-    if terms is None:
+def spt_approx(v, t):
+    """The integer v approximated by at most t signed powers of two, chosen greedily: at each step the power of
+    two nearest to the remaining difference (a tie between two powers goes to the larger one). t=None: v itself.
+    This is how a constant is realised by a short shift-and-add network. Returns a Python int."""
+    if t is None:
         return int(v)
     v = int(v)
     acc = 0
-    for _ in range(terms):
+    for _ in range(int(t)):
         r = v - acc
         if r == 0:
             break
@@ -245,7 +245,10 @@ def shift_decay_trace(k, steps, fo, guard=3, rounding="floor"):
 
 def shift_decay_step(Y, k, rounding="floor"):
     """One time step of the B2 trace: Y minus Y/2^k, with the decrement rounded down ("floor"), to nearest ("round")
-    or up ("ceil"). Only "ceil" always reaches zero; "floor" stops below 2^k and "round" below 2^(k-1)."""
+    or up ("ceil"). Only "ceil" always reaches zero; "floor" stops below 2^k and "round" below 2^(k-1).
+    Y and k are Python or numpy integer scalars (Y may also be an integer array)."""
+    k = int(k)
+    Y = int(Y) if np.ndim(Y) == 0 else np.asarray(Y, dtype=np.int64)
     if rounding == "floor":
         return Y - (Y >> k)
     if rounding == "round":
