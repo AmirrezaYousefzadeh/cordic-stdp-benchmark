@@ -6,11 +6,13 @@ Equations and parameters: Diehl & Cook 2015 (Front. Comput. Neurosci. 9:99), eqs
 (github.com/peter-u-diehl/stdp-mnist, Diehl&Cook_spiking_MNIST.py). See specs/testbed.md for every value, its source,
 and the deviations.
 
-Time stepping as in Brian 1 for this nonlinear system: forward Euler with step dt; conductances decay by (1 - dt/tau)
-per step. Presynaptic and postsynaptic traces are evaluated lazily (value and time of the last update), which is exact
-for exponential decay and costs nothing between spikes.
+Time stepping: forward Euler with step dt as in Brian 1 for this nonlinear system (option implicit=0), or backward
+Euler (implicit=1), which is stable for any conductance; conductances decay by (1 - dt/tau) per step. Presynaptic
+and postsynaptic traces are evaluated lazily (value and time of the last update), which is exact for exponential
+decay and costs nothing between spikes.
 
-All state is float64; this file is the reference the integer, hardware-faithful model is checked against.
+Network state is float64. The exponentials of the learning rule can be replaced by the output tables of bit-accurate
+unit models (model/exp_units.py), or the presynaptic trace by an integer trace that decays by a shift every time step.
 """
 import math
 import numpy as np
@@ -28,10 +30,12 @@ RULES = {"power": RULE_POWER, "expw": RULE_EXPW, "prepost": RULE_PREPOST, "tripl
  REFR_E, REFR_I, THETA_PLUS, TAU_THETA, THETA0, W_EI, W_IE, TAU_PRE, TAU_POST1, TAU_POST2, ETA_PRE, ETA_POST, XTAR,
  MU, BETA, WMAX, NORM_SUM, T_PRES, T_REST, INTENSITY0, MIN_SPIKES, MAX_DELAY, W_INIT, NPARAM) = range(39)
 # ---- option vector layout (int64) -------------------------------------------------------------------------------
-(O_RULE, O_TRACE_SET, O_NORM, O_DELAYS, O_RESET, O_MAX_BUMPS, O_IMPLICIT, NOPT) = range(8)
+(O_RULE, O_TRACE_SET, O_NORM, O_DELAYS, O_RESET, O_MAX_BUMPS, O_IMPLICIT, O_TRACE_CLEAR, O_XTAR_MEAN,
+ O_SHIFT_K, O_SHIFT_RND, NOPT) = range(12)
 # ---- statistics vector layout (int64) ---------------------------------------------------------------------------
 (S_IN_SPIKES, S_E_SPIKES, S_I_SPIKES, S_BUMPS, S_PRESENTATIONS, S_GAVE_UP, S_STEPS,
- S_PRE_UPD, S_PRE_EVAL, S_POST_LEARN, S_POST_READ, S_WUPD, S_W_EVAL, NSTAT) = range(14)
+ S_PRE_UPD, S_PRE_EVAL, S_POST_LEARN, S_POST_READ, S_WUPD, S_W_EVAL,
+ S_PRE_EVAL_LIVE, S_POST_READ_LIVE, S_DECAY_NZ, S_XMAX, NSTAT) = range(18)
 # learning-engine event counts (only while learning):
 #   pre_upd    presynaptic trace updates (one per input spike)
 #   pre_eval   of those, the ones that need an exp evaluation (accumulating traces: X = X e(dt) + 1)
@@ -39,15 +43,23 @@ RULES = {"power": RULE_POWER, "expw": RULE_EXPW, "prepost": RULE_PREPOST, "tripl
 #   post_read  trace reads in those sweeps (n_in per post spike; each one is an exp evaluation, role R1)
 #   wupd       synapse weight updates
 #   w_eval     weight-dependence exp evaluations (role R2; two per update in the exponential rule)
+#   pre_eval_live / post_read_live  the R1 evaluations with dt < LIVE_DT, the ones an event-driven engine really
+#              has to compute (an older trace is zero at any precision used here)
+#   decay_nz   shift-decay mode: decay steps applied to non-zero traces (what a clock-driven engine with zero
+#              skipping has to compute; without zero skipping it is n_in x steps)
+#   xmax       largest presynaptic trace value seen, in units of 1/1024
+LIVE_DT = 256
 HIST_D = 4096        # histogram bins of dt (in steps) at R1 evaluations; the last bin collects dt >= HIST_D - 1
 
 PARAM_NAMES = ["dt", "tau_e", "tau_i", "tau_ge", "tau_gi", "vrest_e", "vrest_i", "vreset_e", "vreset_i", "vth_e",
                "vth_i", "offset", "e_exc", "e_inh_e", "e_inh_i", "refr_e", "refr_i", "theta_plus", "tau_theta",
                "theta0", "w_ei", "w_ie", "tau_pre", "tau_post1", "tau_post2", "eta_pre", "eta_post", "x_tar", "mu",
                "beta", "w_max", "norm_sum", "t_pres", "t_rest", "intensity0", "min_spikes", "max_delay", "w_init"]
-OPT_NAMES = ["rule", "trace_set", "normalize", "delays", "reset", "max_bumps", "implicit"]
+OPT_NAMES = ["rule", "trace_set", "normalize", "delays", "reset", "max_bumps", "implicit", "trace_clear",
+             "xtar_mean", "shift_k", "shift_rnd"]
 STAT_NAMES = ["input_spikes", "exc_spikes", "inh_spikes", "bumps", "presentations", "gave_up", "steps",
-              "pre_upd", "pre_eval", "post_learn", "post_read", "wupd", "w_eval"]
+              "pre_upd", "pre_eval", "post_learn", "post_read", "wupd", "w_eval",
+              "pre_eval_live", "post_read_live", "decay_nz", "xmax"]
 
 
 def default_params():
@@ -83,6 +95,12 @@ def default_opts():
     o[O_IMPLICIT] = 0       # 0: forward Euler for v (Brian 1, as D&C); 1: backward Euler, unconditionally stable
                             # (forward Euler explodes when dt/tau * g_i > 2, e.g. > 23 simultaneous inhibitory spikes
                             # at dt = 0.5 ms: seen at N = 400 and at dt = 1 ms)
+    o[O_TRACE_CLEAR] = 0    # 1: all presynaptic traces are cleared when a presentation starts (with tau_pre = inf this
+                            # is the spike counter of Wu et al. 2021, whose hardware trace has no leak)
+    o[O_XTAR_MEAN] = 0      # 1: x_tar is the mean presynaptic trace over all inputs at the postsynaptic spike (Wu 2021)
+    o[O_SHIFT_K] = 0        # k > 0: the presynaptic trace is an integer with fo_pre fraction bits that loses
+                            # 1/2^k of its value every time step (unit B2); no exponential unit
+    o[O_SHIFT_RND] = 0      # rounding of that decrement: 0 floor, 1 round, 2 ceil
     return o
 
 
@@ -116,6 +134,23 @@ def _geometric_gap(p):
         return 0
     u = 1.0 - np.random.random()          # (0, 1]
     return int(math.floor(math.log(u) / math.log1p(-p)))
+
+
+@nb.njit(cache=True)
+def _shift_decay(Y, d, k, rnd, stats):
+    """Y after d time steps of the shift decay (model/exp_units.py shift_decay_step); stops early once Y is stuck."""
+    add = 0
+    if rnd == 1:
+        add = 1 << (k - 1)
+    elif rnd == 2:
+        add = (1 << k) - 1
+    for _ in range(d):
+        dec = (Y + add) >> k
+        if dec == 0:
+            break
+        Y -= dec
+        stats[S_DECAY_NZ] += 1
+    return Y
 
 
 @nb.njit(cache=True)
@@ -171,6 +206,13 @@ def run_phase(images, order, learn, prm, opt, W, theta, delays, counts, stats, s
     one_pre = 1 << fo_pre
     half_pre = (1 << (fo_pre - 1)) if fo_pre > 0 else 0
     xq = np.zeros(n_in, dtype=np.int64)
+    xmax_q = (32 << fo_pre) - 1                # integer traces have 5 integer bits and saturate below 32
+    shift_k = opt[O_SHIFT_K]
+    shift_rnd = opt[O_SHIFT_RND]
+    if shift_k > 0 and (qpre or rule == RULE_TRIPLET or rule == RULE_PREPOST):
+        raise ValueError("shift-decay traces need pre-unit float and the power or expw rule")
+    xtar_mean = opt[O_XTAR_MEAN] == 1
+    xs = np.zeros(n_in)
     qw = tab_w.shape[0] > 0
     sc_w = 1.0 / (1 << fo_w)
     xp1 = np.zeros(n); xp2 = np.zeros(n); tpost = np.zeros(n, dtype=np.int64)
@@ -193,6 +235,11 @@ def run_phase(images, order, learn, prm, opt, W, theta, delays, counts, stats, s
                     f = prm[NORM_SUM] / s
                     for i in range(n_in):
                         W[i, j] *= f
+            if learn and opt[O_TRACE_CLEAR] == 1:
+                for i in range(n_in):
+                    xpre[i] = 0.0
+                    xq[i] = 0
+                    tpre[i] = t
             nact = 0
             for i in range(n_in):
                 if img[i] > 0:
@@ -229,21 +276,38 @@ def run_phase(images, order, learn, prm, opt, W, theta, delays, counts, stats, s
                                             w = W[i, j] - eta_pre * p1 * W[i, j] ** mu
                                         W[i, j] = w if w > 0.0 else 0.0
                                 stats[S_PRE_UPD] += 1
+                                if shift_k > 0:
+                                    yy = _shift_decay(xq[i], t - tpre[i], shift_k, shift_rnd, stats)
+                                    yy = one_pre if opt[O_TRACE_SET] == 1 else yy + one_pre
+                                    xq[i] = yy if yy < xmax_q else xmax_q
+                                    xv = (xq[i] << 10) >> fo_pre
+                                    if xv > stats[S_XMAX]:
+                                        stats[S_XMAX] = xv
+                                    tpre[i] = t
+                                    continue
                                 if opt[O_TRACE_SET] == 0:
                                     stats[S_PRE_EVAL] += 1
                                     dh = t - tpre[i]
                                     hist_d[dh if dh < HIST_D else HIST_D - 1] += 1
+                                    if dh < LIVE_DT:
+                                        stats[S_PRE_EVAL_LIVE] += 1
                                 if qpre:
                                     if opt[O_TRACE_SET] == 1:
                                         xq[i] = one_pre
                                     else:
                                         dd = t - tpre[i]
                                         e = tab_pre[dd] if dd < lpre else 0
-                                        xq[i] = ((xq[i] * e + half_pre) >> fo_pre) + one_pre
+                                        yy = ((xq[i] * e + half_pre) >> fo_pre) + one_pre
+                                        xq[i] = yy if yy < xmax_q else xmax_q
+                                    xv = (xq[i] << 10) >> fo_pre
                                 elif opt[O_TRACE_SET] == 1:
                                     xpre[i] = 1.0
+                                    xv = 1024
                                 else:
                                     xpre[i] = xpre[i] * math.exp(-(t - tpre[i]) * a_pre) + 1.0
+                                    xv = int(xpre[i] * 1024.0)
+                                if xv > stats[S_XMAX]:
+                                    stats[S_XMAX] = xv
                                 tpre[i] = t
                 if use_delays:
                     slot = t % D
@@ -315,15 +379,29 @@ def run_phase(images, order, learn, prm, opt, W, theta, delays, counts, stats, s
                             xp2[j] = 1.0
                             tpost[j] = t
                         else:
+                            xsum = 0.0
                             for i in range(n_in):
-                                dh = t - tpre[i]
-                                hist_d[dh if dh < HIST_D else HIST_D - 1] += 1
-                                if qpre:
-                                    dd = t - tpre[i]
-                                    e = tab_pre[dd] if dd < lpre else 0
-                                    x = ((xq[i] * e + half_pre) >> fo_pre) / one_pre
+                                if shift_k > 0:
+                                    xq[i] = _shift_decay(xq[i], t - tpre[i], shift_k, shift_rnd, stats)
+                                    tpre[i] = t
+                                    x = xq[i] / one_pre
                                 else:
-                                    x = xpre[i] * math.exp(-(t - tpre[i]) * a_pre)
+                                    dh = t - tpre[i]
+                                    hist_d[dh if dh < HIST_D else HIST_D - 1] += 1
+                                    if dh < LIVE_DT:
+                                        stats[S_POST_READ_LIVE] += 1
+                                    if qpre:
+                                        dd = t - tpre[i]
+                                        e = tab_pre[dd] if dd < lpre else 0
+                                        x = ((xq[i] * e + half_pre) >> fo_pre) / one_pre
+                                    else:
+                                        x = xpre[i] * math.exp(-(t - tpre[i]) * a_pre)
+                                xs[i] = x
+                                xsum += x
+                            if xtar_mean:
+                                xtar = xsum / n_in
+                            for i in range(n_in):
+                                x = xs[i]
                                 w = W[i, j]
                                 if rule == RULE_EXPW:
                                     nh = int(w * 256.0 + 0.5)

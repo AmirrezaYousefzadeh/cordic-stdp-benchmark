@@ -18,32 +18,67 @@ sys.path.insert(0, ROOT)
 import dc_sim as S  # noqa: E402
 from model import exp_units as U  # noqa: E402
 
-UNITS = {"lut": U.lut_exp, "cordic": U.cordic_exp, "bitprod": U.bitprod_exp, "pow2": U.pow2_exp, "rect": None,
-         "lutbias": None}
+UNIT_NAMES = ["lut", "cordic", "recode", "bitprod", "pow2", "pow2lin", "pow2sub", "pow2stair", "rect", "lutbias"]
 
 
-def unit_table(unit, c, fo, guard, iters, frac, nmax, bias=0.0):
-    """Output codes of an exp unit for inputs 0..nmax-1 (the whole useful domain)."""
-    if unit == "float":
+def parse_unit(spec):
+    """'name' or 'name:key=value,key=value' -> (name, {key: number}). Example: 'cordic:guard=2,iters=5'."""
+    name, _, rest = spec.partition(":")
+    kw = {}
+    for item in rest.split(","):
+        if item:
+            k, v = item.split("=")
+            kw[k] = float(v) if "." in v else int(v)
+    return name, kw
+
+
+def unit_table(spec, c, fo, nmax):
+    """Output codes of an exp unit for inputs 0..nmax-1 (the whole useful domain).
+    lut      exactly rounded table (B1)                    cordic   C1, keys guard, iters
+    recode   C2, keys guard, stop_bits                     bitprod  B3/C3, keys guard, csd_terms, tail_bits
+    pow2     B4 with a fraction table, keys guard, frac_bits      pow2lin  B4 with a linear fraction, same keys
+    pow2sub  e^-x replaced by 2^-x, exactly rounded (the "2^x" baseline of Heidarpur 2019 and Wu 2021)
+    pow2stair  2^-floor(x): shifts only               rect     box kernel of width 1/c (no exponential)
+    lutbias  table rounded with an offset of `bias` LSB"""
+    name, kw = parse_unit(spec)
+    if name == "float":
         return np.zeros(0, dtype=np.int64)
     n = np.arange(nmax, dtype=np.int64)
-    if unit == "lut":
+    if name == "lut":
         return U.lut_exp(n, c, fo)
-    if unit == "cordic":
-        return U.cordic_exp(n, c, fo, guard=guard, iters=iters)
-    if unit == "bitprod":
-        return U.bitprod_exp(n, c, fo, guard=guard)
-    if unit == "pow2":
-        return U.pow2_exp(n, c, fo, guard=guard, frac_bits=frac)
-    if unit == "lutbias":
-        # a table rounded with a deliberate offset of `bias` LSB: floor(2^fo e^(-n c) + 1/2 + bias), clamped;
-        # tests whether the sign of a unit's mean error matters (E4)
-        v = np.floor(np.exp(-n * c) * (1 << fo) + 0.5 + bias)
+    if name == "cordic":
+        return U.cordic_exp(n, c, fo, **kw)
+    if name == "recode":
+        return U.recode_exp(n, c, fo, **kw)
+    if name == "bitprod":
+        return U.bitprod_exp(n, c, fo, **kw)
+    if name == "pow2":
+        kw.setdefault("frac_bits", fo + 1)
+        return U.pow2_exp(n, c, fo, **kw)
+    if name == "pow2lin":
+        kw.setdefault("frac_bits", fo + 1)
+        return U.pow2_exp(n, c, fo, mode="linear", **kw)
+    if name == "pow2sub":
+        return np.floor(2.0 ** (-n * c) * (1 << fo) + 0.5).astype(np.int64)
+    if name == "pow2stair":
+        return np.floor(2.0 ** (-np.floor(n * c)) * (1 << fo) + 0.5).astype(np.int64)
+    if name == "lutbias":
+        # floor(2^fo e^(-n c) + 1/2 + bias), clamped: tests whether the sign of a unit's mean error matters
+        v = np.floor(np.exp(-n * c) * (1 << fo) + 0.5 + kw.get("bias", 0.0))
         return np.clip(v, 0, 1 << fo).astype(np.int64)
-    if unit == "rect":
-        # B5 ablation, no exponential at all: a box kernel of width tau (1/c steps)
+    if name == "rect":
         return np.where(n < int(round(1.0 / c)), 1 << fo, 0).astype(np.int64)
-    raise ValueError(unit)
+    raise ValueError(spec)
+
+
+def table_stats(tab, c, fo):
+    """Error of a unit table against the exactly rounded value and against the real value (output LSBs)."""
+    if tab.shape[0] == 0:
+        return None
+    n = np.arange(tab.shape[0], dtype=np.int64)
+    d = U.error_stats(tab, U.ref_exp(n, c, fo))
+    d.update(U.bias_stats(tab, n, c, fo))
+    return d
 
 
 def git_commit():
@@ -64,6 +99,10 @@ def build(args):
     opt[S.O_DELAYS] = int(args.delays)
     opt[S.O_RESET] = int(args.reset)
     opt[S.O_IMPLICIT] = int(args.implicit)
+    opt[S.O_TRACE_CLEAR] = int(args.trace_clear)
+    opt[S.O_XTAR_MEAN] = int(args.xtar_mean)
+    opt[S.O_SHIFT_K] = int(args.shift_k)
+    opt[S.O_SHIFT_RND] = {"floor": 0, "round": 1, "ceil": 2}[args.shift_rnd]
     for kv in args.set or []:
         k, v = kv.split("=")
         prm[S.PARAM_NAMES.index(k)] = float(v)
@@ -93,16 +132,18 @@ def main(argv=None):
     ap.add_argument("--test", type=int, default=10000)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--set", action="append", help="override a parameter, e.g. --set theta_plus=0.05")
-    ap.add_argument("--pre-unit", default="float", choices=["float"] + list(UNITS),
-                    help="exp unit of the presynaptic trace (role R1)")
-    ap.add_argument("--pre-fo", type=int, default=8, help="output fraction bits of the R1 unit")
-    ap.add_argument("--w-unit", default="float", choices=["float"] + list(UNITS),
+    ap.add_argument("--pre-unit", default="float",
+                    help="exp unit of the presynaptic trace (role R1): float or name[:key=value,...], see unit_table")
+    ap.add_argument("--pre-fo", type=int, default=8,
+                    help="output fraction bits of the R1 unit (shift-decay mode: fraction bits of the trace)")
+    ap.add_argument("--w-unit", default="float",
                     help="exp unit of the weight dependence of the exponential rule (role R2)")
     ap.add_argument("--w-fo", type=int, default=8, help="output fraction bits of the R2 unit")
-    ap.add_argument("--unit-guard", type=int, default=3)
-    ap.add_argument("--unit-iters", type=int, default=None, help="CORDIC iterations (default Fo+guard+1)")
-    ap.add_argument("--unit-frac", type=int, default=None, help="2^x fraction bits (default Fo+1)")
-    ap.add_argument("--unit-bias", type=float, default=0.0, help="lutbias: rounding offset in LSB")
+    ap.add_argument("--trace-clear", type=int, default=0, help="1: clear the traces when a presentation starts")
+    ap.add_argument("--xtar-mean", type=int, default=0, help="1: x_tar = mean trace at the postsynaptic spike")
+    ap.add_argument("--shift-k", type=int, default=0,
+                    help="k > 0: shift-decay trace (unit B2), tau about 2^k steps; needs --pre-unit float")
+    ap.add_argument("--shift-rnd", default="ceil", choices=["floor", "round", "ceil"])
     args = ap.parse_args(argv)
 
     os.makedirs(args.out, exist_ok=True)
@@ -110,11 +151,13 @@ def main(argv=None):
     xtr, ytr, xte, yte = d["x_train"], d["y_train"], d["x_test"], d["y_test"]
     prm, opt = build(args)
     c_pre = prm[S.DT] / prm[S.TAU_PRE]
-    n_pre = int(np.ceil((args.pre_fo + 2) * np.log(2) / c_pre)) + 1
-    tab_pre = unit_table(args.pre_unit, c_pre, args.pre_fo, args.unit_guard, args.unit_iters,
-                         args.unit_frac if args.unit_frac else args.pre_fo + 1, n_pre, args.unit_bias)
-    tab_w = unit_table(args.w_unit, prm[S.BETA] / 256.0, args.w_fo, args.unit_guard, args.unit_iters,
-                       args.unit_frac if args.unit_frac else args.w_fo + 1, 257, args.unit_bias)
+    if args.pre_unit == "float":
+        tab_pre = np.zeros(0, dtype=np.int64)
+    else:
+        n_pre = int(np.ceil((args.pre_fo + 2) * np.log(2) / c_pre)) + 1
+        tab_pre = unit_table(args.pre_unit, c_pre, args.pre_fo, n_pre)
+    c_w = prm[S.BETA] / 256.0
+    tab_w = unit_table(args.w_unit, c_w, args.w_fo, 257)
     hist_d = np.zeros(S.HIST_D, dtype=np.int64)
     hist_w = np.zeros(257, dtype=np.int64)
     S.seed_rng(args.seed)
@@ -167,7 +210,8 @@ def main(argv=None):
         "stats_test": {k_: int(stats_te[i]) for i, k_ in enumerate(S.STAT_NAMES)},
         "mean_exc_spikes_per_test_example": float(counts_te.sum(1).mean()),
         "theta_mean": float(theta.mean()), "w_colsum_mean": float(W.sum(0).mean()),
-        "pre_table": tab_pre.tolist(), "w_table_len": int(tab_w.shape[0]),
+        "pre_table": tab_pre.tolist(), "w_table": tab_w.tolist(),
+        "pre_unit_stats": table_stats(tab_pre, c_pre, args.pre_fo), "w_unit_stats": table_stats(tab_w, c_w, args.w_fo),
         # operand histograms of the training phase (trailing zeros trimmed): dt in steps at R1 evaluations,
         # weight code round(256 w) at R2 evaluations
         "hist_dt_train": np.trim_zeros(hist_d, "b").tolist(),

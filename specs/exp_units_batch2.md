@@ -1,86 +1,110 @@
-# Spec (proposal): exponential units batch 2, the methods of the papers
+# Spec: exponential units, batch 2 (the methods of the surveyed papers)
 
-Status: draft 1, 2026-11-13, **proposal for Amir's D2 check**. Same formats, reference and error definition as
-batch 1 (`specs/exp_units.md`, draft 3).
+Status: draft 2, 2026-12-04 (draft 1 of 2026-11-13 was a proposal; this is what is implemented).
+Implementation: `model/exp_units.py`. Tests: `tests/test_exp_units_batch2.py`, written by a separate agent from this
+spec only. Same formats, reference, error definition and rounding rules as batch 1 (`specs/exp_units.md`, draft 3,
+section 1): every unit computes y = e^(−n·c) for an integer input code n ≥ 0, the output code has Fo fraction bits
+(0 ≤ y ≤ 2^Fo), the internal width is W = Fo + g with g guard bits, right shifts are floor shifts, a "rounding
+shift" by s adds 2^(s−1) first (a rounding shift by 0 adds nothing), and round(v) of a constant is floor(v + 1/2).
 
-We cannot ask the authors (D7). Wherever a paper is ambiguous or wrong, the spec says so and states our resolution,
-and the paper calls our unit "after [ref]". The source facts, with page numbers, are in `claude_toughts.md`
-section 4.
+We cannot ask the authors of the papers. Where a paper is ambiguous or incomplete, this spec states our choice; the
+paper calls the unit "after [ref]". The facts about each paper, with page numbers, are in `claude_toughts.md`
+section 4 and in `survey/works/*.json`.
 
-## C2 `recode_exp(n, c, fo, guard=3, max_iters=None, gain_terms=2)`: angle-recoding hyperbolic CORDIC
+## C2 `recode_exp(n, c, fo, guard=3, stop_bits=None, max_iters=None, const_frac=16, return_iters=False)`
 
-After Wu et al., TCAS-I 2021 (their "fast CORDIC", from Wang et al. 2018), and Hu & Naganathan's angle recoding.
-Wang et al., IJCTA 2026 ("adaptive" CORDIC with early termination) is the same idea.
+Angle-recoding hyperbolic CORDIC, after Wu et al. (TCAS-I 2021, "fast CORDIC") and Wang et al. (IJCTA 2026,
+"adaptive CORDIC"). A conventional CORDIC performs every micro-rotation. Angle recoding performs, at each step, only
+the micro-rotation whose angle is nearest to the remaining angle, and stops when the remaining angle is small. The
+number of steps therefore depends on the input.
 
-**The idea:** a conventional CORDIC runs every index i = 1 … m. Angle recoding picks, at each step, the index whose
-angle atanh(2^−i) is closest to the residual. The number of steps then depends on the input, and is about half of m
-on average (Wu 2021 Table I: 4.18 instead of 8 at 8 bits).
+1. **Angle and range reduction (as C1).** P = `const_frac`.
+   - C = round(c·2^(W+P)); Z = rounding shift of n·C by P.
+   - L = round(ln 2·2^W); q = floor(Z / L); r = Z − q·L, so 0 ≤ r < L.
+2. **Constants** for the indices i = 1 … W:
+   - A_i = round(atanh(2^−i)·2^W);
+   - E⁺_i = round(e^(+atanh 2^−i)·2^W) and E⁻_i = round(e^(−atanh 2^−i)·2^W).
+3. **Steps.** Y = 2^W and z = −r. The stop threshold is T = 2^max(W − s, 0), with s = `stop_bits` (default Fo + 1).
+   At most M = `max_iters` steps are made (default W + 2). While |z| ≥ T and fewer than M steps were made:
+   - a = |z|; p = bit length of a (2^(p−1) ≤ a < 2^p); b = bit p−2 of a if p ≥ 2, else 0 (the bit below the leading
+     one);
+   - i = W − (p − 1) − b, limited to 1 ≤ i ≤ W. This is the power of two nearest to a/2^W: 2^−i.
+   - if z ≥ 0: Y = (Y·E⁺_i) >> W and z = z − A_i; otherwise: Y = (Y·E⁻_i) >> W and z = z + A_i.
+4. **Output.** If q > Fo + 1 the output is 0. Otherwise y = rounding shift of Y by q + g, limited to [0, 2^Fo].
+5. With `return_iters=True` the function returns (y, steps), where steps is the number of steps made for each input.
 
-**Our specification:**
-1. **Angle and range reduction:** z = −r with 0 ≤ r < ln 2, and q, exactly as C1 (P = 16 extra constant bits).
-2. **Iterations.** Repeat while |z| ≥ 2^−W and fewer than `max_iters` (default Fo + g + 1) steps have been taken:
-   - d = sign(z) (+1 for z ≥ 0);
-   - i = the index in 1 … W that minimises | |z| − A_i |, with A_i = round(atanh(2^−i)·2^W); on a tie, the larger
-     i. This is a priority encoder plus one comparison in hardware;
-   - Y ← Y + d·(Y >> i);
-   - **gain correction:** Y ← Y + (Y >> (2i+1)) + (Y >> (4i+3)) (`gain_terms` = 2; the first terms of
-     1/√(1 − 2^−2i)), skipped for 2i+1 > W;
-   - z ← z − d·A_i.
-3. **Initial and final value:** Y starts at 2^W; there is no constant gain, because the gain is corrected in every
-   step. The output is rounded and shifted by q as in C1.
+**Relation to the papers.**
+- The step of Wu's Algorithm 2 is a micro-rotation followed by a multiplication with a stored scale factor. The
+  two together are exactly a multiplication by e^(±atanh 2^−i), because
+  (1 ± 2^−i) = e^(±atanh 2^−i)·√(1 − 2^−2i). We merge them into one constant.
+- The papers compute cosh and sinh on two datapaths and add them. With x = y the two datapaths are equal, so we keep
+  one (as in C1).
+- Wu's Algorithm 2 applies the scale factor of the last index only, and uses the loop counter where the selected
+  index is meant. We apply the correct factor in every step.
+- The papers do not define how the index is selected. We use the nearest power of two, which needs a leading-one
+  detector and one more bit.
 
-**Where Wu's paper is ambiguous, and what we choose:**
-- Alg. 2 applies the scale factor once, from the last angle only (ListScale[AngleIndex]). That is wrong for a
-  varying set of angles. We correct the gain in every step, as Wu's text describes ("scaling per iteration, by
-  shift-and-add").
-- Wu's typo (shift by i instead of the chosen index) is not reproduced.
-- The candidate set is all indices 1 … W, and repeats are allowed.
+## C3 `bitprod_exp(n, c, fo, guard=3, csd_terms=None, tail_bits=0, const_frac=16)`
 
-**What we report:** besides the error and the area, the **average and maximum iteration count** over the operand
-histogram of the testbed. The energy depends on it, and the paper claims its advantage from it.
+Product of stored constants selected by the bits of the input, after Heidarpur et al. (TCAS-I 2019, from their
+2016 AdEx neuron) and Bahrami and Nazari (Sci. Rep. 2024, "Exp CORDIC"). With the default arguments it is the batch-1
+unit B3 unchanged.
 
-## C3 `heidarpur_exp(n, c, fo, guard=3, frac_bits=None, csd_terms=3, tail=False)`: product of constants by shift-add
+1. **Constants.** For every input bit k = 0 … b−1 (b = bit length of the largest n of the call, at least 1):
+   K_k = round(e^(−2^k·c)·2^W).
+   - `csd_terms` = t (an integer ≥ 1): K_k is replaced by `spt_approx(K_k, t)`, a sum of at most t signed powers of
+     two. This is a constant multiplication made of t shifted additions, as in Heidarpur et al.
+   - `spt_approx(v, t)`: acc = 0; repeat at most t times: r = v − acc; stop if r = 0; a = |r|;
+     p = bit length of a minus 1; e = p + 1 if 2a ≥ 3·2^p, else e = p; acc = acc + sign(r)·2^e. The result is acc.
+     With t = None the result is v.
+2. **Products.** Y = 2^W. For k = `tail_bits` … b−1 (least significant first): if bit k of n is 1,
+   Y = (Y·K_k) >> W.
+3. **Tail** (`tail_bits` = tb > 0, Bahrami and Nazari): the lowest tb bits of n get no constants. Their value
+   z = (n mod 2^tb)·c is applied last, as the first-order factor (1 − z):
+   - Ct = round(c·2^(W+P)); T = rounding shift of (n mod 2^tb)·Ct by P;
+   - Y = Y − ((Y·T) >> W).
+4. **Output.** y = rounding shift of Y by g, limited to [0, 2^Fo].
 
-After Heidarpur et al., TCAS-I 2019 (the STDP exponential), and Bahrami & Nazari, Sci. Rep. 2024 ("Exp CORDIC";
-it adds `tail`).
+**Relation to the papers.**
+- Heidarpur's pseudocode selects the constants e^(2^−i) by the binary digits of the fraction of x and multiplies
+  by shift-and-add. It restricts x to [−1, 0] and does not say how a negative x is handled, how many shift-and-add
+  terms a constant has, or the word length. We store the constants e^(−2^k·c) of the input bits directly, so the
+  unit needs no input multiplier and no sign handling, and `csd_terms` is a parameter.
+- Bahrami and Nazari use 4 constants and then a series for the remaining fraction; their hardware keeps the first
+  term of the series. That is `tail_bits`.
+- These units are called CORDIC in the papers. They have no rotation and no angle accumulation. They are the
+  classical multiplicative normalisation with stored constants.
 
-**The idea:** e^(−x) = Π over the set bits k of x of e^(−2^k·2^−F). This is our B3, but the multiplications by the
-constants a_k = e^(−2^k·2^−F) are done by **shift-and-add with a few terms**: each constant rounded to `csd_terms`
-non-zero canonical-signed-digit digits. That makes C3 cheaper than B3 and less accurate.
+## B2 `shift_decay_step(Y, k, rounding)` and `shift_decay_trace(..., rounding="ceil")`
 
-**Our specification:**
-1. **Input:** x = n·c converted to F fraction bits (F = `frac_bits`, default Fo + 2):
-   X = round(n·c·2^F) via the constant multiplier (P = 16 extra bits).
-2. **Integer part:** x_int = X >> F; the output is 0 if x_int > Fo + 1.
-   - Heidarpur restricts x to [−1, 0], so it has no integer part. Bahrami multiplies by e^−1 x_int times.
-   - We implement the integer part as a table of e^(−x_int) (at most Fo + 2 entries) followed by one more
-     constant-product step, the cheapest correct choice. It is stated as our extension.
-3. **Fraction bits:** Y = 2^W; for every set bit k of X mod 2^F (k = 0 … F−1, LSB first),
-   Y ← Y·CSD_t(a_k) using shifts and adds, where CSD_t(a) is a rounded to t = `csd_terms` non-zero digits.
-4. **Tail (`tail=True`, Bahrami):** the residual fraction below 2^−F is not discarded; Y ← Y − (Y·z) with z the
-   residual (Bahrami keeps only f·(1+z), "the first component" of their Maclaurin series).
-5. **Output:** round to Fo bits.
+`shift_decay_step` is one time step of the batch-1 trace: Y − d, with the decrement
+- d = Y >> k for "floor",
+- d = (Y + 2^(k−1)) >> k for "round",
+- d = (Y + 2^k − 1) >> k for "ceil" (new).
 
-**Where the papers are ambiguous, and what we choose:**
-- **Negative inputs (Heidarpur):** Heidarpur's pseudocode computes e^(+frac); we use constants e^(−2^−i)
-  (resolution (b) of the reading report).
-- **Iterations (Heidarpur):** 6 vs 8 — here they are the `frac_bits` actually used.
-- **Constant approximation (Heidarpur):** the number of shift-add terms is not stated; `csd_terms` is swept over
-  2, 3, 4.
-- **Bahrami's ln series bug:** it does not affect the exp unit. Their ln and pow units are needed only for the
-  power-law rule, which is our second rule (D10), so they are not part of batch 2.
+`shift_decay_trace(k, steps, fo, guard, rounding)` accepts "ceil" as well.
 
-## Not in batch 2
+## Properties (the tests check these)
 
-- **Sheng 2024 (asynchronous CORDIC):** the algorithm is not given, and an asynchronous circuit needs a different
-  flow (described in the paper, not built; D2).
-- **Wu 2025 (pair/triplet):** its "CORDIC" is unspecified, and its exp matrix is a table, i.e. our B1.
-
-## Tests and RTL
-
-As batch 1:
-- the tests are written by a separate agent from this spec;
-- the RTL is generated from the model and checked bit-exact on every input.
-
-For C2, the RTL has a data-dependent latency (busy/done handshake). Its testbench checks the iteration count of
-every input against the model.
+1. **Output range.** For every unit and setting, 0 ≤ y ≤ 2^Fo. Arrays of any shape in, int64 arrays of the same
+   shape out; an empty input gives an empty output.
+2. **Zero input.** `recode_exp` and `bitprod_exp` (any `csd_terms`, any `tail_bits`) give y(0) = 2^Fo exactly, and
+   `recode_exp` makes 0 steps for n = 0.
+3. **Batch-1 compatibility.** `bitprod_exp(n, c, fo, guard)` with the default `csd_terms` and `tail_bits` is
+   unchanged (the batch-1 tests still pass).
+4. **Accuracy of C2 at default settings** (guard 3, stop_bits Fo + 1): max |err| ≤ 1 output LSB for Fo = 2 … 16 and
+   c in {1/40, 1/32, 1/20, 1/16, 0.25/2^4, 3/2^8, 0.25/2^8, 2^−8, 2^−12}, over n = 0 … ⌈(Fo+2)·ln 2/c⌉. On the same
+   grid: steps ≤ Fo for every input, and y(n2) ≤ y(n1) + 1 for all n1 < n2.
+5. **Accuracy of C3 with a tail** (c = 2^−F, Fo = F, guard 3, n = 0 … 8·2^F − 1): max |err| ≤ 1 for
+   `tail_bits` ≤ F/2, for F = 8 and F = 12.
+6. **`spt_approx`.** The result uses at most t signed powers of two; |v − spt_approx(v, t)| does not increase with
+   t; spt_approx(v, t) = v as soon as t reaches the number of steps the greedy rule needs for v; for v ≥ 1 and
+   t = 1 the result is the power of two nearest to v (a tie goes up).
+7. **B2 ordering.** From the same start value, Y_ceil(t) ≤ Y_round(t) ≤ Y_floor(t) for every t, and each sequence
+   is non-increasing. "ceil" reaches 0 and stays there; "floor" stops at a value below 2^k; "round" stops at a
+   value below 2^(k−1).
+8. **B2 "ceil" against the exact decay** (trace started at 2^W, output code = rounding shift of Y by g, compared
+   with (1 − 2^−k)^t·2^Fo as a real number): with g = k the error stays in (−1.1, +0.5] output LSB for k = 4, 5, 6
+   and Fo = 4, 8, 12; the raw value Y_ceil(t) never exceeds (1 − 2^−k)^t·2^W.
+9. **Bit-exactness.** An independent re-implementation of sections C2, C3 and B2 from this text gives identical
+   outputs (and identical step counts for C2) on several settings.

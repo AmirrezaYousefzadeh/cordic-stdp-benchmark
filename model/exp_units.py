@@ -1,4 +1,5 @@
-"""Bit-accurate integer models of the exponential units, batch 1 (specs/exp_units.md).
+"""Bit-accurate integer models of the exponential units: batch 1 (specs/exp_units.md) and batch 2, the methods of
+the surveyed papers (specs/exp_units_batch2.md).
 
 Every function computes y = e^(-n*c) for an integer input code n, with an output code y in [0, 2^fo] (value y/2^fo).
 All arithmetic after the constants are formed is integer (numpy int64); right shifts are floor shifts unless the spec
@@ -98,24 +99,107 @@ def cordic_exp(n, c, fo, guard=3, iters=None, const_frac=16):
     return _out(_clamp(y, fo), n.shape)
 
 
-def bitprod_constants(c, fo, guard, b):
+def spt_approx(v, terms):
+    """The integer v >= 0 approximated by `terms` signed powers of two, chosen greedily: at each step the power of
+    two nearest to the remaining difference (a tie between two powers goes to the larger one). terms=None: v itself.
+    This is how a constant is realised by a short shift-and-add network."""
+    if terms is None:
+        return int(v)
+    v = int(v)
+    acc = 0
+    for _ in range(terms):
+        r = v - acc
+        if r == 0:
+            break
+        a = abs(r)
+        p = a.bit_length() - 1                    # 2^p <= a < 2^(p+1)
+        e = p + 1 if 2 * a >= 3 * (1 << p) else p  # nearest power of two; a = 1.5 * 2^p goes up
+        acc += (1 << e) if r > 0 else -(1 << e)
+    return acc
+
+
+def bitprod_constants(c, fo, guard, b, csd_terms=None):
     W = fo + guard
-    return [_rnd(math.exp(-(2.0 ** kk) * c) * 2 ** W) for kk in range(b)]
+    return [spt_approx(_rnd(math.exp(-(2.0 ** kk) * c) * 2 ** W), csd_terms) for kk in range(b)]
 
 
-def bitprod_exp(n, c, fo, guard=3):
-    """B3: Y = 2^W, then Y = (Y*K_k) >> W for every set bit k of n (LSB first), K_k = round(e^(-2^k c) 2^W)."""
+def bitprod_exp(n, c, fo, guard=3, csd_terms=None, tail_bits=0, const_frac=16):
+    """B3 / C3, product of constants selected by the bits of n: Y = 2^W, then Y = (Y*K_k) >> W for every set bit
+    k >= tail_bits of n (LSB first), K_k = round(e^(-2^k c) 2^W).
+    csd_terms = t: every K_k is replaced by its greedy t-term signed power-of-two approximation (shift-and-add
+    constants, as in Heidarpur et al. 2019). tail_bits = b: the lowest b bits of n are not given constants; their
+    value z = (n mod 2^b) c is applied last as the first-order factor (1 - z) (Bahrami and Nazari 2024)."""
     n = _as_int(n)
     if n.size == 0:
         return n.copy()
     W = fo + guard
     b = max(1, int(n.max()).bit_length())
-    K = bitprod_constants(c, fo, guard, b)
+    K = bitprod_constants(c, fo, guard, b, csd_terms)
     Y = np.full(n.shape, 1 << W, dtype=np.int64)
-    for kk in range(b):
+    for kk in range(tail_bits, b):
         bit = np.right_shift(n, kk) & 1
         Y = np.where(bit == 1, np.right_shift(Y * K[kk], W), Y)
+    if tail_bits > 0:
+        Ct = _rnd(c * 2 ** (W + const_frac))
+        T = _round_shift((n & ((1 << tail_bits) - 1)) * Ct, const_frac)      # z with W fraction bits
+        Y = Y - np.right_shift(Y * T, W)
     return _out(_clamp(_round_shift(Y, guard), fo), n.shape)
+
+
+def recode_constants(fo, guard=3):
+    """C2 constants for indices i = 1..W: the angles A_i = round(atanh(2^-i) 2^W) and the merged step factors
+    E+_i = round(e^(+atanh 2^-i) 2^W), E-_i = round(e^(-atanh 2^-i) 2^W). Index 0 is unused (zeros).
+    e^(+-atanh 2^-i) = (1 +- 2^-i) / sqrt(1 - 2^-2i): the CORDIC micro-rotation followed by its scale correction."""
+    W = fo + guard
+    A = [0] + [_rnd(math.atanh(2.0 ** -i) * 2 ** W) for i in range(1, W + 1)]
+    Ep = [0] + [_rnd(math.exp(math.atanh(2.0 ** -i)) * 2 ** W) for i in range(1, W + 1)]
+    Em = [0] + [_rnd(math.exp(-math.atanh(2.0 ** -i)) * 2 ** W) for i in range(1, W + 1)]
+    return {"W": W, "A": A, "Ep": Ep, "Em": Em, "L": _rnd(math.log(2.0) * 2 ** W)}
+
+
+def recode_exp(n, c, fo, guard=3, stop_bits=None, max_iters=None, const_frac=16, return_iters=False):
+    """C2: angle-recoding hyperbolic CORDIC (after Wu et al. 2021 and Wang et al. 2026), one datapath.
+    After the range reduction of C1 the residual angle z = -r is driven to zero greedily: each step takes the
+    micro-rotation index i whose angle is nearest to |z| (nearest power of two of |z|, from its two leading bits)
+    and multiplies Y by e^(sign(z) atanh 2^-i). It stops when |z| < 2^(W - stop_bits) (default stop_bits = fo + 1)
+    or after max_iters steps (default W + 2). The number of steps depends on the input."""
+    n = _as_int(n)
+    k = recode_constants(fo, guard)
+    W = k["W"]
+    s = fo + 1 if stop_bits is None else stop_bits
+    thr = 1 << max(W - s, 0)
+    M = W + 2 if max_iters is None else max_iters
+    C = _rnd(c * 2 ** (W + const_frac))
+    Z = _round_shift(n * C, const_frac)
+    q = Z // k["L"]
+    r = Z - q * k["L"]
+    A = np.array(k["A"], dtype=np.int64)
+    Ep = np.array(k["Ep"], dtype=np.int64)
+    Em = np.array(k["Em"], dtype=np.int64)
+    Y = np.full(n.shape, 1 << W, dtype=np.int64)
+    z = -r
+    iters = np.zeros(n.shape, dtype=np.int64)
+    for _ in range(M):
+        a = np.abs(z)
+        act = a >= thr
+        if not act.any():
+            break
+        p = np.frexp(np.maximum(a, 1).astype(np.float64))[1].astype(np.int64)     # bit length of a
+        second = np.where(p >= 2, np.right_shift(a, np.maximum(p - 2, 0)) & 1, 0)   # the bit below the leading one
+        i = np.clip(W - (p - 1) - second, 1, W)
+        pos = z >= 0
+        E = np.where(pos, Ep[i], Em[i])
+        Y = np.where(act, np.right_shift(Y * E, W), Y)
+        z = np.where(act, z - np.where(pos, A[i], -A[i]), z)
+        iters = iters + act
+    under = q > fo + 1
+    sh = np.where(under, 0, q + guard)
+    y = _round_shift(Y, sh)
+    y = np.where(under, 0, y)
+    y = _out(_clamp(y, fo), n.shape)
+    if return_iters:
+        return y, _out(iters, n.shape)
+    return y
 
 
 def pow2_table(fo, guard, frac_bits, mode):
@@ -155,13 +239,20 @@ def shift_decay_trace(k, steps, fo, guard=3, rounding="floor"):
     out = np.empty(steps + 1, dtype=np.int64)
     for t in range(steps + 1):
         out[t] = (Y + (1 << (guard - 1))) >> guard if guard > 0 else Y
-        if rounding == "floor":
-            Y = Y - (Y >> k)
-        elif rounding == "round":
-            Y = Y - ((Y + (1 << (k - 1))) >> k)
-        else:
-            raise ValueError(rounding)
+        Y = shift_decay_step(Y, k, rounding)
     return _clamp(out, fo)
+
+
+def shift_decay_step(Y, k, rounding="floor"):
+    """One time step of the B2 trace: Y minus Y/2^k, with the decrement rounded down ("floor"), to nearest ("round")
+    or up ("ceil"). Only "ceil" always reaches zero; "floor" stops below 2^k and "round" below 2^(k-1)."""
+    if rounding == "floor":
+        return Y - (Y >> k)
+    if rounding == "round":
+        return Y - ((Y + (1 << (k - 1))) >> k)
+    if rounding == "ceil":
+        return Y - ((Y + (1 << k) - 1) >> k)
+    raise ValueError(rounding)
 
 
 def shift_decay_c_eff(k):
@@ -174,3 +265,14 @@ def error_stats(y, ref):
     a = np.abs(e)
     return {"max_abs": int(a.max()) if a.size else 0, "mean_abs": float(a.mean()) if a.size else 0.0,
             "exact_frac": float((e == 0).mean()) if e.size else 1.0}
+
+
+def bias_stats(y, n, c, fo):
+    """Signed error against the exact real value, in output LSBs: mean over all inputs (bias), mean over the inputs
+    with n c <= 2 (the first two time constants, where a trace is read most often), and the RMS error."""
+    y = np.asarray(y, dtype=np.float64)
+    n = np.asarray(n, dtype=np.float64)
+    e = y - np.exp(-n * c) * float(1 << fo)
+    first = n * c <= 2.0
+    return {"bias": float(e.mean()), "bias_2tau": float(e[first].mean()) if first.any() else 0.0,
+            "rms": float(np.sqrt((e * e).mean()))}

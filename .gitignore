@@ -13,3 +13,8 @@ results/**/raw/
 
 # Google Drive mirror ids (the shared folder link must not be public)
 drive_ids.json
+
+# hardware flow run directories (large); summaries are in results/hw
+flow/runs/
+# extra reference PDFs
+references/
