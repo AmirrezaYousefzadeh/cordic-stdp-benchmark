@@ -242,3 +242,10 @@ e7 = {"E_float": BASE7 + E6, "P_float": BASE7 + P6,
       "E_b2ceil_w8": BASE7 + E6 + ["--shift-k", "5", "--shift-rnd", "ceil", "--pre-fo", "8"],
       "E_lut4_wlut2": BASE7 + E6 + _pre("lut", 4) + ["--w-unit", "lut", "--w-fo", "2"]}
 CAMPAIGNS["e7_n400"] = e7
+
+# E8 (2026-12-04): Wu's leak-free counter trace again with larger learning rates. In E6 the accuracy still rose with
+# the learning rate at 0.005, the largest value tried, so the sweep continues upward.
+e8 = {}
+for eta in ("0.01", "0.02", "0.04", "0.08"):
+    e8[f"W_count_eta{eta}"] = WU + ["--set", f"eta_post={eta}"]
+CAMPAIGNS["e8_wu"] = e8

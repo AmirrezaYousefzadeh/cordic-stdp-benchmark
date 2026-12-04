@@ -1,0 +1,130 @@
+role,fo,method,setting,max_err,bias,bias_2tau,rms,work
+r1,2,B1 table,,0,-0.0245,0.0776,0.3138,67 non-zero entries x 3 bit; input 7 bit
+r1,2,C1 CORDIC (smallest),"cordic:guard=1,iters=1",1,0.1089,0.1545,0.5225,"1 iterations, W = 3"
+r1,2,C1 CORDIC (default),cordic:guard=3,1,0.0866,0.2314,0.366,"6 iterations, W = 5"
+r1,2,C2 recoding CORDIC (smallest),"recode:guard=0,stop_bits=2",1,0.0644,0.0622,0.3625,"0.69 steps on average, 1 at most, W = 2"
+r1,2,"C3 constants, full",bitprod:guard=0,1,-0.2911,-0.3686,0.5657,"7 constants, W = 2"
+r1,2,"C3 constants, fewest terms","bitprod:guard=0,csd_terms=1",1,0.0644,0.0007,0.5802,"7 constants of 1 terms, W = 2"
+r1,2,"C3 constants, 2 terms","bitprod:guard=0,csd_terms=2",1,-0.2911,-0.3686,0.5657,7 constants of 2 terms
+r1,2,"C3 constants, 3 terms","bitprod:guard=0,csd_terms=3",1,-0.2911,-0.3686,0.5657,7 constants of 3 terms
+r1,2,B4 base-2 with table,"pow2:guard=0,frac_bits=1",1,0.1422,0.216,0.3636,"2 entries, W = 2"
+r1,2,2^x substitution,pow2sub,1,0.4755,0.416,0.5488,another function: time constant longer by 1/ln 2
+r1,3,B1 table,,0,-0.0283,-0.0141,0.3092,89 non-zero entries x 4 bit; input 7 bit
+r1,3,C1 CORDIC (smallest),"cordic:guard=1,iters=3",1,0.0878,0.1859,0.48,"3 iterations, W = 4"
+r1,3,C1 CORDIC (default),cordic:guard=3,1,-0.0283,-0.0141,0.3155,"7 iterations, W = 6"
+r1,3,C2 recoding CORDIC (smallest),"recode:guard=0,stop_bits=3",1,0.1056,0.0783,0.3817,"1.16 steps on average, 2 at most, W = 3"
+r1,3,"C3 constants, full",bitprod:guard=0,1,-0.3229,-0.1987,0.4895,"7 constants, W = 3"
+r1,3,"C3 constants, fewest terms","bitprod:guard=0,csd_terms=2",1,-0.3229,-0.1987,0.4895,"7 constants of 2 terms, W = 3"
+r1,3,"C3 constants, 2 terms","bitprod:guard=0,csd_terms=2",1,-0.3229,-0.1987,0.4895,7 constants of 2 terms
+r1,3,"C3 constants, 3 terms","bitprod:guard=0,csd_terms=3",1,-0.3229,-0.1987,0.4895,7 constants of 3 terms
+r1,3,B4 base-2 with table,"pow2:guard=0,frac_bits=1",1,0.1503,0.2013,0.4252,"2 entries, W = 3"
+r1,3,2^x substitution,pow2sub,2,0.7931,0.8475,0.8714,another function: time constant longer by 1/ln 2
+r1,4,B1 table,,0,-0.0251,0.0027,0.3053,111 non-zero entries x 5 bit; input 8 bit
+r1,4,C1 CORDIC (smallest),"cordic:guard=2,iters=5",1,0.0193,0.095,0.3645,"5 iterations, W = 6"
+r1,4,C1 CORDIC (default),cordic:guard=3,1,0.0268,0.095,0.3186,"8 iterations, W = 7"
+r1,4,C2 recoding CORDIC (smallest),"recode:guard=1,stop_bits=4",1,-0.0325,-0.0127,0.3313,"1.39 steps on average, 3 at most, W = 5"
+r1,4,"C3 constants, full",bitprod:guard=0,1,-0.4621,-0.3973,0.5949,"8 constants, W = 4"
+r1,4,"C3 constants, fewest terms","bitprod:guard=0,csd_terms=2",1,-0.4621,-0.3973,0.5949,"8 constants of 2 terms, W = 4"
+r1,4,"C3 constants, 2 terms","bitprod:guard=0,csd_terms=2",1,-0.4621,-0.3973,0.5949,8 constants of 2 terms
+r1,4,"C3 constants, 3 terms","bitprod:guard=0,csd_terms=3",1,-0.4621,-0.3973,0.5949,8 constants of 3 terms
+r1,4,B4 base-2 with table,"pow2:guard=0,frac_bits=3",1,0.049,0.1104,0.3714,"8 entries, W = 4"
+r1,4,2^x substitution,pow2sub,3,1.4342,1.7257,1.5616,another function: time constant longer by 1/ln 2
+r1,6,B1 table,,0,-0.0359,-0.0355,0.3008,156 non-zero entries x 7 bit; input 8 bit
+r1,6,C1 CORDIC (smallest),"cordic:guard=3,iters=6",1,-0.0303,0.0106,0.4118,"6 iterations, W = 9"
+r1,6,C1 CORDIC (default),cordic:guard=3,1,-0.0024,0.026,0.3071,"10 iterations, W = 9"
+r1,6,C2 recoding CORDIC (smallest),"recode:guard=0,stop_bits=6",1,-0.1812,-0.3586,0.4191,"2.16 steps on average, 4 at most, W = 6"
+r1,6,"C3 constants, full",bitprod:guard=0,1,-0.4828,-0.4817,0.5966,"8 constants, W = 6"
+r1,6,"C3 constants, fewest terms","bitprod:guard=0,csd_terms=3",1,-0.4828,-0.4817,0.5966,"8 constants of 3 terms, W = 6"
+r1,6,"C3 constants, 2 terms","bitprod:guard=0,csd_terms=2",3,-0.5443,-0.6201,0.7935,8 constants of 2 terms
+r1,6,"C3 constants, 3 terms","bitprod:guard=0,csd_terms=3",1,-0.4828,-0.4817,0.5966,8 constants of 3 terms
+r1,6,B4 base-2 with table,"pow2:guard=0,frac_bits=4",1,0.0144,0.0568,0.3807,"16 entries, W = 6"
+r1,6,2^x substitution,pow2sub,9,4.7518,6.8568,5.3936,another function: time constant longer by 1/ln 2
+r1,8,B1 table,,0,-0.0127,-0.019,0.2987,200 non-zero entries x 9 bit; input 8 bit
+r1,8,C1 CORDIC (smallest),"cordic:guard=2,iters=7",1,-0.0621,-0.1574,0.4402,"7 iterations, W = 10"
+r1,8,C1 CORDIC (default),cordic:guard=3,1,0.0231,0.0887,0.3087,"12 iterations, W = 11"
+r1,8,C2 recoding CORDIC (smallest),"recode:guard=1,stop_bits=8",1,-0.0127,-0.0343,0.3199,"2.70 steps on average, 4 at most, W = 9"
+r1,8,"C3 constants, full",bitprod:guard=1,1,-0.1204,-0.1113,0.3418,"8 constants, W = 9"
+r1,8,"C3 constants, fewest terms","bitprod:guard=1,csd_terms=3",1,-0.0127,0.2118,0.3914,"8 constants of 3 terms, W = 9"
+r1,8,"C3 constants, 2 terms","bitprod:guard=1,csd_terms=2",8,-0.3087,-0.5882,1.782,8 constants of 2 terms
+r1,8,"C3 constants, 3 terms","bitprod:guard=1,csd_terms=3",1,-0.0127,0.2118,0.3914,8 constants of 3 terms
+r1,8,B4 base-2 with table,"pow2:guard=0,frac_bits=6",1,0.059,0.181,0.3937,"64 entries, W = 8"
+r1,8,2^x substitution,pow2sub,35,15.8662,27.658,19.4174,another function: time constant longer by 1/ln 2
+r1,10,B1 table,,0,-0.0336,-0.0297,0.2974,244 non-zero entries x 11 bit; input 9 bit
+r1,10,C1 CORDIC (smallest),"cordic:guard=2,iters=11",1,-0.0336,-0.0143,0.3352,"11 iterations, W = 12"
+r1,10,C1 CORDIC (default),cordic:guard=3,1,-0.0261,0.0164,0.3058,"14 iterations, W = 13"
+r1,10,C2 recoding CORDIC (smallest),"recode:guard=1,stop_bits=10",1,-0.1007,-0.322,0.382,"3.26 steps on average, 5 at most, W = 11"
+r1,10,"C3 constants, full",bitprod:guard=1,1,-0.0783,-0.2143,0.3426,"9 constants, W = 11"
+r1,10,"C3 constants, fewest terms","bitprod:guard=3,csd_terms=4",1,0.0784,0.3857,0.3802,"9 constants of 4 terms, W = 13"
+r1,10,"C3 constants, 2 terms","bitprod:guard=1,csd_terms=2",32,-0.7239,-2.1989,6.4453,9 constants of 2 terms
+r1,10,"C3 constants, 3 terms","bitprod:guard=1,csd_terms=3",4,0.2761,1.1088,0.9133,9 constants of 3 terms
+r1,10,B4 base-2 with table,"pow2:guard=0,frac_bits=8",1,0.0224,0.078,0.3814,"256 entries, W = 10"
+r1,10,2^x substitution,pow2sub,138,53.6232,110.4934,70.8788,another function: time constant longer by 1/ln 2
+r1,12,B1 table,,0,-0.0029,0.0504,0.2978,289 non-zero entries x 13 bit; input 9 bit
+r1,12,C1 CORDIC (smallest),"cordic:guard=3,iters=13",1,0.0035,0.0812,0.3211,"13 iterations, W = 15"
+r1,12,C1 CORDIC (default),cordic:guard=3,1,0.0067,0.0812,0.3061,"16 iterations, W = 15"
+r1,12,C2 recoding CORDIC (smallest),"recode:guard=1,stop_bits=12",1,-0.0926,-0.2727,0.3701,"4.03 steps on average, 6 at most, W = 13"
+r1,12,"C3 constants, full",bitprod:guard=1,1,0.0163,0.0812,0.3073,"9 constants, W = 13"
+r1,12,"C3 constants, fewest terms","bitprod:guard=1,csd_terms=5",1,-0.0157,-0.0573,0.3279,"9 constants of 5 terms, W = 13"
+r1,12,"C3 constants, 2 terms","bitprod:guard=1,csd_terms=2",127,-3.317,-8.8265,23.8883,9 constants of 2 terms
+r1,12,"C3 constants, 3 terms","bitprod:guard=1,csd_terms=3",15,1.0644,4.9119,3.3644,9 constants of 3 terms
+r1,12,B4 base-2 with table,"pow2:guard=0,frac_bits=11",1,0.0227,0.1581,0.3148,"2048 entries, W = 12"
+r1,12,2^x substitution,pow2sub,549,185.2824,441.835,262.7369,another function: time constant longer by 1/ln 2
+r2,2,B1 table,,0,-0.0062,-0.0062,0.3073,257 non-zero entries x 3 bit; input 9 bit
+r2,2,C1 CORDIC (smallest),"cordic:guard=0,iters=1",1,-0.0412,-0.0412,0.3091,"1 iterations, W = 2"
+r2,2,C1 CORDIC (default),cordic:guard=3,1,0.4607,0.4607,0.5272,"6 iterations, W = 5"
+r2,2,C2 recoding CORDIC (smallest),"recode:guard=0,stop_bits=2",1,-0.0412,-0.0412,0.3091,"0.50 steps on average, 1 at most, W = 2"
+r2,2,"C3 constants, full",bitprod:guard=0,1,0.4568,0.4568,0.5244,"9 constants, W = 2"
+r2,2,"C3 constants, fewest terms","bitprod:guard=0,csd_terms=1",1,0.4607,0.4607,0.5272,"9 constants of 1 terms, W = 2"
+r2,2,"C3 constants, 2 terms","bitprod:guard=0,csd_terms=2",1,0.4568,0.4568,0.5244,9 constants of 2 terms
+r2,2,"C3 constants, 3 terms","bitprod:guard=0,csd_terms=3",1,0.4568,0.4568,0.5244,9 constants of 3 terms
+r2,4,B1 table,,0,0.0258,0.0258,0.2922,257 non-zero entries x 5 bit; input 9 bit
+r2,4,C1 CORDIC (smallest),"cordic:guard=2,iters=5",1,0.271,0.271,0.6432,"5 iterations, W = 6"
+r2,4,C1 CORDIC (default),cordic:guard=3,1,0.1037,0.1037,0.3096,"8 iterations, W = 7"
+r2,4,C2 recoding CORDIC (smallest),"recode:guard=1,stop_bits=4",1,0.0258,0.0258,0.3528,"0.94 steps on average, 2 at most, W = 5"
+r2,4,"C3 constants, full",bitprod:guard=0,1,0.3332,0.3332,0.4431,"9 constants, W = 4"
+r2,4,"C3 constants, fewest terms","bitprod:guard=0,csd_terms=2",1,0.3332,0.3332,0.4431,"9 constants of 2 terms, W = 4"
+r2,4,"C3 constants, 2 terms","bitprod:guard=0,csd_terms=2",1,0.3332,0.3332,0.4431,9 constants of 2 terms
+r2,4,"C3 constants, 3 terms","bitprod:guard=0,csd_terms=3",1,0.3332,0.3332,0.4431,9 constants of 3 terms
+r2,6,B1 table,,0,-0.0017,-0.0017,0.2865,257 non-zero entries x 7 bit; input 9 bit
+r2,6,C1 CORDIC (smallest),"cordic:guard=3,iters=7",1,-0.0678,-0.0678,0.5853,"7 iterations, W = 9"
+r2,6,C1 CORDIC (default),cordic:guard=3,1,-0.0367,-0.0367,0.3543,"10 iterations, W = 9"
+r2,6,C2 recoding CORDIC (smallest),"recode:guard=1,stop_bits=6",1,0.0022,0.0022,0.4525,"1.64 steps on average, 3 at most, W = 7"
+r2,6,"C3 constants, full",bitprod:guard=1,1,0.2201,0.2201,0.4035,"9 constants, W = 7"
+r2,6,"C3 constants, fewest terms","bitprod:guard=1,csd_terms=3",1,0.2201,0.2201,0.4035,"9 constants of 3 terms, W = 7"
+r2,6,"C3 constants, 2 terms","bitprod:guard=1,csd_terms=2",2,-0.0367,-0.0367,0.488,9 constants of 2 terms
+r2,6,"C3 constants, 3 terms","bitprod:guard=1,csd_terms=3",1,0.2201,0.2201,0.4035,9 constants of 3 terms
+r2,8,B1 table,,0,0.0244,0.0244,0.2905,257 non-zero entries x 9 bit; input 9 bit
+r2,8,C1 CORDIC (smallest),"cordic:guard=4,iters=9",1,0.0244,0.0244,0.5802,"9 iterations, W = 12"
+r2,8,C1 CORDIC (default),cordic:guard=3,1,0.1177,0.1177,0.3731,"12 iterations, W = 11"
+r2,8,C2 recoding CORDIC (smallest),"recode:guard=1,stop_bits=8",1,-0.1624,-0.1624,0.5123,"2.30 steps on average, 4 at most, W = 9"
+r2,8,"C3 constants, full",bitprod:guard=1,1,0.0244,0.0244,0.3658,"9 constants, W = 9"
+r2,8,"C3 constants, fewest terms","bitprod:guard=1,csd_terms=3",1,0.0244,0.0244,0.3658,"9 constants of 3 terms, W = 9"
+r2,8,"C3 constants, 2 terms","bitprod:guard=1,csd_terms=2",7,-1.1507,-1.1507,1.63,9 constants of 2 terms
+r2,8,"C3 constants, 3 terms","bitprod:guard=1,csd_terms=3",1,0.0244,0.0244,0.3658,9 constants of 3 terms
+r3,8,B1 table,,0,-0.0357,-0.0099,0.2845,1598 non-zero entries x 9 bit; input 11 bit
+r3,8,C1 CORDIC (smallest),"cordic:guard=4,iters=9",1,-0.0298,0.0155,0.3248,"9 iterations, W = 12"
+r3,8,C1 CORDIC (default),cordic:guard=3,1,0.0005,0.1129,0.2987,"12 iterations, W = 11"
+r3,8,C2 recoding CORDIC (smallest),"recode:guard=1,stop_bits=8",1,-0.0357,-0.0235,0.3109,"2.73 steps on average, 5 at most, W = 9"
+r3,8,"C3 constants, full",bitprod:guard=1,1,-0.1299,-0.16,0.3178,"11 constants, W = 9"
+r3,8,"C3 constants, fewest terms","bitprod:guard=1,csd_terms=3",1,-0.0532,0.1149,0.3397,"11 constants of 3 terms, W = 9"
+r3,8,"C3 constants, 2 terms","bitprod:guard=1,csd_terms=2",8,-0.3257,-0.6726,1.6728,11 constants of 2 terms
+r3,8,"C3 constants, 3 terms","bitprod:guard=1,csd_terms=3",1,-0.0532,0.1149,0.3397,11 constants of 3 terms
+r3,8,C3 constants + linear tail,"bitprod:guard=1,tail_bits=4",1,0.0439,0.1948,0.3293,"7 constants and one 4-bit tail, W = 9"
+r3,12,B1 table,,0,0.0025,0.0022,0.2908,32768 non-zero entries x 13 bit; input 15 bit
+r3,12,C1 CORDIC (smallest),"cordic:guard=5,iters=13",1,0.0074,0.024,0.3248,"13 iterations, W = 17"
+r3,12,C1 CORDIC (default),cordic:guard=3,1,0.022,0.0671,0.3087,"16 iterations, W = 15"
+r3,12,C2 recoding CORDIC (smallest),"recode:guard=2,stop_bits=13",1,-0.0453,-0.1866,0.3218,"4.40 steps on average, 7 at most, W = 14"
+r3,12,"C3 constants, full",bitprod:guard=2,1,-0.0873,-0.2513,0.3254,"15 constants, W = 14"
+r3,12,"C3 constants, fewest terms","bitprod:guard=2,csd_terms=5",1,-0.0831,-0.2341,0.3353,"15 constants of 5 terms, W = 14"
+r3,12,"C3 constants, 2 terms","bitprod:guard=2,csd_terms=2",127,-4.0979,-8.9716,26.0149,15 constants of 2 terms
+r3,12,"C3 constants, 3 terms","bitprod:guard=2,csd_terms=3",16,1.2532,4.8177,3.6074,15 constants of 3 terms
+r3,12,C3 constants + linear tail,"bitprod:guard=2,tail_bits=6",1,0.0287,-0.0807,0.3108,"9 constants and one 6-bit tail, W = 14"
+r1,4,B2 shift decay (floor),"k=5, guard=5",1,0.43,0.306,0.5257,"one subtraction per time step, register 9 fraction bits"
+r1,4,B2 shift decay (round),"k=5, guard=5",1,-0.0589,-0.0114,0.3077,"one subtraction per time step, register 9 fraction bits"
+r1,4,B2 shift decay (ceil),"k=5, guard=5",1,-0.3108,-0.2178,0.4316,"one subtraction per time step, register 9 fraction bits"
+r1,8,B2 shift decay (floor),"k=5, guard=5",1,0.4614,0.3092,0.551,"one subtraction per time step, register 13 fraction bits"
+r1,8,B2 shift decay (round),"k=5, guard=5",1,-0.0363,0.0076,0.3081,"one subtraction per time step, register 13 fraction bits"
+r1,8,B2 shift decay (ceil),"k=5, guard=5",1,-0.413,-0.3098,0.5007,"one subtraction per time step, register 13 fraction bits"
+r1,12,B2 shift decay (floor),"k=5, guard=5",1,0.4344,0.2966,0.5277,"one subtraction per time step, register 17 fraction bits"
+r1,12,B2 shift decay (round),"k=5, guard=5",1,-0.0271,0.0268,0.291,"one subtraction per time step, register 17 fraction bits"
+r1,12,B2 shift decay (ceil),"k=5, guard=5",1,-0.4213,-0.1478,0.5329,"one subtraction per time step, register 17 fraction bits"

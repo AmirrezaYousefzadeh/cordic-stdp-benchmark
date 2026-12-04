@@ -18,3 +18,6 @@ drive_ids.json
 flow/runs/
 # extra reference PDFs
 references/
+
+# local paper build products (the paper itself is the Overleaf clone in paper/)
+paper_build/
