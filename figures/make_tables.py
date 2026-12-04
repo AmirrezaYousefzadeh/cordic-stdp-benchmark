@@ -1,0 +1,206 @@
+"""LaTeX tables and number macros of the paper, generated from the result files so that no number is typed by hand.
+Usage: python -I figures/make_tables.py   -> paper/tables/*.tex and paper/numbers.tex
+A table is skipped when its input is missing.
+"""
+import csv
+import json
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TAB = os.path.join(ROOT, "paper", "tables")
+os.makedirs(TAB, exist_ok=True)
+NUM = {}          # macro name -> text
+
+
+def paired(camp):
+    p = os.path.join(ROOT, "results", camp, "paired.json")
+    return json.load(open(p)) if os.path.exists(p) else {}
+
+
+def cell(e, bonf):
+    """Paired difference in points; bold when it is significant after the Bonferroni correction."""
+    if not e or "diff" not in e:
+        return "--"
+    s = f"{e['diff']:+.1f}"
+    s = "0.0" if s in ("+0.0", "-0.0") else s.replace("-", "$-$").replace("+", "$+$")
+    return f"\\textbf{{{s}}}" if e["p"] < bonf else s
+
+
+def table_accuracy(pj):
+    """Accuracy difference to floating point for every trace unit and precision, both rules."""
+    n_tests = sum(1 for e in pj.values() if "diff" in e)
+    bonf = 0.05 / max(n_tests, 1)
+    NUM["ntests"] = str(n_tests)
+    rows = [("lut", "\\Tab"), ("c1min", "\\Cc, smallest"), ("c1def", "\\Cc, default"), ("c2min", "\\Ar"),
+            ("c3full", "\\Cp, full constants"), ("c3t2", "\\Cp, 2-term constants"),
+            ("c3t3", "\\Cp, 3-term constants"), ("b4min", "\\Bt")]
+    with open(os.path.join(TAB, "accuracy.tex"), "w") as f:
+        f.write("\\begin{tabular}{@{}l rrrrr c rrr@{}}\n\\toprule\n"
+                " & \\multicolumn{5}{c}{Rule \\eqref{eq:expw}, $F_o$} & & \\multicolumn{3}{c}{Rule \\eqref{eq:power}, $F_o$}\\\\\n"
+                "\\cmidrule(lr){2-6}\\cmidrule(l){8-10}\n"
+                "Trace unit & 2 & 3 & 4 & 6 & 8 & & 3 & 4 & 6\\\\\n\\midrule\n")
+        for key, lab in rows:
+            a = [cell(pj.get(f"E_{key}_fo{fo}"), bonf) for fo in (2, 3, 4, 6, 8)]
+            b = [cell(pj.get(f"P_{key}_fo{fo}"), bonf) for fo in (3, 4, 6)]
+            f.write(f"{lab} & " + " & ".join(a) + " & & " + " & ".join(b) + "\\\\\n")
+        f.write("\\midrule\n")
+        for bias, lab in (("+0.25", "\\Tab, rounded $0.25$\\,LSB up"), ("-0.25", "\\Tab, rounded $0.25$\\,LSB down")):
+            a = ["--", cell(pj.get(f"E_lutbias{bias}_fo3"), bonf), cell(pj.get(f"E_lutbias{bias}_fo4"), bonf), "--", "--"]
+            b = [cell(pj.get(f"P_lutbias{bias}_fo3"), bonf), "--", "--"]
+            f.write(f"{lab} & " + " & ".join(a) + " & & " + " & ".join(b) + "\\\\\n")
+        f.write("\\bottomrule\n\\end{tabular}\n")
+    for rule in ("E", "P"):
+        e = pj.get(f"{rule}_float")
+        if e:
+            NUM[f"ref{rule}"] = f"{e['mean']:.1f}"
+            NUM[f"ref{rule}sd"] = f"{e['sd']:.1f}"
+            NUM["nseeds"] = str(e["n"])
+
+
+def table_shift(pj):
+    n_tests = sum(1 for e in pj.values() if "diff" in e)
+    bonf = 0.05 / max(n_tests, 1)
+    with open(os.path.join(TAB, "shift.tex"), "w") as f:
+        f.write("\\begin{tabular}{@{}l rrrr c r@{}}\n\\toprule\n"
+                " & \\multicolumn{4}{c}{Rule \\eqref{eq:expw}, fraction bits} & & Rule \\eqref{eq:power}\\\\\n"
+                "\\cmidrule(lr){2-5}\\cmidrule(l){7-7}\n"
+                "Decrement rounded & 6 & 8 & 10 & 12 & & 8\\\\\n\\midrule\n")
+        for rnd, lab in (("floor", "down"), ("round", "to nearest"), ("ceil", "up")):
+            a = [cell(pj.get(f"E_b2{rnd}_w{w}"), bonf) for w in (6, 8, 10, 12)]
+            f.write(f"{lab} & " + " & ".join(a) + " & & " + cell(pj.get(f"P_b2{rnd}_w8"), bonf) + "\\\\\n")
+        f.write("\\bottomrule\n\\end{tabular}\n")
+
+
+def table_ablation(pj, pw):
+    n_tests = sum(1 for e in pj.values() if "diff" in e)
+    bonf = 0.05 / max(n_tests, 1)
+
+    def line(lab, key, src=None):
+        e = (src or pj).get(key)
+        if not e:
+            return ""
+        d = cell(e, bonf) if "diff" in e else "--"
+        return f"{lab} & {e['mean']:.1f} & {d}\\\\\n"
+
+    with open(os.path.join(TAB, "ablation.tex"), "w") as f:
+        f.write("\\begin{tabular}{@{}p{0.63\\columnwidth} rr@{}}\n\\toprule\n"
+                "Configuration & Acc. (\\%) & Diff.\\\\\n\\midrule\n")
+        f.write(line("Floating-point reference", "E_float"))
+        f.write("\\multicolumn{3}{@{}l}{\\emph{Trace decay (role R1)}}\\\\\n")
+        f.write(line("\\quad Box kernel, no exponential", "E_rect"))
+        f.write(line("\\quad $2^{x}$ in place of $e^{x}$, $8$ bits", "E_pow2sub_fo8"))
+        f.write(line("\\quad $2^{\\lfloor x\\rfloor}$, shifts only", "E_pow2stair_fo8"))
+        f.write(line("\\quad \\Bt{} with linear fraction, $8$ bits", "E_b4lin_fo8"))
+        f.write("\\multicolumn{3}{@{}l}{\\emph{Weight dependence (role R2)}}\\\\\n")
+        f.write(line("\\quad \\Tab{}, $2$ bits", "E_wlut_fo2"))
+        f.write(line("\\quad \\Tab{}, $8$ bits", "E_wlut_fo8"))
+        f.write(line("\\quad \\Cc{}, $6$ bits", "E_wc1_fo6"))
+        f.write(line("\\quad \\Cc{}, $8$ bits", "E_wc1_fo8"))
+        f.write(line("\\quad \\Ar{}, $6$ bits", "E_wc2_fo6"))
+        f.write(line("\\quad \\Ar{}, $8$ bits", "E_wc2_fo8"))
+        f.write(line("\\quad \\Cp{}, 2-term constants, $8$ bits", "E_wc3t2_fo8"))
+        f.write(line("\\quad $2^{x}$ in place of $e^{x}$, $8$ bits", "E_wpow2sub_fo8"))
+        f.write(line("\\quad No weight dependence ($\\beta=0$)", "E_beta0"))
+        f.write("\\multicolumn{3}{@{}l}{\\emph{Both units reduced}}\\\\\n")
+        f.write(line("\\quad \\Tab{} $4$ bits and \\Tab{} $2$ bits", "E_lut4_wlut2"))
+        f.write(line("\\quad \\Sd{} $8$ bits and \\Tab{} $2$ bits", "E_b2ceil_w8_wlut2"))
+        f.write(line("\\quad \\Tab{} $4$ bits and $\\beta=0$", "E_lut4_beta0"))
+        f.write("\\bottomrule\n\\end{tabular}\n")
+    # Wu's leak-free counter trace: best learning rate over E6 and E8
+    best = None
+    for src in (pj, pw):
+        for k, e in src.items():
+            if k.startswith("W_count_eta") and (best is None or e["mean"] > best[1]["mean"]):
+                best = (k, e)
+    if best:
+        NUM["wucount"] = f"{best[1]['mean']:.1f}"
+        NUM["wucounteta"] = best[0].split("eta")[1]
+
+
+def table_units():
+    """Settings, maximum error and mean error of the trace units (role r1) at 4 and 8 output bits."""
+    p = os.path.join(ROOT, "results", "units", "units.csv")
+    if not os.path.exists(p):
+        return
+    rows = {(r["role"], int(r["fo"]), r["method"]): r for r in csv.DictReader(open(p))}
+    order = [("B1 table", "\\Tab"), ("C1 CORDIC (smallest)", "\\Cc, smallest"),
+             ("C1 CORDIC (default)", "\\Cc, default"), ("C2 recoding CORDIC (smallest)", "\\Ar"),
+             ("C3 constants, full", "\\Cp, full constants"), ("C3 constants, fewest terms", "\\Cp, fewest terms"),
+             ("B4 base-2 with table", "\\Bt"), ("B2 shift decay (floor)", "\\Sd, rounded down"),
+             ("B2 shift decay (ceil)", "\\Sd, rounded up")]
+
+    def work(r):
+        w, m = r["work"], r["method"]
+        if m.startswith("B1"):
+            return w.split(" non-zero")[0] + " entries"
+        if m.startswith("C1"):
+            return w.split(" iterations")[0] + " iterations"
+        if m.startswith("C2"):
+            return f"{float(w.split(' steps')[0]):.1f} steps ($\\le${w.split('average, ')[1].split(' at most')[0]})"
+        if m.startswith("C3"):
+            n = w.split(" constants")[0]
+            return f"{n} constants" + (f", {w.split('of ')[1].split(' term')[0]} terms" if " of " in w else "")
+        if m.startswith("B4"):
+            return w.split(" entries")[0] + " entries"
+        if m.startswith("B2"):
+            return w.split("register ")[1].split(" fraction")[0] + "-bit register"
+        return w
+
+    def sgn(v):
+        v = float(v)
+        return ("$+$" if v > 0 else "$-$" if v < 0 else "") + f"{abs(v):.2f}"
+
+    with open(os.path.join(TAB, "units.tex"), "w") as f:
+        f.write("\\begin{tabular}{@{}l l r l r@{}}\n\\toprule\n"
+                " & \\multicolumn{2}{c}{$F_o=4$} & \\multicolumn{2}{c}{$F_o=8$}\\\\\n"
+                "\\cmidrule(lr){2-3}\\cmidrule(l){4-5}\n"
+                "Unit & Work & Bias & Work & Bias\\\\\n\\midrule\n")
+        for key, lab in order:
+            a, b = rows.get(("r1", 4, key)), rows.get(("r1", 8, key))
+            if not a or not b:
+                continue
+            f.write(f"{lab} & {work(a)} & {sgn(a['bias_2tau'])} & {work(b)} & {sgn(b['bias_2tau'])}\\\\\n")
+        f.write("\\bottomrule\n\\end{tabular}\n")
+
+
+def numbers_events(pj):
+    e = pj.get("E_float")
+    if e:
+        ev = e["events_per_example"]
+        NUM["evPre"] = f"{ev['pre_eval']:.0f}"
+        NUM["evPreLive"] = f"{ev['pre_eval_live']:.0f}"
+        NUM["evPost"] = f"{ev['post_learn']:.1f}"
+        NUM["evRead"] = f"{ev['post_read']:.0f}"
+        NUM["evReadLive"] = f"{ev['post_read_live']:.0f}"
+        NUM["evSteps"] = f"{ev['steps']:.0f}"
+        NUM["evWeval"] = f"{ev['w_eval']:.0f}"
+        NUM["xmax"] = f"{e['xmax']:.1f}"
+    s = pj.get("E_b2ceil_w8")
+    if s:
+        NUM["evDecayNz"] = f"{s['events_per_example']['decay_nz']:.0f}"
+        NUM["evDecayDense"] = f"{784 * s['events_per_example']['steps']:.0f}"
+
+
+def write_numbers():
+    with open(os.path.join(ROOT, "paper", "numbers.tex"), "w") as f:
+        f.write("% generated by figures/make_tables.py; do not edit\n")
+        for k in sorted(NUM):
+            f.write(f"\\newcommand{{\\num{k}}}{{{NUM[k]}}}\n")
+    print("numbers:", NUM)
+
+
+def main():
+    pj = paired("e6_paper")
+    pw = paired("e8_wu")
+    if pj:
+        table_accuracy(pj)
+        table_shift(pj)
+        table_ablation(pj, pw)
+        numbers_events(pj)
+    table_units()
+    write_numbers()
+
+
+if __name__ == "__main__":
+    main()

@@ -78,7 +78,7 @@ def fig_accuracy(pj):
 # Fig. accuracy difference against the bias of the unit (all trace units of the campaign)
 # ------------------------------------------------------------------------------------------------------------------
 def fig_bias(pj):
-    fig, axes = plt.subplots(1, 2, figsize=(W2, 2.2), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(W1, 2.0), sharey=True, gridspec_kw={"wspace": 0.08})
     groups = [("lut_", "Table", "table", "o"), ("c1", "Cordic", "cordic", "s"), ("c2", "Recode", "recode", "^"),
               ("c3", "Const", "const", "D"), ("b4", "Base2", "base2", "v"), ("lutbias", "Table, shifted rounding",
                                                                              "bias", "X")]
@@ -95,10 +95,13 @@ def fig_bias(pj):
                 ax.scatter(xs, ys, s=14, color=COL[col], marker=mk, label=lab, zorder=3)
         ax.axhline(0, color="k", lw=0.6)
         ax.axvline(0, color="k", lw=0.6)
-        ax.set_xlabel("mean error of the unit over the first two\ntime constants (% of full scale)")
-        ax.set_title("rule (7)" if rule == "E" else "rule (6)", fontsize=7.5)
+        ax.set_xlabel("bias of the unit\n(% of full scale)")
+        ax.text(0.04, 0.04, "rule (7)" if rule == "E" else "rule (6)", transform=ax.transAxes, fontsize=7.5,
+                va="bottom", ha="left")
     axes[0].set_ylabel("accuracy difference to\nfloating point (points)")
-    axes[1].legend(frameon=False, loc="lower left")
+    h, lab = axes[0].get_legend_handles_labels()
+    fig.legend(h, lab, frameon=False, loc="lower center", bbox_to_anchor=(0.5, 0.98), ncol=3, handletextpad=0.2,
+               columnspacing=1.0)
     save(fig, "accuracy_vs_bias")
 
 
