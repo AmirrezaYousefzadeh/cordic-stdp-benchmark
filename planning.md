@@ -6,6 +6,26 @@ D2 and D5 he will check again later. My reasoning, the evidence from the papers 
 `AmirrezaYousefzadeh/cordic-stdp-benchmark`, which is also where Edris follows the work (Google Drive is no
 longer used, Amir's decision of 2026-11-13).
 
+## Update of 2026-12-04: Amir delegated the open decisions; the goal is now a survey paper
+
+Amir (2026-12-04): he had no time to read the proposals; Claude continues with the decisions it thinks best. The
+target is "a survey of CORDIC works with a fair comparison, by reproducing them as much as possible": a first
+version as fast as possible, a review by an agent, then a second version. Decisions taken by Claude under this
+delegation (Amir and Edris can overrule any of them):
+
+| # | decision | reason |
+|---|---|---|
+| C1 | **Paper type: a survey with a reproduced comparison**, written as a full-length IEEE journal article in the Overleaf template. The venue is open: a survey does not fit the 5 pages of TCAS-II | Amir's new brief |
+| C2 | **Survey scope:** the 21 papers Edris collected, read in full, plus a documented database search for further works (classified from their abstracts) | a survey needs a stated search method |
+| C3 | **Two reproduced benchmarks:** the exponential in STDP learning (D&C network on MNIST), and the square in the Izhikevich neuron (the most common neuron-side use of CORDIC) | covers both ways the surveyed papers use CORDIC |
+| C4 | **Integrator: backward Euler for every final run** (forward Euler reproduces D&C at N = 100 but is unstable at N = 400) | one integrator for all sizes |
+| C5 | **Trace time constant: 16 ms = 32 time steps** (was 20 ms) | a power of two, as the surveyed hardware papers use; the shift-decay trace and the shift-based units then have the same time constant as the others |
+| C6 | **Methods:** C1 conventional hyperbolic CORDIC; C2 angle-recoding CORDIC (after Wu 2021, Wang 2026); C3 product of constants with full or shift-and-add constants and an optional linear tail (after Heidarpur 2019, Bahrami 2024; the earlier "B3" is its full-constant case); B1 table; B2 shift-decay trace with floor, round and ceil rounding; B4 base-2 unit; the "2^x" substitution of the papers; a box kernel. The asynchronous CORDIC of Sheng 2024 is described, not built (`specs/exp_units_batch2.md`) | D2 as recommended |
+| C7 | **Hardware scope: units only (Level 1)** in three roles: r1 timing kernel, r2 weight dependence, r3 general e^-x with a wide input. Energy per training example is estimated from the unit energies and the event counts of the testbed. The full learning engine (Level 2, `specs/engine.md`) is future work | fastest route to a complete first version; r3 shows where a table stops being cheap |
+| C8 | **Hardware operating point:** one 10 MHz clock for every unit (the engine needs about 2 MHz), tt 1.8 V 25 °C, energy per operation from gate-level activity with operands drawn from the testbed's histograms; the minimum clock period is reported separately | "slowest real-time clock" rule of Amir's other projects |
+| C9 | **Seeds:** 5 per configuration for the first version, 10 for the second | speed first, then the planned 10 |
+| C10 | **Overleaf:** the draft is written in the local clone `paper/` and is not pushed until Amir says so; it is not put in the public repository either | Edris owns the Overleaf project, and the draft has not been read by Amir |
+
 ## Progress (2026-11-13, afternoon)
 
 | phase | state |

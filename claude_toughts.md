@@ -340,3 +340,18 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
 - **2026-11-14:** the Drive connector worked again. The folder `CORDIC` still held only my three uploads (Edris had
   added nothing), and I moved it to the trash, as Amir asked on 2026-11-13. Permanent deletion happens when he
   empties the Drive trash.
+- **2026-12-04:** Amir delegated the open decisions and asked for a survey paper with a reproduced comparison:
+  first version fast, then a review by an agent, then a second version. The decisions I took are in `planning.md`
+  (table C1–C10). Work started the same day:
+  - **Agents in parallel:** two readers extract the survey table from the 21 papers (`survey/works/`); one searches
+    the databases for further works and builds a verified bibliography; one builds the sky130 measurement flow
+    (`flow/`); one re-implements Heidarpur's CORDIC square with the Izhikevich neuron; one writes the RTL of the
+    batch-2 units; one writes independent tests for them.
+  - **Batch-2 units** are in `model/exp_units.py`. The angle-recoding CORDIC with its scale correction is a product
+    of the constants e^(±atanh 2^-i); so C2 and C3 are the same kind of unit with different constant sets.
+  - **Wu's Table I** (average iterations of the fast CORDIC): our greedy recoding needs 2.3 / 2.9 / 5.6 / 8.1 steps
+    at 6 / 8 / 16 / 24 bits with the nearest-angle rule and 2.9 / 3.9 / 7.9 / 12.0 without overshoot; Wu reports
+    2.27 / 4.18 / 7.88 / 10.48. The selection rule is not given in the paper.
+  - **Campaign E6** (96 configurations, final settings) is running.
+  - The session scratchpad was cleared by the system since November, so the recovery bundle of the old git history
+    (before the public rewrite) no longer exists.
