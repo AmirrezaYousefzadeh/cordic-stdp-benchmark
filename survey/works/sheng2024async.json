@@ -1,0 +1,76 @@
+{
+  "key": "sheng2024async",
+  "file": "references/An_Energy-Efficient_and_High-Accuracy_Spiking_Neural_Network_Utilizing_Asynchronous_CORDIC_for_On-FPGA_STDP_Learning.pdf",
+  "page_numbering": "Pages below are PDF page numbers. PDF p. 1 = printed p. 571, PDF p. 5 = printed p. 575.",
+  "authors": "Shirui Sheng, Kwen-Siong Chong, Jun-Sheng Ng, Zhiping Lin, Joseph S. Chang, Bah-Hwee Gwee (p. 1)",
+  "title": "An Energy-Efficient and High-Accuracy Spiking Neural Network Utilizing Asynchronous CORDIC for On-FPGA STDP Learning (p. 1)",
+  "venue": "2024 IEEE Asia Pacific Conference on Circuits and Systems (APCCAS) (p. 1 header)",
+  "year": 2024,
+  "volume_issue_pages": "pp. 571-575 (page footers, pp. 1-5); no volume",
+  "doi": "10.1109/APCCAS62602.2024.10808853 (p. 1, margin)",
+  "publication_type": "conference",
+  "group": "learning",
+  "neuron_model": "Leaky integrate-and-fire with a synaptic current state, in forward-Euler form: I(t+1) = I(t) + w - dt*(I(t) + w)/tau_c (Eq. 1); V(t+1) = V(t) + dt*[R*I(t+1) + V_rest - V(t)]/tau_m (Eq. 2); spike when V exceeds V_th, reset to V_rest (p. 2). No parameter values. The neuron block of Fig. 6 (p. 4) contains a subtractor, a multiplier, an adder and a comparator, and no CORDIC.",
+  "learning_rule": {
+    "name": "Pair-based STDP (p. 2)",
+    "equation": "w -> w + A_plus * exp(-dT/tau_plus) if dT > 0 (Eq. 3); w -> w - A_minus * exp(dT/tau_minus) if dT < 0 (Eq. 4); dT = t_post - t_pre (p. 2)",
+    "update_event": "'When the post-synaptic neuron fires, the local neuron is enabled to update weights in accordance with the STDP rule'; the synapse uses 'the time window (simulation steps since the last spike) tau_spikes_out' (p. 4). The adder is labelled 'within the synaptic weight limits' (Fig. 6, p. 4).",
+    "parameters_given": "none (A_plus, A_minus, tau_plus, tau_minus, weight limits and time step are not stated)"
+  },
+  "network": "Three layers: input 784 neurons (rate-based Poisson spike trains), hidden layer 10 excitatory neurons, output layer 10 inhibitory neurons for winner-take-all; '784x10x10 neuron configuration, implemented on a Zedboard' (Fig. 1 and text, p. 2).",
+  "application": "Handwritten digit classification, MNIST; pre-processing by deskewing and soft thresholding (p. 2).",
+  "accuracy": {
+    "values": "'our implementation achieves up to approximately 95% accuracy' (abstract, p. 1); 'with the goal of achieving up to 95% accuracy through the proposed network structure' (p. 2); 'achieving approximately 95% accuracy for digit classification on the MNIST dataset' (conclusion, p. 4).",
+    "configuration": "not stated beyond the 784x10x10 network of Fig. 1",
+    "how_obtained": "not stated. The paper contains no accuracy table or figure, no description of the training or test procedure (number of images, epochs, labelling), and does not say whether the figure is from hardware or simulation.",
+    "involves_cordic_arithmetic": "not stated"
+  },
+  "cordic_use": "The exponential terms exp(-dT/tau_plus) and exp(dT/tau_minus) of the pair-based STDP rule, Eqs. 3-4 (section 'CORDIC for Exponentiation in STDP', p. 2; Fig. 3 'Dual-rail Asynchronous Pipeline Structure for SNN STDP Exponentiation Calculation', p. 3). In the synapse of Fig. 6 (p. 4) the STDP update path is Shifter -> CORDIC -> MUL with input 'tau_spikes_prev'.",
+  "functions": "exp (shown as cosh(theta) + sinh(theta) = x_n + y_n in Fig. 2b, p. 3)",
+  "algorithm": {
+    "coordinate_system_and_mode": "Not stated in words. Fig. 2b (p. 3) shows the hyperbola x^2 - y^2 = 1 with (x_n, y_n) = (cosh(theta), sinh(theta)) and e^theta = x_n + y_n. The hardware block is called 'CORDIC Rotation Kernel' and has inputs x_position, y_position and phase, two shifters, three add/subtract units and a table labelled 'LUT of atan2' (Fig. 4, p. 3); its caption says 'X represents the real part, Y represents the imaginary part, and Z represents theta'. A 'Pre_rotation (rotate_into_range)' block precedes the pipeline (Fig. 5, p. 4). The words hyperbolic, circular, rotation mode or vectoring mode do not occur in the text.",
+    "description": "Fixed-point CORDIC whose iterations are executed by four dual-rail asynchronous pipeline stages (one rotation kernel per stage) connected in a ring with completion detection and C-Muller gates; a synchronous interface and single-rail to dual-rail conversion feed the ring (Figs. 3-5, pp. 3-4). 'Upon reconsidering the pipeline's stage count (1, 2, 4, 8), we introduce four dual-rail macrocells' (pp. 3-4). 'the accuracy of the CORDIC rotation kernel depends on the choice of initial values for X, Y, and Z' (p. 3); the values are not given.",
+    "is_it_cordic": "Presented as CORDIC; the angle sequence, shift sequence, scale-factor handling and initial values are not given, so the scheme cannot be identified more precisely from the paper.",
+    "stated_novelty": "A CORDIC exponentiation unit built in asynchronous dual-rail logic with handshaking ('Async-CORDIC'), integrated in an SNN with STDP on FPGA (abstract and contributions, pp. 1-2)."
+  },
+  "iterations": "Average iterations: conventional CORDIC 12, this work 8 (Table II, p. 3); 'a reduction in the number of iteration stages from 12 to 8' (p. 3). Four pipeline stages in a ring (Fig. 5, p. 4). Whether 8 is fixed or an average over inputs is not stated.",
+  "word_length_format": "Bits (integer, fractional) = (8,16) for both the conventional CORDIC and this work (Table II, p. 3). Fig. 5 (p. 4): i_position_x and i_position_y 24 bits, i_phase 5 bits.",
+  "range_extension": "A 'Pre_rotation (rotate_into_range)' block (multiplexers with add/subtract on phase and x/y) before the pipeline (Fig. 5, p. 4). Its function, the input range and the supported range of dT/tau are not described.",
+  "architecture": "Asynchronous (dual-rail, handshaking, completion detection), four-stage pipeline ring, with a synchronous interface (Figs. 3 and 5, pp. 3-4).",
+  "baselines_in_paper": [
+    "Table II (p. 3), exp computation: 'Conventional CORDIC' (8,16) bits, average absolute error 9.043e-5, 12 average iterations; this work 5.502e-5, 8 iterations ('accuracy reduced by 39%', 'utilization of switching cycles +21%').",
+    "Table III (p. 4): columns 'LUT', '[24]' (conventional CORDIC; ref. [24] = Heidarpur et al., CORDIC-SNN, TCAS-I 2019) and 'Our Work' (asynchronous CORDIC). ERRT%: - / 37 / 35 (-5.4%). Max speed (MHz): 310.8 / 195.4 / 285. Average SOP duration (ns): 50 / 110 / 112.81. Power consumption @50MHz: 57 mW / 38 mW / 29 mW (-23%).",
+    "How the 'LUT' and '[24]' columns were obtained (re-implemented on the same device, or taken from other papers) is not stated."
+  ],
+  "platform": "Xilinx Zynq-7000 FPGA, XC7Z020-CLG484 (p. 4); 'implemented on a Zedboard' (Fig. 1 caption, p. 2). Tool: not stated.",
+  "resources": "not stated (no LUT, register, DSP or BRAM counts in the paper)",
+  "fmax_or_clock": "Max speed 285 MHz for 'Our Work' (Table III, p. 4); power is given at 50 MHz. What a maximum clock speed means for the asynchronous core, and how it was determined, is not stated.",
+  "latency_or_throughput": "Average SOP duration 112.81 ns (Table III, p. 4). Clock or conditions for this figure: not stated.",
+  "power": "'Power Consumption@50MHz': 29 mW for this work, 38 mW for [24], 57 mW for LUT (Table III, p. 4). Scope (CORDIC unit, synapse, neuron or whole network), method (tool estimate, simulation or measurement) and whether static power is included: not stated.",
+  "energy": "not stated (no energy per SOP or per image)",
+  "unit_error_metrics": {
+    "exp_unit": "Average absolute error 5.502e-5 (this work) versus 9.043e-5 (conventional CORDIC), both (8,16) bits (Table II, p. 3). Test range and number of samples: not stated.",
+    "iteration_sweep": "Fig. 2c (p. 3) plots EXP(CORDIC), EXP(func) and the error for 1 to 7 iterations of the conventional CORDIC; printed error labels include 0.12, 0.02, 0.04, 0.01, 0.02 for 3 to 7 iterations. The input value is not stated.",
+    "neuron": "ERRT = |dt_c - dt_o| / dt_o * 100, with dt the interval between the first and second spike of the CORDIC and the original model (p. 4): 35% for this work, 37% for [24] (Table III, p. 4). Stimulus and neuron parameters: not stated."
+  },
+  "code_available": "none stated",
+  "missing_for_reimplementation": [
+    "CORDIC coordinate system, angle and shift sequence, repeated iterations, scale-factor handling, initial values of X, Y, Z",
+    "Function of the pre-rotation block and the input range of the exponent",
+    "How 8 iterations are scheduled on the four-stage ring; cell library or FPGA mapping of the dual-rail gates (C-Muller gates on LUTs)",
+    "All STDP parameters (A_plus, A_minus, tau_plus, tau_minus, weight limits), all neuron parameters, time step, encoding window",
+    "Training and test procedure and the source of the 95% figure",
+    "Resource counts; scope and method of the power figure; test conditions of ERRT and of the average error"
+  ],
+  "inconsistencies": [
+    "Accuracy: 'approximately 95%' on MNIST is stated in the abstract (p. 1), the contributions (p. 2) and the conclusion (p. 4); the only network described has 10 excitatory neurons (784x10x10, p. 2), and the paper reports no experiment, table or figure for this accuracy.",
+    "Table II (p. 3): 'utilization of switching cycles +21%' is linked to 'a reduction in the number of iteration stages from 12 to 8' (p. 3); (12 - 8)/12 = 33%. On p. 4 the 21% is attributed to 'no clock switching during non-spiking periods'. The derivation of 21% is not given.",
+    "Table II (p. 3) words the error result as 'accuracy reduced by 39%'; the numbers are an error reduction: 1 - 5.502/9.043 = 39.2%.",
+    "Algorithm description: Fig. 2b (p. 3) shows a hyperbolic rotation (cosh, sinh), while the rotation kernel of Fig. 4 (p. 3) uses a table labelled 'LUT of atan2' and a real/imaginary naming of X and Y.",
+    "Table III (p. 4) is titled 'Async-CORDIC based LIF neuron' and reports the neuron timing error ERRT, while Fig. 6 (p. 4) places the CORDIC in the STDP update path of the synapse and none in the LIF neuron.",
+    "Table III (p. 4): the proposed design has the longest average SOP duration (112.81 ns versus 110 ns for [24] and 50 ns for LUT) while the text states that it 'surpasses the state-of-the-art design in [24] in terms of accuracy and maximum speed' (p. 4).",
+    "Several comparison values are identical to values printed in Wu et al., TCAS-I 2021 (ref. [26] of this paper; survey key wu2021fast): conventional-CORDIC average error 9.043e-5 (there: 16-bit conventional CORDIC, inputs -1 to 1, Fig. 6); 195.4 MHz and 110 ns for Heidarpur's CORDIC (there: Table IV and Table VI, 8-bit, on a Zynq 7030/7035, SOP duration at 100 MHz); 50 ns for the LUT implementation (there: Table VI). This paper gives no source for these values; in Table II the 9.043e-5 figure is listed with (8,16) bits and 12 iterations.",
+    "The column '[24]' of Table III (p. 4) does not match the cited paper itself (Heidarpur et al., TCAS-I 2019; survey key heidarpur2019cordic). That paper reports 183.4 MHz (area goal) and 212.8 MHz (speed goal) for one neuron and 84.1 MHz for its STDP network, Errt 0.26% (0.0191% on FPGA), and 71 mW at 40 MHz for one neuron; it contains no 195.4 MHz, no SOP duration, no ERRT of 37% and no 38 mW figure."
+  ],
+  "one_line_summary": "Five-page conference paper: pair-based STDP exponential computed by a CORDIC built as a four-stage dual-rail asynchronous ring on a Zynq-7020; few implementation details, no resource counts."
+}

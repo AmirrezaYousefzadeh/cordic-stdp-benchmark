@@ -1,0 +1,82 @@
+{
+  "key": "kumar2026relance",
+  "file": "references/ReLANCE_A_Resource-Efficient_Low-Latency_Cortical_Neural_Acceleration_Engine.pdf",
+  "page_numbering": "Pages below are PDF page numbers. PDF p. 1 = printed p. 2025, PDF p. 5 = printed p. 2029.",
+  "authors": "Sonu Kumar, Arjun S. Nair, Bhawna Chaudhary, Mukul Lokhande, Santosh Kumar Vishvakarma (p. 1)",
+  "title": "ReLANCE: A Resource-Efficient Low-Latency Cortical Neural Acceleration Engine (p. 1)",
+  "venue": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems (p. 1)",
+  "year": 2026,
+  "volume_issue_pages": "vol. 34, no. 6, June 2026, pp. 2025-2029 (p. 1 header; last page 2029 on p. 5). Received 19 October 2025; accepted 30 March 2026; date of publication 8 April 2026 (p. 1).",
+  "doi": "10.1109/TVLSI.2026.3680055 (p. 1)",
+  "publication_type": "brief ('This brief presents ...', abstract p. 1; 5 pages)",
+  "group": "neuron",
+  "neuron_model": "Hodgkin-Huxley ('RCHH' = resource-efficient CORDIC-enhanced HH neuron): I = C_M dV/dt + g_K n^4 (V - V_K) + g_L (V - V_L) + g_Na m^3 h (V - V_Na); dm/dt = alpha_m(V)(1 - m) - beta_m(V) m, and likewise for h and n (Eq. 1, p. 2). Rate functions (Table I, p. 2): alpha_m = 0.1(V+40)/(1 - e^(-(V+40)/10)); beta_m = 4 e^(-(V+65)/18); alpha_h = 0.07 e^(-(V+65)/20); beta_h = 1/(1 + e^(-(V+35)/10)); alpha_n = 0.01(V+55)/(1 - e^(-(V+55)/10)); beta_n = 0.125 e^(-(V+65)/80). Two parameter sets (Table II, p. 2): C_m 1 / 1 uF/cm^2; V_Na 57.86 / 55 mV; V_K -75.76 / -110 mV; V_l -53.86 / -95 mV; g_Na 130 / 70 mS; g_K 37 / 8 mS; g_l 0.6 / 0.23 mS. Time step and integration method: not stated ('hardware-efficient discrete formulation', p. 2).",
+  "learning_rule": {
+    "name": "None in hardware. The MNIST network uses 'STDP-trained synaptic weights' (Fig. 6 caption, p. 3); the rule, its parameters and where the training was done are not described.",
+    "equation": "not stated",
+    "parameters_given": "none"
+  },
+  "network": "'Cortical neural pool' (CNP) of RCHH neurons; a 64-neuron CNP is implemented (pp. 1, 4). MNIST network: 'a 784-neuron input layer receives rate-coded spikes from each 28 x 28 MNIST image', weights drive downstream neurons, class = maximum output spike count (Fig. 6 caption, p. 3). Scalability plots use hidden-layer widths 256, 512, 1024 and input resolutions 28x28 to 224x224 (Fig. 7, p. 4).",
+  "application": "Inference: MNIST classification (compared with LeNet-5 DNN baselines from other papers); one sentence on a spiking transformer on ImageNet-1K (p. 4).",
+  "accuracy": {
+    "values": "MNIST: 'only 0.35% accuracy degradation' (abstract p. 1; Fig. 6 caption p. 3; conclusion p. 5). The absolute accuracy of the SNN is not stated. DNN accuracies quoted from other papers: 95.06% (8-bit), 96.70% (16-bit), 96.80% (32-bit) in ref. [4], 94.5% in ref. [2] (p. 4). ImageNet-1K spiking transformer: 'FxP-16 quantisation introduces a 0.75%-1.2% accuracy drop, with an additional 0.6% reduction from the CORDIC-based RCHH configuration relative to the FP32 baseline' (p. 4).",
+    "how_obtained": "'The evaluation consists of a quantized SNN implemented using the proposed CORDIC-based RCHH neuron model and verified through a Verilog HDL hardware realization' (p. 4). Whether the accuracy is from the FPGA, RTL simulation or a software model, the reference against which the 0.35% is measured, and the test-set size are not stated.",
+    "involves_cordic_arithmetic": "Stated as such ('CORDIC-based RCHH neuron model'); no ablation against exact arithmetic on MNIST is reported."
+  },
+  "cordic_use": "Inside the neuron: 'modular CORDIC-based approximations for multiplication in (1) and for division and exponential operations in the rate equations (Table I)' (p. 2), i.e. the products of the current and gating equations, and the divisions and exponentials of the alpha and beta rate functions.",
+  "functions": "exp, multiplication, division (also a square and fourth power in a 'POWER_CALC' state with SQ_CALC and POWER_FOUR_CALC, Fig. 3, p. 3)",
+  "algorithm": {
+    "coordinate_system_and_mode": "'ReLANCE instead employs specialized CORDIC units dedicated to either linear or hyperbolic modes' (p. 3). Which functions use which mode, and rotation or vectoring mode, are not spelled out; no iteration equations are given.",
+    "description": "'Constraint-aware modular parallelism' (CAMP): dedicated units instead of one time-multiplexed generic CORDIC; the rate functions are split into high-latency ones needing exponential and division (alpha_m, beta_h, alpha_n) and low-latency exponential-only ones (beta_m, alpha_h, beta_n); 'six specialized CORDIC cores (for exponential, multiplication, and division)' evaluate them in parallel and freed cores are reassigned (p. 3). Special-case detectors switch to 'L'Hopital-rule-based approximations implemented using shift-and-add logic' when the membrane voltage is within epsilon = 2^-10 of a singular point of the rate equations (p. 4).",
+    "is_it_cordic": "Presented as linear-mode and hyperbolic-mode CORDIC; the brief gives no equations, so this cannot be checked from the paper. Fig. 5 (p. 3) shows a cell with sign bit, integer part and fraction part registers, shifters, a counter and an adder.",
+    "stated_novelty": "A Hodgkin-Huxley neuron with dedicated, scheduled CORDIC units (CAMP) and singular-point handling, assembled into a 64-neuron pool and compared with a CORDIC-based DNN accelerator (contributions, p. 1)."
+  },
+  "iterations": "'The CORDIC iteration counts are fixed to 8 for exponent, 10 for multiplication, and 11 for division, based on pareto simulation [4]' (p. 2)",
+  "word_length_format": "16-bit ('different 16-bit neurons', Table III; '16-bit precision', Table IV; p. 4). Integer/fraction split: not stated.",
+  "range_extension": "not stated (the exponents of Table I, e.g. -(V+65)/18, exceed the basic hyperbolic CORDIC range for part of the voltage range; no range reduction is described)",
+  "architecture": "Pipelined, FSM-controlled (IDLE, RATE_CALC, POWER_CALC, CURRENT_CALC, UPDATE_STATE, DONE; Fig. 3, p. 3). 'The three-stage pipeline depth is used for high-latency operations, and six stages for low-latency operations' (p. 4). The text mentions 'six specialized CORDIC cores' and 'all 18 CORDIC cores' (p. 3). Verilog HDL (p. 4).",
+  "baselines_in_paper": [
+    "Table III (p. 4), one 16-bit neuron, LUTs / FFs / delay (ns): Proposed (Pareto CORDIC H&H) 1770 / 862 / 1.41; RPE [1] 8054 / 1718 / 4.62; MP-RPE [1] 8065 / 1072 / 5.56; Iterative CORDIC H&H [9] 2344 / 460 / 5.00; PWL H&H [9] 29130 / 25430 / 39.06; Parallel CORDIC H&H [9] 86032 / 50228 / 15.78; Multiplier-less H&H [11] 5660 / 2840 / 11.77; RAM H&H [11] 4735 / 1552 / 10.00; CORDIC Izhikevich [12] 986 / 264 / 2.16.",
+    "Table IV (p. 4), accelerators, 16-bit, VC707, LUTs (K) / FFs (K) / latency (ns as printed): Proposed 118.6 / 57.8 / 5.04; ESL'24 [3] 195.0 / 95.7 / 5.36; TRETS'23 [4] 115.0 / 115.0 / 21.46; TCAD'23 [8] 170.4 / 113.2 / 7.38; Iterative CORDIC H&H [9] 157.0 / 30.8 / 20.50; Multiplier-less H&H [11] 359.2 / 190.0 / 31.54; RAM H&H [11] 317.3 / 104.0 / 35.60; CORDIC Izhikevich [12] 66.0 / 17.68 / 9.29; TCAS-I'22 [14] 213.0 / 352.0 / 6.68.",
+    "The paper says it 'compares prior MAC-/Neuron designs and accelerators on the same FPGA platform, using same arithmetic precision' (p. 4); whether the other designs were re-implemented by the authors is not stated.",
+    "Latency and power in the text (p. 4): this work 5.04 ms and 26.34 mW; refs. [4], [5] 21.46 ms / 2.24 W; layer-reuse architectures 77.2 ms / 1.524 W; Pynq-Z2 [2] 18.4 ms / 0.93 W; Jetson Nano 53.5 ms / 85.45 mW; Raspberry Pi 75.5 ms / 102.8 mW.",
+    "Neuron error against other papers (p. 4): NRMSE, NRMSD, ERRT = (0.13, 0.34, 0.32) for this work; (0.43, 0.39, 0.21) for ref. [9]; (0.93, 0.74, 5.00) for ref. [10]. CORR 93.81% versus 95.66% and 90.4%.",
+    "Throughput: '2.85x higher throughput (12.69 GOPS) than a functionally equivalent CORDIC-based DNN accelerator' [13] (abstract p. 1); the DNN accelerator's figure is not given.",
+    "No baseline of the CORDIC units against a DSP multiplier, a divider or a LUT is reported at unit level."
+  ],
+  "platform": "Xilinx VC707 FPGA (28 nm) (pp. 1, 4). Tool: not stated. The acknowledgement mentions ASIC design tools (p. 5); no ASIC result is reported.",
+  "resources": {
+    "one_neuron_TableIII_p4": "1770 LUTs, 862 FFs, delay 1.41 ns; DSP and BRAM not reported",
+    "64_neuron_pool_TableIV_p4": "118.6 K LUTs, 57.8 K FFs; DSP and BRAM not reported",
+    "one_cordic_unit": "not stated"
+  },
+  "fmax_or_clock": "No clock frequency is stated. Table III (p. 4) gives a 'Delay' of 1.41 ns for the neuron.",
+  "latency_or_throughput": "Latency 5.04 (Table IV, p. 4: unit ns; text p. 4: '5.04 ms latency'). Throughput 12.69 GOPS (abstract p. 1); GOPS is 'defined by the number of fixed-point arithmetic operations (addition, multiplication, division, and exponential) per neuron time step' (p. 5). Synaptic throughput 'from 10.3 GSOPS for 28 x 28 inputs to 236.8 GSOPS for 224 x 224' (p. 5). Normalised latency 'from 8.8 to 1.8 us/s/pixel' and 1.5 us/s/pixel at 224 x 224 (p. 5).",
+  "power": "26.34 mW for 'the VC707 deployment' (p. 4). Scope (neuron or 64-neuron pool), method (tool estimate or measurement) and static/dynamic split: not stated.",
+  "energy": "'an energy consumption of 26.324 mJ per inference' (p. 5); derivation not given.",
+  "unit_error_metrics": {
+    "neuron": "'The measured NRMSE, NRMSD, and ERRT are (0.13, 0.34, 0.32)'; CORR 93.81% (p. 4). Units, stimulus and parameter set for these figures: not stated. NRMSE is said to be reduced 'by 70% compared with conventional fixed-point implementations' (p. 4).",
+    "cordic_units": "none reported (no error of the exp, multiplication or division units)"
+  },
+  "code_available": "https://github.com/mukullokhande99/CNP_RCHH (abstract and contributions, p. 1). The repository content was not examined for this record.",
+  "missing_for_reimplementation": [
+    "CORDIC equations, mode per function, range reduction for the exponentials and the divisions, scale-factor handling, fixed-point format",
+    "Time step and integration scheme of the HH equations; how m^3 h and n^4 are scheduled",
+    "The L'Hopital approximations and the exact detector conditions",
+    "MNIST network: layer sizes, coding window, STDP rule and training procedure, absolute accuracy, reference for the 0.35% drop",
+    "Scope and method of the power, energy and throughput figures; clock frequency; tool",
+    "Whether the comparison designs of Tables III and IV were re-implemented or quoted"
+  ],
+  "inconsistencies": [
+    "Latency unit: Table IV (p. 4) lists 5.04 and 21.46 under 'Latency (ns)'; the text on the same page gives '5.04 ms latency' and '21.46 ms' for the same designs. Fig. 7c (p. 4) plots a total time of about 15 to 160 seconds.",
+    "Energy: 26.34 mW x 5.04 ms = 0.133 mJ; the text gives 26.324 mJ per inference (p. 5), which equals 26.34 mW over about 1 s.",
+    "Speed claim: '35.2% faster execution' / '35.2% speed improvement ... compared to the iterative CORDIC H&H implementation [9]' (p. 1). Table III (p. 4): delay 1.41 ns versus 5.00 ns, i.e. 71.8% lower; p. 3 gives 'a 42.39% speedup'. The 35.2% figure is not derived in the brief. The LUT claim does follow from Table III: 1 - 1770/2344 = 24.5%.",
+    "The conclusion (p. 5) attributes the 24.5% / 35.2% / 70% gains to a comparison 'with prior work [10]' (Heidarpur et al. 2016, AdEx neuron); the contribution list (p. 1) and Table III name ref. [9].",
+    "Text (p. 4): 'Table IV shows that the proposed CNP requires fewer LUTs and flip-flops than prior SNN & DNN accelerator architectures'. In Table IV the proposed design has 118.6 K LUTs and 57.8 K FFs; TRETS'23 [4] has 115.0 K LUTs, CORDIC Izhikevich [12] has 66.0 K LUTs and 17.68 K FFs, Iterative CORDIC H&H [9] has 30.8 K FFs.",
+    "Throughput: the abstract gives 12.69 GOPS; Fig. 7b (p. 4) plots system throughput on an axis of 0 to about 0.13 giga-operations per second. The text gives synaptic throughput of 10.3 to 236.8 GSOPS (p. 5); Fig. 7a plots it in mega synaptic operations per second with bars of about 5 to about 125.",
+    "Neuron error: ERRT of this work (0.32) is higher than that quoted for ref. [9] (0.21), and CORR (93.81%) is lower than that of ref. [9] (95.66%), while the text says the design 'outperforms prior LIF and H&H implementations in numerical accuracy' (p. 4).",
+    "Number of CORDIC cores: 'six specialized CORDIC cores' and 'all 18 CORDIC cores' on the same page (p. 3).",
+    "Accuracy: the 0.35% degradation on MNIST is given without the absolute accuracy and without naming the baseline."
+  ],
+  "one_line_summary": "Five-page brief: Hodgkin-Huxley neuron with dedicated linear and hyperbolic CORDIC units for multiplication, division and exponential on a VC707; inference only, MNIST drop of 0.35% stated."
+}

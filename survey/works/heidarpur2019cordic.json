@@ -1,0 +1,99 @@
+{
+  "key": "heidarpur2019cordic",
+  "file": "references/CORDIC-SNN_On-FPGA_STDP_Learning_With_Izhikevich_Neurons.pdf",
+  "page_numbering": "Pages below are PDF page numbers. PDF p. 1 = printed p. 2651, PDF p. 11 = printed p. 2661.",
+  "authors": "Moslem Heidarpur, Arash Ahmadi, Majid Ahmadi, Mostafa Rahimi Azghadi (p. 1)",
+  "title": "CORDIC-SNN: On-FPGA STDP Learning With Izhikevich Neurons (p. 1)",
+  "venue": "IEEE Transactions on Circuits and Systems-I: Regular Papers (p. 1)",
+  "year": 2019,
+  "volume_issue_pages": "vol. 66, no. 7, July 2019, pp. 2651-2661 (p. 1 header; last page 2661 on p. 11)",
+  "doi": "10.1109/TCSI.2019.2899356 (p. 1)",
+  "publication_type": "journal",
+  "group": "both",
+  "neuron_model": "Izhikevich: dv/dt = 0.04 v^2 + 5v + 140 - u + I; du/dt = a(bv - u); if v > 30 mV then v -> v_r, u -> u + d (Eqs. 1-3, p. 2). Hardware: fixed point, forward Euler: v[n+1] = (0.04 CORDIC_Mul(v[n]) + 5v[n] + 140 - u[n] + I[n]) dt + v[n]; u[n+1] = a(b v[n] - u[n]) dt + u[n] (Eqs. 10-11, p. 6). Multiplications by constants are replaced by sums of powers of two (shift and add) (p. 6). Four variants IzhCOR6, IzhCOR8, IzhCOR10, IzhCOR12 by the precision n of the square (p. 3). Values of a, b, c, d and dt: not stated.",
+  "learning_rule": {
+    "name": "Pair-based STDP with exponential windows (p. 5)",
+    "equation": "w_i(dt) = A_plus * e^(-dt/tau_plus) if dt > 0; w_i(dt) = -A_minus * e^(dt/tau_minus) if dt <= 0; dt = t_post - t_pre (Eq. 9, p. 5)",
+    "parameters_given": "tau_plus = tau_minus = 20 ms; A_plus = 2, A_minus = 4; weight confined between w_min and w_max (p. 5); initial weights 96 'by trial and error' (p. 5); 'Wmax = 192' (Fig. 8 caption, p. 5)",
+    "hardware_form": "A 41-bit shift register per neuron records spikes (1) or silence (0) at each sampling time; the middle bit Reg[20] of the pre-synaptic register enables STDP 'in response to future (Reg[19:0]) and past (Reg[40:21]) spike events'; the time difference is 'divided by tau (using shift operations) and passed to the exponential CORDIC calculator unit'; the new weight is compared with the boundaries (pp. 6-7, Fig. 13).",
+    "parameters_not_given": "sampling period of the shift register, w_min, how several spikes inside the window are paired"
+  },
+  "network": "Two layers: 20 input Izhikevich neurons, each driven by a uniform random spike train with mean rate 7 Hz, fully connected to 1 output neuron; output current I_o = sum_{i=1..20} w(i,1) f(i) (Fig. 7, Eq. 8, pp. 4-5). On the FPGA the input spikes come from LFSR units (Fig. 16, p. 8).",
+  "application": "No dataset and no classification task. Demonstration of competitive Hebbian learning: the 20 weights evolve to a bimodal distribution (Fig. 8, p. 5, simulation; Fig. 17, p. 8, on FPGA).",
+  "accuracy": {
+    "values": "none (no classification accuracy)",
+    "what_is_reported_instead": "Weight histograms after learning for the original model, the CORDIC model and the 2^x model in simulation (Fig. 8, p. 5) and for the on-FPGA network (Fig. 17, p. 8). With the 2^x function 'the weight distribution is different from the original and CORDIC models but a similar bi-modal distribution could be observed' (p. 6).",
+    "how_obtained": "Fig. 8: computer simulation, with a network of original Izhikevich neurons and original STDP versus a network of CORDIC (IZHCOR8) neurons and CORDIC STDP (p. 6). Fig. 17: from the FPGA implementation (p. 8).",
+    "involves_cordic_arithmetic": "yes (both the square in the neuron and the exponential in the STDP rule)"
+  },
+  "cordic_use": "(1) Neuron: the square v^2 in the 0.04 v^2 term of Eq. 1, 'CORDIC_Mul(v[n])' in Eq. 10 (pp. 2, 6). (2) Learning: the exponential terms e^(-dt/tau_plus) and e^(dt/tau_minus) of Eq. 9 (pp. 5-6).",
+  "functions": "square (x^2), by a multiplication of x with itself; exp(x) for -1 < x < 0",
+  "algorithm": {
+    "square_as_printed": "Fig. 1 (p. 3): y = x; z = 0; for i = -k:n { if (x > 0) { x = x - 2^(-i); z = z + y*2^(-i); } else { x = x + 2^(-i); z = z - y*2^(-i); } } return z. k = 6 because the membrane potential is between -100 and 30 (p. 2). The x register is driven to zero while z accumulates y times the removed amounts.",
+    "square_classification": "This is the linear-coordinate CORDIC in rotation mode (a signed-digit shift-and-add multiplier, here with both operands equal). The paper does not name the coordinate system or the mode.",
+    "exp_as_printed": "Fig. 9 (p. 5): z = fraction(x); poweroftwo = 0.5; expx = 1; a = [exp((1/2)*(1:n))]; for i from 0 to n do { if (poweroftwo < z) { z = z - poweroftwo; expx = expx * a(i); } poweroftwo = poweroftwo/2; }. Text: the pre-calculated values 'e^(1/2), e^(1/4), ..., e^(1/n)' are stored in an array; 'n is set to 8' (p. 5).",
+    "exp_classification": "Not a CORDIC rotation: a product of stored constants selected by the bits of the fractional input (no x/y coordinates, no arctanh table). The paper calls it 'a modified version of the CORDIC algorithm presented in [50]' ([50] = Heidarpur et al., TCAS-I 2016, AdEx neuron) and says it is simpler because 'the range of x ... is between -1 and 0', so 'no shift by e is needed' (pp. 5-6). In hardware the multiplication by the constant a(i) is done 'with performing shift and add operations' (Fig. 12 caption, p. 7).",
+    "stated_novelty": "A multiplier-less Izhikevich neuron using a CORDIC square, and an STDP rule using a CORDIC exponential with spike times held in shift registers, for on-FPGA online learning (abstract p. 1; p. 2)."
+  },
+  "iterations": "Square: loop i = -k..n with k = 6 and n = 6, 8, 10, 12 (p. 3); for the implemented block the counter 'counts from -6 to 5, enabling this block for 12 iterations' (Fig. 11 caption, p. 6). Exp: 'n is set to 8' (p. 5); the hardware 'calculations complete in 6 iterations as the counter ... counts from 1 to 6' (Fig. 12 caption, p. 7).",
+  "word_length_format": "Neuron: '14 and 16 bits were dedicated for the fraction and integer parts, respectively' (p. 6). Exp unit: 'the word length of this architecture was considered as total number of fraction bits' (Fig. 12 caption, p. 7); no number given. Spike history: 41-bit shift registers (p. 6).",
+  "range_extension": "None. Exp input is restricted to -1 < x < 0 (pp. 5-7). The square handles the range of v through k = 6 integer-weight iterations (p. 2).",
+  "architecture": "Iterative, one iteration per clock, described in VHDL as finite state machines (p. 7). Square time T = n / frequency (Eq. 12, p. 9).",
+  "baselines_in_paper": [
+    "Original Izhikevich neuron with 36-bit DSP multipliers versus CORDIC neuron (IZHCOR6), Table V (p. 8): slice LUTs 370 vs 410; slice registers 211 vs 229; DSPs 6 vs 0.",
+    "Number of neurons and highest speed per device, Table IV (p. 8): Spartan-6 XC6LX75: CORDIC 110 neurons at 183 MHz, DSP multiplier 22 at 44 MHz; Virtex-5 XC5VSX240T: 365 at 220 MHz vs 176 at 102 MHz; Virtex-6 XC6VLX550T: 835 at 332 MHz vs 144 at 111 MHz; Virtex-7 XC7VX980T: 1490 at 370 MHz vs 600 at 130 MHz.",
+    "Power, Table VI (p. 8): CORDIC neuron 71 mW, original model 73 mW, both at 40 MHz (p. 9).",
+    "Delay of the square: CORDIC '6 * 5.5 ns = 33 ns' at 184 MHz; DSP multiplier '1 * 22.7 ns = 22.7 ns' at 44 MHz (p. 9).",
+    "2^x in place of the exponential in STDP, whole network, Table VII (p. 9): CORDIC STDP 7,088 slice registers (7%), 10,376 slice LUTs (22%), 84.1 MHz; 2^x STDP 7,047 (7%), 10,234 (21%), 84.5 MHz. Difference: 142 LUTs and 41 registers.",
+    "Other papers' single-neuron implementations, Table III (p. 8): Soleimani [46] 493 reg / 617 LUT / 241.9 MHz; Gomar [59] 388 / 1279 / 190 MHz; Hayati [60] 476 / 856 / 135 MHz; Grassia [61] 646 / 1048 / 105 MHz / 22 DSP; Heidarpur [50] 829 / 1221 / 134.3 MHz; Shimada [45] 357 / 1776 / asynchronous; this work IZHCOR6 229 / 410 / 183.4 MHz (area goal) and 280 / 469 / 212.8 MHz (speed goal). The paper notes that devices and synthesizers differ (p. 9)."
+  ],
+  "platform": "Xilinx Spartan-6 XC6SLX75 (45 nm); VHDL; Modelsim for simulation; Xilinx ISE XST synthesizer; XPower Analyzer for power; outputs sent to a PC over UART at 9600 bps (p. 7)",
+  "resources": {
+    "one_neuron_TableII_p7": {
+      "IZHCOR6": "229 slice registers, 410 slice LUTs, 183.4 MHz",
+      "IZHCOR8": "232, 413, 182.7 MHz",
+      "IZHCOR10": "234, 418, 181.4 MHz",
+      "IZHCOR12": "236, 421, 180.1 MHz"
+    },
+    "one_neuron_IZHCOR6_speed_goal_TableIII_p8": "280 slice registers, 469 slice LUTs, 0 DSP, 212.8 MHz",
+    "whole_network_TableVII_p9": "20 input neurons + 1 output neuron (IZHCOR8), 20 STDP synapses, semi-random input generators: CORDIC STDP 7,088 slice registers (7%), 10,376 slice LUTs (22%), 84.1 MHz; 2^x STDP 7,047 (7%), 10,234 (21%), 84.5 MHz",
+    "exp_unit_alone": "not stated",
+    "one_synapse": "not stated",
+    "DSP_BRAM": "0 DSP for the CORDIC neuron (Tables III, V); BRAM not reported"
+  },
+  "fmax_or_clock": "Neuron IZHCOR6: 183.4 MHz (area goal), 212.8 MHz (speed goal) (Table III, p. 8). Whole STDP network: 84.1 MHz (Table VII, p. 9). Power comparison at 40 MHz (p. 9).",
+  "latency_or_throughput": "Square: T = n / frequency; '6 * 5.5 ns = 33 ns' for IZHCOR6 at 184 MHz (Eq. 12 and text, p. 9). No time per synaptic update or per simulated time step is given.",
+  "power": "On-FPGA power: CORDIC neuron 71 mW, original model 73 mW (Table VI, p. 8). Obtained with Xilinx XPower Analyzer from a value change dump file, both circuits at 40 MHz (p. 9): a tool estimate with simulated activity, not a measurement. Scope: one neuron on the Spartan-6 device; whether device static power is included is not stated. No power for the STDP network.",
+  "energy": "not stated",
+  "unit_error_metrics": {
+    "square": "NRMSD 5.2177e-5 between CORDIC squaring and multiplication over [-100, 100] (pp. 3-4, Fig. 2). The value of n for this figure is not stated.",
+    "exp": "NRMSD 2.38e-3 between the exponential and the CORDIC exponential for n = 8 over -1 to 0 (p. 5, Fig. 10)",
+    "neuron_TableI_p5": {
+      "definition": "ERRT = |dt_c - dt_o| / dt_o * 100 with dt the interval between two spikes (Eq. 5); NRMSD = RMSD / (v_max - v_min) (Eqs. 6-7) (p. 3)",
+      "computer_simulation": "IZHCOR6: Errt 0.2549% (tonic spiking), 0.0000% (regular bursting); NRMSD 0.0034%, 0.0705%. IZHCOR8: Errt 0.2049%, 0.0000%; NRMSD 0.0006%, 0.0136%. IZHCOR10: Errt 0.1025%, 0.0000%; NRMSD 0.0001%, 0.0082%. IZHCOR12: Errt 0.0000%, 0.0000%; NRMSD 0.0000%, 0.0063%.",
+      "FPGA_implementation": "IZHCOR6: Errt 0.0191% (tonic spiking), 0.0000% (regular bursting); NRMSD 0.3951%, 2.0631%. 'the implementation data is scaled and an offset was added to it for closer behavior to the simulation' (Fig. 15 caption, p. 8)."
+    }
+  },
+  "code_available": "none stated",
+  "missing_for_reimplementation": [
+    "Time step dt, sampling period of the 41-bit shift registers, Izhikevich parameters a, b, c, d and input current scaling",
+    "How dt/tau is formed with shifts for tau = 20 ms; how spikes inside the +-20-sample window are paired",
+    "Exp unit: handling of the negative input (the pseudocode works on fraction(x) with constants above 1), iteration count (6 or 8), word length, the shift-and-add approximations of the constants",
+    "Square unit: exact iteration range, rounding of y*2^(-i)",
+    "w_min and w_max; number of exp units in the 20-synapse network (one shared or one per synapse)",
+    "LFSR length, taps and spike threshold"
+  ],
+  "inconsistencies": [
+    "Exp iterations: 'n is set to 8' (p. 5) versus 'The calculations complete in 6 iterations' (Fig. 12 caption, p. 7).",
+    "Fig. 9 (p. 5): the table is printed as a = [exp((1/2)*(1:n))], which reads e^(i/2); the text gives e^(1/2), e^(1/4), ..., 'e^(1/n)'. The loop index runs from 0 to n while the table has n entries. The code multiplies by constants larger than 1 on fraction(x), while the stated input range is -1 to 0.",
+    "Square iterations: the pseudocode loops i = -k:n (Fig. 1, p. 3; 13 values for k = 6, n = 6); the hardware counter 'counts from -6 to 5 ... 12 iterations' (Fig. 11 caption, p. 6); the delay example uses 6 iterations: '6 * 5.5 ns = 33 ns' (p. 9). With 12 iterations at 5.5 ns the delay is 66 ns, above the 22.7 ns given for the DSP multiplier.",
+    "Maximum weight: 'two extreme weight values of 0 and 200' (p. 5) versus 'Wmax = 192' (Fig. 8 caption, p. 5).",
+    "Table III (p. 8) lists NRMSD 0.003% and Errt 0.26% for this work; these equal the computer-simulation values of IZHCOR6 for tonic spiking in Table I (0.0034%, 0.2549%); the FPGA-implementation values in Table I are Errt 0.0191% and NRMSD 0.3951% (tonic spiking) and 2.0631% (regular bursting) (p. 5).",
+    "'this STDP learning spiking network only consumes around 29% of available FPGA resources' (p. 9): Table VII gives 22% of LUTs and 7% of registers; 29% is their sum.",
+    "Eq. 13 (p. 9): 46648/410 = 113.8, given as 'approximately 110'.",
+    "Word length: 14 + 16 = 30 bits (p. 6) and 'thirty-bit data in register V[n]' (p. 7) versus '32 bit v[n]' in Fig. 14 (p. 7).",
+    "Device name: XC6SLX75 (p. 7, Table III) and XC6LX75 (Fig. 14, Table IV, p. 9).",
+    "The learning experiments use IZHCOR8 neurons (p. 6; Table VII, p. 9), the single-neuron hardware and power results use IZHCOR6 (Tables III, V, VI, p. 8)."
+  ],
+  "one_line_summary": "Izhikevich neuron with a linear-CORDIC square and pair-based STDP with a constant-product exponential on a Spartan-6; 20-1 network shows bimodal weights; no dataset."
+}

@@ -1,0 +1,110 @@
+{
+  "key": "wang2026adaptive",
+  "file": "references/An Adaptive Pipelined CORDIC Approach for Izhikevich Neurons and STDP Learning.pdf",
+  "page_numbering": "Pages below are PDF page numbers. PDF p. 1 = printed p. 4046, PDF p. 19 = printed p. 4064.",
+  "authors": "Yiman Wang, Jingyu Wang, Jiaxu Cong, Delong Shang (p. 1)",
+  "title": "An Adaptive Pipelined CORDIC Approach for Izhikevich Neurons and STDP Learning (p. 1)",
+  "venue": "International Journal of Circuit Theory and Applications (Wiley), Original Article (p. 1)",
+  "year": 2026,
+  "volume_issue_pages": "2026; 54:4046-4064 (p. 1 footer); issue number not printed. Received 27 March 2025, revised 16 July 2025, accepted 10 November 2025; copyright line '(c) 2025 John Wiley & Sons Ltd.' (p. 1)",
+  "doi": "https://doi.org/10.1002/cta.70230 (p. 1 footer)",
+  "publication_type": "journal",
+  "group": "both",
+  "neuron_model": "Izhikevich: dv/dt = 0.04 v^2 + 5v + 140 - u + I; du/dt = a(bv - u); if v > 30 mV then v -> v_r, u -> u + d (Eqs. 5-7, p. 4). Hardware: fixed point, forward Euler: v[n+1] = (0.04 ADAPTIVE_CORDIC_Mul(v[n]) + 5v[n] + 140 - u[n] + I[n]) dt + v[n]; u[n+1] = a(b v[n] - u[n]) dt + u[n]; dt = 1 ms (Eqs. 9-10, p. 8). 23 firing patterns are shown in simulation (Fig. 6, p. 7). Values of a, b, c, d: not stated.",
+  "learning_rule": {
+    "name": "Pair-based STDP with exponential windows (p. 6)",
+    "equation": "w_i(dt) = A_plus * e^(-dt/tau_plus) if dt > 0; w_i(dt) = -A_minus * e^(dt/tau_minus) if dt <= 0; dt = t_post - t_pre (Eq. 8, p. 6)",
+    "parameters_given": "tau_plus and tau_minus 'set to 20 ms'; A_plus = 0.25, A_minus = 0.5; weight range 0 to 10; initial weight 5 (p. 6)",
+    "hardware_form": "Spike time of each neuron is held in 'a single 6-bit register along with one flag bit' (valid = inside the time window) (pp. 8, 12; Fig. 16). The time difference addresses the exponential unit directly: 'we incorporate the time constants into the lookup table and partition the table into different regions according to the time constants' so that no division by tau is needed (pp. 6, 8). Weight update with shifts for A_plus, A_minus and clamps at W_max, W_min (Fig. 14, p. 11).",
+    "parameters_not_given": "length of the time window in steps, how several spikes are paired (only the last spike time is stored)"
+  },
+  "network": "Hardware and STDP simulation: two layers, 20 input neurons and 1 output neuron ('20-1 two-layer network'), random input currents from an LFSR (Fig. 10, p. 9; pp. 8, 15). MNIST experiment: Diehl-and-Cook architecture with 784 input, 400 excitatory and 400 inhibitory neurons (p. 16).",
+  "application": "(1) Demonstration of bimodal weight distribution in the 20-1 network (Fig. 11, p. 10, simulation; Fig. 17, p. 15, on FPGA). (2) MNIST digit classification with the 784-400-400 network; 'training and evaluation were performed on the MNIST dataset using 10,000 samples each' (p. 16).",
+  "accuracy": {
+    "values_MNIST_p16": {
+      "floating point": "91.51%",
+      "fixed point": "87.46% at 6 fractional bits, 91.30% at 10 bits (text); 8 bits only as a bar in Fig. 18 (about 89.3%)",
+      "traditional CORDIC": "84.37% (6 bit), 87.11% (8 bit), 89.26% (10 bit)",
+      "adaptive CORDIC": "87.75% (6 bit), 90.02% (8 bit), 91.43% (10 bit)"
+    },
+    "how_obtained": "Not stated explicitly. The MNIST numbers come from 'floating-point and fixed-point implementations at various bit widths' of the Diehl-Cook network (p. 15-16); the network implemented on the FPGA is the 20-1 network (p. 8), so the MNIST accuracies are not hardware results. The simulator, the neuron model and the STDP rule used in the MNIST network, and the number of runs are not stated.",
+    "involves_cordic_arithmetic": "Yes for the 'traditional CORDIC' and 'adaptive CORDIC' bars (models of the units at 6, 8, 10 fractional bits); which unit (square, exponential or both) is replaced in the MNIST network is not stated.",
+    "neuron_level": "see unit_error_metrics"
+  },
+  "cordic_use": "(1) Neuron: the square v^2 of the 0.04 v^2 term, 'ADAPTIVE_CORDIC_Mul(v[n])' in Eq. 9 (p. 8). (2) Learning: the exponential terms of Eq. 8, unit 'Exp_Adaptive_Cordic' between the time difference and the weight update (Fig. 14, p. 11; Fig. 15, p. 12).",
+  "functions": "square (x^2) and exp",
+  "algorithm": {
+    "theory_given": "The theory section gives the circular rotation equations: theta_i = sum sigma_k arctan(2^-k); x_{i+1} = x_i - sigma_i y_i 2^-i; y_{i+1} = y_i + sigma_i x_i 2^-i (Eqs. 1-4, p. 3) and describes 'adaptive CORDIC' as selecting 'the most appropriate angle interval during each iteration' and stopping when the residual is below a threshold (p. 3). The words hyperbolic and linear do not occur.",
+    "square_as_printed": "Algorithm 1 (p. 5): res_v = abs_v; d0 = 1; shift_v = 0; result = 0; for i = 1 to n: if res_v < 2^-n then break; res_v_i = findProperAngle(res_v, ListAngle); shift_v = findProperShift(res_v, ListAngle); d1 = findProperDirection(res_v, ListAngle); if d1 = 1 then res_v = res_v - res_v_i, d0 = d0, else res_v = res_v_i - res_v, d0 = -d0; if d0 = 1 then result = result + shift_v else result = result - shift_v; return result. The table is addressed with the absolute value of v; res_v_i is 'the midpoint of each interval' and shift_v 'the shifting size of the interval' (p. 5).",
+    "square_classification": "No x/y rotation: a table-driven signed-digit decomposition of |v| with early termination, used as a shift-and-add multiplication of v by itself (the linear-CORDIC family with angle recoding). The printed algorithm adds shift_v itself to the result; the shifted operand is not written out.",
+    "exp_as_printed": "Algorithm 2 (p. 6): x = 1; y = 0; z = theta; for i = 1:n: if z < 2^-n then break; AngleIndex = findProperAngle(z, ListAngle); shift_x = findProperShiftX(z, ListAngle); shift_y = findProperShiftY(z, ListAngle); if z > 0 then x = x + shift_y, y = y + shift_x, z = z - ListAngle[i], result = (x + y) * ListScale[AngleIndex]; else x = x - shift_y, y = y - shift_x, z = z + ListAngle[i], result = (x + y) * ListScale[AngleIndex]; return result.",
+    "exp_classification": "Cross-coupled x/y updates with result = x + y and a per-iteration scale factor: the structure of a hyperbolic rotation with angle recoding, as in the fast-convergence CORDIC of ref. [32] (C. Wang, J. Luo, J. Zhou, Microelectronics Journal 2018) on which the kernels are said to be based (p. 2). In hardware the table is addressed by the time difference with the time constant folded in (pp. 6, 8).",
+    "stated_novelty": "A two-stage pipelined (LUT+SHIFTER, UPDATE+ADDER) adaptive CORDIC for the Izhikevich square and the STDP exponential, with a 6-bit spike-time register and time constants folded into the lookup table (contributions, p. 3)."
+  },
+  "iterations": "Not given as numbers. Loops run up to n with early termination when the residual is below 2^-n (Algorithms 1-2, pp. 5-6). 'With a decimal precision of n = 6' for the square (p. 3); fractional widths 'ultimately set to 6 and 8 bits' for the square and exponential terms (p. 13). Average iteration counts are not reported.",
+  "word_length_format": "v and u: 16 bits = 1 sign + 9 integer + 6 fractional (p. 8). Exponential term: 8 fractional bits (p. 13). Lookup-table sizes (Table 4, p. 15): square 1029 bit (decimal width 4), 1225 bit (6), 1421 bit (8); exponential 288 bit (6), 384 bit (8), 480 bit (10). Spike time: 6-bit register + 1 flag bit (p. 8).",
+  "range_extension": "Square: table addressed with |v| (p. 5). Exponential: time difference limited to the time window by the flag bit; time constants folded into the table (pp. 6, 8). Fig. 9 (p. 9) shows the exponential error for inputs from -1 to 0.",
+  "architecture": "Iterative with a two-stage pipelined datapath (stage 1: LUT and SHIFTER; stage 2: UPDATE and ADDER) and feedback of the residual (Figs. 3, 4, 8, pp. 4-5, 9). A time-division-multiplexed (TDM) version lets 'two neurons ... share a single computational unit' (p. 9); for STDP 'a single set of weight calculation units shared by two presynaptic neurons' (p. 16). Verilog (p. 8).",
+  "baselines_in_paper": [
+    "Table 1 (p. 13), one Izhikevich neuron: multiplier-based design on the same FPGA: 163 slice registers, 428 slice LUTs, 195.4 MHz, 6.7 mW at 100 MHz, latency 62.5 ns. 'TCAS1 2019 [22]' conventional CORDIC (Spartan-6 XC6SLX75, listed as 16-bit (1,9,6)): 229, 410, 183.4 MHz, 4.7 mW, 151.8 ns. 'TBioCAS 2022' FC-CORDIC (Zynq-7000 XC7Z020, 33-bit): 648, 1991, 112.6 MHz, 4.6 mW, 88.9 ns. Piecewise linear (Virtex-II Pro, 20-bit): 493, 617, 241.9 MHz. Power function fitting (Virtex-II Pro, 20-bit): 408, 459, 240 MHz. Cosh (Zynq-7000 ZC702, 20-bit): 274, 309, 224 MHz. HOMIN (Cyclone III, 16-bit): 41, 346, NR. This work no TDM: 235, 401, 434.7 MHz, 4.7 mW, 118.8 ns. This work TDM: 199, 336, 418.1 MHz, 4.6 mW, 74 ns.",
+    "Table 6 (p. 16), 20-1 STDP network including the LFSR: '[22]' conventional CORDIC (Spartan-6 XC6SLX75): 7088 slice registers, 10,376 slice LUTs, 84.1 MHz; '[22]' 2^x: 7047, 10,234, 84.5 MHz; this work no TDM (AXU3EG): 4034, 8076, 287.2 MHz; this work TDM: 3844, 7242, 243 MHz.",
+    "MNIST (p. 16): plain fixed point and 'traditional CORDIC' at 6, 8, 10 bits; see accuracy.",
+    "Exponential error (Fig. 9, p. 9): conventional CORDIC, Heidarpur's kernel and the adaptive kernel at 16-bit precision, 'all three models maintain an error within the order of 10^-4' (p. 7); no numeric averages.",
+    "Table 3 (p. 15), energy per operation: ODIN 12.7 pJ/SOP (28 nm ASIC); Wijekoon and Dudek < 1 nJ/SOP (0.35 um analog); this work 225 pJ/SOP at 100 MHz (FPGA, 16 nm)."
+  ],
+  "platform": "'16-nm ALINX AXU3EG-SFVC784-1-i FPGA' (as printed); simulated, synthesized and laid out with Vivado (p. 8)",
+  "resources": {
+    "one_neuron_no_TDM_Table1_p13": "235 slice registers, 401 slice LUTs; DSP and BRAM not reported",
+    "one_neuron_TDM_Table1_p13": "199 slice registers, 336 slice LUTs (two neurons share one computational unit, p. 9); DSP and BRAM not reported",
+    "network_20_1_no_TDM_Table6_p16": "4034 slice registers, 8076 slice LUTs (includes the LFSR)",
+    "network_20_1_TDM_Table6_p16": "3844 slice registers, 7242 slice LUTs",
+    "square_unit_or_exp_unit_alone": "not stated (only lookup-table sizes in bits, Table 4, p. 15)"
+  },
+  "fmax_or_clock": "Neuron: 434.7 MHz (no TDM), 418.1 MHz (TDM) (Table 1, p. 13). STDP network: 287.2 MHz (no TDM), 243 MHz (TDM) (Table 6, p. 16). Power and energy are given at 100 MHz.",
+  "latency_or_throughput": "Latency = 'average computational delay per MPI operation' (p. 9): 118.8 ns (no TDM), 74 ns (TDM) (Table 1, p. 13). Clock frequency and number of cycles behind these figures: not stated.",
+  "power": "Power consumption at 100 MHz, one neuron: 4.7 mW (no TDM), 4.6 mW (TDM) (Table 1, p. 13). How it was obtained (tool estimate or measurement) and whether static power is included: not stated.",
+  "energy": "225 pJ per SOP at 100 MHz (p. 12; Table 3, p. 15). Derivation not given.",
+  "unit_error_metrics": {
+    "definitions": "ERRT = |dt_a - dt_o| / dt_o * 100 with dt the interval between the first and second spike (Eqs. 11-12); NRMSD = RMSD / (v_max - v_min) (Eqs. 13-14); CORR = COV / (sigma_fixed sigma_float) (Eq. 15) (p. 11)",
+    "neuron_Table2_p14_this_work_E_N_C_percent": {
+      "Tonic spiking": "0.06, 0.00, 99.93",
+      "Phasic spiking": "0.23, 0.14, 99.97",
+      "Tonic bursting": "0.00, 0.06, 99.92",
+      "Phasic bursting": "0.00, 0.02, 99.95",
+      "Class 2 excitation": "0.00, 0.017, 99.99",
+      "Subthreshold oscillations": "0.00, 0.006, 99.89",
+      "DAP": "0.00, 0.001, 99.99",
+      "Inhibition-induced spiking": "0.00, 0.001, 99.99"
+    },
+    "neuron_by_precision_Table5_p15": "IZHCOR6: ERRT 0.0607% (tonic spiking), 0.0000% (regular bursting); NRMSD 0.0030%, 0.0632%. IZHCOR8: ERRT 0.0000%, 0.0000%; NRMSD 0.0001%, 0.0013%. IZHCOR10: ERRT 0.0000%, 0.0000%; NRMSD 0.0000%, 0.0006%. IZHCOR12: all 0.0000%.",
+    "square_unit": "only a plot (Fig. 5, p. 6); no number",
+    "exp_unit": "only a plot (Fig. 9, p. 9), inputs -1 to 0, errors of order 1e-4 at 16-bit precision (p. 7)"
+  },
+  "code_available": "none stated. 'Research data are not shared.' (p. 18)",
+  "missing_for_reimplementation": [
+    "Contents of ListAngle and ListScale, and the functions findProperAngle, findProperShift, findProperDirection, findProperShiftX, findProperShiftY",
+    "Number of iterations (maximum and average) of both kernels; how the two pipeline stages are scheduled per iteration",
+    "How the time constant is folded into the exponential table; length of the time window; pairing of spikes",
+    "Izhikevich parameters per firing pattern; input current scaling; LFSR details",
+    "MNIST experiment: neuron model, learning rule and its parameters, simulator, which arithmetic units are replaced, number of runs",
+    "Definition of 'MPI' latency in cycles; method of the power figure; derivation of 225 pJ per SOP",
+    "TDM scheduling details; whether the TDM resource figures are per neuron or per shared unit"
+  ],
+  "inconsistencies": [
+    "Abstract (p. 1): '199 look-up tables (LUTs) and 336 registers per neuron'. Table 1 (p. 13): slice registers 199, slice LUTs 336 (TDM). The text on p. 9 (register and LUT reductions of 13% and 18% against 229 and 410) agrees with Table 1: 1 - 199/229 = 13.1%, 1 - 336/410 = 18.0%.",
+    "Abstract, contribution 1 (p. 3) and conclusion (p. 17) give 434.7 MHz together with 4.6 mW and 74 ns. In Table 1 (p. 13) 434.7 MHz belongs to the version without TDM (4.7 mW, 118.8 ns, 235 registers, 401 LUTs); 4.6 mW, 74 ns and 199/336 belong to the TDM version (418.1 MHz).",
+    "STDP network: 'increasing the maximum operating frequency by 189%, reaching 287.2 MHz' (p. 3). Table 6 (p. 16): 287.2/84.1 - 1 = 241% (no TDM); 243/84.1 - 1 = 189% (TDM). The '36% reduction in resource usage' matches the TDM version with registers and LUTs added: 1 - (3844 + 7242)/(7088 + 10,376) = 36.5%.",
+    "The resource and frequency comparisons of Tables 1 and 6 are between different FPGA families (Spartan-6 XC6SLX75 for ref. [22], a 16-nm device for this work), as the tables state.",
+    "Conclusion (p. 17): 'a minimum CORR of 99.92%'. Table 2 (p. 14): 99.89 for subthreshold oscillations.",
+    "Table 1 (p. 13), column of ref. [22] (Heidarpur et al. 2019; survey key heidarpur2019cordic): bit width '16-bit (1,9,6)', power 4.7 mW at 100 MHz, latency 151.8 ns. The source paper states 14 fraction and 16 integer bits, 71 mW at 40 MHz, and no such latency. The origin of these three values is not stated.",
+    "Table 2 (p. 14), column of ref. [22]: tonic spiking E 0.01, N 0.00; tonic bursting E 0.40, N 2.06. Table I of the source paper (FPGA implementation): tonic spiking Errt 0.0191%, NRMSD 0.3951%; regular bursting Errt 0.0000%, NRMSD 2.0631%.",
+    "Energy: 225 pJ per SOP at 100 MHz (p. 12). From Table 1: 4.6 mW x 74 ns = 340 pJ; 4.7 mW x 118.8 ns = 558 pJ. The derivation of 225 pJ is not given.",
+    "MNIST (p. 16): the adaptive CORDIC is reported above plain fixed point at the same width (87.75% vs 87.46% at 6 bits; 91.43% vs 91.30% at 10 bits) and within 0.08 percentage points of floating point at 10 bits (91.43% vs 91.51%). Number of runs or spread: not stated.",
+    "Algorithm 2 as printed (p. 6): the break test 'if z < 2^-n' has no absolute value; z is updated with ListAngle[i] (loop index) although the selected angle is AngleIndex; the result is scaled only by the current ListScale[AngleIndex]; shift_x and shift_y are obtained from z and ListAngle.",
+    "Algorithm 1 as printed (p. 5): the result is incremented by shift_v ('the shifting size of the interval'), not by a shifted operand.",
+    "The theory section (p. 3) gives circular-rotation equations with arctan, while the two kernels compute a square and an exponential.",
+    "Reference numbers: Tables 1 and 2 label the TBioCAS 2022 FC-CORDIC as [31]; in the reference list (p. 18) [31] is Lammie et al. (pair and triplet STDP) and the TBioCAS 2022 paper is [21]. Fig. 11 (p. 10) cites 'Heidarpur's [13] CORDIC'; [13] is Sboev et al., Heidarpur is [22]. Section 4.1 (p. 8) refers to 'Equations (13) and (14)' for the neuron model; these are Eqs. 5-6.",
+    "Latency: the TDM version (two neurons sharing one unit, lower maximum frequency) is listed with a lower latency (74 ns) than the version without TDM (118.8 ns) (Table 1, p. 13); the basis is not explained."
+  ],
+  "one_line_summary": "Izhikevich square and pair-STDP exponential by table-driven angle-recoding units in a two-stage pipeline on a 16-nm FPGA; 20-1 network in hardware, MNIST only in simulation."
+}

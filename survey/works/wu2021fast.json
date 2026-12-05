@@ -1,0 +1,155 @@
+{
+  "key": "wu2021fast",
+  "file": "references/Efficient_Design_of_Spiking_Neural_Network_With_STDP_Learning_Based_on_Fast_CORDIC.pdf",
+  "page_numbering": "Pages below are PDF page numbers. PDF p. 1 = printed p. 2522, PDF p. 13 = printed p. 2534.",
+  "authors": "Jiajun Wu, Yi Zhan, Zixuan Peng, Xinglong Ji, Guoyi Yu, Rong Zhao, Chao Wang (p. 1)",
+  "title": "Efficient Design of Spiking Neural Network With STDP Learning Based on Fast CORDIC (p. 1)",
+  "venue": "IEEE Transactions on Circuits and Systems-I: Regular Papers (p. 1)",
+  "year": 2021,
+  "volume_issue_pages": "vol. 68, no. 6, June 2021, pp. 2522-2534 (p. 1 header; last page 2534 on p. 13)",
+  "doi": "10.1109/TCSI.2021.3061766 (p. 1)",
+  "publication_type": "journal",
+  "group": "learning",
+  "neuron_model": "Discrete-time leaky integrate-and-fire: V[t+1] = e^(-1/tau) (V[t] - E_rest) + E_rest + I, I = sum_i w_i f_i; spike and reset to E_rest when V > V_th (Eq. 1, p. 3). In hardware e^(-1/tau) is a constant held in an 8-bit register and applied by an 8-bit x 16-bit multiplier; membrane potential 16 bits (p. 9). No CORDIC in the neuron.",
+  "learning_rule": {
+    "name": "Exponential weight-dependent STDP variant taken from Diehl and Cook (ref. [2] of the paper) (p. 4)",
+    "equation": "dw = eta * ( x_pre * e^(-beta*w) - x_tar * e^(-beta*(w_max - w)) ) (Eq. 2, p. 4)",
+    "update_event": "'The updating of synaptic weight occurs at post-synaptic neuron firing' (p. 4)",
+    "trace": "x_pre increases by 1 at each pre-synaptic spike. The exponential leak of x_pre is removed: 'the classification performance is not affected without the dynamic leakage, e.g. 0.7% loss for an SNN model with 100 excitatory neurons' (p. 4). In hardware the trace is a counter of pre-synaptic spikes in an 8-bit register (p. 8). When the counter is cleared is not stated.",
+    "x_tar": "'calculated as the average number of pre-synaptic traces in synapses that connect input layer and excitatory layer' (p. 4); in hardware computed 'by an adder and a shifter in the trace counter block' (p. 8)",
+    "parameters_given": "w 'ranging from -1 to 1' (p. 4); beta = 0.25 'in our simulation' (p. 6); in hardware beta is 'one of 1/4, 1/8 and 1/16' and is applied by two shifters (p. 9); eta and beta are held in 8-bit parameter registers (p. 8)",
+    "parameters_not_given": "eta, w_max, tau, V_th, E_rest: no numeric values in the paper"
+  },
+  "network": "Diehl-and-Cook-type three-layer SNN: 784 Poisson-coded input neurons, fully connected with plastic excitatory synapses to N excitatory LIF neurons, plus N inhibitory neurons (one-to-one excitatory-to-inhibitory, inhibitory to all other excitatory neurons) (p. 3). Simulated with N = 100, 400, 1600, 6400 (Fig. 8, p. 6). In the hardware design the inhibitory neurons are replaced by intra-layer inhibitory synapses among the excitatory neurons (Fig. 11, p. 8). Hardware: a 14 x 10 synapse array (140 synapse modules, 10 excitatory neurons) used by time-division multiplexing to compute a 784 x 100 network in 56 slots per time unit (pp. 9-10).",
+  "application": "Handwritten digit classification, MNIST; unsupervised STDP training, neurons labelled by highest response, classification by the group with the highest firing rate (p. 3). Data split 55000 training / 5000 validation / 10000 test; batches of 250 images (p. 6). Encoding time window size 250 time units (Table V, p. 10).",
+  "accuracy": {
+    "values_N100_TableII_p7": {
+      "No CORDIC (Accurate STDP)": "82.9%",
+      "6-bit conventional": "79.9%",
+      "8-bit conventional": "83.0%",
+      "8-bit 2^x [20]": "73.6%",
+      "8-bit Heidarpur [20]": "82.7%",
+      "6-bit fast-convergence": "80.8%",
+      "8-bit fast-convergence": "83.4%",
+      "16-bit fast-convergence": "83.3%",
+      "24-bit fast-convergence": "83.4%"
+    },
+    "other_sizes": "N = 400, 1600, 6400 are shown only as bars in Fig. 8 (p. 6); no numeric values are printed. The '95%' with 6400 excitatory neurons is quoted as the accuracy of the model of ref. [2] (p. 3).",
+    "architecture_change_TableIII_p8": "Intra-layer inhibitory synapses versus the original model with inhibitory neurons, both with fast-convergence CORDIC: average accuracy difference 0.6% (6 bits), -0.2% (8 bits), 0.3% (16 bits); ave-iteration difference 0 (Table III, p. 8)",
+    "how_obtained": "Software simulation. 'Extensive simulation has been conducted to evaluate the SNN classification on MNIST data sets by substituting accurate exponential calculations in [2] with different CORDIC-based exponentiation functions' (p. 6); the model is 're-implemented ... from the open source codes in [2], [34]' ([34] = BindsNET) (p. 2); Table III is called 'the Python simulation result' (p. 8). No accuracy measured on the FPGA is reported; the hardware was compared with the Python program 'to verify the function' (p. 10), without numbers.",
+    "involves_cordic_arithmetic": "Yes: the simulated accuracies use a model of the CORDIC exponentiation at the stated bit width in place of the exact exponential (p. 6). Whether the remaining arithmetic (weights, traces, neuron) was fixed-point in these simulations is not stated.",
+    "number_of_runs_or_seeds": "not stated"
+  },
+  "cordic_use": "The two exponential weight-dependence factors of Eq. 2, e^(-beta*w) and e^(-beta*(w_max - w)). One CORDIC unit per factor, so two CORDIC exponentiation units per synapse module, fed by shifters that apply beta (Fig. 13a, pp. 8-9). The STDP timing dependence is not computed by CORDIC: the pre-synaptic trace is a spike counter without decay (pp. 4, 8).",
+  "functions": "exp (computed as cosh + sinh) (Eq. 5, p. 4; Algorithms 1 and 2, pp. 4-5)",
+  "algorithm": {
+    "coordinate_system_and_mode": "Hyperbolic, rotation mode ('In the rotation mode, the CORDIC can be configured to calculate the hyperbolic sine and hyperbolic cosine of a target angle', p. 4); e^theta = cosh(theta) + sinh(theta) = x + y (Eq. 5, p. 4)",
+    "conventional_baseline_as_printed": "Algorithm 1 (p. 4): x = s; y = 0; z = theta; for i = 1..n: if z > 0 then x = x + y*2^-i, y = y + x*2^-i, z = z - List[i], else x = x - y*2^-i, y = y - x*2^-i, z = z + List[i] (in parallel); result = x + y; List[i] = arctanh(2^-i). s is the pre-calculated scaling factor. No repeated iterations appear in the printed algorithm.",
+    "proposed_as_printed": "Algorithm 2 (p. 5), 'fast-convergence CORDIC' with pipeline angle recoding (AR): x = 1; y = 0; z = theta; for i = 1..n: if z < 2^-n then break; AngleIndex = findProperAngle(z, ListAngle); rotate with shift 2^-i and angle ListAngle[i] in the direction of the sign of z; x = x * ListScale[AngleIndex]; y = y * ListScale[AngleIndex]; result = x + y. Scaling is applied at each iteration; 'scaling at each iteration can also be implemented by simple shift-and-add operations' (Fig. 5 caption, p. 5). The key idea is 'selecting the closest micro-rotation angle to the target angle' (p. 5). The unit is taken from the authors' earlier work, ref. [21] (C. Wang, J. Luo, J. Zhou, Microelectronics Journal, vol. 76, 2018) (pp. 5, 8, 12).",
+    "is_it_cordic": "Yes, both are hyperbolic CORDIC rotations; the proposed one is an angle-recoding variant with a per-iteration scale-factor multiplication.",
+    "stated_novelty": "A design and evaluation flow from CORDIC-level error to MNIST-level accuracy, used to select an 8-bit fast-convergence (pipeline angle-recoding) CORDIC for the STDP exponentials, implemented in a time-division-multiplexed reconfigurable SNN on FPGA (abstract, p. 1; p. 2)."
+  },
+  "iterations": "Conventional and Heidarpur's: n iterations for n-bit (6, 8, 16, 24). Fast-convergence average number of iterations over inputs -1 to 1 in steps of 0.01 (201 samples): 2.27 (6-bit), 4.18 (8-bit), 7.88 (16-bit), 10.48 (24-bit); saving 62.2%, 47.8%, 50.8%, 56.3% (Table I and text, p. 5). Table VI (p. 11) lists 2.77 for the 6-bit fast-convergence unit.",
+  "word_length_format": "'the n-iteration angle approximation is depicted by n-bit CORDIC accuracy, while n-bit precision is also used for input CORDIC data with an extra sign bit' (p. 4). Hardware: 8-bit CORDIC units; weight register 10 bits, trace register 8 bits, 16-bit adder for the weighted sum, two 10-bit x 8-bit multipliers, 18-bit subtraction, 18 x 8 multiplication with eta (pp. 8-9). Position of the binary point and internal width of x, y, z: not stated.",
+  "range_extension": "None. The input is kept small instead: beta is set small (0.25 in simulation; 1/4, 1/8 or 1/16 in hardware) 'to constrain the CORDIC input to a range close to 0' (pp. 6, 9). The unit-level error analysis uses inputs in (-1, 1) (p. 6).",
+  "architecture": "Iterative (multi-cycle): one SOP takes (N_iteration + N_other + N_extra) clock cycles (Eq. 6, p. 11). Angle selection is 'pipeline AR' (p. 5). Two CORDIC units per synapse work in parallel; an 'Iteration Done' signal from both enables the update (Fig. 13a, p. 8). 140 synapse modules are instantiated and time-multiplexed (p. 9).",
+  "baselines_in_paper": [
+    "Conventional hyperbolic CORDIC (Algorithm 1), 6 and 8 bits: implemented by the authors (Tables II, IV-VII)",
+    "Heidarpur's CORDIC (ref. [20], TCAS-I 2019) at 8 bits and its '2^x' version: 'has also been reproduced and simulated' by the authors (p. 6); Heidarpur's 8-bit version also implemented on the FPGA (Table IV, p. 9)",
+    "'LUT Based Implementation [9]' ([9] = Chen et al., JSSC 2019), 6 and 8 bits: one BRAM per synapse module (Table IV, p. 9). The table depth, width and content are not described.",
+    "CPU (Core i7) with the PyTorch library: 340 ms per image, 935 s for convergence of training (Table V, p. 10)",
+    "Result, 8-bit, per synapse module (Table IV p. 9, Table V p. 10, Table VI p. 11): fast-convergence 533 LUT / 178 reg / 3 DSP / 0 BRAM, 30.2 ns per SOP at maximum frequency, 176.6 pJ per SOP at 100 MHz; conventional 244 / 123 / 3 / 0, 36.4 ns, 322.8 pJ; Heidarpur 611 / 163 / 3 / 0, 56.3 ns, 331.0 pJ; LUT-based 180 / 86 / 3 / 1 BRAM, 26.6 ns, 543.6 pJ.",
+    "Stated gains over Heidarpur's CORDIC: 46.4% (time per SOP), 43.0% (time per image), 38.5% (time for learning convergence) (p. 11); energy saving '40.7% and 45.3%' versus 'the other two CORDIC designs' (p. 12)."
+  ],
+  "platform": "Xilinx Zynq FPGA; the text gives 'xc7z035fbg676-2' (p. 8), the caption of Table IV gives 'XC7Z030FBG484' (p. 9). Synthesis/implementation tool and version: not stated. Processing system: Cortex-A9 with DDR3 memory; test code in C (pp. 9-10).",
+  "resources": {
+    "source": "Table IV (p. 9). Columns: Slice LUTs, Slice Registers, DSPs, BRAM. Scope 'Synapse' = one synapse module (two CORDIC units, two 10x8 multipliers, subtractor, 18x8 multiplier, weight and trace registers; Figs. 12-13); scope '14 x 10 SNN' = the 14 x 10 accelerator array. The '14 x 10 SNN' rows of the CORDIC designs list 0 BRAM, although the accelerator of Fig. 14 (p. 9) contains BRAM-I, BRAM-S and BRAM-E, so these memories are not in the table.",
+    "Heidarpur_CORDIC_8bit": {"synapse": "611 LUT, 163 reg, 3 DSP, 0 BRAM", "14x10_SNN": "87324 LUT, 22596 reg, 430 DSP, 0 BRAM"},
+    "conventional_6bit": {"synapse": "200 LUT, 101 reg, 3 DSP, 0 BRAM", "14x10_SNN": "28310 LUT, 15083 reg, 430 DSP, 0 BRAM"},
+    "conventional_8bit": {"synapse": "244 LUT, 123 reg, 3 DSP, 0 BRAM", "14x10_SNN": "34912 LUT, 17602 reg, 430 DSP, 0 BRAM"},
+    "fast_convergence_6bit": {"synapse": "373 LUT, 138 reg, 3 DSP, 0 BRAM", "14x10_SNN": "51007 LUT, 19502 reg, 430 DSP, 0 BRAM"},
+    "fast_convergence_8bit": {"synapse": "533 LUT, 178 reg, 3 DSP, 0 BRAM", "14x10_SNN": "78053 LUT, 23320 reg, 430 DSP, 0 BRAM"},
+    "LUT_based_6bit": {"synapse": "138 LUT, 62 reg, 3 DSP, 1 BRAM", "14x10_SNN": "19734 LUT, 8930 reg, 430 DSP, 140 BRAM"},
+    "LUT_based_8bit": {"synapse": "180 LUT, 86 reg, 3 DSP, 1 BRAM", "14x10_SNN": "25740 LUT, 12576 reg, 430 DSP, 140 BRAM"},
+    "cordic_unit_alone": "not stated (only whole synapse modules are reported)"
+  },
+  "fmax_or_clock": "Max speed (Table IV, p. 9): Heidarpur 8-bit 195.4 MHz; conventional, fast-convergence and LUT-based: 303.4 MHz at 6 bits and 301.8 MHz at 8 bits (the same value for the three methods at each bit width). Table V (speed) is 'set to the maximum frequency' (p. 10); Tables VI and VII (energy) are 'set to 100 MHz' (p. 11).",
+  "latency_or_throughput": {
+    "definition": "T_perSOP = (N_iteration + N_other + N_extra) x T_clock (Eq. 6); T_perimage = (N_input x N_exc)/(14 x 10) x T_encoding x (T_perSOP + T_tr), T_tr 'approximately 4 clock cycles' (Eq. 7); T_convergence = T_perimage x ave-iterations (Eq. 8) (p. 11). The convergence time is 'approximated ... by ignoring the data transfer time between the PS and PL' (p. 11).",
+    "TableV_p10_784x100_window250_at_fmax": {
+      "CPU (Core i7), Pytorch Library": "N/A; 340 ms per image; 935 s convergence",
+      "8-bit Heidarpur's CORDIC [20]": "56.3 ns per SOP; 10.7 ms per image; 34.8 s",
+      "8-bit conventional CORDIC": "36.4 ns; 6.9 ms; 24.1 s",
+      "8-bit fast-convergence CORDIC": "30.2 ns; 6.1 ms; 21.4 s",
+      "8-bit LUT based implementation": "26.6 ns; 5.6 ms; 19.6 s",
+      "6-bit conventional CORDIC": "29.7 ns; 6.0 ms; 27.0 s",
+      "6-bit fast-convergence CORDIC": "26.5 ns; 5.4 ms; 24.3 s",
+      "6-bit LUT based implementation": "25.8 ns; 5.2 ms; 23.5 s"
+    },
+    "average_SOP_duration_at_100MHz_TableVI_p11": "Heidarpur 8-bit 110.0 ns; conventional 8-bit 110.0 ns; fast-convergence 8-bit 71.8 ns; LUT 8-bit 50.0 ns; conventional 6-bit 90.0 ns; fast-convergence 6-bit 57.7 ns; LUT 6-bit 50.0 ns",
+    "training_convergence": "ave-iterations (number of training images until the average accuracy is first reached, Fig. 10 p. 7), N = 100 (Table II, p. 7): accurate 2750; 6-bit conventional 4500; 8-bit conventional 3500; 8-bit 2^x 5500; 8-bit Heidarpur 3250; 6-bit fast 4500; 8-bit fast 3500; 16-bit fast 3250; 24-bit fast 2750"
+  },
+  "power": "No power in watts is reported. Energy figures come from 'power simulation results on FPGA evaluation kit', 'based on synaptic module level simulation'; DDR3 access power is excluded; dynamic and static parts are both reported; clock 100 MHz (p. 11). The power estimation tool is not named. No measurement.",
+  "energy": {
+    "per_SOP_TableVI_p11_pJ_dynamic_static_total": {
+      "8-bit Heidarpur's CORDIC [20]": "308.4; 22.6; 331.0",
+      "8-bit conventional CORDIC": "302.5; 20.3; 322.8",
+      "8-bit fast-convergence CORDIC": "162.7; 13.9; 176.6",
+      "8-bit LUT based implementation": "525.1; 18.5; 543.6",
+      "6-bit conventional CORDIC": "207.3; 11.2; 218.5",
+      "6-bit fast-convergence CORDIC": "125.6; 8.5; 134.1",
+      "6-bit LUT based implementation": "397.4; 17.9; 415.3"
+    },
+    "per_image_TableVII_p11_mJ_dynamic_static_total": {
+      "8-bit Heidarpur's CORDIC [20]": "7.461; 2.589; 10.050",
+      "8-bit conventional CORDIC": "7.345; 2.443; 9.788",
+      "8-bit fast-convergence CORDIC": "4.605; 2.041; 6.646",
+      "8-bit LUT based implementation": "11.708; 2.183; 13.891",
+      "6-bit conventional CORDIC": "5.479; 1.988; 7.467",
+      "6-bit fast-convergence CORDIC": "3.878; 1.924; 5.802",
+      "6-bit LUT based implementation": "9.205; 2.179; 11.384"
+    },
+    "scope": "Table VI: one synapse module, simulation, 100 MHz. Table VII: 'energy consumption per training (i.e., one image)' (p. 12); which blocks it includes is not stated."
+  },
+  "unit_error_metrics": {
+    "test_range": "exponential input in (-1, 1), step 0.01 (201 samples); error = absolute difference to the floating-point exponential in Matlab (p. 6)",
+    "average_error_16bit_Fig6_p6": "Heidarpur's CORDIC 1.924E-04; conventional CORDIC 9.043E-05; fast-convergence CORDIC 8.509E-05",
+    "average_error_by_bit_width_Fig7_p6": {
+      "4-bit": "fast 7.08E-02; conventional 1.97E-01; Heidarpur 2.40E-01",
+      "5-bit": "fast 5.97E-02; conventional 1.05E-01; Heidarpur 1.56E-01",
+      "6-bit": "fast 4.21E-02; conventional 5.23E-02; Heidarpur 8.55E-02",
+      "7-bit": "fast 1.92E-02; conventional 3.05E-02; Heidarpur 5.01E-02",
+      "8-bit": "fast 1.05E-02; conventional 1.74E-02; Heidarpur 2.52E-02",
+      "16-bit": "fast 8.51E-05; conventional 9.04E-05; Heidarpur 1.92E-04",
+      "24-bit": "fast 4.42E-07; conventional 5.08E-07; Heidarpur 1.15E-06"
+    },
+    "maximum_error": "not stated (Fig. 6 plots the absolute error per input; the largest plotted values are below 5E-04 at 16 bits)"
+  },
+  "code_available": "none stated",
+  "missing_for_reimplementation": [
+    "Numeric values of eta, w_max, tau (e^(-1/tau)), V_th, E_rest, inhibitory weights, initial weights",
+    "Input coding details: Poisson rate scaling, length of one time unit; only the window of 250 time units is given",
+    "When the pre-synaptic spike counter (trace) is cleared; exact computation of x_tar",
+    "Whether threshold adaptation and weight normalisation of the reference model [2] are used (not mentioned)",
+    "Fast-convergence CORDIC: the angle set (ListAngle), the scale table (ListScale), the function findProperAngle, and the pipeline structure are in ref. [21], not in this paper",
+    "Conventional CORDIC: whether iterations are repeated (4, 13, ...), value of the scaling factor s",
+    "Fixed-point format (binary point, internal width of x, y, z; rounding)",
+    "How 'Heidarpur's CORDIC' and its '2^x' version were modelled at 8 bits",
+    "The LUT baseline: table depth, width and content; why one BRAM per synapse",
+    "Synthesis and power-estimation tools and settings; switching activity used for the energy figures",
+    "Scope of the per-image energy (Table VII) and the values of N_other and N_extra in Eq. 6"
+  ],
+  "inconsistencies": [
+    "Device: 'xc7z035fbg676-2' in the text (p. 8) versus 'XC7Z030FBG484' in the caption of Table IV (p. 9).",
+    "Average iterations of the 6-bit fast-convergence CORDIC: 2.27 in Table I (p. 5) and Table II (p. 7), 2.77 in Table VI (p. 11). The SOP duration in Table VI (57.7 ns at 100 MHz = 5.77 cycles) corresponds to 2.77 + 3 cycles; the saving of 62.2% in Table I corresponds to 2.27 (1 - 2.27/6 = 0.622).",
+    "Energy saving: the text states '40.7% and 45.3% energy saving than the other two CORDIC designs' (p. 12). From Table VI (p. 11): 1 - 176.6/322.8 = 45.3% (conventional) and 1 - 176.6/331.0 = 46.6% (Heidarpur). 40.7% is not obtained from the 8-bit rows of Table VI or Table VII (per image: 1 - 6.646/10.050 = 33.9%, 1 - 6.646/9.788 = 32.1%).",
+    "Clock cycles per SOP differ between Table V and Table VI for some rows. Time per SOP x maximum frequency (Tables IV, V): Heidarpur 56.3 ns x 195.4 MHz = 11.0; conventional 8-bit 36.4 x 301.8 = 11.0; fast 8-bit 30.2 x 301.8 = 9.1; LUT 8-bit 26.6 x 301.8 = 8.0; conventional 6-bit 9.0; fast 6-bit 8.0; LUT 6-bit 7.8. SOP duration at 100 MHz (Table VI): 11.0, 11.0, 7.18, 5.0, 9.0, 5.77, 5.0. The two tables agree for the conventional and Heidarpur rows and differ by about 2 to 3 cycles for the fast-convergence and LUT rows. The values of N_other and N_extra (Eq. 6) are not given.",
+    "Headline numbers use two clocks: 30.2 ns/SOP, 6.1 ms/image and 21.4 s are at the maximum frequency (Table V), 176.6 pJ/SOP is at 100 MHz with an SOP duration of 71.8 ns (Table VI) (pp. 10-11). The abstract lists them together (p. 1).",
+    "Table VII is not Table VI times the number of synaptic operations: 784 x 100 synapses x 250 time units = 19.6 million operations; 19.6e6 x 176.6 pJ = 3.46 mJ, Table VII gives 6.646 mJ for the same design (p. 11). The paper states that Table VI is at synaptic-module level; the scope of Table VII is not stated, so the two cannot be cross-checked.",
+    "Table IV (p. 9): for three entries the '14 x 10 SNN' total is smaller than 140 times the per-synapse figure: fast-convergence 6-bit LUTs 51007 < 140 x 373 = 52220; fast-convergence 8-bit registers 23320 < 140 x 178 = 24920; Heidarpur 8-bit registers 22596 < 140 x 163 = 22820.",
+    "Fig. 4 (p. 5) labels the starting vector '(x0,y0)=(0,s)' and '(x0,y0)=(0,1)', while Algorithms 1 and 2 (pp. 4-5) initialise x = s, y = 0 and x = 1, y = 0.",
+    "Algorithm 2 as printed (p. 5): the break test is 'if z < 2^-n' without an absolute value, so a negative residual ends the loop at once; the rotation uses 2^-i and ListAngle[i] although the selected angle is AngleIndex.",
+    "Algorithm 1 as printed (p. 4) has no repeated iterations. A float64 model of the printed algorithm (start index 1, List[i] = arctanh(2^-i), exact pre-scaling), run by the extraction agent on the paper's test grid (-1 to 1, step 0.01), gives a mean absolute error of 9.9E-04 for n = 16 and 9.8E-04 for n = 24; the paper reports 9.043E-05 (16-bit) and 5.08E-07 (24-bit) for the conventional CORDIC (Figs. 6-7, p. 6). With iterations 4 and 13 repeated the same model gives 3.5E-05 (n = 16) and 1.4E-07 (n = 24). This is a re-computation, not a statement of the paper."
+  ],
+  "one_line_summary": "Diehl-Cook MNIST SNN on a Zynq FPGA; the two weight-dependence exponentials of the STDP rule use angle-recoding hyperbolic CORDIC, compared with conventional CORDIC, Heidarpur's method and a BRAM table."
+}

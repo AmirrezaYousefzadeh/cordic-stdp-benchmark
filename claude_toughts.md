@@ -87,6 +87,12 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
 
 ## 4. Reading notes per paper (the ones relevant to STDP)
 
+> **Corrected on 2026-12-05.** These notes are from the first reading (2026-11-12). All 21 papers were read again
+> in full on 2026-12-04, with every table checked on the page images. The records in `survey/works/*.json` and the
+> summaries `survey/part1_learning.md` and `survey/part2_neuron.md` are the reference and replace these notes where
+> they differ. Statements of the first reading that the second reading did not support are corrected in place
+> below and marked "corrected".
+
 ### 4.1 Wu et al., TCAS-I 2021, "Fast CORDIC" (the main target)
 - **Role R2 only.** D&C's exponential weight-dependent rule Δw = η(x_pre·e^(−βw) − x_tar·e^(−β(w_max−w))),
   β = 0.25 (shifts), update on post spike (p.4). The pre trace is an undecayed spike counter (8 bits); removing the
@@ -97,8 +103,8 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
     reports 9e-5 at 16 bits, so their simulation was not Alg. 1 as printed.
   - Alg. 2: shift and angle use i instead of AngleIndex (typo); findProperAngle, the angle set and ListScale are
     not given.
-- The actual CORDIC inputs lie in about [−0.5, 0.25] (β = 0.25, w in [0, 1]), much narrower than the [−1, 1] they
-  evaluate.
+- The actual CORDIC inputs are much narrower than the [−1, 1] they evaluate (corrected: the paper says w ranges
+  "from −1 to 1" and gives no w_max; with w in [0, 1] and β = 0.25 the inputs lie in [−0.25, 0]).
 - **Accuracy at N = 100 (Table II):**
 
 | variant | accuracy |
@@ -114,8 +120,13 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
   - Conventional 8-bit: 244 LUT; 322.8 pJ.
   - LUT version (BRAM, 140 BRAMs): 543.6 pJ.
 - **Inconsistencies:**
-  - Energy per image ≠ SOPs × pJ/SOP (19.6 M × 176.6 pJ = 3.46 mJ vs 6.646 mJ reported).
-  - 176.6 pJ in 71.8 ns = 2.46 W for one synapse module.
+  - Corrected: the energy per image (6.646 mJ) cannot be cross-checked against SOPs × pJ/SOP (3.46 mJ). The
+    energy per SOP is stated to be at "synaptic module level", and the scope of the per-image value is not given,
+    so this is not an inconsistency.
+  - Corrected: 176.6 pJ in 71.8 ns is 2.46 mW for one synapse module (the first reading wrote 2.46 W, a slip of a
+    factor of 1000; there is nothing implausible in the number).
+  - The paper itself has two small inconsistencies: the device (xc7z035 in the text, XC7Z030 in a caption) and the
+    average iterations of the 6-bit fast CORDIC (2.27 in Tables I and II, 2.77 in Table VI).
   - The LUT baseline uses one BRAM per synapse for an 8-bit function, which is over-provisioned and explains
     "LUT costs more energy".
   - This is the paper whose "CORDIC beats LUT" claim our benchmark tests most directly.
@@ -132,8 +143,8 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
   and pre-rotation are not given. A 5-bit phase sits next to 24-bit x/y.
 - **The ~95 % MNIST claim is not supported by any experiment in the paper.** The only network is 784-10-10. It
   matches D&C's 6400-neuron number.
-- **Numbers copied from Wu 2021:** the "conventional" error 9.043e-5, the Heidarpur 195.4 MHz/110 ns and the LUT
-  50 ns are identical to Wu 2021's values.
+- **Numbers identical to Wu 2021's** (corrected wording; why they are identical is not known): the "conventional"
+  error 9.043e-5, the Heidarpur 195.4 MHz/110 ns and the LUT 50 ns.
 - No resource numbers. Power "29 mW at 50 MHz" with unknown scope.
 - **Verdict:** cannot be rebuilt; describe only (C4).
 
@@ -146,10 +157,15 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
   - `int()` is floor;
   - the Ln series uses a wrong formula (x − x²/2 − x³/6 + x⁴/24 instead of x − x²/2 + x³/3 − x⁴/4).
 
-  On the (0, 1) range their rule uses, that bug costs ~1000× accuracy.
+  On the (0, 1) range their rule uses, the printed series costs about 1000× accuracy. Corrected: this concerns the
+  printed algorithm only. The hardware keeps the series "up to a power of two", where the printed and the correct
+  series are equal, so the wrong terms are not in the FPGA block as described.
 - **Hardware:**
   - Only the learning block was built: single-cycle combinational exp (370 LUT), ln (2393), pow (2876).
-  - 776 MHz with 0 registers in the exp block is not a register-to-register timing.
+  - Corrected: the first reading mixed two blocks. The block without registers is the Exp unit (769 MHz). The
+    776 MHz belongs to the learning block, which has 357 registers and 1 DSP. What remains odd is that the learning
+    block is reported faster than the Pow unit inside it (685 MHz), and how a maximum frequency was obtained for a
+    block without registers is not described.
   - The power is ~140 mW device static plus ~20 µW/MHz dynamic (≈ 20 pJ per cycle for the STDP block, estimate).
 - **93 % on CIFAR-10** from 8×8 average-pooled inputs with an unsupervised network has no explanation in the
   paper. Unverified.
@@ -163,14 +179,16 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
   pseudocode has an indexing bug and computes e^(+x). How negative inputs are handled, 6 or 8 iterations, the word
   length and the constant approximations are not stated.
 - **No dataset;** 20-1 network, bimodal weights only.
-- **Useful data point:** the exp unit vs a "2^x by shift" unit cost 142 LUTs and 41 registers in a whole design
-  (Table VII). Even its own authors' numbers say the exp is a small part of the design.
+- **Data point:** the network with the exp unit has 142 LUTs and 41 registers more than the one with the "2^x by
+  shift" unit (Table VII). Corrected: this is the difference for the whole 20-synapse network, and the number of
+  exp units in it is not stated, so it is not the cost of one unit.
 
 ### 4.5 Wang et al., IJCTA 2026, "Adaptive pipelined CORDIC"
 - **Extends Heidarpur.** Angle recoding with early stop, two-stage pipeline; Δt-indexed tables with τ folded in.
   Nearest-neighbour Δt rule, τ = 20 ms, w ∈ [0, 10].
 - The pseudocode has three bugs, and ListAngle and ListScale are not given. It cannot be rebuilt as published.
-- **MNIST (D&C, N = 400, software only, 10k training images):** float 91.51 %, adaptive 8-bit 90.02 %,
+- **MNIST (D&C, N = 400, 10k training images; not on the FPGA, which holds the 20-1 network; the simulator is not
+  stated):** float 91.51 %, adaptive 8-bit 90.02 %,
   traditional 8-bit 87.11 %, plain fixed point 8-bit ≈ 89.3 %.
   - Adaptive CORDIC beating exact fixed point at the same width is implausible.
   - 91.5 % at N = 400 is above D&C's own 87 %.
@@ -182,7 +200,9 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
 - **Zhang et al., Neurocomputing 2020:** a 101-entry LUT (57 LUTs, 1 cycle) replaced CORDIC (831 LUTs, 16 cycles)
   for a fixed exp kernel. Published support for our expectation.
 - **Udeji & Margala, SOCC 2022:** no STDP; the "CORDIC" is an ordinary shift-and-add multiplier; the 4 W / 7.46 W
-  figures are whole-device tool estimates dominated by I/O. Not usable.
+  figures are tool estimates that the paper labels per neuron. Corrected: the paper does not say they are
+  whole-device values; it says separately that 92 % of "about 23 W" overall went to the I/O ports, and the three
+  numbers do not fit together (8 % of 23 W is 1.84 W). Not usable as data.
 - **ReLANCE (TVLSI 2026):** the neuron is HH. The repository's "cordic" functions are exact arithmetic and float
   np.exp, with no STDP. Out of scope.
 - **The four general CORDIC papers** (Volder, CORDIC II, UD CORDIC, Hybrid CORDIC) are all circular-mode only.
@@ -197,13 +217,13 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
 |---|---|---|
 | [1] Wu 2021 | CORDIC "computes STDP terms" | it computes the weight-dependence factors e^(−βw), e^(−β(w_max−w)); traces have no decay |
 | [1] | xc7z035fbg676-2 | the text says xc7z035, the Table IV caption xc7z030; cite both or neither |
-| [1] | 6.646 mJ/image, 176.6 pJ/SOP | the two do not agree (SOPs × pJ/SOP = 3.46 mJ); per-module power implausible |
-| [2] Udeji 2022 | ≈4 W vs 7.46 W per neuron | whole-device tool estimates (the paper says 92 % went to I/O); not usable |
+| [1] | 6.646 mJ/image, 176.6 pJ/SOP | corrected: the two have different or unstated scopes and cannot be cross-checked; the per-module power is 2.46 mW |
+| [2] Udeji 2022 | ≈4 W vs 7.46 W per neuron | corrected: tool estimates labelled per neuron; they do not fit the paper's own "92 % of about 23 W at the I/O ports"; not usable |
 | [3] Bahrami 2024 | "Exp, Ln, Pow CORDIC" | not CORDIC (multiplicative normalisation + Maclaurin); Ln series bug |
-| [3] | 776 MHz | the exp block has 0 registers; not a register-to-register timing |
+| [3] | 776 MHz | corrected: this is the learning block (357 registers); it is reported faster than the Pow unit inside it (685 MHz); the Exp unit (769 MHz) has no registers |
 | [3] | 0.155 W at 776 MHz | ~140 mW of it is device static power |
 | [4] Sheng 2024 | ~95 % MNIST | no experiment in the paper supports it; the network is 784-10-10 |
-| [4] | comparison numbers | several are identical to Wu 2021's and probably copied |
+| [4] | comparison numbers | several are identical to Wu 2021's values; the column labelled as Heidarpur 2019 does not match that paper |
 | [5] ReLANCE | open-source code | incomplete: no CORDIC in the Python model, no STDP, fixed weights |
 | missing | | Heidarpur 2019 (CORDIC-SNN, STDP), Wang 2026 (adaptive CORDIC, STDP, MNIST), Wu 2025 (pair/triplet, MNIST), ANP-OT ISSCC 2026 (silicon) |
 
@@ -220,6 +240,13 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
 | ANP-OT ISSCC 2026 | weight update exp/log | fused CORDIC sub-operators | no (silicon, few details) | gas/VOC, clinical breath |
 
 ### 5.3 The other papers in the collection (for related work)
+
+> **Corrected on 2026-12-05:** this table is from the first, quick classification. The second reading
+> (`survey/part2_neuron.md`) corrects it: Hao 2021 computes exp, cosh and division (no tanh); Seyedbarhagh 2023
+> uses linear CORDIC for multiplication and division only; Khoyratee 2019 computes tanh and cosh of refitted gating
+> functions (no exp); Chen 2026 and Haghiri 2026 use vendor CORDIC IP cores on fitted substitutes of the model
+> terms; Abdel-Hafez 2024 describes no CORDIC algorithm; Nazari 2024 names no device; ANP-OT's exponentials are
+> functions of the weight (weight dependence), not of spike times.
 
 | paper | CORDIC used for | learning | dataset | platform |
 |---|---|---|---|---|
@@ -355,3 +382,10 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
   - **Campaign E6** (96 configurations, final settings) is running.
   - The session scratchpad was cleared by the system since November, so the recovery bundle of the old git history
     (before the public rewrite) no longer exists.
+- **2026-12-05:** second API-limit interruption on 2026-12-04 (four agents stopped; their files are saved).
+  - The two reading agents finished all 21 records. Their re-reading showed that several statements of my first
+    notes about named papers were wrong or too strong (a factor-1000 slip in a power figure, two blocks of one
+    paper mixed up, an "inconsistency" that is none, a claim the paper does not make). I corrected them in place in
+    sections 4 and 5 of this file, which is public.
+  - Campaign E6 is complete with 10 seeds, E7 (N = 400) and E8 too.
+  - From now on at most two agents run at a time, and I write the survey section myself.

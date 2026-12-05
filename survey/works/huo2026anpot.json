@@ -1,0 +1,68 @@
+{
+  "key": "huo2026anpot",
+  "file": "references/36.4_ANP-OT_A_0.17nW_Synapse_0.46pJ_SOP_Neuromorphic_Olfactory_Processor_with_On-Chip_Transfer_Learning_for_Non-Invasive_Cross-Hospital_Cross-Pulmonary-Disease_Diagnosis.pdf",
+  "page_numbering": "Pages below are PDF page numbers. PDF p. 1 = printed p. 606, PDF p. 2 = printed p. 607, PDF p. 3 = continuation page with Figs. 36.4.3 to 36.4.7 (no printed number).",
+  "authors": "Dexuan Huo, Ziyi Cheng, Jilin Zhang, Yumeng Jiang, Lushuo Zhang, Hui Wang, Na Ma, Zebin Huang, Minggui Lin, Yunxia Zhao, Zhihua Wang, Kea-Tiong Tang, Hong Chen (p. 1; the first two are marked as equally credited authors)",
+  "title": "36.4 ANP-OT: A 0.17nW/Synapse 0.46pJ/SOP Neuromorphic Olfactory Processor with On-Chip Transfer Learning for Non-Invasive Cross-Hospital Cross-Pulmonary-Disease Diagnosis (p. 1)",
+  "venue": "2026 IEEE International Solid-State Circuits Conference (ISSCC), Digest of Technical Papers, Session 36 'Neural and Biomedical Interfaces', paper 36.4 (pp. 1-2 headers and footers)",
+  "year": 2026,
+  "volume_issue_pages": "pp. 606-607 plus one continuation page of figures; presented February 18, 2026 (pp. 1-2)",
+  "doi": "10.1109/ISSCC49663.2026.11409049 (p. 1, margin)",
+  "publication_type": "conference (ISSCC digest paper)",
+  "group": "learning",
+  "neuron_model": "Leaky integrate-and-fire neurons in a time-stepped computation: 'five LIF inhibitory neurons' per inhibitory core and 'five LIF dopamine neurons' per dopamine core; four excitatory neurons per excitatory core with a timestamp generator and a spike generator (p. 1). No equations or parameters.",
+  "learning_rule": {
+    "name": "On-chip STDP learning with lateral inhibition and dopamine (reward/punishment) regulation, used for one-shot, few-shot, incremental and transfer learning (p. 1; Fig. 36.4.3, p. 3)",
+    "equation": "As printed in Fig. 36.4.4 (p. 3): dW = eta_exc/inh * ( t_pre * exp(-(w - w_min)) - t_post * exp(-(w_max - w)) ) * alpha_rew/pun. The ACR panel of the same figure writes it as dW = alpha * ( t_1 * exp(w - a) - t_2 * exp(b - w) ).",
+    "notes": "The exponentials are functions of the weight (distance to w_min and to w_max), not of the spike-time difference. The meaning of t_pre and t_post in this formula (timestamps, traces or counts) is not defined in the text. Fig. 36.4.3 (p. 3) separately shows a potentiation/depression curve versus the time difference.",
+    "parameters_given": "none (eta, alpha, w_min, w_max not stated)",
+    "other_mechanisms": "Asynchronous update weight skip (AUWS) 'skips 64.8% of redundant computations'; asynchronous weight random compression (AWRC) 'compresses 8b synapse weights into 2b codes, thus obtaining a 75% reduction in synapse weight storage' (p. 1); synaptic pruning (Fig. 36.4.3, p. 3)."
+  },
+  "network": "'three-recurrent-layer SNN topology': an excitatory layer with 128 excitatory cores (four excitatory neurons each), an inhibitory layer with 128 inhibitory cores (five LIF neurons each), a dopamine layer with 32 dopamine cores (five LIF neurons each), and a readout circuit that compares the spike times of the excitatory neurons for the test gas with those of all trained gases (p. 1; Fig. 36.4.2, p. 2). 128 supported sensor channels (Fig. 36.4.6, p. 3). Number of synapses: not stated.",
+  "application": "Gas recognition for an electronic nose: diagnosis of pulmonary diseases from breath samples at three hospitals (14-sensor 2-class data sets: hospital A 92 lung-cancer and 38 normal samples; hospital B 105 lung-disease and 45 normal; hospital C 36 lung-cancer and 20 normal), a 72-sensor 10-class VOC data set (10 training samples, 1000 test samples made by adding 60% noise) and a 12-sensor 20-class VOC data set (20 training, 200 test samples) (Fig. 36.4.6 footnotes, p. 3).",
+  "accuracy": {
+    "values": "On-chip learning per hospital: 97.7%, 94.0%, 96.4% (p. 1; Fig. 36.4.6, p. 3). Transfer learning from hospital A to hospital C: 90.7%; with incremental few-shot learning 95.6% (p. 1). Cross-disease transfer (pneumonia and bronchial asthma at hospital B to lung cancer at hospital C): 82.2%, then 95.5% (p. 1). Accuracy loss with transfer learning 0.8 to 5.9% (p. 1). 10-class VOCs: 100% with one-shot incremental on-chip learning under 60% noise; 20-class VOCs: 87% (p. 2).",
+    "how_obtained": "Chip measurement: Fig. 36.4.5 is titled 'Benchmarking and measurement results' with panels 'Measured recognition accuracy ...' (p. 3). Number of repetitions: not stated.",
+    "involves_cordic_arithmetic": "Yes in the sense that the weights are learned on chip by the weight-update circuit that contains the CORDIC operator. No comparison with an exact-arithmetic update is reported."
+  },
+  "cordic_use": "Inside the asynchronous reconfigurable synaptic weight update (ARWU) circuit: the 'multi-operator fusion' (AMOF) block is a CORDIC operator split into sub-operators; 'the entire CORDIC operator circuit is used to perform complex operations such as exponentiation and logarithm' (p. 1). In the printed update formula the exponentials are exp(-(w - w_min)) and exp(-(w_max - w)) (Fig. 36.4.4, p. 3). Where a logarithm is needed in the update is not shown.",
+  "functions": "exp and logarithm with the whole operator; addition, subtraction, multiplication, division and comparison with its sub-operators (p. 1)",
+  "algorithm": {
+    "coordinate_system_and_mode": "not stated",
+    "description": "'We reconstruct the CORDIC operator and divide it into multiple sub operators, each of which performs simple operations (such as addition, subtraction, multiplication, division, comparison, and so on). These sub operators can operate independently or be dynamically invoked as needed' (p. 1). Fig. 36.4.4 (p. 3, 'Proposed cordic operator') shows a 'multiplication operator' (two cross-coupled shifter-and-sum paths for x and y), an 'add./sub. operator' on the z path, a 'search operator' with a LUT and a comparison against 2^-n, a comparator control and an iteration counter. The update is sequenced by a stream of control codes with three fields: object selection, current calculation, result storage (p. 1).",
+    "is_it_cordic": "Presented as a CORDIC operator with x, y, z paths, a LUT and a termination test; coordinate system, angle sequence and scale handling are not given in the digest.",
+    "stated_novelty": "An asynchronous weight-update circuit that reuses the parts of one CORDIC operator as separate arithmetic operators and reorders the update steps so that independent steps run in parallel (ARWU with AMOF and ACR) (p. 1)."
+  },
+  "iterations": "not stated (a counter and a comparison with 2^-n are drawn in Fig. 36.4.4, p. 3). Update computation cycles: 23 without and 7 with ACR (-69.6%) (Fig. 36.4.4, p. 3; p. 1).",
+  "word_length_format": "8-bit synapse weights during update, stored as 2-bit codes ('Weight precision 2-bit', Fig. 36.4.7, p. 3; p. 1). Word length of the CORDIC operator: not stated.",
+  "range_extension": "not stated",
+  "architecture": "Asynchronous (click-element pipeline: 'Click', 'Multi-stage Click', 'Fire' signals in Fig. 36.4.4, p. 3); one fused multi-operator circuit per weight-update circuit, reconfigured per control code.",
+  "baselines_in_paper": [
+    "Fig. 36.4.4 (p. 3): update cycles 23 without ACR versus 7 with ACR (-69.6%, 'Improve 3.3x calculation parallelism'); power 12.1 nW without ARWU versus 4.6 nW with ARWU (-62.0%); update rate 100% without AUWS versus 35.2% with AUWS (-64.8%).",
+    "Fig. 36.4.6 (p. 3), other chips: Nat. Mach. Intell. 2020 [2] (14 nm FinFET): 23.6 pJ/SOP, 19.52 uW/synapse; JSSC 2025 [3] (28 nm): 1.04 pJ/SOP, 4.08 nW/synapse, training overhead 0.35, energy per step 13.9 nJ learning / 6.3 nJ inference; ISSCC 2025 [4] (22 nm): 3.72 pJ/SOP, 1.04 nW/synapse, training overhead 0.31, 26.4 nJ / 23.8 nJ (VOCs) and 15.6 nJ / 13.7 nJ (lung cancer); this work (22 nm): 0.46 pJ/SOP, 0.17 nW/synapse, training overhead 0.075.",
+    "No comparison of the CORDIC operator with a LUT or another exponential unit."
+  ],
+  "platform": "ASIC, TSMC ULL 22 nm CMOS; 'Core size 2.0*1.2 mm2', 'Die size 1.6*0.8 mm2' (as printed); on-chip memory 125 kB; supply 0.7 V to 1.0 V; 'equivalent frequency' 10 MHz to 200 MHz (Fig. 36.4.7, p. 3)",
+  "resources": "Area and memory only: core 2.0 x 1.2 mm2, 125 kB on-chip memory (Fig. 36.4.7, p. 3). Gate count, area of the weight-update circuit or of the CORDIC operator: not stated.",
+  "fmax_or_clock": "Asynchronous design; 'Equivalent frequency 10M~200MHz' (Fig. 36.4.7, p. 3)",
+  "latency_or_throughput": "not stated in time units; weight update takes 7 computation cycles with ACR (Fig. 36.4.4, p. 3)",
+  "power": "Chip power 0.32 to 1.02 mW at 10 MHz, 0.7 V; 0.88 to 2.98 mW at 200 MHz, 1.0 V (Fig. 36.4.7, p. 3; measurement). Power density 0.17 nW/synapse, defined as running power divided by the number of synapses (Fig. 36.4.6 footnote c, p. 3). Weight-update power 12.1 nW without and 4.6 nW with ARWU (Fig. 36.4.4, p. 3; scope and conditions not stated). Training power overhead 7.5% (p. 2).",
+  "energy": "Peak energy efficiency 0.46 pJ/SOP at 10 MHz, 0.7 V; 1.22 pJ/SOP at 200 MHz, 1.0 V (Fig. 36.4.7, p. 3). Energy per step, learning / inference (Fig. 36.4.6, p. 3): 10-class VOCs 10 nJ / 9.5 nJ; 20-class VOCs 35 nJ / 32 nJ; hospital A 8 nJ / 7.5 nJ; hospital B 9.5 nJ / 8.8 nJ; hospital C 10.2 nJ / 9.1 nJ.",
+  "unit_error_metrics": "none (no error figure for the CORDIC operator)",
+  "code_available": "none stated",
+  "missing_for_reimplementation": [
+    "CORDIC coordinate system, iteration count, word length, range handling, how exp and logarithm are composed from the sub-operators",
+    "Definition of t_pre, t_post, eta, alpha, w_min, w_max in the update formula; the control-code sequence of the update (only the cycle count is given)",
+    "Neuron equations and parameters; spike coding of the sensor signals; dopamine rule details",
+    "Number of synapses, connectivity and the mapping of 8-bit weights to 2-bit codes during learning",
+    "Conditions of the 12.1 nW / 4.6 nW weight-update power; area of the update circuit"
+  ],
+  "inconsistencies": [
+    "Fig. 36.4.4 (p. 3): the update formula in the left panel has exp(-(w - w_min)); the ACR panel of the same figure has exp(w - a) for the first term.",
+    "Fig. 36.4.7 (p. 3): 'Core size 2.0*1.2 mm2' is larger than 'Die size 1.6*0.8 mm2'; the micrograph is dimensioned 1.6 mm by 0.8 mm.",
+    "Text (p. 2): inference energy '7.5 to 9.1nJ/step ..., which is 45.3% lower than that of [3]'. In Fig. 36.4.6 (p. 3) ref. [3] has 6.3 nJ per inference step; 45.3% corresponds to ref. [4]: 1 - 7.5/13.7 = 45.3%.",
+    "Weight precision: the summary table gives '2-bit' (Fig. 36.4.7, p. 3), while the update works on 8-bit weights that are stored as 2-bit codes (p. 1).",
+    "The number of synapses behind the 0.17 nW/synapse figure is not stated, so the figure cannot be checked against the chip power (0.32 mW at the lowest operating point)."
+  ],
+  "one_line_summary": "22-nm asynchronous olfactory SNN chip with on-chip learning; the weight update uses exponentials of the weight computed by a CORDIC operator split into reusable sub-operators; 0.46 pJ/SOP measured."
+}

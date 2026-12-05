@@ -1,0 +1,72 @@
+{
+  "key": "zhang2020lowcost",
+  "file": "references/1-s2.0-S0925231219316479-main.pdf",
+  "page_numbering": "Pages below are PDF page numbers. PDF p. 1 = printed p. 106, PDF p. 10 = printed p. 115.",
+  "authors": "Guohe Zhang, Bing Li, Jianxing Wu, Ran Wang, Yazhu Lan, Li Sun, Shaochong Lei, Hai Li, Yiran Chen (p. 1)",
+  "title": "A low-cost and high-speed hardware implementation of spiking neural network (p. 1)",
+  "venue": "Neurocomputing (Elsevier) (p. 1)",
+  "year": 2020,
+  "volume_issue_pages": "vol. 382 (2020), pp. 106-115 (p. 1 header). Received 8 August 2019; accepted 22 November 2019; available online 4 December 2019 (p. 1).",
+  "doi": "https://doi.org/10.1016/j.neucom.2019.11.045 (p. 1)",
+  "publication_type": "journal",
+  "group": "baseline-only",
+  "neuron_model": "Leaky integrate-and-fire: tau_m dV/dt = -(V - V_rest) + R_m I(t) (Eq. 1, p. 3), used in kernel form: V(t) = sum_j w_j sum_i K(t - t_i) + V_rest (Eq. 3); K(t - t_i) = V_0 (e^(-(t - t_i)/tau_m) - e^(-(t - t_i)/tau_s)) (Eq. 4) (p. 3). Parameters (Table 1, p. 5): tau_m = 1.5 ms, tau_s = 0.375 ms, V_thresh = 1 mV, V_rest = 0 mV, simulation interval T = 100 ms.",
+  "learning_rule": {
+    "name": "Tempotron supervised learning rule with weight momentum, trained on chip (pp. 3-4)",
+    "equation": "dw_i = lambda * sum_{t_i < t_max} K(t_max - t_i) + dw_i^d (Eq. 6); momentum dw_i^d = d_lambda * lambda_m * dw_i^l with dw_i^l the last weight change (Eqs. 7-8) (p. 4). t_max = time of the peak membrane potential (p. 3).",
+    "parameters_given": "lambda = 0.004, lambda_m = 0.99, d_lambda = 0.5 (Table 1, p. 5). In hardware: lambda * K(t) is replaced by K(t)/2^8 (Eq. 9) and the momentum term by dw_i^l / 2 (Eq. 10), both arithmetic right shifts (p. 6).",
+    "cordic_in_rule": "none; the kernel values come from the same look-up circuit as in the neuron (p. 6)"
+  },
+  "network": "48 input neurons (four colour feature channels H, S, V, Gr, each coded by a population of 12 Gaussian receptive fields into spike times), 3 output neurons, 144 synapses, all in parallel (pp. 4-5; Fig. 3, Fig. 4). Population coding parameters: A = 1, gamma = 1.15, m = 12 (Table 1, p. 5).",
+  "application": "Classification of the dominant tone (red, green or blue) of pixel samples; 'The data set used in the experiment contains 1000 samples (pixels)', 800 for training and 200 for testing; 25 iterations (p. 7).",
+  "accuracy": {
+    "values": "'the final correct rate approximately stabilizes at 96%' after 17 training iterations (p. 8; Fig. 11, p. 7; abstract p. 1)",
+    "how_obtained": "On the FPGA with on-chip training: Fig. 11 is 'The network accuracy of the proposed SNN hardware implementation' (p. 7); experiments are 'with the hardware implementation of the SNN on a Xilinx Vertix-7 FPGA Development board' (p. 7).",
+    "involves_cordic_arithmetic": "No. The implemented kernel function is a look-up table in combinational logic; CORDIC is only the comparison (p. 5-6)."
+  },
+  "cordic_use": "Only as the comparison baseline for the PSP kernel function K(t - t_i) of Eq. 4: 'Traditionally, the kernel function hardware circuit is implemented through Coordinate Rotation Digital Computer (CORDIC), which is inefficient and costly' (p. 5). The paper's own kernel circuit is a subtractor followed by a 'combined circuit implemented look-up table' that 'stores precomputed values of kernel function' addressed by (t - t_i) (Fig. 6, p. 5).",
+  "functions": "For the CORDIC baseline: the kernel of Eq. 4 (difference of two exponentials); the paper does not say which functions the CORDIC unit computes or how the two exponentials are combined.",
+  "algorithm": {
+    "coordinate_system_and_mode": "not stated for the CORDIC baseline (no description at all: no equations, word length, source or configuration)",
+    "papers_own_method": "Look-up table realised as combinational logic. t and t_i are integers between 0 and 100, the kernel is 0 outside 0 to 100, so 'the valid values of (t - t_i) are the integers between 0 and 100' (p. 5), i.e. 101 input values.",
+    "stated_novelty": "A combinational look-up circuit for the LIF kernel instead of CORDIC, and shifts instead of multiplications in the tempotron weight update, for an FPGA SNN with on-chip learning (abstract p. 1; conclusions p. 8)."
+  },
+  "iterations": "CORDIC baseline: 16 cycles (Table 2, p. 6). Own circuit: 1 cycle.",
+  "word_length_format": "'all the computations are performed using 16-bit fixed-point arithmetic' (p. 4). Word length of the CORDIC baseline: not stated.",
+  "range_extension": "not applicable to the look-up circuit (input limited to integers 0 to 100); not stated for the CORDIC baseline",
+  "architecture": "Own kernel circuit: single-cycle combinational look-up (Fig. 6, p. 5). CORDIC baseline: 16 cycles (iterative or pipelined not stated). Whole design: 48 parallel kernel circuits, 144 DSP multipliers as synapses, carry-save compressor and carry-lookahead adder per output neuron, seven-state controller (pp. 5-7). Verilog HDL (p. 2).",
+  "baselines_in_paper": [
+    "Table 2 (p. 6), kernel function on Vertix-7 (as printed): our work 480 MHz, 57 LUTs, 1 cycle, 2.1 ns elapsed time; CORDIC 250 MHz, 831 LUTs, 16 cycles, 64 ns.",
+    "Kernel accuracy of the look-up circuit against Matlab: 'the maximum absolute error is less than 0.6 x 10^-4' (p. 5; Fig. 7, p. 6). No error figure is given for the CORDIC baseline.",
+    "Table 6 (p. 8), neuron implementations of other papers, LUTs / registers / DSPs / max speed / error (%): this work (Vertix-7) 112 / 53 / 0 / 480 MHz / 0.006; [12] (Heidarpur et al. 2019, Spartan-6) 469 / 280 / 0 / 212.8 MHz / 0.003; [25] (Spartan-6) 1221 / 829 / 0 / 134.3 MHz / 0.040; [26] (Spartan-3) 543 / 250 / 1 / 78.4 MHz / not reported; [27] (Kintex-7) 416 / 364 / 1 / 663.1 MHz / 0.910; [28] (Virtex-2) 593 / 286 / 0 / 146 MHz / 0.790.",
+    "Table 3 (p. 8), speed against Matlab on an Intel Core i7-6700: hardware 14.397 ms for 1000 samples and 25 iterations; software 13080.806 s; speed-up 908,578."
+  ],
+  "platform": "Xilinx 'Vertix-7' FPGA development board (as printed) (p. 7). Part number and tool: not stated.",
+  "resources": {
+    "kernel_function_unit_Table2_p6": "57 LUTs (own look-up circuit); 831 LUTs (CORDIC baseline)",
+    "one_neuron_Table6_p8": "112 LUTs, 53 registers, 0 DSPs",
+    "whole_design_Table4_p8": "13,862 slice LUTs, 5487 slice registers, 144 DSPs (48 inputs, 3 outputs, 144 synapses, with on-chip learning)",
+    "by_module_Table5_p8": "SNN module 6959 LUTs, 2656 registers, 144 DSPs; recognition module 30, 0, 0; weight updating module 3528, 768, 0; controller 3345, 1963, 0",
+    "BRAM": "not reported (weights are held in registers, p. 4)"
+  },
+  "fmax_or_clock": "Kernel circuit 480 MHz; CORDIC baseline 250 MHz (Table 2, p. 6). Whole design: maximum 178 MHz (Table 4, p. 8).",
+  "latency_or_throughput": "Kernel: 2.1 ns (own) versus 64 ns (CORDIC) (Table 2, p. 6). Network: 14.397 ms for 25 iterations over 1000 samples (Table 3, p. 8); 'the average time for classifying a sample is 0.576us at the maximum frequency 178 MHz' (abstract, p. 1). 'the worst case execution time of one input sample is 100 system clock cycles ... the average execution time of one input sample is no more than 20 system clock cycles' (p. 4).",
+  "power": "not stated",
+  "energy": "not stated",
+  "unit_error_metrics": "Look-up kernel circuit versus Matlab: maximum absolute error below 0.6e-4 for inputs 0 to 100 (p. 5; Fig. 7, p. 6); listed as error 0.006% in Table 6 (p. 8). CORDIC baseline: none.",
+  "code_available": "none stated",
+  "missing_for_reimplementation": [
+    "Everything about the CORDIC baseline (algorithm, word length, iteration structure, whether a vendor core was used, how the two exponentials of Eq. 4 are produced)",
+    "V_0 of the kernel, the time unit of the integer steps, and the stored word width of the look-up values",
+    "The data set (the 1000 pixel samples) and the colour feature extraction",
+    "FPGA part number and tool settings"
+  ],
+  "inconsistencies": [
+    "Registers: the modules of Table 5 (p. 8) add up to 2656 + 0 + 768 + 1963 = 5387; Table 4 (p. 8) gives 5487. The LUT counts add up exactly (6959 + 30 + 3528 + 3345 = 13,862).",
+    "Time per sample: 14.397 ms / (1000 samples x 25 iterations) = 0.576 us (Table 3, p. 8; abstract). At 178 MHz this is 102.5 clock cycles per sample, while the text states an average of 'no more than 20 system clock cycles' and a worst case of 100 (p. 4). The 0.576 us is called 'the average time for classifying a sample' (abstract) but is derived from runs that include the training updates.",
+    "Abstract (p. 1): 'A combined circuit instead of lookup table implementation method is proposed'; body (p. 5): the proposed kernel circuit is a 'combined circuit implemented look-up table module' that 'stores precomputed values of kernel function'.",
+    "The CORDIC figures of Table 2 (831 LUTs, 16 cycles, 250 MHz) are given without any description of the CORDIC implementation.",
+    "Table 6 (p. 8) compares a LIF kernel neuron with Izhikevich and adaptive-exponential neuron implementations on other FPGA families; the paper notes that devices and synthesizers differ (p. 8)."
+  ],
+  "one_line_summary": "LIF tempotron network with on-chip learning on a Virtex-7; the fixed double-exponential kernel is a 57-LUT single-cycle look-up circuit, compared with an undescribed 831-LUT, 16-cycle CORDIC."
+}

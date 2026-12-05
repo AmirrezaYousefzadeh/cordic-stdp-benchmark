@@ -1,0 +1,78 @@
+{
+  "key": "wu2025hybrid",
+  "file": "references/An_Efficient_and_Flexible_Hybrid_Implementation_of_Pair_and_Triplet-Based_STDP_Learning.pdf",
+  "page_numbering": "Pages below are PDF page numbers (1-5). The PDF carries no printed page numbers.",
+  "authors": "Zongfan Wu, Zhibin Luo, Junyi Mai, Enyi Yao (p. 1; the first two are marked as equal contributors, Enyi Yao as corresponding author)",
+  "title": "An Efficient and Flexible Hybrid Implementation of Pair and Triplet-Based STDP Learning (p. 1)",
+  "venue": "2025 IEEE International Symposium on Circuits and Systems (ISCAS) (p. 1, margin)",
+  "year": 2025,
+  "volume_issue_pages": "not printed on the PDF (5 pages; ISBN line 979-8-3503-5683-0/25) (p. 1, margin)",
+  "doi": "10.1109/ISCAS56072.2025.11044057 (p. 1, margin)",
+  "publication_type": "conference",
+  "group": "learning",
+  "group_note": "Learning is the documented use. One sentence states that in the case study 'the SNN layers, the STDP training module and the Poisson encoding layer shared and time-multiplexed a global CORDIC module' (p. 4); what the neuron layer and the encoder compute with it is not described.",
+  "neuron_model": "Case study only: 'a second-order neuron model' with reference [24] (p. 4). No equations or parameters.",
+  "learning_rule": {
+    "name": "Pair-based STDP (PSTDP) and triplet-based STDP (TSTDP), each in an all-to-all (A-A) and a nearest-neighbor (N-N) scheme (p. 2)",
+    "equation_pair": "dw = A2_plus * e^(-dt1/tau_plus) if t = t_post; dw = -A2_minus * e^(dt1/tau_minus) if t = t_pre (Eq. 1, p. 2)",
+    "equation_triplet": "dw = A2_plus * e^(-dt1/tau_plus) + A3_plus * e^(-dt2/tau_y) * e^(-dt1/tau_plus) if t = t_post; dw = -A2_minus * e^(dt1/tau_minus) - A3_minus * e^(-dt3/tau_x) * e^(dt1/tau_minus) if t = t_pre (Eq. 2, p. 2)",
+    "matrix_form": "M[i][j] = A * e^(-i*dt1/tau1) * e^(-j*dt2/tau2), i in (0,n), j in (1,n), a matrix of size (n+1) x n, n = width of the temporal window (Eq. 3, p. 2); rewritten as M[i][j] = e^(ln A + (-i*dt1/tau1 - j*dt2/tau2)) so that 'the multiplication can be eliminated and lnA can be treated as a bias' (Eq. 6, p. 3). dw = S_pre,0 * M_LTD * S_post,1^T if t = t_post; S_post,0 * M_LTP * S_pre,1^T if t = t_pre, with binary spike-history vectors (Eqs. 4-5, p. 2).",
+    "parameters_given": "tau1 and tau2 'are usually selected to be in the form of 2^n' to replace division by shifts (p. 3); temporal window configurable from (1, 1) to (10, 10) (p. 3); dt1 and dt2 (sampling intervals of the exponential curve) adjustable (p. 3)",
+    "parameters_not_given": "A2_plus, A2_minus, A3_plus, A3_minus, all time constants, dt1, dt2, weight range"
+  },
+  "network": "Not stated. Fig. 6 (p. 4) shows Poisson rate encoding with 256 time steps, an STDP learning cell, an SNN layer, a weight RAM with address decoder and a 'Top CORDIC Module'; lateral inhibition is used in training (p. 4). Number of neurons and layers: not stated.",
+  "application": "(1) Reproduction of hippocampal culture plasticity experiments (pair, triplet and quadruplet protocols; biological data from refs. [8] and [20]) (p. 3-4). (2) MNIST classification case study, 'ablation' over the two rules and two schemes (p. 4).",
+  "accuracy": {
+    "values_MNIST_p4": {
+      "TSTDP (A-A)": "92.34%",
+      "PSTDP (A-A)": "90.83%",
+      "TSTDP (N-N)": "90.61%",
+      "PSTDP (N-N)": "88.68%"
+    },
+    "configuration": "Poisson encoding with 256 time steps; lateral inhibition; 'complementary classification method described in [15]'; 'results were averaged over five trials' (p. 4). Network size, training set size and epochs: not stated.",
+    "how_obtained": "Not stated (hardware run, RTL simulation or software model). The abstract says 'The proposed architecture is validated on a Xilinx XA Spartan-7 FPGA' (p. 1).",
+    "involves_cordic_arithmetic": "Not stated explicitly. The case-study configuration of Fig. 6 contains the CORDIC module.",
+    "fit_to_biological_data": "Normalized mean square error (NMSE): TSTDP (A-A) 1.93; PSTDP (A-A) 8.74 (p. 4)"
+  },
+  "cordic_use": "The 'exponent generator' of the STDP circuit: it receives the decoded time differences and the user parameters and computes the selected entries e^(ln A - i*dt1/tau1 - j*dt2/tau2) of Eq. 6, i.e. the exponential kernels of the pair and triplet rules with the amplitude folded in as a bias (p. 3, Fig. 3).",
+  "functions": "exp",
+  "algorithm": {
+    "coordinate_system_and_mode": "Not stated. The text only says 'The CORDIC algorithm is adopted in our design due to its speed, accuracy and flexibility [19]' ([19] = Luo, Mai, Yao, 'OTFC-LSTM: An Efficient Design of LSTM Accelerator based on On-The-Fly CORDIC', AICAS 2024) (p. 3). The CORDIC cell drawn in Fig. 3 (p. 3) has x_i, y_i, z_i registers, shifts by i, add/subtract units steered by the MSB of z, and a table labelled tan^-1(2^-i), below a quarter-circle rotation sketch.",
+    "description": "The architecture is said to be 'compatible with several exponential function computation methods, such as ... CORDIC, LUT, and PWL approximation'; Fig. 3 draws CORDIC, LUT and 'Non-linear generator' as stacked alternatives (p. 3). Spike history is held in shift registers; a zero-skipping module outputs the positions of spikes, which are decoded into time differences; selected terms are computed and accumulated (p. 3).",
+    "is_it_cordic": "Presented as CORDIC; not specified enough in this paper to classify.",
+    "stated_novelty": "One STDP circuit that supports pair and triplet rules in all-to-all and nearest-neighbor schemes, with time differences encoded implicitly by spike order and zero-skipping (contributions, p. 1)."
+  },
+  "iterations": "not stated",
+  "word_length_format": "'8-bit fixed-point synapses' (p. 3). Word length and format of the CORDIC unit: not stated.",
+  "range_extension": "not stated",
+  "architecture": "One global CORDIC module, 'shared and time-multiplexed' by the SNN layers, the STDP module and the Poisson encoder in the case study (p. 4). Iterative or pipelined: not stated.",
+  "baselines_in_paper": [
+    "Table I (p. 4), other papers' numbers: [14] (Lammie et al., TCAS-I 2019): 816 MHz, 0.244 W, TSTDP, A-A, 18 LUTs, 61 flip-flops, NMSE 2.53, Spartan-6. [17] (Nouri et al., TCAS-II 2018): 191.93 MHz, TSTDP, N-N, 41 LUTs, 54 flip-flops, Spartan-6. [21] (Gomar and Ahmadi, IJCNN 2018): 250 MHz, TSTDP, N-N, 125 LUTs, 12 flip-flops, Altera. Ours: 250 MHz, 0.101 W, both rules, A-A and N-N, 42 LUTs, 20 flip-flops, NMSE 1.93, Spartan-7.",
+    "No comparison of the CORDIC exponent generator with a LUT or PWL generator is reported, although both are named as alternatives (p. 3).",
+    "Relative speed between the paper's own modes ('rough estimates'): TSTDP (N-N), PSTDP (N-N) and PSTDP (A-A) are about 2.6x, 5.2x and 2.3x faster than TSTDP (A-A) (p. 4); PSTDP 'reduces computation time by 33% and 43% in triplet and quadruple experiments' (p. 4)."
+  ],
+  "platform": "Xilinx XA Spartan-7 FPGA (abstract, p. 1; 'Spa.7' in Table I, p. 4). Part number and tool: not stated.",
+  "resources": "42 LUTs and 20 flip-flops for 'Ours' (Table I, p. 4). Scope: the STDP architecture; whether the CORDIC exponent generator, the weight RAM or the user interface are included is not stated. DSP and BRAM: not reported.",
+  "fmax_or_clock": "250 MHz (Table I, p. 4)",
+  "latency_or_throughput": "No absolute figure (time per weight update or per image) is given; only the relative speeds listed under baselines_in_paper.",
+  "power": "0.101 W (Table I, p. 4). Scope, operating frequency, method (tool estimate or measurement) and static/dynamic split: not stated.",
+  "energy": "not stated",
+  "unit_error_metrics": "None for the exponent generator. Only the NMSE of the learning curves against biological data: 1.93 (TSTDP A-A), 8.74 (PSTDP A-A) (p. 4).",
+  "code_available": "none stated",
+  "missing_for_reimplementation": [
+    "Everything about the CORDIC unit: coordinate system, iterations, word length, input range, range reduction, how ln A is added",
+    "All rule parameters (amplitudes, time constants, dt1, dt2) for both the biological fits and MNIST",
+    "MNIST network: number of neurons, neuron model equations, lateral inhibition, labelling, training set and epochs",
+    "Whether the MNIST accuracies are from hardware or simulation",
+    "Scope of the resource and power figures; FPGA part and tool"
+  ],
+  "inconsistencies": [
+    "'21.5% reduction in resource consumption' (abstract p. 1, conclusion p. 4): from Table I (p. 4) this equals 1 - (42 + 20)/(18 + 61) = 21.5%, i.e. LUTs and flip-flops added and compared with ref. [14]; in LUTs alone the design is larger than [14] (42 vs 18).",
+    "Power: 0.101 W (Ours, 250 MHz, Spartan-7) is compared with 0.244 W of ref. [14] (816 MHz, Spartan-6) (Table I, p. 4); the two are at different frequencies and on different devices.",
+    "Table I (p. 4) lists 42 LUTs and 20 flip-flops for a design that is said to adopt a CORDIC exponent generator, 8-bit synapses and windows up to (10, 10); Fig. 6 (p. 4) shows a separate 'Top CORDIC Module'. Whether the table includes the CORDIC is not stated.",
+    "Fig. 3 (p. 3): the CORDIC cell is drawn with a table labelled tan^-1(2^-i) and a circular rotation sketch, while the unit is used to generate exponentials.",
+    "Fig. 6 (p. 4): the 'Weight RAM' is drawn with entries labelled M_LTP[0][1] | M_LTD[0][1] ... M_LTP[10][10] | M_LTD[10][10], which are the matrix entries of Eq. 3, while the text describes 'real-time computation of the exponential function through the CORDIC algorithm' (p. 3) and a weight RAM that holds the weights (p. 4).",
+    "Eq. 5 (p. 2) uses M_LTD for t = t_post and M_LTP for t = t_pre, while Eqs. 1-2 (p. 2) give the potentiation terms (A_plus) for t = t_post and the depression terms for t = t_pre."
+  ],
+  "one_line_summary": "Five-page conference paper: one circuit for pair and triplet STDP with spike-order time encoding; exponentials from an unspecified shared CORDIC module; MNIST 88.7-92.3%, method not stated."
+}

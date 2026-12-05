@@ -1,0 +1,105 @@
+{
+  "key": "bahrami2024spatial",
+  "file": "references/s41598-024-54043-7.pdf (identical file, same MD5: 'references/Digital design of a spatial-pow-STDP learning block with high accuracy utilizing pow CORDIC for large-scale image classifier spatiotemporal SNN.pdf')",
+  "page_numbering": "Pages below are PDF page numbers; they equal the printed article page numbers (1-23).",
+  "authors": "Mohammad Kazem Bahrami, Soheila Nazari (p. 1)",
+  "title": "Digital design of a spatial-pow-STDP learning block with high accuracy utilizing pow CORDIC for large-scale image classifier spatiotemporal SNN (p. 1)",
+  "venue": "Scientific Reports (Nature Portfolio) (p. 1)",
+  "year": 2024,
+  "volume_issue_pages": "(2024) 14:3388 (volume 14, article number 3388; 23 pages) (p. 1 footer). Received 24 November 2023; accepted 7 February 2024; published online 09 February 2024 (p. 21).",
+  "doi": "https://doi.org/10.1038/s41598-024-54043-7 (p. 1 footer)",
+  "publication_type": "journal",
+  "group": "learning",
+  "neuron_model": "Leaky integrate-and-fire pyramidal neurons and interneurons with AMPA and GABA synaptic potentials: tau_m dv_k/dt = -v_k + [V_Ak - V_Gk] (Eq. 1); second-order synaptic filters for V_Ak, x_Ak (Eqs. 2-3) and V_Gk, x_Gk (Eqs. 4-5); synaptic efficacy scaled by a distance factor e^(-r/D) (Eqs. 6-7) (pp. 3, 5). Given: tau_m 20 ms (excitatory) and 10 ms (inhibitory), v_thr 18 mV, v_res 0 mV, tau_rp 2 ms / 1 ms, tau_L 1 ms; other values 'adopted from Ref. 28' (p. 3). The neuron and synapse dynamics are a software model; no hardware implementation of them is reported.",
+  "learning_rule": {
+    "name": "Spatial-Pow-STDP: power-law weight-dependent STDP with a spatial factor (pp. 6-7)",
+    "equation": "dw = e^(r/Ds) * eta * (x_pre - x_tar) * (w_max - w)^mu (Eq. 8); tau_xpre * dx_pre/dt = -x_pre + sum_pre delta(t - t_pre) (Eq. 9) (p. 6). Applied 'when a post-synaptic spike occurs at the synapse' (p. 6). Four cases (PY->PY, IN->PY, PY->IN, IN->IN) with eta_PY or eta_IN, Eqs. 10-13 (pp. 7-8).",
+    "sign_of_spatial_exponent": "Positive in the learning rule, e^(r/Ds) (Eq. 8 and rules 1-4, pp. 6-7); negative in the synaptic interaction term, e^(-r/D) (Eqs. 6-7, p. 5). r = distance between the two neurons; neurons are placed in 'a rectangular area measuring 100 by 50 neurons' (p. 5).",
+    "parameters_given": "w 'within the range of 0 to 1'; mu 'a positive value less than 1' (p. 7); eta_IN = 0.5 eta_PY (p. 8); initial weights Gaussian with zero mean and 0.2 standard deviation (p. 7); x_pre increases by 1 per pre-synaptic spike and decays exponentially (p. 6); in hardware x_pre is integrated by Euler's method with a shift for dt/tau_xpre (Fig. 11a, pp. 14-15, 17).",
+    "parameters_not_given": "eta, mu, x_tar, w_max, tau_xpre, Ds, D, time step, pattern presentation time, synaptic time constants and J values: no numeric values"
+  },
+  "network": "Three layers: (1) input layer = retinal model reducing the images to 7x7 (MNIST), 8x8 (EMNIST) and 8x8 (CIFAR10) spike trains by two averaging stages (p. 4); (2) middle layer of N = 5000 LIF neurons, 80% pyramidal (4000) and 20% interneurons (1000), connection probability 0.2, 5,123,640 synapses (MNIST), 5,100,762 (EMNIST), 5,074,150 (CIFAR10) (pp. 4-5); (3) classifier layer with one LIF pyramidal neuron per class (10, or 36 for EMNIST), excitatory input from all pyramidal neurons and inhibitory input from the interneurons; winner-take-all read-out (pp. 5-6).",
+  "application": "Image classification: MNIST, EMNIST digits, EMNIST letters, CIFAR10; unsupervised training for 6, 2, 2 and 6 epochs; 100 ms rest between patterns; class labels assigned to classifier neurons after training (pp. 1, 18).",
+  "accuracy": {
+    "values": {
+      "MNIST_Table9_p19": "Spatial-Pow-STDP (Proposed) 97.5%, 6 epochs; CORDIC based Spatial-Pow-STDP (Proposed) 97.47%, 6 epochs",
+      "EMNIST_Table10_p20": "Spatial-Pow-STDP (Proposed): letters 93.4%, digits 97.6%, 2 epochs; CORDIC based Spatial-Pow-STDP (Proposed): letters 93.4%, digits 97.59%, 2 epochs",
+      "CIFAR10_Table11_p20": "Spatial-Pow-STDP (Proposed) 93%, 6 epochs; CORDIC based Spatial-Pow-STDP (Proposed) 92.96%, 6 epochs"
+    },
+    "how_obtained": "'Spatial-Pow-STDP' is called the software model and 'CORDIC based Spatial-Pow-STDP' its 'hardware counterpart' (pp. 2, 19). How the CORDIC-based accuracy was produced (bit-accurate model of the block in the network simulation, or hardware in the loop) is not described. FPGA results exist only for the Exp, Ln and Pow CORDIC blocks and the Spatial-Pow-STDP learning block (Tables 4-8, pp. 17-19); no hardware implementation of neurons, synapse memory or the 5000-neuron network is reported. 'Network validation entails three training iterations, with accuracy results collected and averaged' (p. 18).",
+    "involves_cordic_arithmetic": "Stated for the 'CORDIC based' rows; the mechanism is not described. The difference to the software model is at most 0.04 percentage points (Tables 9-11)."
+  },
+  "cordic_use": "The power-law weight-dependence term (w_max - w)^mu of Eq. 8, computed by 'Pow CORDIC' as exp(mu * ln(w_max - w)) with an 'Ln CORDIC' followed by a constant multiplication by mu (shift and add) and an 'Exp CORDIC' (Fig. 10 p. 16, Fig. 11b p. 17). The spatial factor e^(r/Ds) is said to be 'acquired ... from ... the Exp CORDIC using the input value r/Ds' (p. 15); in Fig. 11b (p. 17) it is drawn as an input of the learning block.",
+  "functions": "exp, ln, pow with a fixed exponent (x^p = exp(p ln x)); a square (x^2, 'Square CORDIC', taken from a cited publication) inside the hardware Ln unit (pp. 9-11, 14)",
+  "algorithm": {
+    "coordinate_system_and_mode": "The paper first reviews hyperbolic CORDIC in rotation and vectoring mode (Eqs. 14-19, pp. 8-9), with exp from rotation mode (x0 = 1/K_H, y0 = 0, z0 = R) and ln from vectoring mode (x0 = R+1, y0 = R-1). The proposed 'Exp CORDIC', 'Ln CORDIC' and 'Pow CORDIC' (Algorithms 1-3, pp. 9-11) do not use these x/y/z rotation equations.",
+    "exp_as_printed": "Algorithm 1 (p. 9): x_int = int(x); z = fraction(x); poweroftwo = 0.5; f = 1; for i = 1..n_exp: if poweroftwo < z then z = z - poweroftwo, f = f * List_exp[i]; poweroftwo = poweroftwo/2; then f = f * (1 + z(1 + z/2 (1 + z/3 (1 + z/4)))); then |x_int| times: f = f/e if x_int < 0 else f = f*e. List_exp[i] = exp(2^-i).",
+    "ln_as_printed": "Algorithm 2 (p. 10): range reduction by repeated division or multiplication by e with counter k until 1 <= x < e; for i = 1..n_ln: if List_exp[i] < x then w[i] = 1, x = x / List_exp[i]; x = x - 1; x = x * (1 - x/2 * (1 + x/3 * (1 - x/4))); for i = 1..n_ln: x = x + w[i]*poweroftwo, poweroftwo = poweroftwo/2 (start 0.5); f_ln = k + x.",
+    "pow_as_printed": "Algorithm 3 (p. 11): lnx = Ln_CORDIC(x, n_ln); plnx = p * lnx; f_pow = Exp_CORDIC(plnx, n_exp).",
+    "is_it_cordic": "Not a CORDIC rotation. Exp: a product of stored constants exp(2^-i) selected by the bits of the fractional part of the input, a polynomial (Maclaurin) correction for the residual, and repeated multiplication or division by e for the integer part. Ln: the inverse scheme (successive division by the same constants, recording the digits) with range reduction by e and a polynomial for the residual. These are multiplicative-normalisation (digit-by-digit) schemes with a series tail. In hardware the constant multiplications and divisions are done by shift and add/subtract (p. 14).",
+    "hardware_simplifications": "Exp: the positive-integer branch (line 17) is omitted because the input 'is characterized by values exclusively below 0'; 'the Maclaurin series in line 13 of Algorithm 1 is simplified to its first component' (p. 14). Ln: the loop of line 6 is omitted because the input (w_max - w) is in 0 to 1; the series of line 21 is 'partially implemented ... extending up to a power of two', with the square computed by a 'Square CORDIC' with 12 iterations (p. 14).",
+    "stated_novelty": "New 'Exp CORDIC', 'Ln CORDIC' and 'Pow CORDIC' algorithms with fewer iterations and an unrestricted input range, used to build a Spatial-Pow-STDP learning block (abstract p. 1; pp. 8-11)."
+  },
+  "iterations": "Selected hardware: Exp 4 iterations, Ln 5 iterations, Pow 9 in total (4 Exp + 5 Ln) (p. 14; bold rows of Tables 4-6, pp. 17-18). Square unit inside Ln: 12 iterations (p. 14). Algorithm-level results are given for n = 2, 4, 8, 10, 12 (Tables 1-2, p. 13).",
+  "word_length_format": "Exp CORDIC: 11 bits = 3 integral + 8 fractional (input up to 8, step 0.0039) (p. 14). Ln CORDIC: 16 bits = 1 sign + 3 integral + 12 fractional (range 0.000244 to nearly 8) (p. 14). Pow CORDIC: 16 bits (p. 14). Learning block: 1 sign + 3 integral + 12 fractional bits (p. 14).",
+  "range_extension": "Exp: integer part handled by |x_int| multiplications or divisions by e; hardware loop bound 7 (Fig. 8, p. 15). Ln: repeated multiplication or division by e with a counter k (Algorithm 2 lines 6-13, p. 10). The paper states that the algorithms do 'not limit the input range' (p. 10).",
+  "architecture": "Unrolled, single clock cycle: 'all these designs operate in parallel mode, delivering results within a single clock cycle' (p. 14); Exp CORDIC has 0 registers (Table 4, p. 17). The learning block is a two-state FSM with one reused multiplier; dw 'within two clock cycles' (p. 15; Fig. 11b, p. 17). Written in VHDL (p. 13).",
+  "baselines_in_paper": [
+    "Algorithm-level average relative error (Eq. 21, p. 12; 1 million random inputs; true values from Python libraries), Table 1 (p. 13), exp, for n_exp = 2 / 4 / 8 / 10 / 12: conventional CORDIC (Eq. 18), range [-1.1182, 1.1182]: 1.28e-1 / 3.37e-2 / 2.99e-3 / 1.45e-3 / 1.06e-3; Heidarpur's CORDIC [0, 1]: 1.15e-1 / 3.07e-2 / 1.95e-3 / 4.89e-4 / 1.22e-4; Wu's CORDIC [-1, 1]: 4.21e-2 (n = 2.27) / 1.05e-2 (n = 4.18) / 8.51e-5 (n = 7.88) / 4.42e-7 (n = 10.48) / -; Luo's CORDIC [-1.1178, 1.1178]: only n = 12: 1.2228e-4; Mopuri's CORDIC [-6.9263, 6.9263]: n = 4: 3.01e-2, n = 8: 2e-3, n = 12: 1.2224e-4; Exp CORDIC (proposed) [-700, 700]: 1.14e-6 / 1.26e-9 / 2.88e-14 / 2.95e-14 / 2.94e-14.",
+    "Table 2 (p. 13), ln, for n_ln = 2 / 4 / 8 / 10 / 12: conventional (Eq. 19) [0.1068, 9.3595]: 1.72e0 / 5.61e-1 / 2.71e-1 / 2.16e-1 / 2.58e-1; Luo's CORDIC [0.107, 9.352]: n = 12: 3.8023e-4; Mopuri's CORDIC [9.6358e-7, 1.0378e6]: n = 4: 4.7e-3, n = 8: 3.0735e-4, n = 12: 1.923e-5; Chen's CORDIC [6.3471e-8, 6.8351e4]: n = 12: 6.35e-5; Ln CORDIC (proposed) (0, 1e9]: 1.21e-4 / 1.61e-6 / 3.81e-10 / 5.93e-12 / 9.37e-14.",
+    "Table 3 (p. 14), pow, for (n_exp, n_ln) = (2,4) / (4,5) / (4,8): 'Pow CORDIC', x in (0, 1): 1.78e-5 / 1.97e-6 / 5.1e-9; 'p in range (0, 1) (Proposed)', x in (0, 700): 1.7e-5 / 1.94e-6 / 5e-9.",
+    "No hardware baseline: Tables 4-8 contain only the proposed blocks; no LUT, DSP-multiplier or other CORDIC implementation is synthesised for comparison.",
+    "Network accuracy is compared with other papers' numbers (Tables 9-11, pp. 19-20)."
+  ],
+  "platform": "Xilinx Zynq FPGA xc7z030fbg484-3; VHDL; ISE Design Suite 14.7; power by XPower Analyzer (pp. 13, 15, 18)",
+  "resources": {
+    "source": "Table 7 (p. 18), device totals as printed: Slice LUTs of 78,600; slice registers of 157,200; DSPs of 400; BRAM of 530 18Kib. Each row is one block.",
+    "Exp_CORDIC_one_unit_4_iterations_11bit": "370 LUT (0.47%), 0 registers, 0 DSP, 0 BRAM",
+    "Ln_CORDIC_one_unit_5_iterations_16bit": "2393 LUT (3.04%), 320 registers (0.20%), 0 DSP, 0 BRAM",
+    "Pow_CORDIC_one_unit_4+5_iterations_16bit": "2876 LUT (3.65%), 324 registers (0.20%), 0 DSP, 0 BRAM",
+    "Spatial_Pow_STDP_learning_block": "2966 LUT (3.77%), 357 registers (0.22%), 1 DSP (0.25%), 0 BRAM",
+    "iteration_sweeps": {
+      "Table4_p17_Exp_11bit_LUT_reg_DSP_fmax_avgerr": {"2": "330, 0, 0, 768 MHz, 6.76e-2", "3": "370, 0, 0, 769 MHz, 1.83e-2", "4 (selected)": "370, 0, 0, 769 MHz, 5.67e-3", "5": "326, 0, 0, 768 MHz, 5.63e-3", "6": "330, 0, 0, 685 MHz, 6.44e-3", "7": "349, 0, 0, 685 MHz, 1.00e-2"},
+      "Table5_p17_Ln_16bit_LUT_reg_DSP_fmax_avgerr": {"2": "2182, 289, 0, 771 MHz, 9.59e-2", "3": "2250, 301, 0, 771 MHz, 8.94e-3", "4": "2321, 310, 0, 771 MHz, 7.49e-4", "5 (selected)": "2393, 320, 0, 771 MHz, 4.09e-4", "6": "2482, 331, 0, 771 MHz, 6.05e-4", "7": "2564, 340, 0, 771 MHz, 5.17e-4"},
+      "Table6_p18_Pow_16bit_LUT_reg_DSP_fmax_avgerr": {"3 Exp + 3 Ln": "2699, 305, 0, 685 MHz, 2.21e-2", "3 Exp + 4 Ln": "2773, 313, 0, 767 MHz, 2.21e-2", "4 Exp + 4 Ln": "2804, 314, 0, 685 MHz, 6.94e-3", "4 Exp + 5 Ln (selected)": "2876, 324, 0, 685 MHz, 6.93e-3", "5 Exp + 5 Ln": "2915, 323, 0, 685 MHz, 5.87e-3", "5 Exp + 6 Ln": "2999, 334, 0, 685 MHz, 5.87e-3"}
+    },
+    "whole_network": "not implemented in hardware; 'the classification network only has one learning block' (p. 17)"
+  },
+  "fmax_or_clock": "Max speed (Table 7, p. 18): Exp CORDIC 769 MHz; Ln CORDIC 771 MHz; Pow CORDIC 685 MHz; Spatial-Pow-STDP 776 MHz. How the maximum speed was obtained (synthesis estimate or post-route timing) is not stated.",
+  "latency_or_throughput": "Exp, Ln, Pow: one clock cycle (p. 14). dw: two clock cycles (p. 15). No throughput per image or per synaptic operation is reported.",
+  "power": "Table 8 (p. 19), total power in W: at max speed: Exp 0.14609 at 769 MHz; Ln 0.14621 at 771 MHz; Pow 0.14827 at 685 MHz; Spatial-Pow-STDP 0.15548 at 776 MHz. At 'a typical speed' of 100 MHz: 0.14052; 0.14054; 0.14094; 0.14173. Obtained with the Xilinx XPower Analyzer tool (estimate, not a measurement); 'The total power consumption includes static and dynamic power' (p. 18). Derived by the extraction agent from the two operating points: slope 8.3 (Exp), 8.5 (Ln), 12.5 (Pow), 20.3 (Spatial-Pow-STDP) microwatt per MHz; all four lines extrapolate to about 0.1397 W at 0 MHz.",
+  "energy": "not stated",
+  "unit_error_metrics": {
+    "metric": "AvgErr = (1/Num) * sum |(T - C)/T| (Eq. 21, p. 12), i.e. mean relative error; T from Python libraries.",
+    "algorithm_level": "Tables 1-3 (see baselines_in_paper): 1 million random inputs; exp range -700 to 700; ln range 0 to 1e9; pow with x in (0,1) or (0,700) and p in (0,1) (pp. 12-14). Abstract: 'average errors near 10^-9, 10^-6, and 10^-5 with 4, 4, and 6 iterations' for Exp, Ln, Pow (p. 1).",
+    "hardware_level": "Tables 4-7 (pp. 17-18): 5 million random samples; 'The input range for Exp ranges from -7 to 0, and for Ln, it spans from 0 to 1' (p. 15). Selected designs: Exp 5.67e-3 (4 iterations, 11 bits); Ln 4.09e-4 (5 iterations, 16 bits); Pow 6.93e-3 (9 iterations, 16 bits); Spatial-Pow-STDP 6.93e-3.",
+    "maximum_error": "not stated"
+  },
+  "code_available": "none stated. 'Data would be available through corresponding author with reasonable request' (p. 21).",
+  "missing_for_reimplementation": [
+    "All numeric learning parameters: eta, mu, x_tar, w_max, tau_xpre, Ds, D",
+    "Synapse parameters (tau_dA, tau_rA, tau_dG, tau_rG, J values), time step, presentation time, input spike-rate coding of the retinal model (taken from other references)",
+    "Whether colour is used for CIFAR10 and how 32x32x3 images map to 8x8 spike trains",
+    "Exact hardware form of Exp ('simplified to its first component'; 'fixed values and linear approximations proportional to the input') and of Ln (which terms of line 21 are kept; the Square CORDIC is only cited)",
+    "Rounding and truncation rules; how int() treats negative inputs",
+    "How e^(r/Ds) is provided to the learning block (the block's resources do not include a second Exp unit)",
+    "How the 'CORDIC based' network accuracy was obtained",
+    "How the maximum speed of a block with 0 registers was determined; switching activity used for the power estimate"
+  ],
+  "inconsistencies": [
+    "Table 7 (p. 18): the Spatial-Pow-STDP block, which contains the Pow CORDIC (Fig. 11b, p. 17), is reported at 776 MHz; the Pow CORDIC alone at 685 MHz.",
+    "Table 7 (p. 18): Exp CORDIC has 0 slice registers and a maximum speed of 769 MHz; the paper does not say how a clock frequency was derived for a block without registers.",
+    "Table 7 (p. 18): Spatial-Pow-STDP uses 2966 - 2876 = 90 LUTs more than the Pow CORDIC. The text says that e^(r/Ds) is obtained 'from ... the Exp CORDIC using the input value r/Ds' (p. 15); one Exp CORDIC is 370 LUTs (Table 7), which is more than this difference.",
+    "The hardware Exp CORDIC is described for inputs 'exclusively below 0', with the positive branch omitted (p. 14), and its error is evaluated for inputs from -7 to 0 (p. 15); the spatial factor of the learning rule is e^(r/Ds) with a non-negative exponent (Eq. 8, p. 6).",
+    "Abstract (p. 1): errors 'near 10^-9, 10^-6, and 10^-5 with 4, 4, and 6 iterations' are the algorithm-level values of Tables 1-3 (p. 13-14). The implemented blocks have 5.67e-3 (Exp, 4 iterations), 4.09e-4 (Ln, 5 iterations) and 6.93e-3 (Pow, 9 iterations) (Table 7, p. 18).",
+    "Algorithm 2, line 21 (p. 10; also Fig. 6, p. 11): x*(1 - x/2*(1 + x/3*(1 - x/4))) expands to x - x^2/2 - x^3/6 + x^4/24; the Maclaurin series of ln(1+x) is x - x^2/2 + x^3/3 - x^4/4. Re-computation by the extraction agent (float64, 200,000 random inputs, integer part by floor): the printed formula gives 1.21e-4, 1.61e-6, 3.78e-10, 5.91e-12, 9.24e-14 for n_ln = 2, 4, 8, 10, 12, which matches Table 2 (1.21e-4, 1.61e-6, 3.81e-10, 5.93e-12, 9.37e-14); the correct series gives 2.4e-6, 1.8e-9, 1.5e-15 for n_ln = 2, 4, 8. The hardware keeps the series only 'up to a power of two' (p. 14), where the two forms agree.",
+    "Algorithm 1 (p. 9): the same re-computation matches Table 1 (1.14e-6, 1.27e-9 for n_exp = 2, 4) when int(x) is the floor; with truncation toward zero the average relative error is 1.4e-3 for all n_exp on the range -700 to 700.",
+    "Table 1 (p. 13), row 'Wu's CORDIC': the values 4.21e-2, 1.05e-2, 8.51e-5, 4.42e-7 with n = 2.27, 4.18, 7.88, 10.48 equal the average absolute errors of the 6-, 8-, 16- and 24-bit fast-convergence CORDIC in Wu et al. 2021 (Fig. 7 and Table I there). They are listed here in the columns n_exp = 2, 4, 8, 10 and under a relative-error metric (Eq. 21).",
+    "Text (p. 13): the Pow CORDIC error is given as 'approximately on the order of 10^9'; Table 3 (p. 14) gives 5.1e-9.",
+    "Text (p. 16): saturation 'at about 10^-14 for Exp and 10^-15 for Ln'; Table 2 (p. 13) gives 9.37e-14 for Ln at n_ln = 12.",
+    "Table 4 (p. 17): the average error is not monotonic in the number of iterations (4 iterations 5.67e-3; 6 iterations 6.44e-3; 7 iterations 1.00e-2), and 5 iterations use fewer LUTs (326) than 3 or 4 (370). The text attributes this to 'simplified designs with unoptimized iterations' (p. 15).",
+    "Fig. 10 (p. 16): the label n_exp is drawn at the Ln CORDIC block and n_ln at the Exp CORDIC block; Fig. 7 (p. 12) has them the other way round.",
+    "p. 14 cites the 'Square CORDIC' as 'presented in a prior publication' ref. 24; ref. 24 in the list (p. 22) is Meher et al., '50 years of CORDIC'."
+  ],
+  "one_line_summary": "Power-law STDP with a distance factor in a 5000-neuron software SNN; exp, ln and pow units built from stored exp(2^-i) constants are implemented as single-cycle FPGA blocks."
+}

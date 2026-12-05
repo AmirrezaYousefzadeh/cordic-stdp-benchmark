@@ -1,0 +1,72 @@
+{
+  "key": "udeji2022addition",
+  "file": "references/FPGA_Implementation_of_Addition-based_CORDIC-SNN_With_Izhikevich_Neurons.pdf",
+  "page_numbering": "Pages below are PDF page numbers (1-6). The PDF carries no printed page numbers.",
+  "authors": "Uchechukwu Leo Udeji, Martin Margala (printed as 'Prof. Martin Margala') (p. 1)",
+  "title": "FPGA Implementation of Addition-based CORDIC-SNN With Izhikevich Neurons (p. 1)",
+  "venue": "2022 IEEE 35th International System-on-Chip Conference (SOCC) (p. 1, margin)",
+  "year": 2022,
+  "volume_issue_pages": "not printed on the PDF (6 pages; ISBN line 978-1-6654-5985-3/22) (p. 1, margin)",
+  "doi": "10.1109/SOCC56010.2022.9908081 (p. 1, margin)",
+  "publication_type": "conference",
+  "group": "neuron",
+  "neuron_model": "Izhikevich: v' = 0.04 v^2 + 5v + 140 - u + I; u' = a(bv - u); if v >= 30 mV then v <- c, u <- u + d (Eqs. 1-3, p. 2). Parameter values, time step and discretisation: not stated.",
+  "learning_rule": {
+    "name": "'Time-based backpropagation' with 'fractional stochastic gradient descent (FSGD)'; no STDP rule is used (p. 2). ('STDP' appears in the keywords, p. 1.)",
+    "equation": "w^l_ji = w^l_ji - eta * dL/dw^l_ji (Eq. 7, p. 2); with a spike-count vector c over T time steps: grad w_:,j = (eta/T) * s * c (Eq. 8, p. 2) and w_:,j = w_:,j - (eta/T) * s * c (Eq. 9, p. 3), where s is the spike signal and j 'the output neuron with the most spikes over the time T'.",
+    "parameters_given": "weights initialised from a Gaussian with mean 0 and standard deviation 1/sqrt(n_in) (p. 3); input threshold 0.5 (p. 4); 50 epochs (Table 2, p. 5)",
+    "parameters_not_given": "eta, T used in training, batch size",
+    "where_executed": "Training results 'were achieved by running our model on a workstation' (p. 5); no on-chip learning is described."
+  },
+  "network": "Feed-forward network of Izhikevich neurons with input, hidden and output neurons (Fig. 2, p. 3); input vector 784 x 1 (p. 4). Layer sizes are not stated. The FPGA architecture of Fig. 7 (p. 5) shows input neurons, output neurons, a classifier (maximum spike count detector), a timing controller and a weight memory. A 'network of 500 neurons' was used for resource and power observation (p. 5).",
+  "application": "Image classification, MNIST (60,000 training and 10,000 test images); pixels are converted to time delays and to spike trains with threshold 0.5 (p. 4).",
+  "accuracy": {
+    "values": "This study: maximum training accuracy 97.3%, maximum test accuracy 95%, 50 epochs. Reference row 'O'Connor et al.': 97.5%, 96.4%, 50 epochs (Table 2, p. 5).",
+    "how_obtained": "Software: 'These results were achieved by running our model on a workstation comprising of a dual Intel Xeon E5-2620 V3 CPU with 64GB DDR4 memory' (p. 5). No accuracy from the FPGA is reported.",
+    "involves_cordic_arithmetic": "Not stated (whether the software model uses the shift-and-add square or an exact square is not said)."
+  },
+  "cordic_use": "The square term 0.04 v^2 of the Izhikevich membrane equation (Eq. 1): 'this study applies the CORDIC algorithm to transform the term 0.04v^2 into a series of shifts and addition operations' (p. 2).",
+  "functions": "multiplication / square (v^2)",
+  "algorithm": {
+    "coordinate_system_and_mode": "none stated",
+    "description_as_printed": "Two multiplicands are split into integer and fraction parts, M1 x M2 = (I1 + F1) x (I2 + F2) (Eq. 4); 'Using shifters, the integer and fraction terms are written as a sum of powers of two': I = sum_{i=1..k} I[i] * 2^(i-1) (Eq. 5), F = sum_{i=1..L} F[i] * 2^(-i) (Eq. 6) (p. 2). No iteration equations, direction decisions or angle tables are given.",
+    "is_it_cordic": "As described, this is the binary expansion of the operands, i.e. an ordinary shift-and-add multiplication; no CORDIC iteration is defined in the paper. The title calls it 'addition-based CORDIC'.",
+    "stated_novelty": "An Izhikevich-neuron SNN for MNIST in which the square is done with shifts and additions instead of DSP multipliers, trained with time-based backpropagation and mapped to a NEXYS 4 FPGA (abstract, p. 1)."
+  },
+  "iterations": "not stated",
+  "word_length_format": "not stated (k integer bits and L fraction bits are symbols only)",
+  "range_extension": "not stated",
+  "architecture": "not stated (a central clock of 150 MHz controls the network, p. 5)",
+  "baselines_in_paper": [
+    "Izhikevich neuron 'without CORDIC' (DSP multipliers) versus 'CORDIC', per neuron (Table 4, p. 5): LUTs 118 vs 140; flip-flops 37 vs 45; DSPs 3 vs 0.",
+    "Table 3 (p. 5), 'FPGA energy consumption per neuron': 7.46 W without CORDIC, about 4 W with CORDIC.",
+    "Accuracy is compared with a leaky-integrate-and-fire network from the literature (Table 2, p. 5).",
+    "Text comparison with a LIF neuron of ref. [11] (29 flip-flops and 70 LUTs) (p. 5)."
+  ],
+  "platform": "NEXYS 4 FPGA board; totals stated: 15,850 logic slices, 63,400 LUTs, 126,800 flip-flops, 240 DSP slices, 4,860 Kbit block RAM; device part number not stated. Vivado 2019.2; Xilinx XPower Analyzer (p. 5).",
+  "resources": "Per neuron (Table 4, p. 5): CORDIC version 140 LUTs, 45 flip-flops, 0 DSPs; version without CORDIC 118 LUTs, 37 flip-flops, 3 DSPs. Block RAM is used for the weights (p. 5); amount not stated. Whole-network resources: not stated.",
+  "fmax_or_clock": "Maximum frequency not reported. 'we used an operating central clock frequency of 150MHz' (p. 5).",
+  "latency_or_throughput": "not stated",
+  "power": "Table 3 (p. 5), labelled energy per neuron: 7.46 W without CORDIC, about 4 W with CORDIC. Obtained with the Xilinx XPower Analyzer tool (estimate). The text adds that 'the remaining 92percent of the overall power of about 23W was consumed at the input/output ports' and that the authors 'noticed slight errors in power usage values displayed by' the tool (p. 5). Static/dynamic split: not stated.",
+  "energy": "not stated in energy units (Table 3 is titled energy but gives watts)",
+  "unit_error_metrics": "none (no error figure for the shift-and-add square or for the neuron)",
+  "code_available": "none stated",
+  "missing_for_reimplementation": [
+    "Network size (hidden and output neurons), neuron parameters, time step, simulation length T",
+    "Word length and the number of shift-and-add terms of the square",
+    "Learning rate and all training details; how the loss is defined",
+    "Whether the trained weights were run on the FPGA and with what result",
+    "How the power figures were produced (activity file, which hierarchy level) and how they relate to the 23 W total"
+  ],
+  "inconsistencies": [
+    "Resource numbers: Table 4 (p. 5) gives LUTs 118 / 140 and flip-flops 37 / 45 (without / with CORDIC), as does the text on p. 5 ('118 of 63400 available look-up tables, 37 of 126800 flip-flops'); a later sentence on p. 5 says '118 Flip-flops and 37 LUTs ... 140 Flip-flops and 45 LUTs'.",
+    "Table 3 (p. 5) is titled 'FPGA energy consumption per neuron' and its row is labelled 'Energy', but the values are in watts.",
+    "Power per neuron: taken as per-neuron values, a 500-neuron network would need 500 x 4 W = 2,000 W (CORDIC) or 500 x 7.46 W = 3,730 W. The text gives an 'overall power of about 23W' of which 92 percent is at the I/O ports; 8 percent of 23 W is 1.84 W, which equals neither 7.46 W nor 4 W. The relation between these figures is not explained.",
+    "Capacity: 'approximately 500 neurons could be implemented on the board' is derived for the non-CORDIC neuron, which uses 3 of 240 DSP blocks (p. 5): 240/3 = 80 neurons by DSP count; 63400/118 = 537 by LUT count.",
+    "The abstract speaks of 'a slight improvement in energy efficiency' for a single neuron (p. 1); Table 3 gives 7.46 W versus about 4 W.",
+    "The conclusion states that 'the FPGA implementation uses less power as compared to the CPU or GPU implementation' (p. 6); no CPU or GPU power figure is given in the paper.",
+    "Table 2 and the text (p. 5) cite 'O'Connor et al. [2]'; in the reference list (p. 6) [2] is Nielsen and O'Connor and Welling is [6].",
+    "'STDP' is a keyword (p. 1) and the title uses the name CORDIC-SNN of ref. [13]; the training method is a backpropagation-type update (Eqs. 7-9), and the section on CORDIC describes a binary shift-and-add multiplication (Eqs. 4-6, p. 2)."
+  ],
+  "one_line_summary": "Izhikevich-neuron MNIST network trained in software by a backpropagation-type rule; the neuron square uses shift-and-add instead of DSP multipliers on a NEXYS 4 board; no STDP."
+}
