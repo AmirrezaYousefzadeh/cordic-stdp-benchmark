@@ -1,0 +1,840 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     30
+    ]
+   ],
+   "date-time": "2025-07-30T16:08:10Z",
+   "timestamp": 1753891690482,
+   "version": "3.41.2"
+  },
+  "reference-count": 55,
+  "publisher": "Frontiers Media SA",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2019,
+       10,
+       15
+      ]
+     ],
+     "date-time": "2019-10-15T00:00:00Z",
+     "timestamp": 1571097600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "61771330",
+     "61871287"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "61771330",
+       "61871287"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "frontiersin.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Front. Neurosci."
+  ],
+  "DOI": "10.3389/fnins.2019.01078",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     15
+    ]
+   ],
+   "date-time": "2019-10-15T05:04:14Z",
+   "timestamp": 1571115854000
+  },
+  "update-policy": "https://doi.org/10.3389/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 4,
+  "title": [
+   "Efficient Implementation of Cerebellar Purkinje Cell With the CORDIC Algorithm on LaCSNN"
+  ],
+  "prefix": "10.3389",
+  "volume": "13",
+  "author": [
+   {
+    "given": "Xinyu",
+    "family": "Hao",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Shuangming",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Jiang",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Bin",
+    "family": "Deng",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Xile",
+    "family": "Wei",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Guosheng",
+    "family": "Yi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "1965",
+  "published-online": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     15
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "B1",
+    "doi-asserted-by": "publisher",
+    "first-page": "587",
+    "DOI": "10.1111/j.1460-9568.2004.03495.x",
+    "article-title": "Induced visual illusions and gamma oscillations in human primary visual cortex",
+    "volume": "20",
+    "author": "Adjamian",
+    "year": "2004",
+    "journal-title": "Eur. J. Neurosci."
+   },
+   {
+    "key": "B2",
+    "doi-asserted-by": "publisher",
+    "first-page": "459",
+    "DOI": "10.1113/jphysiol.1942.sp003955",
+    "article-title": "Olfactory reactions in the brain of the hedgehog",
+    "volume": "100",
+    "author": "Adrian",
+    "year": "1942",
+    "journal-title": "J. Physiol."
+   },
+   {
+    "key": "B3",
+    "doi-asserted-by": "publisher",
+    "first-page": "952",
+    "DOI": "10.1212/WNL.49.4.952",
+    "article-title": "The K-complex: its slow (<1-Hz) rhythmicity and relation to delta waves",
+    "volume": "49",
+    "author": "Amzica",
+    "year": "",
+    "journal-title": "Neurology"
+   },
+   {
+    "key": "B4",
+    "doi-asserted-by": "publisher",
+    "first-page": "671",
+    "DOI": "10.1016/S0306-4522(97)00319-9",
+    "article-title": "Cellular substrates and laminar profile of sleep K-complex",
+    "volume": "82",
+    "author": "Amzica",
+    "year": "",
+    "journal-title": "Neuroscience"
+   },
+   {
+    "key": "B5",
+    "doi-asserted-by": "publisher",
+    "first-page": "490",
+    "DOI": "10.1523/JNEUROSCI.5228-04.2006",
+    "article-title": "Tactile spatial attention enhances gamma-band activity in somatosensory cortex and reduces low-frequency activity in parieto-occipital areas",
+    "volume": "26",
+    "author": "Bauer",
+    "year": "2006",
+    "journal-title": "J. Neurosci"
+   },
+   {
+    "key": "B6",
+    "doi-asserted-by": "publisher",
+    "first-page": "1982",
+    "DOI": "10.1111/ejn.12606",
+    "article-title": "Functions of gamma-band synchronization in cognition: from single circuits to functional diversity across cortical and subcortical systems",
+    "volume": "39",
+    "author": "Bosman",
+    "year": "2014",
+    "journal-title": "Eur. J. Neurosci."
+   },
+   {
+    "key": "B7",
+    "doi-asserted-by": "publisher",
+    "first-page": "183",
+    "DOI": "10.1016/S0304-3940(00)01696-7",
+    "article-title": "Perception of pain coincides with the spatial expansion of electroencephalographic dynamics in human subjects",
+    "volume": "297",
+    "author": "Chen",
+    "year": "2001",
+    "journal-title": "Neurosci. Lett."
+   },
+   {
+    "key": "B8",
+    "doi-asserted-by": "publisher",
+    "first-page": "2707",
+    "DOI": "10.1152/jn.00845.2002",
+    "article-title": "Cellular and network mechanisms of slow oscillatory activity (<1 Hz) and wave propagations in a cortical network model",
+    "volume": "89",
+    "author": "Compte",
+    "year": "2003",
+    "journal-title": "J. Neurophysiol."
+   },
+   {
+    "key": "B9",
+    "doi-asserted-by": "publisher",
+    "first-page": "9",
+    "DOI": "10.1038/nn.2445",
+    "article-title": "The slow (<1 Hz) rhythm of non-REM sleep: a dialogue between three cardinal oscillators",
+    "volume": "13",
+    "author": "Crunelli",
+    "year": "2010",
+    "journal-title": "Nat. Neurosci."
+   },
+   {
+    "key": "B10",
+    "doi-asserted-by": "publisher",
+    "first-page": "334",
+    "DOI": "10.1016/j.tins.2007.04.006",
+    "article-title": "Are corticothalamic ‘up’states fragments of wakefulness?",
+    "volume": "30",
+    "author": "Destexhe",
+    "year": "2007",
+    "journal-title": "Trends Neurosci."
+   },
+   {
+    "key": "B11",
+    "doi-asserted-by": "publisher",
+    "first-page": "209",
+    "DOI": "10.1146/annurev.neuro.051508.135603",
+    "article-title": "Neuronal gamma-band synchronization as a fundamental process in cortical computation",
+    "volume": "32",
+    "author": "Fries",
+    "year": "2009",
+    "journal-title": "Annu. Rev. Neurosci."
+   },
+   {
+    "key": "B12",
+    "doi-asserted-by": "publisher",
+    "first-page": "6153",
+    "DOI": "10.1523/JNEUROSCI.5509-05.2006",
+    "article-title": "Slow state transitions of sustained neural oscillations by activity-dependent modulation of intrinsic excitability",
+    "volume": "26",
+    "author": "Fröhlich",
+    "year": "2006",
+    "journal-title": "J. Neurosci."
+   },
+   {
+    "key": "B13",
+    "doi-asserted-by": "publisher",
+    "first-page": "923703",
+    "DOI": "10.1155/2011/923703",
+    "article-title": "Forward field computation with OpenMEEG",
+    "volume": "2011",
+    "author": "Gramfort",
+    "year": "2011",
+    "journal-title": "Comput. Intell. Neurosci."
+   },
+   {
+    "key": "B14",
+    "doi-asserted-by": "publisher",
+    "first-page": "391",
+    "DOI": "10.1016/j.smrv.2005.04.003",
+    "article-title": "K-complex, a reactive EEG graphoelement of NREM sleep: an old chap in a new garment",
+    "volume": "9",
+    "author": "Halász",
+    "year": "2005",
+    "journal-title": "Sleep Med. Rev."
+   },
+   {
+    "key": "B15",
+    "doi-asserted-by": "publisher",
+    "first-page": "34",
+    "DOI": "10.1016/j.smrv.2015.09.004",
+    "article-title": "The K-complex as a special reactive sleep slow wave–a theoretical update",
+    "volume": "29",
+    "author": "Halász",
+    "year": "2016",
+    "journal-title": "Sleep Med. Rev."
+   },
+   {
+    "key": "B16",
+    "doi-asserted-by": "publisher",
+    "first-page": "423",
+    "DOI": "10.1016/j.neuron.2005.06.016",
+    "article-title": "Inhibitory postsynaptic potentials carry synchronized frequency information in active cortical networks",
+    "volume": "47",
+    "author": "Hasenstaub",
+    "year": "2005",
+    "journal-title": "Neuron"
+   },
+   {
+    "key": "B17",
+    "doi-asserted-by": "publisher",
+    "first-page": "324",
+    "DOI": "10.1097/00004728-199803000-00032",
+    "article-title": "Enhancement of MR images using registration for signal averaging",
+    "volume": "22",
+    "author": "Holmes",
+    "year": "1998",
+    "journal-title": "J. Comput. Assist. Tomogr."
+   },
+   {
+    "key": "B18",
+    "doi-asserted-by": "publisher",
+    "first-page": "764",
+    "DOI": "10.1016/j.neuroimage.2005.08.043",
+    "article-title": "Localizing human visual gamma-band activity in frequency, time and space",
+    "volume": "29",
+    "author": "Hoogenboom",
+    "year": "2006",
+    "journal-title": "Neuroimage"
+   },
+   {
+    "key": "B19",
+    "first-page": "23",
+    "article-title": "The AASM manual for the scoring of sleep and associated events: rules, terminology and technical specifications",
+    "volume": "1",
+    "author": "Iber",
+    "year": "2007",
+    "journal-title": "Am. Acad. Sleep Med."
+   },
+   {
+    "key": "B20",
+    "doi-asserted-by": "publisher",
+    "first-page": "202",
+    "DOI": "10.1016/S0166-2236(96)10023-0",
+    "article-title": "Neuronal networks for induced ‘40 Hz’rhythms",
+    "volume": "19",
+    "author": "Jefferys",
+    "year": "1996",
+    "journal-title": "Trends Neurosci."
+   },
+   {
+    "volume-title": "Principles of Neural Science,Vol. 4",
+    "year": "2000",
+    "author": "Kandel",
+    "key": "B21"
+   },
+   {
+    "key": "B22",
+    "doi-asserted-by": "publisher",
+    "first-page": "12",
+    "DOI": "10.1109/TMI.2004.837363",
+    "article-title": "A common formalism for the integral formulations of the forward EEG problem",
+    "volume": "24",
+    "author": "Kybic",
+    "year": "2005",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "B23",
+    "doi-asserted-by": "publisher",
+    "first-page": "433",
+    "DOI": "10.1016/j.neuroimage.2013.10.030",
+    "article-title": "Disentangling different functional roles of evoked K-complex components: mapping the sleeping brain while quenching sensory processing",
+    "volume": "86",
+    "author": "Laurino",
+    "year": "2014",
+    "journal-title": "Neuroimage"
+   },
+   {
+    "key": "B24",
+    "doi-asserted-by": "publisher",
+    "first-page": "768",
+    "DOI": "10.1152/jn.00858.2013",
+    "article-title": "Neocortical inhibitory activities and long-range afferents contribute to the synchronous onset of silent states of the neocortical slow oscillation",
+    "volume": "113",
+    "author": "Lemieux",
+    "year": "2015",
+    "journal-title": "J. Neurophysiol."
+   },
+   {
+    "key": "B25",
+    "doi-asserted-by": "publisher",
+    "first-page": "597",
+    "DOI": "10.1126/science.81.2111.597",
+    "article-title": "Potential rhythms of the cerebral cortex during sleep",
+    "volume": "81",
+    "author": "Loomis",
+    "year": "1935",
+    "journal-title": "Science"
+   },
+   {
+    "key": "B26",
+    "doi-asserted-by": "publisher",
+    "first-page": "243",
+    "DOI": "10.1177/1073858413500854",
+    "article-title": "Sleep spindles: where they come from, what they do",
+    "volume": "20",
+    "author": "Lüthi",
+    "year": "2014",
+    "journal-title": "Neuroscientist"
+   },
+   {
+    "key": "B27",
+    "doi-asserted-by": "publisher",
+    "first-page": "151",
+    "DOI": "10.1016/j.ijpsycho.2013.01.014",
+    "article-title": "Fragments of wake-like activity frame down-states of sleep slow oscillations in humans: new vistas for studying homeostatic processes during sleep",
+    "volume": "89",
+    "author": "Menicucci",
+    "year": "2013",
+    "journal-title": "Int. J. Psychophysiol."
+   },
+   {
+    "key": "B28",
+    "doi-asserted-by": "publisher",
+    "first-page": "1411",
+    "DOI": "10.5665/SLEEP.1290",
+    "article-title": "Fast and slow spindles during the sleep slow oscillation: disparate coalescence and engagement in memory processing",
+    "volume": "34",
+    "author": "Mölle",
+    "year": "2011",
+    "journal-title": "Sleep"
+   },
+   {
+    "key": "B29",
+    "doi-asserted-by": "publisher",
+    "first-page": "10941",
+    "DOI": "10.1523/JNEUROSCI.22-24-10941.2002",
+    "article-title": "Grouping of spindle activity during slow oscillations in human non-rapid eye movement sleep",
+    "volume": "22",
+    "author": "Mölle",
+    "year": "2002",
+    "journal-title": "J. Neurosci."
+   },
+   {
+    "key": "B30",
+    "doi-asserted-by": "publisher",
+    "first-page": "1608",
+    "DOI": "10.1073/pnas.0807933106",
+    "article-title": "Source modeling sleep slow waves",
+    "volume": "106",
+    "author": "Murphy",
+    "year": "2009",
+    "journal-title": "Proc. Natl. Acad. Sci. U.S.A."
+   },
+   {
+    "key": "B31",
+    "doi-asserted-by": "publisher",
+    "first-page": "321",
+    "DOI": "10.1007/BF01195258",
+    "article-title": "Evoked and induced gamma-band activity of the human cortex",
+    "volume": "7",
+    "author": "Pantev",
+    "year": "1995",
+    "journal-title": "Brain Topogr."
+   },
+   {
+    "key": "B32",
+    "doi-asserted-by": "publisher",
+    "first-page": "8996",
+    "DOI": "10.1073/pnas.88.20.8996",
+    "article-title": "Human auditory evoked gamma-band magnetic fields",
+    "volume": "88",
+    "author": "Pantev",
+    "year": "1991",
+    "journal-title": "Proc. Natl. Acad. Sci. U.S.A"
+   },
+   {
+    "key": "B33",
+    "first-page": "5",
+    "article-title": "Standardized low-resolution brain electromagnetic tomography (sLORETA): technical details",
+    "volume": "24",
+    "author": "Pascual-Marqui",
+    "year": "2002",
+    "journal-title": "Methods Find. Exp. Clin. Pharmacol."
+   },
+   {
+    "key": "B34",
+    "doi-asserted-by": "publisher",
+    "first-page": "681",
+    "DOI": "10.1152/physrev.00032.2012",
+    "article-title": "About sleep's role in memory",
+    "volume": "93",
+    "author": "Rasch",
+    "year": "2013",
+    "journal-title": "Physiol. Rev."
+   },
+   {
+    "key": "B35",
+    "first-page": "201",
+    "article-title": "Temporal dynamics of cortical sources underlying spontaneous and peripherally evoked slow waves",
+    "volume-title": "Progress in Brain Research, Vol. 193",
+    "author": "Riedner",
+    "year": "2011"
+   },
+   {
+    "key": "B36",
+    "doi-asserted-by": "publisher",
+    "first-page": "385",
+    "DOI": "10.1016/0013-4694(56)90004-9",
+    "article-title": "The form, voltage distribution and physiological significance of the K-complex",
+    "volume": "8",
+    "author": "Roth",
+    "year": "1956",
+    "journal-title": "Electroencephalogr. Clin. Neurophysiol."
+   },
+   {
+    "key": "B37",
+    "doi-asserted-by": "publisher",
+    "first-page": "539",
+    "DOI": "10.1038/35086012",
+    "article-title": "Correlated neuronal activity and the flow of neural information",
+    "volume": "2",
+    "author": "Salinas",
+    "year": "2001",
+    "journal-title": "Nat. Rev. Neurosci."
+   },
+   {
+    "key": "B38",
+    "doi-asserted-by": "publisher",
+    "first-page": "1314",
+    "DOI": "10.1152/jn.00178.2010",
+    "article-title": "Inhibitory modulation of cortical up states",
+    "volume": "104",
+    "author": "Sanchez-Vives",
+    "year": "2010",
+    "journal-title": "J. Neurophysiol."
+   },
+   {
+    "key": "B39",
+    "doi-asserted-by": "publisher",
+    "first-page": "1479",
+    "DOI": "10.1093/sleep/27.7.1479",
+    "article-title": "Sleep spindles and their significance for declarative memory consolidation",
+    "volume": "27",
+    "author": "Schabus",
+    "year": "2004",
+    "journal-title": "Sleep"
+   },
+   {
+    "key": "B40",
+    "doi-asserted-by": "publisher",
+    "first-page": "208",
+    "DOI": "10.1016/S0006-8993(00)03007-9",
+    "article-title": "Why do we sleep?",
+    "volume": "886",
+    "author": "Sejnowski",
+    "year": "2000",
+    "journal-title": "Brain Res."
+   },
+   {
+    "key": "B41",
+    "doi-asserted-by": "publisher",
+    "first-page": "1009",
+    "DOI": "10.1017/S0140525X00894029",
+    "article-title": "Neuronal basis of dreaming and mentation during slow-wave (non-REM) sleep",
+    "volume": "23",
+    "author": "Steriade",
+    "year": "2000",
+    "journal-title": "Behav. Brain Sci."
+   },
+   {
+    "key": "B42",
+    "doi-asserted-by": "publisher",
+    "first-page": "179",
+    "DOI": "10.1016/S0079-6123(03)45013-9",
+    "article-title": "Acetylcholine systems and rhythmic activities during the waking-sleep cycle",
+    "volume": "145",
+    "author": "Steriade",
+    "year": "2004",
+    "journal-title": "Prog. Brain Res."
+   },
+   {
+    "key": "B43",
+    "doi-asserted-by": "publisher",
+    "first-page": "1087",
+    "DOI": "10.1016/j.neuroscience.2005.10.029",
+    "article-title": "Grouping of brain rhythms in corticothalamic systems",
+    "volume": "137",
+    "author": "Steriade",
+    "year": "2006",
+    "journal-title": "Neuroscience"
+   },
+   {
+    "key": "B44",
+    "doi-asserted-by": "publisher",
+    "first-page": "3252",
+    "DOI": "10.1523/JNEUROSCI.13-08-03252.1993",
+    "article-title": "A novel slow (<1 Hz) oscillation of neocortical neurons in vivo: depolarizing and hyperpolarizing components",
+    "volume": "13",
+    "author": "Steriade",
+    "year": "1993",
+    "journal-title": "J. Neurosci."
+   },
+   {
+    "key": "B45",
+    "doi-asserted-by": "publisher",
+    "first-page": "563",
+    "DOI": "10.1016/S0896-6273(03)00065-5",
+    "article-title": "Neuronal plasticity in thalamocortical networks during sleep and waking oscillations",
+    "volume": "37",
+    "author": "Steriade",
+    "year": "2003",
+    "journal-title": "Neuron"
+   },
+   {
+    "key": "B46",
+    "doi-asserted-by": "publisher",
+    "first-page": "879716",
+    "DOI": "10.1155/2011/879716",
+    "article-title": "Brainstorm: a user-friendly application for MEG/EEG analysis",
+    "volume": "2011",
+    "author": "Tadel",
+    "year": "2011",
+    "journal-title": "Comput. Intell. Neurosci."
+   },
+   {
+    "key": "B47",
+    "doi-asserted-by": "publisher",
+    "first-page": "2457",
+    "DOI": "10.2174/156802611797470376",
+    "article-title": "Thalamocortical oscillations: local control of EEG slow waves",
+    "volume": "11",
+    "author": "Timofeev",
+    "year": "2011",
+    "journal-title": "Curr. Top. Med. Chem."
+   },
+   {
+    "key": "B48",
+    "doi-asserted-by": "publisher",
+    "first-page": "49",
+    "DOI": "10.1016/j.smrv.2005.05.002",
+    "article-title": "Sleep function and synaptic homeostasis",
+    "volume": "10",
+    "author": "Tononi",
+    "year": "2006",
+    "journal-title": "Sleep Med. Rev."
+   },
+   {
+    "key": "B49",
+    "doi-asserted-by": "publisher",
+    "first-page": "61",
+    "DOI": "10.1046/j.1365-2869.1997.00031.x",
+    "article-title": "Interactions between sleep and sensory physiology",
+    "volume": "6",
+    "author": "Velluti",
+    "year": "1997",
+    "journal-title": "J. Sleep Res."
+   },
+   {
+    "key": "B50",
+    "doi-asserted-by": "publisher",
+    "first-page": "1921",
+    "DOI": "10.1152/jn.91157.2008",
+    "article-title": "Triggering slow waves during NREM sleep in the rat by intracortical electrical stimulation: effects of sleep/wake history and background activity",
+    "volume": "101",
+    "author": "Vyazovskiy",
+    "year": "2009",
+    "journal-title": "J. Neurophysiol."
+   },
+   {
+    "key": "B51",
+    "doi-asserted-by": "publisher",
+    "first-page": "1631",
+    "DOI": "10.1093/sleep/30.12.1631",
+    "article-title": "Sleep homeostasis and cortical synchronization: II. A local field potential study of sleep slow waves in the rat",
+    "volume": "30",
+    "author": "Vyazovskiy",
+    "year": "2007",
+    "journal-title": "Sleep"
+   },
+   {
+    "key": "B52",
+    "doi-asserted-by": "publisher",
+    "first-page": "92",
+    "DOI": "10.1002/dneu.20814",
+    "article-title": "Multiple origins of the cortical gamma rhythm",
+    "volume": "71",
+    "author": "Whittington",
+    "year": "2011",
+    "journal-title": "Dev. Neurobiol."
+   },
+   {
+    "key": "B53",
+    "doi-asserted-by": "publisher",
+    "first-page": "23",
+    "DOI": "10.12032/life2018-0711-005",
+    "article-title": "A survey of brain-inspired artificial intelligence and its engineering",
+    "volume": "1",
+    "author": "Yang",
+    "year": "2019",
+    "journal-title": "Life Res."
+   },
+   {
+    "key": "B54",
+    "doi-asserted-by": "publisher",
+    "first-page": "484",
+    "DOI": "10.1016/j.physa.2017.11.155",
+    "article-title": "Efficient digital implementation of a conductance-based globus pallidus neuron and the dynamics analysis",
+    "volume": "494",
+    "author": "Yang",
+    "year": "",
+    "journal-title": "Phys. A"
+   },
+   {
+    "key": "B55",
+    "doi-asserted-by": "publisher",
+    "first-page": "220",
+    "DOI": "10.1016/j.neunet.2017.07.012",
+    "article-title": "Efficient hardware implementation of the subthalamic nucleus-external globus pallidus oscillation system and its dynamics investigation",
+    "volume": "94",
+    "author": "Yang",
+    "year": "2017",
+    "journal-title": "Neural Netw."
+   }
+  ],
+  "container-title": [
+   "Frontiers in Neuroscience"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://www.frontiersin.org/article/10.3389/fnins.2019.01078/full",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     15
+    ]
+   ],
+   "date-time": "2019-10-15T05:04:16Z",
+   "timestamp": 1571115856000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.frontiersin.org/article/10.3389/fnins.2019.01078/full"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     15
+    ]
+   ]
+  },
+  "references-count": 55,
+  "alternative-id": [
+   "10.3389/fnins.2019.01078"
+  ],
+  "URL": "https://doi.org/10.3389/fnins.2019.01078",
+  "relation": {},
+  "ISSN": [
+   "1662-453X"
+  ],
+  "issn-type": [
+   {
+    "type": "electronic",
+    "value": "1662-453X"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     15
+    ]
+   ]
+  },
+  "article-number": "1078"
+ }
+}

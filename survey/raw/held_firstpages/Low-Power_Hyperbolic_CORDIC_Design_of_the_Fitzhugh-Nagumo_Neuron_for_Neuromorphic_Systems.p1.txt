@@ -1,0 +1,85 @@
+                     This article has been accepted for publication in IEEE Embedded Systems Letters. This is the author's version which has not been fully edited and
+                                                content may change prior to final publication. Citation information: DOI 10.1109/LES.2026.3710888
+
+   > REPLACE THIS LINE WITH YOUR PAPER IDENTIFICATION NUMBER (DOUBLE-CLICK HERE TO EDIT) <                                                                                                      1
+
+
+
+    Low-Power Hyperbolic CORDIC Design of the
+Fitzhugh-Nagumo Neuron for Neuromorphic Systems
+                                    Alireza Zakaleh, Reza Badiei, Zahra Helali Zadeh, Somayeh Timarchi
+
+   Abstract— Neuromorphic hardware designs require hardware-                                      algorithm, an iterative shift-and-add technique used to
+efficient and biologically inspired neuron models to achieve                                      efficiently compute nonlinear functions in digital hardware
+accurate and low-power computation. However, existing                                             [14]. Additionally, floating-point implementations, were
+implementations of the FitzHugh–Nagumo (FHN) neuron often                                         developed to improve computational precision [8]. More
+encounter hyperbolic CORDIC resource utilization, energy
+                                                                                                  recently, low-power FPGA implementations have leveraged
+efficiency, and accuracy in reproducing nonlinear dynamics. This
+                                                                                                  power-of-two arithmetic to minimize energy consumption [9].
+paper presents a novel low-power FHN neuron design based on a
+hyperbolic CORDIC algorithm, which approximates the                                               Despite these advances, existing digital FHN realizations still
+nonlinear term using a simplified polynomial-based hyperbolic                                     face trade-offs between accuracy, hardware cost, and power
+function. The design employs fixed-point arithmetic and shift-and-                                efficiency. Therefore, we propose a novel FHN neuron
+add operations for efficient FPGA implementation. The proposed                                    implementation based on a new hyperbolic CORDIC algorithm,
+neuron achieves high accuracy, with an NRMSE of 0.1788, while                                     offering a multiplier-free design that balances computational
+significantly reducing hardware resources to 138 LUTs and 116                                     accuracy, resource utilization, and power consumption to tackle
+FFs, lowering power consumption to 12.05 mW, and operating at                                     these limitations.
+398 MHz with 22.6 ns latency. These results demonstrate that the
+                                                                                                     Unlike prior FPGA-based FHN implementations relying on
+proposed hyperbolic CORDIC-based FHN neuron provides a
+                                                                                                  multipliers, LUTs, or polynomial approximations, the proposed
+high-performance and accurate solution for low-power
+neuromorphic hardware systems.                                                                    method reformulates the cubic nonlinear term into a 𝑠𝑖𝑛ℎ-based
+   Index Terms—Spiking Neural Networks, FitzHugh–Nagumo                                           expression compatible with Hyperbolic CORDIC, enabling a
+neuron, multiplier-free design, hyperbolic CORDIC, low-power                                      multiplier-free, pipeline-friendly architecture with reduced
+FPGA, neuromorphic computing.                                                                     hardware cost and power while maintaining competitive
+                                                                                                  accuracy.
+                              I. INTRODUCTION                                                        The following sections outline the structure of the paper.
+                                                                                                  Section II provides a review of the original FHN model and the
+S   piking Neural Networks (SNNs) have attracted
+    considerable research interest due to their potential for
+energy-efficient neuromorphic hardware implementations [1].
+                                                                                                  CORDIC algorithm. Section III details the proposed model,
+                                                                                                  while Section IV analyzes its dynamic characteristics and
+Spiking neurons are commonly represented through differential                                     evaluates the associated error. Section V describes the hardware
+equations. The Hodgkin–Huxley (HH) model provides a highly                                        implementation and presents the corresponding results. Finally,
+biologically accurate description of neuronal activity, albeit at                                 Section VI summarizes the findings and concludes the paper.
+a substantially higher computational cost [2]. Compared with
+the HH model, the FitzHugh–Nagumo (FHN) model offers                                                                                   II. BACKGROUND
+reduced complexity while preserving excitability and spike
+                                                                                                     A. The Fitzhugh-Nagumo Neuron Model
+generation [3], [4]. Because of its efficiency and biological
+relevance, the FHN model is widely used to study neuronal                                            The dynamics of the FHN neuron are described by the
+spiking and bursting dynamics [5], as well as in neuromorphic                                     following differential equations:
+circuit design for low-power computing applications [6].                                                             𝑑𝑣
+Recent research has explored efficient digital realizations of the                                                       = 𝑓(𝑣) − 𝑤 + 𝐼
+                                                                                                                     𝑑𝑡
+FHN model, each aiming to improve hardware efficiency and                                                              𝑑𝑤
+computational accuracy through different techniques [7]–[13].                                                        𝜏    = 𝑣 + 𝑎 − 𝑏𝑤                         (1)
+                                                                                                                       𝑑𝑡
+Early works introduced multiplierless designs to implement the                                                                    𝑣3
+FHN neuron, reducing hardware resource usage [7]–[10].                                                             { 𝑓(𝑣) =  𝑣  −
+                                                                                                                                  3
+Subsequently,     CORDIC-based        implementations        were
+                                                                                                     Here, 𝑣 represents the membrane potential of the neuron, and
+introduced to approximate the nonlinear terms of the FHN
+                                                                                                  𝑤 is a recovery variable that models slower ionic processes. The
+model [11], [12]. These implementations rely on the CORDIC
+                                                                                                  function 𝑓(𝑣) introduces the nonlinear spiking behavior, 𝐼 is the
+   Alireza Zakaleh and Reza Badiei are with the Faculty of Electrical                             input stimulus current, 𝜏 is a time constant, and 𝑎 and 𝑏 are
+Engineering, Shahid Beheshti University, Tehran, Iran (emails:
+a.zakaleh@alumni.sbu.ac.ir; re.badiei@mail.sbu.ac.ir)
+                                                                                                  dimensionless parameters controlling the shape and threshold
+   Zahra Helali Zadeh is with the department of Electrical Engineering, Sharif                    of neuronal excitability.
+University of Technology, Tehran, Iran (email: zahra.helalizadeh@sharif.edu)
+   Somayeh Timarchi is with the School of Electronic Engineering                                      B. The CORDIC Algorithm
+and Computer Science, Queen Mary University of London, London E1 4NS,                                 The iterative equations for hyperbolic CORDIC are:
+UK (email: s.timarchi@qmul.ac.uk)
+
+
+
+          Authorized licensed use limited to: TU Wien Bibliothek. Downloaded on October 04,2026 at 09:38:02 UTC from IEEE Xplore. Restrictions apply.
+                     © 2026 IEEE. All rights reserved, including rights for text and data mining and training of artificial intelligence and similar technologies. Personal use is permitted,
+                                        but republication/redistribution requires IEEE permission. See https://www.ieee.org/publications/rights/index.html for more information.
+

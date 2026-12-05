@@ -16,8 +16,9 @@ reading, each in a test of its own where possible, and the test report lists the
     tie tests, and a few grid settings).
   * Shifts: floor shifts, also of a negative value (the C3 tail gives Y < 0 when (n mod 2^tb) c > 1; the
     output is then limited to 0).  A rounding shift by 0 adds nothing.
-  * [A1] C2: the loop of step 3 runs for every input, so an input with q > Fo + 1 (output 0, step 4) also
-    reports the steps it made (test_recode_steps_where_output_underflows).
+  * [A1] C2, spec draft 4 (changed by the coordinator on 2026-12-05 together with the model and the spec): an
+    input with q > Fo + 1 (output 0, step 4) makes no step and reports 0 steps
+    (test_recode_steps_where_output_underflows). Draft 3 counted the steps of such inputs.
   * [A2] C2: stop_bits = 0 and max_iters = 0 are values like any other (T = 2^W and M = 0: no steps); only
     None selects the defaults.  stop_bits > W gives T = 1 (test_recode_edge_parameters_bit_exact).
   * [A3] C2 with return_iters=True returns a tuple of two int64 arrays with the shape of n.
@@ -155,7 +156,7 @@ def spec_recode(n, c, fo, guard=3, stop_bits=None, max_iters=None, const_frac=16
         Y = 1 << W  # step 3
         z = -r
         made = 0
-        while abs(z) >= T and made < M:
+        while q <= fo + 1 and abs(z) >= T and made < M:  # draft 4: no step when the output underflows
             a = abs(z)
             p = a.bit_length()
             b = (a >> (p - 2)) & 1 if p >= 2 else 0
@@ -876,7 +877,7 @@ def test_recode_steps_where_output_underflows(c):
         _, want_steps, under, raw = spec_recode(n, c, fo)
         what = "recode_exp(Fo=%d, c=%g, return_iters=True)" % (fo, c)
         check_no_near_tie(raw, what)
-        assert under.sum() >= 100 and (want_steps[under] > 0).sum() >= 50  # the input set covers the case
+        assert under.sum() >= 100 and not want_steps[under].any()  # draft 4: 0 steps where the output underflows
         y, steps = unpack_iters(recode_exp(n, c, fo, return_iters=True), n.shape, what)
         assert not y[under].any(), "%s: nonzero output for q > Fo + 1" % what
         assert np.array_equal(steps[under], want_steps[under]), (

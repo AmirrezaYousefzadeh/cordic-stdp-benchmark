@@ -1,0 +1,621 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T07:26:48Z",
+   "timestamp": 1796369208227,
+   "version": "4.11.3"
+  },
+  "reference-count": 14,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2018,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2018-01-01T00:00:00Z",
+     "timestamp": 1514764800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2018,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2018-01-01T00:00:00Z",
+     "timestamp": 1514764800000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2018,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2018-01-01T00:00:00Z",
+     "timestamp": 1514764800000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Micro"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1109/mm.2018.112130359",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2018,
+     1,
+     16
+    ]
+   ],
+   "date-time": "2018-01-16T14:24:28Z",
+   "timestamp": 1516112668000
+  },
+  "page": "82-99",
+  "source": "Crossref",
+  "is-referenced-by-count": 3915,
+  "title": [
+   "Loihi: A Neuromorphic Manycore Processor with On-Chip Learning"
+  ],
+  "prefix": "10.1109",
+  "volume": "38",
+  "author": [
+   {
+    "given": "Mike",
+    "family": "Davies",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Narayan",
+    "family": "Srinivasa",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Eta Compute"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tsung-Han",
+    "family": "Lin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gautham",
+    "family": "Chinya",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yongqiang",
+    "family": "Cao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sri Harsha",
+    "family": "Choday",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Georgios",
+    "family": "Dimou",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Reduced Energy Microsystems"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Prasad",
+    "family": "Joshi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nabil",
+    "family": "Imam",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shweta",
+    "family": "Jain",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuyun",
+    "family": "Liao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chit-Kwan",
+    "family": "Lin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrew",
+    "family": "Lines",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ruokun",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Deepak",
+    "family": "Mathaikutty",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Steven",
+    "family": "McCoy",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Arnab",
+    "family": "Paul",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jonathan",
+    "family": "Tse",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Guruguhanathan",
+    "family": "Venkataramanan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yi-Hsin",
+    "family": "Weng",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas",
+    "family": "Wild",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yoonseok",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hong",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intel Labs, Intel Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/089976606775093882"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.1254642"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CICC.2011.6055293"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fncom.2013.00098"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/neco.2007.19.6.1468"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/neco.2009.11-08-901"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1137/080716542"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2017.00324"
+   },
+   {
+    "key": "ref5",
+    "author": "lin",
+    "year": "2017",
+    "journal-title": "Local Information with Feedback Perturbation Suffices for Dictionary Learning in Neural Circuits"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2015.00141"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.1105933108"
+   },
+   {
+    "key": "ref2",
+    "author": "tang",
+    "year": "2017",
+    "journal-title": "Sparse coding by spiking neural networks Convergence theory and computational results"
+   },
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1142/S0129065714400012"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1371/journal.pcbi.1002211"
+   }
+  ],
+  "container-title": [
+   "IEEE Micro"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/40/8301101/08259423.pdf?arnumber=8259423",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2022,
+     5,
+     4
+    ]
+   ],
+   "date-time": "2022-05-04T15:50:44Z",
+   "timestamp": 1651679444000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/8259423/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     1
+    ]
+   ]
+  },
+  "references-count": 14,
+  "journal-issue": {
+   "issue": "1"
+  },
+  "URL": "https://doi.org/10.1109/mm.2018.112130359",
+  "relation": {},
+  "ISSN": [
+   "0272-1732",
+   "1937-4143"
+  ],
+  "issn-type": [
+   {
+    "value": "0272-1732",
+    "type": "print"
+   },
+   {
+    "value": "1937-4143",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     1
+    ]
+   ]
+  }
+ }
+}

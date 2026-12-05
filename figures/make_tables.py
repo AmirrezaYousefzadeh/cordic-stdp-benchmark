@@ -50,6 +50,10 @@ def table_accuracy(pj):
             b = [cell(pj.get(f"P_lutbias{bias}_fo3"), bonf), "--", "--"]
             f.write(f"{lab} & " + " & ".join(a) + " & & " + " & ".join(b) + "\\\\\n")
         f.write("\\bottomrule\n\\end{tabular}\n")
+    import statistics
+    hw = [(e["ci"][1] - e["ci"][0]) / 2 for k, e in pj.items() if "ci" in e and k[:2] in ("E_", "P_")
+          and abs(e["diff"]) < 3]
+    NUM["cihalf"] = f"{statistics.median(hw):.1f}"
     for rule in ("E", "P"):
         e = pj.get(f"{rule}_float")
         if e:
@@ -113,6 +117,8 @@ def table_ablation(pj, pw):
         for k, e in src.items():
             if k.startswith("W_count_eta") and (best is None or e["mean"] > best[1]["mean"]):
                 best = (k, e)
+    if best and pj.get("E_float"):
+        NUM["wuloss"] = f"{pj['E_float']['mean'] - best[1]['mean']:.1f}"
     if best:
         NUM["wucount"] = f"{best[1]['mean']:.1f}"
         NUM["wucounteta"] = best[0].split("eta")[1]
@@ -193,6 +199,11 @@ def write_numbers():
 def main():
     pj = paired("e6_paper")
     pw = paired("e8_wu")
+    p4 = paired("e7_n400")
+    if p4:
+        NUM["refEbig"] = f"{p4['E_float']['mean']:.1f}"
+        NUM["refPbig"] = f"{p4['P_float']['mean']:.1f}"
+        NUM["nseedsbig"] = str(p4["E_float"]["n"])
     if pj:
         table_accuracy(pj)
         table_shift(pj)

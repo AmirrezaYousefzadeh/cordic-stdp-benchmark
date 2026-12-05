@@ -1,0 +1,78 @@
+298                                                    IEEE TRANSACTIONS ON CIRCUITS AND SYSTEMS–II: EXPRESS BRIEFS, VOL. 73, NO. 3, MARCH 2026
+
+
+
+
+        Efficient Multiplierless FPGA Architecture for
+            Brain-Inspired Rulkov Neuron Mapping
+      Huan Chen, Xiaojun Ji, Jun Sun, Mohammad Sh. Daoud, Abdulilah Mohammad Mayet , Xiaotian Pan,
+                              Chaochao Wang , Guodao Zhang , and Xinjun Miao
+
+
+   Abstract—This brief presents a high-efficiency, multiplierless                and real-time suitability of the proposed Rulkov-Digital Circuit
+Field-Programmable Gate Array (FPGA) realization of the                          (R-DC) architecture for neuromorphic computing systems.
+Rulkov neuron map using a hybrid approximation framework.
+The proposed approach integrates High-Frequency Point Detec-                        Index Terms—Neuromorphic computing, Rulkov map, FPGA,
+tion (HFPD) for accurate spiking approximation and Exponential                   digital circuit design.
+Binary Power (EBP) computed via Coordinate Rotation Digital
+Computer (CORDIC) for efficient bursting dynamics, fully elimi-
+nating multipliers and dividers. Implemented on a Xilinx Virtex-4                                       I. I NTRODUCTION
+FPGA, the design achieves a synthesis frequency of 276.9 MHz,
+reduces hardware utilization by 30%, and improves speed by
+1.27× compared to the baseline. An average Root Mean Squared
+Error (RMSE) of 0.54 and successful two-coupled and ten-
+                                                                                 T     HE main organ in the biological system is the Cen-
+                                                                                       tral Nervous System (CNS) [1], [2], [3]. This system
+                                                                                 is comprised of neurons, synapses (connections between
+multiplexed implementations confirm the accuracy, scalability,                   neurons), and glia (controllers of neuronal behavior) that
+                                                                                 are essential components of the brain [4], [5], [6], [7],
+                                                                                 [8].
+   Received 13 November 2025; revised 15 December 2025;                             Various types of fundamental differential equations can
+accepted 20 December 2025. Date of publication 26 December 2025;
+date of current version 2 March 2026. This work was supported in part            be used to represent and explain the behaviors of neurons
+by Natural Science Foundation of Zhejiang Province (LQ24F030013); in             [9], [10], [11], [12], [13], [14], [15], [16]. Analog imple-
+part by Wenzhou Major Scientific and Technological Innovation Project            mentation uses Complementary Metal–Oxide–Semiconductor
+(Grant No. ZY2024025) and Wenzhou Key Laboratory of Cardiopulmonary
+and Brain Resuscitation and Rehabilitation Application Transformation;           (CMOS components to build a neural architecture that mirrors
+in part by Jiaxing City Science and Technology Plan Project (No.                 mathematical models [17], [18], [19], [20]. On the other
+2024AY40027); in part by Key Laboratory Open Fund of Fujian                      hand, digitally realizing neuronal models requires a significant
+Province(KYZ286825007). The authors extend their appreciation to the
+Deanship of Research and Graduate Studies at King Khalid University              amount of silicon and might consume more power [21],
+for funding this work through Large Research Project under grant number          [22], [23].
+RGP2/415/46. This brief was recommended by Associate Editor F. G. Moraes.           In digital neuromorphic hardware, several multiplierless
+(Corresponding authors: Abdulilah Mohammad Mayet; Xiaotian Pan;
+Guodao Zhang; Xinjun Miao.)                                                      techniques are explored. Piecewise-linear formulations offer
+   Huan Chen is with the Department of Emergency, Wenzhou Central                low cost but can distort steep nonlinearities; trigonomet-
+Hospital, Wenzhou Medical University, Wenzhou 325000, China (e-mail:             ric/exponential approximations (often using Coordinate Rota-
+chenhuan1226@wmu.edu.cn).
+   Xiaojun Ji is with the Department of Cardiology, Wenzhou Central              tion Digital Computer (CORDIC)) achieve fidelity but increase
+Hospital, Wenzhou Medical University, Wenzhou 325000, China (e-mail:             latency; shift-add schemes suit smooth terms but fail for
+xiaojunji@wmu.edu.cn).                                                           near-singular functions; and lookup-table-based realizations
+   Jun Sun is with the Department of Neurosurgery, Wenzhou Central
+Hospital, Wenzhou Medical University, Wenzhou 325000, China (e-mail:             approximate accurately yet demand substantial memory [12],
+20168268@zcmu.edu.cn).                                                           [13], [16], [21], [22], [23].
+   Mohammad Sh. Daoud is with the College of Engineering,                           Following this hybrid philosophy, this brief introduces a
+Al Ain University, Abu Dhabi, United Arab Emirates (e-mail:
+mohammad.daoud@aau.ac.ae).                                                       Rulkov model optimized for reconfigurable platforms. A High-
+   Abdulilah Mohammad Mayet is with the Electrical Engineering                   Frequency Point Detection (HFPD) LUT captures the steep
+Department, College of Engineering, King Khalid University, Abha 61411,          nonlinearity governing spike initiation, while an Exponen-
+Saudi Arabia (e-mail: amayet@kku.edu.sa).
+   Xiaotian Pan is with the School of Media and Design, Hangzhou Dianzi          tial Binary Power (EBP) approximation replaces division
+University, Hangzhou 310018, China, and also with the Department of              over the broader range using CORDIC-based operations.
+Fujian Key Laboratory of Big Data Application and Intellectualization for        This hybrid strategy removes multipliers/dividers, preserves
+Tea Industry, Wuyi University, Wuyi 354300, China (e-mail: xiaotianpan@
+hdu.edu.cn).                                                                     characteristic behavior, and enables high-frequency, resource-
+   Chaochao Wang is with the Provincial Key Laboratory of Multimodal             efficient FPGA implementation suitable for large-scale
+Perceiving and Intelligent Systems, Jiaxing University, Jiaxing 314000, China    systems.
+(e-mail: ccwang@zjxu.edu.cn).
+   Guodao Zhang is with the Institute of Intelligent Media Comput-                  The modified Rulkov model preserves the original dynam-
+ing, Hangzhou Dianzi University, Hangzhou 310018, China (e-mail:                 ics with minimal error and is validated in coupled and
+guodaozhang@hdu.edu.cn).                                                         10× time-multiplexed systems, achieving 30% lower FPGA
+   Xinjun Miao is with the Department of Emergency, Wenzhou Central
+Hospital, Wenzhou 325000, China (e-mail: miaoxinjun@wmu.edu.cn).                 resource usage and 1.273× higher speed while maintaining
+   Digital Object Identifier 10.1109/TCSII.2025.3648509                          accurate phase-space behavior via a hybrid LUT/Nyquist-
+             1558-3791 © 2025 IEEE. All rights reserved, including rights for text and data mining, and training of artificial intelligence and
+                       similar technologies. Personal use is permitted, but republication/redistribution requires IEEE permission.
+                                     See https://www.ieee.org/publications/rights/index.html for more information.
+          Authorized licensed use limited to: TU Wien Bibliothek. Downloaded on October 04,2026 at 12:14:09 UTC from IEEE Xplore. Restrictions apply.
+

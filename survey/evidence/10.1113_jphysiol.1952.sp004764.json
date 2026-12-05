@@ -1,0 +1,225 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T11:55:54Z",
+   "timestamp": 1796385354186,
+   "version": "4.11.3"
+  },
+  "reference-count": 0,
+  "publisher": "Wiley",
+  "issue": "4",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       1952,
+       8,
+       28
+      ]
+     ],
+     "date-time": "1952-08-28T00:00:00Z",
+     "timestamp": -547344000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "The Journal of Physiology"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1952,
+     8,
+     28
+    ]
+   ]
+  },
+  "DOI": "10.1113/jphysiol.1952.sp004764",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2014,
+     12,
+     20
+    ]
+   ],
+   "date-time": "2014-12-20T10:19:43Z",
+   "timestamp": 1419070783000
+  },
+  "page": "500-544",
+  "source": "Crossref",
+  "is-referenced-by-count": 18558,
+  "title": [
+   "A quantitative description of membrane current and its application to conduction and excitation in nerve"
+  ],
+  "prefix": "10.1113",
+  "volume": "117",
+  "author": [
+   {
+    "given": "A. L.",
+    "family": "Hodgkin",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "A. F.",
+    "family": "Huxley",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "311",
+  "published-online": {
+   "date-parts": [
+    [
+     1952,
+     8,
+     28
+    ]
+   ]
+  },
+  "container-title": [
+   "The Journal of Physiology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1113%2Fjphysiol.1952.sp004764",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1113%2Fjphysiol.1952.sp004764",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1113/jphysiol.1952.sp004764",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://physoc.onlinelibrary.wiley.com/doi/pdf/10.1113/jphysiol.1952.sp004764",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     10
+    ]
+   ],
+   "date-time": "2023-09-10T20:54:23Z",
+   "timestamp": 1694379263000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://physoc.onlinelibrary.wiley.com/doi/10.1113/jphysiol.1952.sp004764"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1952,
+     8,
+     28
+    ]
+   ]
+  },
+  "references-count": 0,
+  "journal-issue": {
+   "issue": "4",
+   "published-print": {
+    "date-parts": [
+     [
+      1952,
+      8,
+      28
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1113/jphysiol.1952.sp004764"
+  ],
+  "URL": "https://doi.org/10.1113/jphysiol.1952.sp004764",
+  "archive": [
+   "Portico"
+  ],
+  "relation": {
+   "has-review": [
+    {
+     "id-type": "doi",
+     "id": "10.3410/f.10014956.10754054",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "0022-3751",
+   "1469-7793"
+  ],
+  "issn-type": [
+   {
+    "value": "0022-3751",
+    "type": "print"
+   },
+   {
+    "value": "1469-7793",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1952,
+     8,
+     28
+    ]
+   ]
+  }
+ }
+}

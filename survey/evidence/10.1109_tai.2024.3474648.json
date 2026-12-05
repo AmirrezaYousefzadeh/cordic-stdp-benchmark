@@ -1,0 +1,545 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     1
+    ]
+   ],
+   "date-time": "2026-11-01T15:13:52Z",
+   "timestamp": 1793546032656,
+   "version": "4.5.0"
+  },
+  "reference-count": 44,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2025-01-01T00:00:00Z",
+     "timestamp": 1735689600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2025-01-01T00:00:00Z",
+     "timestamp": 1735689600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2025-01-01T00:00:00Z",
+     "timestamp": 1735689600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "62001165"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "62001165"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100014472",
+    "name": "Scientific Research Foundation of Hunan Provincial Education Department",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "23A0087"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "23A0087"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100014472",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "name": "Hunan Province College Students Research Learning and Innovative Experiment Project",
+    "award": [
+     "S202410542211"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "S202410542211"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Trans. Artif. Intell."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1109/tai.2024.3474648",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     7
+    ]
+   ],
+   "date-time": "2024-10-07T13:54:51Z",
+   "timestamp": 1728309291000
+  },
+  "page": "199-210",
+  "source": "Crossref",
+  "is-referenced-by-count": 16,
+  "title": [
+   "Efficient CORDIC-Based Activation Functions for RNN Acceleration on FPGAs"
+  ],
+  "prefix": "10.1109",
+  "volume": "6",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0004-6807-2390",
+    "authenticated-orcid": false,
+    "given": "Wan",
+    "family": "Shen",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Key Laboratory of Low-Dimensional Quantum Structures and Quantum Control of Ministry of Education, School of Physics and Electronics, Hunan Normal University, Changsha, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0007-2762-0911",
+    "authenticated-orcid": false,
+    "given": "Junye",
+    "family": "Jiang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Key Laboratory of Low-Dimensional Quantum Structures and Quantum Control of Ministry of Education, School of Physics and Electronics, Hunan Normal University, Changsha, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0004-4405-8332",
+    "authenticated-orcid": false,
+    "given": "Minghan",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Key Laboratory of Low-Dimensional Quantum Structures and Quantum Control of Ministry of Education, School of Physics and Electronics, Hunan Normal University, Changsha, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1513-1981",
+    "authenticated-orcid": false,
+    "given": "Shuanglong",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Key Laboratory of Low-Dimensional Quantum Structures and Quantum Control of Ministry of Education, School of Physics and Electronics, Hunan Normal University, Changsha, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "issue": "14",
+    "key": "ref1",
+    "first-page": "200",
+    "article-title": "A thorough review on the current advance of neural network structures",
+    "volume": "14",
+    "author": "Dupond",
+    "year": "2019",
+    "journal-title": "Annu. Rev. Control"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-981-15-1884-3_34"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/IJCNN.2017.7966083"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICASSP.2013.6638947"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.21437/Interspeech.2015-350"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACCESS.2019.2896880"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MCI.2018.2840738"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TC.2023.3268400"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neucom.2021.11.032"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3309551"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/neco.1997.9.8.1735"
+   },
+   {
+    "key": "ref12",
+    "article-title": "Bidirectional LSTM-CRF models for sequence tagging",
+    "author": "Huang",
+    "year": "2015"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3386263.3406915"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.48550/ARXIV.1406.1078"
+   },
+   {
+    "key": "ref15",
+    "article-title": "BERT: Pre-training of deep bidirectional transformers for language understanding",
+    "author": "Devlin",
+    "year": "2018"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.measurement.2021.109330"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ISQED57927.2023.10129344"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2018.2871198"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCE-TW46550.2019.8991981"
+   },
+   {
+    "issue": "8",
+    "key": "ref20",
+    "first-page": "49",
+    "article-title": "The piecewise non-linear approximation of the sigmoid function and its implementation in FPGA",
+    "volume": "43",
+    "author": "Yukun",
+    "year": "2017",
+    "journal-title": "Appl. Electron. Techn."
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/11760191_192"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCIT.2008.131"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACSSC.2003.1292370"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2009.2025803"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ISVLSI49217.2020.00024"
+   },
+   {
+    "key": "ref26",
+    "article-title": "Dynamic routing between capsules",
+    "volume-title": "Proc. Adv. Neural Inf. Process. Syst.",
+    "volume": "30",
+    "author": "Sabour",
+    "year": "2017"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0166-218X(01)00362-6"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/12.192217"
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ISOCC50952.2020.9333116"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TVLSI.2020.3015391"
+   },
+   {
+    "key": "ref31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MWSCAS.1994.519233"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/31.83883"
+   },
+   {
+    "key": "ref33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSVT.2005.856908"
+   },
+   {
+    "key": "ref34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.12720/jiii.3.4.274-279"
+   },
+   {
+    "key": "ref35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2299/jsp.20.141"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNNLS.2022.3224779"
+   },
+   {
+    "key": "ref37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TC.2009.190"
+   },
+   {
+    "key": "ref38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2020.2978765"
+   },
+   {
+    "key": "ref39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-023-47890-3"
+   },
+   {
+    "key": "ref40",
+    "article-title": "Natural neural networks",
+    "volume-title": "Proc. Adv. Neural Inf. Process. Syst.",
+    "volume": "28",
+    "author": "Desjardins",
+    "year": "2015"
+   },
+   {
+    "key": "ref41",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41597-020-0495-6"
+   },
+   {
+    "key": "ref42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CICN49253.2020.9242570"
+   },
+   {
+    "key": "ref43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3488560.3498448"
+   },
+   {
+    "key": "ref44",
+    "article-title": "Versal: The first adaptive compute acceleration platform (ACAP)",
+    "year": "2020"
+   }
+  ],
+  "container-title": [
+   "IEEE Transactions on Artificial Intelligence"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/9078688/10841832/10706602.pdf?arnumber=10706602",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     27
+    ]
+   ],
+   "date-time": "2025-11-27T19:00:59Z",
+   "timestamp": 1764270059000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/10706602/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     1
+    ]
+   ]
+  },
+  "references-count": 44,
+  "journal-issue": {
+   "issue": "1"
+  },
+  "URL": "https://doi.org/10.1109/tai.2024.3474648",
+  "relation": {},
+  "ISSN": [
+   "2691-4581"
+  ],
+  "issn-type": [
+   {
+    "value": "2691-4581",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     1
+    ]
+   ]
+  }
+ }
+}

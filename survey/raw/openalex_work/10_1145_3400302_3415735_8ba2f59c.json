@@ -1,0 +1,692 @@
+{
+ "id": "https://openalex.org/W3114230949",
+ "doi": "https://doi.org/10.1145/3400302.3415735",
+ "title": "Building OpenLANE: a 130nm openroad-based tapeout-proven flow",
+ "display_name": "Building OpenLANE: a 130nm openroad-based tapeout-proven flow",
+ "alternate_titles": [],
+ "publication_year": 2020,
+ "publication_date": "2020-11-02",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W3114230949",
+  "doi": "https://doi.org/10.1145/3400302.3415735",
+  "mag": "3114230949"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1145/3400302.3415735",
+  "doi": "https://doi.org/10.1145/3400302.3415735",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1145/3400302.3415735",
+  "pdf_url": null,
+  "source": null,
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Proceedings of the 39th International Conference on Computer-Aided Design",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W2913707927",
+   "display_name": "Proceedings of the 39th International Conference on Computer-Aided Design",
+   "relationship": "volume",
+   "link_type": "volume"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W3114230949",
+  "https://openalex.org/W2913707927"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://doi.org/10.1145/3400302.3415735",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5038110146",
+    "display_name": "Mohamed Shalan",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2255-6328",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2255-6328"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I80693520",
+     "display_name": "American University in Cairo",
+     "ror": "https://ror.org/0176yqn58",
+     "country_code": "EG",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I80693520"
+     ]
+    }
+   ],
+   "countries": [
+    "EG"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mohamed Shalan",
+   "raw_affiliation_strings": [
+    "The American University in Cairo"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The American University in Cairo",
+     "institution_ids": [
+      "https://openalex.org/I80693520"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": null,
+    "display_name": "Tim Edwards",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Tim Edwards",
+   "raw_affiliation_strings": [
+    "eFabless Corporation"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "eFabless Corporation",
+     "institution_ids": []
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 5.3935,
+ "has_fulltext": false,
+ "cited_by_count": 87,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.97237586,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 97,
+  "max": 98
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "1",
+  "last_page": "6"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T11522",
+  "display_name": "VLSI and FPGA Design Techniques",
+  "score": 0.7573000192642212,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T11522",
+   "display_name": "VLSI and FPGA Design Techniques",
+   "score": 0.7573000192642212,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10904",
+   "display_name": "Embedded Systems Design Techniques",
+   "score": 0.21289999783039093,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1708",
+    "display_name": "Hardware and Architecture"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12122",
+   "display_name": "Physical Unclonable Functions (PUFs) and Hardware Security",
+   "score": 0.006399999838322401,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1708",
+    "display_name": "Hardware and Architecture"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/openlane",
+   "display_name": "OpenLane",
+   "score": 0.8659999966621399
+  },
+  {
+   "id": "https://openalex.org/keywords/open-source-eda-tools",
+   "display_name": "open-source EDA tools",
+   "score": 0.8100000023841858
+  },
+  {
+   "id": "https://openalex.org/keywords/soc-design",
+   "display_name": "system-on-chip design",
+   "score": 0.8190000057220459
+  },
+  {
+   "id": "https://openalex.org/keywords/standard-cell-library",
+   "display_name": "standard cell library",
+   "score": 0.7590000033378601
+  },
+  {
+   "id": "https://openalex.org/keywords/silicon-validation",
+   "display_name": "silicon validation",
+   "score": 0.843999981880188
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C3018397939",
+   "wikidata": "https://www.wikidata.org/wiki/Q3644502",
+   "display_name": "Open source",
+   "level": 3,
+   "score": 0.8277326822280884
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.6630004048347473
+  },
+  {
+   "id": "https://openalex.org/C77390884",
+   "wikidata": "https://www.wikidata.org/wiki/Q217302",
+   "display_name": "Application-specific integrated circuit",
+   "level": 2,
+   "score": 0.5499033331871033
+  },
+  {
+   "id": "https://openalex.org/C98045186",
+   "wikidata": "https://www.wikidata.org/wiki/Q205663",
+   "display_name": "Process (computing)",
+   "level": 2,
+   "score": 0.5066064596176147
+  },
+  {
+   "id": "https://openalex.org/C108383078",
+   "wikidata": "https://www.wikidata.org/wiki/Q7096399",
+   "display_name": "Open platform",
+   "level": 3,
+   "score": 0.4914778470993042
+  },
+  {
+   "id": "https://openalex.org/C118021083",
+   "wikidata": "https://www.wikidata.org/wiki/Q610398",
+   "display_name": "System on a chip",
+   "level": 2,
+   "score": 0.44258004426956177
+  },
+  {
+   "id": "https://openalex.org/C165005293",
+   "wikidata": "https://www.wikidata.org/wiki/Q1074500",
+   "display_name": "Chip",
+   "level": 2,
+   "score": 0.4198001027107239
+  },
+  {
+   "id": "https://openalex.org/C115903868",
+   "wikidata": "https://www.wikidata.org/wiki/Q80993",
+   "display_name": "Software engineering",
+   "level": 1,
+   "score": 0.3605332374572754
+  },
+  {
+   "id": "https://openalex.org/C149635348",
+   "wikidata": "https://www.wikidata.org/wiki/Q193040",
+   "display_name": "Embedded system",
+   "level": 1,
+   "score": 0.31714075803756714
+  },
+  {
+   "id": "https://openalex.org/C111919701",
+   "wikidata": "https://www.wikidata.org/wiki/Q9135",
+   "display_name": "Operating system",
+   "level": 1,
+   "score": 0.23763620853424072
+  },
+  {
+   "id": "https://openalex.org/C76155785",
+   "wikidata": "https://www.wikidata.org/wiki/Q418",
+   "display_name": "Telecommunications",
+   "level": 1,
+   "score": 0.11316320300102234
+  },
+  {
+   "id": "https://openalex.org/C2777904410",
+   "wikidata": "https://www.wikidata.org/wiki/Q7397",
+   "display_name": "Software",
+   "level": 2,
+   "score": 0.10675811767578125
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1145/3400302.3415735",
+   "doi": "https://doi.org/10.1145/3400302.3415735",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1145/3400302.3415735",
+   "pdf_url": null,
+   "source": null,
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Proceedings of the 39th International Conference on Computer-Aided Design",
+   "raw_type": "proceedings-article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1145/3400302.3415735",
+  "doi": "https://doi.org/10.1145/3400302.3415735",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1145/3400302.3415735",
+  "pdf_url": null,
+  "source": null,
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Proceedings of the 39th International Conference on Computer-Aided Design",
+  "raw_type": "proceedings-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.5378999710083008,
+   "display_name": "Industry, innovation and infrastructure",
+   "id": "https://metadata.un.org/sdg/9"
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 4,
+ "referenced_works": [
+  "https://openalex.org/W2537959404",
+  "https://openalex.org/W2884307971",
+  "https://openalex.org/W2987728453",
+  "https://openalex.org/W3036410182"
+ ],
+ "related_works": [
+  "https://openalex.org/W3110895593",
+  "https://openalex.org/W6977675971",
+  "https://openalex.org/W3123559382",
+  "https://openalex.org/W4312994105",
+  "https://openalex.org/W2946216466",
+  "https://openalex.org/W3115167365",
+  "https://openalex.org/W2946332877",
+  "https://openalex.org/W3130071551",
+  "https://openalex.org/W7133329547",
+  "https://openalex.org/W4405845987"
+ ],
+ "abstract_inverted_index": {
+  "Building": [
+   0
+  ],
+  "a": [
+   1,
+   45,
+   51,
+   60
+  ],
+  "completely": [
+   2
+  ],
+  "open-source": [
+   3,
+   8,
+   11,
+   18,
+   47,
+   55,
+   65,
+   89
+  ],
+  "System-on-Chip": [
+   4
+  ],
+  "(SoC)": [
+   5
+  ],
+  "means": [
+   6
+  ],
+  "using": [
+   7,
+   50
+  ],
+  "tools,": [
+   9
+  ],
+  "an": [
+   10,
+   29,
+   64
+  ],
+  "foundry": [
+   12,
+   61
+  ],
+  "Process": [
+   13
+  ],
+  "Design": [
+   14
+  ],
+  "Kit": [
+   15
+  ],
+  "(PDK),": [
+   16
+  ],
+  "and": [
+   17,
+   25,
+   34,
+   58,
+   67,
+   92
+  ],
+  "IP": [
+   19,
+   68
+  ],
+  "libraries": [
+   20,
+   24
+  ],
+  "including": [
+   21
+  ],
+  "standard": [
+   22
+  ],
+  "cell": [
+   23
+  ],
+  "analog": [
+   26
+  ],
+  "blocks.": [
+   27
+  ],
+  "Such": [
+   28
+  ],
+  "effort": [
+   30
+  ],
+  "involves": [
+   31
+  ],
+  "many": [
+   32
+  ],
+  "challenges": [
+   33
+  ],
+  "cooperation": [
+   35
+  ],
+  "among": [
+   36
+  ],
+  "numerous": [
+   37
+  ],
+  "entities.": [
+   38
+  ],
+  "In": [
+   39
+  ],
+  "this": [
+   40
+  ],
+  "talk": [
+   41
+  ],
+  "we": [
+   42,
+   78
+  ],
+  "present": [
+   43
+  ],
+  "StriVe,": [
+   44,
+   77
+  ],
+  "small": [
+   46
+  ],
+  "SoC": [
+   48
+  ],
+  "designed": [
+   49
+  ],
+  "flow": [
+   52
+  ],
+  "based": [
+   53
+  ],
+  "on": [
+   54
+  ],
+  "EDA": [
+   56,
+   90
+  ],
+  "tools": [
+   57,
+   91
+  ],
+  "targeting": [
+   59
+  ],
+  "process": [
+   62
+  ],
+  "with": [
+   63
+  ],
+  "PDK": [
+   66
+  ],
+  "libraries,": [
+   69
+  ],
+  "from": [
+   70
+  ],
+  "concept": [
+   71
+  ],
+  "to": [
+   72,
+   80,
+   94
+  ],
+  "silicon": [
+   73
+  ],
+  "validation.": [
+   74
+  ],
+  "By": [
+   75
+  ],
+  "designing": [
+   76
+  ],
+  "aim": [
+   79
+  ],
+  "prove": [
+   81
+  ],
+  "that": [
+   82
+  ],
+  "any": [
+   83
+  ],
+  "skepticism": [
+   84
+  ],
+  "around": [
+   85
+  ],
+  "the": [
+   86
+  ],
+  "use": [
+   87
+  ],
+  "of": [
+   88
+  ],
+  "flows": [
+   93
+  ],
+  "generate": [
+   95
+  ],
+  "custom": [
+   96
+  ],
+  "ASIC": [
+   97
+  ],
+  "designs": [
+   98
+  ],
+  "is": [
+   99
+  ],
+  "misplaced.": [
+   100
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3114230949",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 34
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 19
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 17
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 9
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-12-04T08:57:22.847569",
+ "created_date": "2021-01-05T00:00:00"
+}

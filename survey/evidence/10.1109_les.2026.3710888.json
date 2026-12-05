@@ -1,0 +1,239 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     13
+    ]
+   ],
+   "date-time": "2026-07-13T21:05:58Z",
+   "timestamp": 1783976758170,
+   "version": "3.55.0"
+  },
+  "reference-count": 0,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2026-01-01T00:00:00Z",
+     "timestamp": 1767225600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2026-01-01T00:00:00Z",
+     "timestamp": 1767225600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2026-01-01T00:00:00Z",
+     "timestamp": 1767225600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Embedded Syst. Lett."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1109/les.2026.3710888",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     7
+    ]
+   ],
+   "date-time": "2026-07-07T19:44:43Z",
+   "timestamp": 1783453483000
+  },
+  "page": "1-1",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Low-Power Hyperbolic CORDIC Design of the Fitzhugh-Nagumo Neuron for Neuromorphic Systems"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Alireza",
+    "family": "Zakaleh",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Faculty of Electrical Engineering, Shahid Beheshti University, Tehran, Iran"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0008-7320-473X",
+    "authenticated-orcid": false,
+    "given": "Reza",
+    "family": "Badiei",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Electrical Engineering, Shahid Beheshti University, Tehran, Iran"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zahra Helali",
+    "family": "Zadeh",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "department of Electrical Engineering, Sharif University of Technology, Tehran, Iran"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7760-3411",
+    "authenticated-orcid": false,
+    "given": "Somayeh",
+    "family": "Timarchi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Electronic Engineering and Computer Science, Queen Mary University of London, London, UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "container-title": [
+   "IEEE Embedded Systems Letters"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/4563995/5170179/11598950.pdf?arnumber=11598950",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     13
+    ]
+   ],
+   "date-time": "2026-07-13T20:04:55Z",
+   "timestamp": 1783973095000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/11598950/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.1109/les.2026.3710888",
+  "relation": {},
+  "ISSN": [
+   "1943-0663",
+   "1943-0671"
+  ],
+  "issn-type": [
+   {
+    "value": "1943-0663",
+    "type": "print"
+   },
+   {
+    "value": "1943-0671",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  }
+ }
+}

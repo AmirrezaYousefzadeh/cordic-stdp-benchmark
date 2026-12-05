@@ -29,7 +29,7 @@ Errors in output LSBs over the role's input domain (model/sizing.py). max = agai
 | 4 | B1 table |  | 0 | -0.025 | +0.003 | 0.305 | 111 non-zero entries x 5 bit; input 8 bit |
 | 4 | C1 CORDIC (smallest) | cordic:guard=2,iters=5 | 1 | +0.019 | +0.095 | 0.364 | 5 iterations, W = 6 |
 | 4 | C1 CORDIC (default) | cordic:guard=3 | 1 | +0.027 | +0.095 | 0.319 | 8 iterations, W = 7 |
-| 4 | C2 recoding CORDIC (smallest) | recode:guard=1,stop_bits=4 | 1 | -0.033 | -0.013 | 0.331 | 1.39 steps on average, 3 at most, W = 5 |
+| 4 | C2 recoding CORDIC (smallest) | recode:guard=1,stop_bits=4 | 1 | -0.033 | -0.013 | 0.331 | 1.38 steps on average, 3 at most, W = 5 |
 | 4 | C3 constants, full | bitprod:guard=0 | 1 | -0.462 | -0.397 | 0.595 | 8 constants, W = 4 |
 | 4 | C3 constants, fewest terms | bitprod:guard=0,csd_terms=2 | 1 | -0.462 | -0.397 | 0.595 | 8 constants of 2 terms, W = 4 |
 | 4 | C3 constants, 2 terms | bitprod:guard=0,csd_terms=2 | 1 | -0.462 | -0.397 | 0.595 | 8 constants of 2 terms |
@@ -39,7 +39,7 @@ Errors in output LSBs over the role's input domain (model/sizing.py). max = agai
 | 6 | B1 table |  | 0 | -0.036 | -0.035 | 0.301 | 156 non-zero entries x 7 bit; input 8 bit |
 | 6 | C1 CORDIC (smallest) | cordic:guard=3,iters=6 | 1 | -0.030 | +0.011 | 0.412 | 6 iterations, W = 9 |
 | 6 | C1 CORDIC (default) | cordic:guard=3 | 1 | -0.002 | +0.026 | 0.307 | 10 iterations, W = 9 |
-| 6 | C2 recoding CORDIC (smallest) | recode:guard=0,stop_bits=6 | 1 | -0.181 | -0.359 | 0.419 | 2.16 steps on average, 4 at most, W = 6 |
+| 6 | C2 recoding CORDIC (smallest) | recode:guard=0,stop_bits=6 | 1 | -0.181 | -0.359 | 0.419 | 2.15 steps on average, 4 at most, W = 6 |
 | 6 | C3 constants, full | bitprod:guard=0 | 1 | -0.483 | -0.482 | 0.597 | 8 constants, W = 6 |
 | 6 | C3 constants, fewest terms | bitprod:guard=0,csd_terms=3 | 1 | -0.483 | -0.482 | 0.597 | 8 constants of 3 terms, W = 6 |
 | 6 | C3 constants, 2 terms | bitprod:guard=0,csd_terms=2 | 3 | -0.544 | -0.620 | 0.793 | 8 constants of 2 terms |
@@ -59,7 +59,7 @@ Errors in output LSBs over the role's input domain (model/sizing.py). max = agai
 | 10 | B1 table |  | 0 | -0.034 | -0.030 | 0.297 | 244 non-zero entries x 11 bit; input 9 bit |
 | 10 | C1 CORDIC (smallest) | cordic:guard=2,iters=11 | 1 | -0.034 | -0.014 | 0.335 | 11 iterations, W = 12 |
 | 10 | C1 CORDIC (default) | cordic:guard=3 | 1 | -0.026 | +0.016 | 0.306 | 14 iterations, W = 13 |
-| 10 | C2 recoding CORDIC (smallest) | recode:guard=1,stop_bits=10 | 1 | -0.101 | -0.322 | 0.382 | 3.26 steps on average, 5 at most, W = 11 |
+| 10 | C2 recoding CORDIC (smallest) | recode:guard=1,stop_bits=10 | 1 | -0.101 | -0.322 | 0.382 | 3.25 steps on average, 5 at most, W = 11 |
 | 10 | C3 constants, full | bitprod:guard=1 | 1 | -0.078 | -0.214 | 0.343 | 9 constants, W = 11 |
 | 10 | C3 constants, fewest terms | bitprod:guard=3,csd_terms=4 | 1 | +0.078 | +0.386 | 0.380 | 9 constants of 4 terms, W = 13 |
 | 10 | C3 constants, 2 terms | bitprod:guard=1,csd_terms=2 | 32 | -0.724 | -2.199 | 6.445 | 9 constants of 2 terms |
@@ -130,7 +130,7 @@ Errors in output LSBs over the role's input domain (model/sizing.py). max = agai
 | 8 | B1 table |  | 0 | -0.036 | -0.010 | 0.284 | 1598 non-zero entries x 9 bit; input 11 bit |
 | 8 | C1 CORDIC (smallest) | cordic:guard=4,iters=9 | 1 | -0.030 | +0.015 | 0.325 | 9 iterations, W = 12 |
 | 8 | C1 CORDIC (default) | cordic:guard=3 | 1 | +0.001 | +0.113 | 0.299 | 12 iterations, W = 11 |
-| 8 | C2 recoding CORDIC (smallest) | recode:guard=1,stop_bits=8 | 1 | -0.036 | -0.024 | 0.311 | 2.73 steps on average, 5 at most, W = 9 |
+| 8 | C2 recoding CORDIC (smallest) | recode:guard=1,stop_bits=8 | 1 | -0.036 | -0.024 | 0.311 | 2.38 steps on average, 5 at most, W = 9 |
 | 8 | C3 constants, full | bitprod:guard=1 | 1 | -0.130 | -0.160 | 0.318 | 11 constants, W = 9 |
 | 8 | C3 constants, fewest terms | bitprod:guard=1,csd_terms=3 | 1 | -0.053 | +0.115 | 0.340 | 11 constants of 3 terms, W = 9 |
 | 8 | C3 constants, 2 terms | bitprod:guard=1,csd_terms=2 | 8 | -0.326 | -0.673 | 1.673 | 11 constants of 2 terms |

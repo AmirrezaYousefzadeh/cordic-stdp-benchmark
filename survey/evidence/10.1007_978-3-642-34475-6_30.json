@@ -1,0 +1,309 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     11
+    ]
+   ],
+   "date-time": "2026-11-11T21:28:52Z",
+   "timestamp": 1794432532705,
+   "version": "4.9.1"
+  },
+  "publisher-location": "Berlin, Heidelberg",
+  "reference-count": 13,
+  "publisher": "Springer Berlin Heidelberg",
+  "isbn-type": [
+   {
+    "value": "9783642344749",
+    "type": "print"
+   },
+   {
+    "value": "9783642344756",
+    "type": "electronic"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "DOI": "10.1007/978-3-642-34475-6_30",
+  "type": "book-chapter",
+  "created": {
+   "date-parts": [
+    [
+     2012,
+     11,
+     5
+    ]
+   ],
+   "date-time": "2012-11-05T03:33:26Z",
+   "timestamp": 1352086406000
+  },
+  "page": "243-250",
+  "source": "Crossref",
+  "is-referenced-by-count": 6,
+  "title": [
+   "FPGA Implementation of a Cortical Network Based on the Hodgkin-Huxley Neuron Model"
+  ],
+  "prefix": "10.1007",
+  "author": [
+   {
+    "given": "Safa Yaghini",
+    "family": "Bonabi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hassan",
+    "family": "Asgharian",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Reyhaneh",
+    "family": "Bakhtiari",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Saeed",
+    "family": "Safari",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Majid Nili",
+    "family": "Ahmadabadi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "reference": [
+   {
+    "key": "30_CR1",
+    "volume-title": "Principles of neural science",
+    "author": "E.R. Kandel",
+    "year": "2000",
+    "unstructured": "Kandel, E.R., Schwartz, J.H., Jessell, T.M., et al.: Principles of neural science, vol. 4. McGraw-Hill, New York (2000)"
+   },
+   {
+    "key": "30_CR2",
+    "unstructured": "MARTINI: Essentials of Anatomy Physiology. Prentice Hall (2000)"
+   },
+   {
+    "key": "30_CR3",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Rice, K.L., Bhuiyan, M.A., Taha, T.M., Vutsinas, C.N., Smith, M.C.: FPGA implementation of Izhikevich spiking neural networks for character recognition: in Reconfigurable Computing and FPGAs. In: International Conference on International Conference on ReConFig 2009, pp. 451–456 (2009)",
+    "DOI": "10.1109/ReConFig.2009.77"
+   },
+   {
+    "key": "30_CR4",
+    "unstructured": "Yaghini, S., Asgharian, H., Bakhtiari, R., Safari, S., Ahmadabadi, M.N.: FPGA Implementation of Hodgkin Huxley Neuron Model. In: 4th International Conference on Neural Computation Theory and Applications (accepted paper, 2012)"
+   },
+   {
+    "issue": "10-12",
+    "key": "30_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "1137",
+    "DOI": "10.1016/j.neucom.2005.12.061",
+    "volume": "69",
+    "author": "Q. Zou",
+    "year": "2006",
+    "unstructured": "Zou, Q., Bornat, Y., Tomas, J., Renaud, S., Destexhe, A.: Real-time simulations of networks of Hodgkin-Huxley neurons using analog circuits. Neurocomput. 69(10-12), 1137–1140 (2006)",
+    "journal-title": "Neurocomput."
+   },
+   {
+    "key": "30_CR6",
+    "series-title": "Lecture Notes in Computer Science",
+    "doi-asserted-by": "publisher",
+    "first-page": "362",
+    "DOI": "10.1007/978-3-540-85857-7_32",
+    "volume-title": "Evolvable Systems: From Biology to Hardware",
+    "author": "M. Mokhtar",
+    "year": "2008",
+    "unstructured": "Mokhtar, M., Halliday, D.M., Tyrrell, A.M.: Hippocampus-Inspired Spiking Neural Network on FPGA. In: Hornby, G.S., Sekanina, L., Haddow, P.C. (eds.) ICES 2008. LNCS, vol. 5216, pp. 362–371. Springer, Heidelberg (2008)"
+   },
+   {
+    "key": "30_CR7",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Cassidy, A., Andreou, A.G.: Dynamical digital silicon neurons. In: 2008 IEEE-BIOCAS Biomedical Circuits and Systems Conference, BIOCAS 2008, pp. 289–292 (2008)",
+    "DOI": "10.1109/BIOCAS.2008.4696931"
+   },
+   {
+    "issue": "4",
+    "key": "30_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "417",
+    "DOI": "10.1385/NI:2:4:417",
+    "volume": "2",
+    "author": "E.L. Graas",
+    "year": "2004",
+    "unstructured": "Graas, E.L., Brown, E.A., Lee, R.H.: An FPGA-based approach to high-speed simulation of conductance-based neuron models. Neuroinformatics 2(4), 417–435 (2004)",
+    "journal-title": "Neuroinformatics"
+   },
+   {
+    "key": "30_CR9",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Pourhaj, P., Teng, D.H.-Y., Wahid, K., Ko, S.-B.: A novel scalable parallel architecture for biological neural simulations. In: ISCAS 2010 - 2010 IEEE International Symposium on Circuits and Systems: Nano-Bio Circuit Fabrics and Systems, pp. 3152–3155 (2010)",
+    "DOI": "10.1109/ISCAS.2010.5537951"
+   },
+   {
+    "issue": "4",
+    "key": "30_CR10",
+    "doi-asserted-by": "crossref",
+    "first-page": "500",
+    "DOI": "10.1113/jphysiol.1952.sp004764",
+    "volume": "117",
+    "author": "A.L. Hodgkin",
+    "year": "1952",
+    "unstructured": "Hodgkin, A.L., Huxley, A.F.: A quantitative description of membrane current and its application to conduction and excitation in nerve. J. Physiol. (Lond.) 117(4), 500–544 (1952)",
+    "journal-title": "J. Physiol. (Lond.)"
+   },
+   {
+    "key": "30_CR11",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Izhikevich, E.M.: Dynamical systems in neuroscience: the geometry of excitability and bursting. MIT Press (2007)",
+    "DOI": "10.7551/mitpress/2526.001.0001"
+   },
+   {
+    "issue": "5",
+    "key": "30_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "3388",
+    "DOI": "10.1152/jn.00159.2005",
+    "volume": "94",
+    "author": "S. Moldakarimov",
+    "year": "2005",
+    "unstructured": "Moldakarimov, S., Rollenhagen, J.E., Olson, C.R., Chow, C.C.: Competitive dynamics in cortical responses to visual stimuli. Journal of Neurophysiology 94(5), 3388–3396 (2005)",
+    "journal-title": "Journal of Neurophysiology"
+   },
+   {
+    "key": "30_CR13",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bakhtiari, R., Sepahvand, N.M., Ahmadabadi, M.N., Araabi, B.N., Esteky, H.: Computational model of excitatory/inhibitory ratio imbalance role in attention deficit disorders. Computational Neuroscience (2012)",
+    "DOI": "10.1007/s10827-012-0391-y"
+   }
+  ],
+  "container-title": [
+   "Lecture Notes in Computer Science",
+   "Neural Information Processing"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://link.springer.com/content/pdf/10.1007/978-3-642-34475-6_30.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2021,
+     5,
+     4
+    ]
+   ],
+   "date-time": "2021-05-04T08:53:41Z",
+   "timestamp": 1620118421000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://link.springer.com/10.1007/978-3-642-34475-6_30"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "ISBN": [
+   "9783642344749",
+   "9783642344756"
+  ],
+  "references-count": 13,
+  "URL": "https://doi.org/10.1007/978-3-642-34475-6_30",
+  "relation": {
+   "is-part-of": [
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1007/978-3-642-34475-6",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "0302-9743",
+   "1611-3349"
+  ],
+  "issn-type": [
+   {
+    "value": "0302-9743",
+    "type": "print"
+   },
+   {
+    "value": "1611-3349",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  }
+ }
+}

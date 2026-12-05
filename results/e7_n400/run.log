@@ -1,0 +1,23 @@
+21 runs on 11 workers
+E_lut_fo4_s0: acc 0.8648 (label10k 0.8648, lasttrain 0.8648) time 845s
+E_c1min_fo4_s1: acc 0.8537 (label10k 0.8537, lasttrain 0.8570) time 885s
+E_c1min_fo4_s0: acc 0.8664 (label10k 0.8664, lasttrain 0.8656) time 895s
+E_float_s2: acc 0.8614 (label10k 0.8614, lasttrain 0.8616) time 925s
+P_float_s1: acc 0.8523 (label10k 0.8523, lasttrain 0.8478) time 943s
+E_float_s1: acc 0.8657 (label10k 0.8657, lasttrain 0.8660) time 947s
+E_lut_fo4_s2: acc 0.8675 (label10k 0.8675, lasttrain 0.8678) time 947s
+E_lut_fo4_s1: acc 0.8631 (label10k 0.8631, lasttrain 0.8632) time 948s
+P_float_s2: acc 0.8510 (label10k 0.8510, lasttrain 0.8489) time 949s
+P_float_s0: acc 0.8576 (label10k 0.8576, lasttrain 0.8581) time 969s
+E_float_s0: acc 0.8685 (label10k 0.8685, lasttrain 0.8685) time 986s
+E_c1min_fo4_s2: acc 0.8639 (label10k 0.8639, lasttrain 0.8634) time 820s
+E_c2min_fo4_s0: acc 0.8685 (label10k 0.8685, lasttrain 0.8691) time 809s
+E_c2min_fo4_s1: acc 0.8655 (label10k 0.8655, lasttrain 0.8673) time 800s
+E_lut4_wlut2_s0: acc 0.8663 (label10k 0.8663, lasttrain 0.8649) time 764s
+E_b2ceil_w8_s2: acc 0.8655 (label10k 0.8655, lasttrain 0.8697) time 775s
+E_c2min_fo4_s2: acc 0.8634 (label10k 0.8634, lasttrain 0.8647) time 803s
+E_b2ceil_w8_s1: acc 0.8712 (label10k 0.8712, lasttrain 0.8728) time 797s
+E_lut4_wlut2_s2: acc 0.8677 (label10k 0.8677, lasttrain 0.8672) time 780s
+E_lut4_wlut2_s1: acc 0.8688 (label10k 0.8688, lasttrain 0.8671) time 801s
+E_b2ceil_w8_s0: acc 0.8659 (label10k 0.8659, lasttrain 0.8694) time 838s
+failed: []

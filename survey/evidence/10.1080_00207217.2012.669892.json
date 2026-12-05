@@ -1,0 +1,315 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     16
+    ]
+   ],
+   "date-time": "2024-06-16T21:54:18Z",
+   "timestamp": 1718574858717
+  },
+  "reference-count": 26,
+  "publisher": "Informa UK Limited",
+  "issue": "11",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "International Journal of Electronics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2012,
+     11
+    ]
+   ]
+  },
+  "DOI": "10.1080/00207217.2012.669892",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2012,
+     4,
+     12
+    ]
+   ],
+   "date-time": "2012-04-12T08:14:28Z",
+   "timestamp": 1334218468000
+  },
+  "page": "1471-1488",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+   "Low complexity VLSI implementation of CORDIC-based exponent calculation for neural networks"
+  ],
+  "prefix": "10.1080",
+  "volume": "99",
+  "author": [
+   {
+    "given": "Supriya",
+    "family": "Aggarwal",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Kavita",
+    "family": "Khare",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "301",
+  "reference": [
+   {
+    "key": "CIT0001",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.engappai.2003.09.010"
+   },
+   {
+    "key": "CIT0002",
+    "doi-asserted-by": "crossref",
+    "first-page": "373",
+    "DOI": "10.1109/SSP.2001.955300",
+    "author": "Chakraborty M",
+    "year": "2001",
+    "journal-title": "in Proceedings of the 11th IEEE Signal Processing Workshop on Statistical Signal Processing"
+   },
+   {
+    "key": "CIT0003",
+    "first-page": "258",
+    "volume-title": "VLSI and Modern Signal Processing",
+    "author": "Dewilde P",
+    "year": "1995"
+   },
+   {
+    "key": "CIT0004",
+    "doi-asserted-by": "crossref",
+    "first-page": "1414",
+    "DOI": "10.1109/MWSCAS.2000.951478",
+    "author": "Gisuthan B",
+    "year": "2000",
+    "journal-title": "in Proceedings of the 43rd IEEE Midwest Symposium On Circuit and Systems Lansing MI"
+   },
+   {
+    "key": "CIT0005",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CAMP.2000.875962"
+   },
+   {
+    "key": "CIT0006",
+    "volume-title": "Neural Networks – A Comprehensive Foundation",
+    "author": "Haykins S",
+    "year": "2005",
+    "edition": "2"
+   },
+   {
+    "key": "CIT0007",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/LSP.2003.821705"
+   },
+   {
+    "key": "CIT0008",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/12.192217"
+   },
+   {
+    "key": "CIT0009",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSVT.2005.856908"
+   },
+   {
+    "key": "CIT0010",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0165-1684(01)00061-5"
+   },
+   {
+    "key": "CIT0011",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1049/ip-cdt:20041107"
+   },
+   {
+    "key": "CIT0012",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2009.2025803"
+   },
+   {
+    "key": "CIT0013",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Munoz, DM. Sanchez, D.F., Llanos, C.H., and Ayala-Rincon, M. (2010), ‘FPGA Based Floating-point Library for CORDIC Algorithms,’Proceedings of the VI Southern Programming Logic Conference, pp. 55–60",
+    "DOI": "10.1109/SPL.2010.5483002"
+   },
+   {
+    "key": "CIT0014",
+    "first-page": "83",
+    "volume": "37",
+    "author": "Obregon DRL",
+    "year": "2007",
+    "journal-title": "Latin American Applied Research (Online)"
+   },
+   {
+    "key": "CIT0015",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CESA.2006.4281704"
+   },
+   {
+    "key": "CIT0016",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TC.2008.41"
+   },
+   {
+    "key": "CIT0017",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1049/ip-vis:20045148"
+   },
+   {
+    "key": "CIT0018",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1049/iet-cdt:20060075"
+   },
+   {
+    "key": "CIT0019",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.dsp.2009.08.008"
+   },
+   {
+    "key": "CIT0020",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1049/el:19890867"
+   },
+   {
+    "key": "CIT0021",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Villalba, J. Hidalgo, J.A., Antelo, E., Bruguera, J.D., and Zapata, E.L. (1995), ‘CORDIC Architecture with Parallel Compensation of the Scale Factor’,Proceedings of the International Conference on Application Specific Array Processors, pp. 258–269",
+    "DOI": "10.1109/ASAP.1995.522930"
+   },
+   {
+    "key": "CIT0022",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TEC.1959.5222693"
+   },
+   {
+    "key": "CIT0023",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Walther, JS. (1971), ‘A Unified Algorithm for Elementary Functions’, inProceedings of the 38th Spring Joint Computer Conference, Atlantic City, NJ, pp. 379–385",
+    "DOI": "10.1145/1478786.1478840"
+   },
+   {
+    "key": "CIT0024",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/82.943326"
+   },
+   {
+    "key": "CIT0025",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2003.816923"
+   },
+   {
+    "key": "CIT0027",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zhang, Y. Yanez, J.N., McGeehan, J., Regan, E., and Kelly, S. (2009), ‘A Biophysically Accurate Floating Point Somantic Neuroprocessor’,Proceedings of the International Conference on Field Programmable Logic and Applications, pp. 26–31",
+    "DOI": "10.1109/FPL.2009.5272558"
+   }
+  ],
+  "container-title": [
+   "International Journal of Electronics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://www.tandfonline.com/doi/pdf/10.1080/00207217.2012.669892",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     12
+    ]
+   ],
+   "date-time": "2022-01-12T18:06:35Z",
+   "timestamp": 1642010795000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.tandfonline.com/doi/abs/10.1080/00207217.2012.669892"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     11
+    ]
+   ]
+  },
+  "references-count": 26,
+  "journal-issue": {
+   "issue": "11",
+   "published-print": {
+    "date-parts": [
+     [
+      2012,
+      11
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1080/00207217.2012.669892"
+  ],
+  "URL": "https://doi.org/10.1080/00207217.2012.669892",
+  "relation": {},
+  "ISSN": [
+   "0020-7217",
+   "1362-3060"
+  ],
+  "issn-type": [
+   {
+    "value": "0020-7217",
+    "type": "print"
+   },
+   {
+    "value": "1362-3060",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2012,
+     11
+    ]
+   ]
+  }
+ }
+}

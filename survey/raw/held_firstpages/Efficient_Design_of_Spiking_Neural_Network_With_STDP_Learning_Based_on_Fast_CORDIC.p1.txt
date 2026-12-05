@@ -1,0 +1,77 @@
+2522                                                   IEEE TRANSACTIONS ON CIRCUITS AND SYSTEMS—I: REGULAR PAPERS, VOL. 68, NO. 6, JUNE 2021
+
+
+
+
+   Efficient Design of Spiking Neural Network With
+        STDP Learning Based on Fast CORDIC
+       Jiajun Wu , Member, IEEE, Yi Zhan , Member, IEEE, Zixuan Peng , Member, IEEE, Xinglong Ji ,
+          Guoyi Yu, Member, IEEE, Rong Zhao , Member, IEEE, and Chao Wang , Senior Member, IEEE
+
+
+
+   Abstract— In emerging Spiking Neural Network (SNN) based                        Index     Terms— Synaptic    circuit,  neuron     circuit,
+neuromorphic hardware design, energy efficiency and on-line                     fast-convergence CORDIC, STDP, LIF neuron, on-line learning,
+learning are attractive advantages mainly contributed by bio-                   spiking neural network, neuromorphic hardware.
+inspired local learning with nonlinear dynamics and at the
+cost of associated hardware complexity. This paper presents a                                              I. I NTRODUCTION
+novel SNN design employing fast COordinate Rotation DIg-
+ital Computer (CORDIC) algorithm to achieve fast spike
+timing–dependent plasticity (STDP) learning with high hard-
+ware efficiency. In this study, a system design and evaluation
+                                                                                S    PIKING Neural Network (SNN) has been attracting sig-
+                                                                                     nificant attention in the fields of neuromorphic computing
+                                                                                and artificial intelligence, as it promises excellent fault tol-
+method of CORDIC-based SNN is proposed for finding optimal                      erance, high energy efficiency and fast on-line learning [1].
+CORDIC type and precision, from theoretical CORDIC-level                        This is due to its unique brain-inspired properties includ-
+error to application-level learning performance. From the pro-                  ing high parallelism, event-driven processing, spike-based
+posed design and evaluation method, a reconfigurable SNN design
+based on fast-convergence CORDIC is designed to achieve high                    information coding and local learning rules. Because SNN
+classification accuracy on MNIST, fast on-line learning and good                is more biologically plausible than conventional Artificial
+energy efficiency. By utilizing SNN’s fault tolerance and time-                 Neural Network (ANN) by mimicking biological neural net-
+division-multiplexing (TDM) strategy, the reconfigurable SNN                    work much more closely, SNN has been used to study and
+design employs 8-bit fast-convergence CORDIC and TDM-based                      understand mammal brains, and also been applied in many
+hardware accelerator for high efficiency. FPGA implementation                   Artificial Intelligent (AI) applications, such as image classi-
+results confirm that the proposed fast-convergence CORDIC                       fication, language and speech recognition, and autonomous
+SNN design outperforms the state-of-the-art CORDIC method
+by 38.5%− 45.3% in terms of learning speed and energy effi-                     robot applications [2], [3]. In the past five years, researchers
+ciency, with the STDP learning of 30.2 ns/SOP, energy efficiency                have proposed many neuromorphic hardware designs of SNNs
+of 176.6 pJ/SOP, processing speed of 6.1 ms/image, and on-line                  with on-line learning, which can be classified into two
+learning convergence of 21.4 s (time to reach the final accuracy,               major categories, i.e., analog or mixed analog-digital [4], [5],
+on average), on MNIST benchmark.                                                [6], [7], [10], and digital (including Application Specific Inte-
+                                                                                grated Circuits (ASIC) and Field Programmable Gate Array
+   Manuscript received December 2, 2020; revised February 2, 2021; accepted     (FPGA)) [8], [9], [11], [12], [15], [16].
+February 22, 2021. Date of publication March 2, 2021; date of current              Recently, on-line learning is preferred especially in the
+version May 27, 2021. This work was supported in part by the National           intelligent IoT edge devices to reduce the latency, minimize
+Natural Science Foundation of China under Grant 61974053 and in part
+by the Fundamental Research Funds of the Central Universities under             the wireless power, and protect the privacy, which is a trend
+Grant 2019KFYXJJS049. This article was recommended by Associate Editor          for AI accelerator design research. In the research of neuro-
+J.-O. Klein. (Jiajun Wu and Yi Zhan contributed equally to this work.)          morphic hardware design, efficient design and implementa-
+(Corresponding author: Chao Wang.)
+   Jiajun Wu, Yi Zhan, Zixuan Peng, and Guoyi Yu are with the School            tion of bio-inspired neurons and synapses to enable on-line
+of Optical and Electronic Information, Huazhong University of Science and       learning is very essential, because the choice of different
+Technology, Wuhan 430074, China.                                                synapse/neuron model-level circuit designs will result in a
+   Xinglong Ji was with the Engineering and Product Department, Singapore       direct impact on the application performance, hardware cost
+University of Science and Technology, Singapore 487372. He is now with the
+Center for Brain-Inspired Computing Research, Tsinghua University, Beijing      and energy consumption. In most bio-inspired SNN models
+100084, China.                                                                  usually with nonlinear dynamics, including Izhikevich neu-
+   Rong Zhao was with the Engineering and Product Department, Singapore         ron, Integrated and Fire (IF) neurons, and Spiking-Timing
+University of Science and Technology, Singapore 487372. She is now with the
+Department of Precision Instruments, Tsinghua University, Beijing 100084,
+                                                                                Dependent Plasticity (STDP) based synapses [1]–[3], the
+China, also with the Center for Brain-Inspired Computing Research, Tsinghua     hardware implementation involves many complex calculations,
+University, Beijing 100084, China, and also with the Innovation Center for      such as multiplication, exponential and differential function.
+Future Chip, Tsinghua University, Beijing 100084, China.                        Specifically, both STDP-based synapses [4], [9] and other
+   Chao Wang is with the School of Optical and Electronic Information,
+Huazhong University of Science and Technology, Wuhan 430074, China,             STDP-like synapses derived from bio-plausible machine learn-
+and also with the Wuhan National Laboratory of Optoelectronics, Huazhong        ing models [2], [3], [13], [14], involve exponential calcula-
+University of Science and Technology, Wuhan 430074, China (e-mail:              tions to implement efficient local learning, which are very
+chao.wang.1978@hotmail.com).                                                    computation-intensive, hardware-expensive and power-hungry.
+   Color versions of one or more figures in this article are available at
+https://doi.org/10.1109/TCSI.2021.3061766.                                      These issues are exacerbated for massive-scale SNN with
+   Digital Object Identifier 10.1109/TCSI.2021.3061766                          on-line STDP learning. Compared to the analog and mixed
+                      1549-8328 © 2021 IEEE. Personal use is permitted, but republication/redistribution requires IEEE permission.
+                                    See https://www.ieee.org/publications/rights/index.html for more information.
+
+         Authorized licensed use limited to: TU Wien Bibliothek. Downloaded on October 04,2026 at 09:36:37 UTC from IEEE Xplore. Restrictions apply.
+

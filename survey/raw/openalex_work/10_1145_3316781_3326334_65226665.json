@@ -1,0 +1,1732 @@
+{
+ "id": "https://openalex.org/W2946332877",
+ "doi": "https://doi.org/10.1145/3316781.3326334",
+ "title": "Toward an Open-Source Digital Flow: First Learnings from the OpenROAD Project",
+ "display_name": "Toward an Open-Source Digital Flow: First Learnings from the OpenROAD Project",
+ "alternate_titles": [],
+ "publication_year": 2019,
+ "publication_date": "2019-06-02",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2946332877",
+  "doi": "https://doi.org/10.1145/3316781.3326334",
+  "mag": "2946332877"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1145/3316781.3326334",
+  "doi": "https://doi.org/10.1145/3316781.3326334",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1145/3316781.3326334",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3316781.3326334",
+  "source": {
+   "id": "https://openalex.org/S4210231368",
+   "display_name": "ACM/IEEE Design Automation Conference (DAC)",
+   "issn_l": "0738-100X",
+   "issn": [
+    "0738-100X"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/P4310319798",
+   "host_organization_name": "Association for Computing Machinery",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319798"
+   ],
+   "host_organization_lineage_names": [
+    "Association for Computing Machinery"
+   ],
+   "type": "conference"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Proceedings of the 56th Annual Design Automation Conference 2019",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W2911910392",
+   "display_name": "Proceedings of the 56th Annual Design Automation Conference 2019",
+   "relationship": "volume",
+   "link_type": "volume"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W2946332877",
+  "https://openalex.org/W2911910392"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "bronze",
+  "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3316781.3326334",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5023931556",
+    "display_name": "Tutu Ajayi",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7960-9828",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7960-9828"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I27837315",
+     "display_name": "University of Michigan",
+     "ror": "https://ror.org/00jmfr291",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I27837315"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Tutu Ajayi",
+   "raw_affiliation_strings": [
+    "U. Michigan"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "U. Michigan",
+     "institution_ids": [
+      "https://openalex.org/I27837315"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5069179438",
+    "display_name": "Vidya A. Chhabria",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3273-0724",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3273-0724"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I130238516",
+     "display_name": "University of Minnesota",
+     "ror": "https://ror.org/017zqws13",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I130238516"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Vidya A. Chhabria",
+   "raw_affiliation_strings": [
+    "U. Minnesota"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "U. Minnesota",
+     "institution_ids": [
+      "https://openalex.org/I130238516"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5046565881",
+    "display_name": "Mateus Paiva Fogaça",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0258-4033",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0258-4033"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I130442723",
+     "display_name": "Universidade Federal do Rio Grande do Sul",
+     "ror": "https://ror.org/041yk2d64",
+     "country_code": "BR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I130442723"
+     ]
+    }
+   ],
+   "countries": [
+    "BR"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mateus Fogaça",
+   "raw_affiliation_strings": [
+    "PGMicro/UFRGS"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "PGMicro/UFRGS",
+     "institution_ids": [
+      "https://openalex.org/I130442723"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101511904",
+    "display_name": "Soheil Hashemi",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1830-0346",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1830-0346"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I27804330",
+     "display_name": "Brown University",
+     "ror": "https://ror.org/05gq02987",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I27804330"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Soheil Hashemi",
+   "raw_affiliation_strings": [
+    "Brown U"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Brown U",
+     "institution_ids": [
+      "https://openalex.org/I27804330"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5043383193",
+    "display_name": "Abdelrahman Hosny",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4020-7973",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4020-7973"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I27804330",
+     "display_name": "Brown University",
+     "ror": "https://ror.org/05gq02987",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I27804330"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Abdelrahman Hosny",
+   "raw_affiliation_strings": [
+    "Brown U"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Brown U",
+     "institution_ids": [
+      "https://openalex.org/I27804330"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5073558386",
+    "display_name": "Andrew B. Kahng",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4490-5018",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4490-5018"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I36258959",
+     "display_name": "University of California San Diego",
+     "ror": "https://ror.org/0168r3w48",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I36258959"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Andrew B. Kahng",
+   "raw_affiliation_strings": [
+    "UC San Diego"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "UC San Diego",
+     "institution_ids": [
+      "https://openalex.org/I36258959"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100362669",
+    "display_name": "Minsoo Kim",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6488-4349",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6488-4349",
+     "https://orcid.org/0009-0006-6578-6157"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I36258959",
+     "display_name": "University of California San Diego",
+     "ror": "https://ror.org/0168r3w48",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I36258959"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Minsoo Kim",
+   "raw_affiliation_strings": [
+    "UC San Diego"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "UC San Diego",
+     "institution_ids": [
+      "https://openalex.org/I36258959"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5056416833",
+    "display_name": "Jeongsup Lee",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5053-9309",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5053-9309"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I27837315",
+     "display_name": "University of Michigan",
+     "ror": "https://ror.org/00jmfr291",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I27837315"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jeongsup Lee",
+   "raw_affiliation_strings": [
+    "U. Michigan"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "U. Michigan",
+     "institution_ids": [
+      "https://openalex.org/I27837315"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5085478560",
+    "display_name": "Uday Mallappa",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3061-9392",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3061-9392"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I36258959",
+     "display_name": "University of California San Diego",
+     "ror": "https://ror.org/0168r3w48",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I36258959"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Uday Mallappa",
+   "raw_affiliation_strings": [
+    "UC San Diego"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "UC San Diego",
+     "institution_ids": [
+      "https://openalex.org/I36258959"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5043678248",
+    "display_name": "Marina Neseem",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I27804330",
+     "display_name": "Brown University",
+     "ror": "https://ror.org/05gq02987",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I27804330"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Marina Neseem",
+   "raw_affiliation_strings": [
+    "Brown U"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Brown U",
+     "institution_ids": [
+      "https://openalex.org/I27804330"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5091795068",
+    "display_name": "Geraldo Pradipta",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4599-6166",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4599-6166"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I130238516",
+     "display_name": "University of Minnesota",
+     "ror": "https://ror.org/017zqws13",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I130238516"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Geraldo Pradipta",
+   "raw_affiliation_strings": [
+    "U. Minnesota"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "U. Minnesota",
+     "institution_ids": [
+      "https://openalex.org/I130238516"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5015719218",
+    "display_name": "Sherief Reda",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8232-4516",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8232-4516"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I27804330",
+     "display_name": "Brown University",
+     "ror": "https://ror.org/05gq02987",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I27804330"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Sherief Reda",
+   "raw_affiliation_strings": [
+    "Brown U"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Brown U",
+     "institution_ids": [
+      "https://openalex.org/I27804330"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5007702824",
+    "display_name": "Mehdi Saligane",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0237-4690",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0237-4690"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I27837315",
+     "display_name": "University of Michigan",
+     "ror": "https://ror.org/00jmfr291",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I27837315"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mehdi Saligane",
+   "raw_affiliation_strings": [
+    "U. Michigan"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "U. Michigan",
+     "institution_ids": [
+      "https://openalex.org/I27837315"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5068714995",
+    "display_name": "Sachin S. Sapatnekar",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5353-2364",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5353-2364"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I130238516",
+     "display_name": "University of Minnesota",
+     "ror": "https://ror.org/017zqws13",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I130238516"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Sachin S. Sapatnekar",
+   "raw_affiliation_strings": [
+    "U. Minnesota"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "U. Minnesota",
+     "institution_ids": [
+      "https://openalex.org/I130238516"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5035758161",
+    "display_name": "Carl Sechen",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I162577319",
+     "display_name": "The University of Texas at Dallas",
+     "ror": "https://ror.org/049emcs32",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I162577319"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Carl Sechen",
+   "raw_affiliation_strings": [
+    "U. Texas-Dallas"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "U. Texas-Dallas",
+     "institution_ids": [
+      "https://openalex.org/I162577319"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5038110146",
+    "display_name": "Mohamed Shalan",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2255-6328",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2255-6328"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I80693520",
+     "display_name": "American University in Cairo",
+     "ror": "https://ror.org/0176yqn58",
+     "country_code": "EG",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I80693520"
+     ]
+    }
+   ],
+   "countries": [
+    "EG"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mohamed Shalan",
+   "raw_affiliation_strings": [
+    "American U. in Cairo"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "American U. in Cairo",
+     "institution_ids": [
+      "https://openalex.org/I80693520"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "William Swartz",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I162577319",
+     "display_name": "The University of Texas at Dallas",
+     "ror": "https://ror.org/049emcs32",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I162577319"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "William Swartz",
+   "raw_affiliation_strings": [
+    "U. Texas-Dallas"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "U. Texas-Dallas",
+     "institution_ids": [
+      "https://openalex.org/I162577319"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5051578140",
+    "display_name": "Lutong Wang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3702-5095",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3702-5095"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I36258959",
+     "display_name": "University of California San Diego",
+     "ror": "https://ror.org/0168r3w48",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I36258959"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Lutong Wang",
+   "raw_affiliation_strings": [
+    "UC San Diego"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "UC San Diego",
+     "institution_ids": [
+      "https://openalex.org/I36258959"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5001001774",
+    "display_name": "Zhehong Wang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5112-639X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5112-639X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I27837315",
+     "display_name": "University of Michigan",
+     "ror": "https://ror.org/00jmfr291",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I27837315"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhehong Wang",
+   "raw_affiliation_strings": [
+    "U. Michigan"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "U. Michigan",
+     "institution_ids": [
+      "https://openalex.org/I27837315"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5014023800",
+    "display_name": "Mingyu Woo",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6772-3930",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6772-3930"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I36258959",
+     "display_name": "University of California San Diego",
+     "ror": "https://ror.org/0168r3w48",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I36258959"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mingyu Woo",
+   "raw_affiliation_strings": [
+    "UC San Diego"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "UC San Diego",
+     "institution_ids": [
+      "https://openalex.org/I36258959"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5100641396",
+    "display_name": "Bangqi Xu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6768-6201",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6768-6201"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I36258959",
+     "display_name": "University of California San Diego",
+     "ror": "https://ror.org/0168r3w48",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I36258959"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Bangqi Xu",
+   "raw_affiliation_strings": [
+    "UC San Diego"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "UC San Diego",
+     "institution_ids": [
+      "https://openalex.org/I36258959"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 3,
+ "institutions_distinct_count": 7,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 25.5401,
+ "has_fulltext": true,
+ "cited_by_count": 384,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.99919083,
+  "is_in_top_1_percent": true,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "1",
+  "last_page": "4"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T11522",
+  "display_name": "VLSI and FPGA Design Techniques",
+  "score": 0.9976000189781189,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T11522",
+   "display_name": "VLSI and FPGA Design Techniques",
+   "score": 0.9976000189781189,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10904",
+   "display_name": "Embedded Systems Design Techniques",
+   "score": 0.0010999999940395355,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1708",
+    "display_name": "Hardware and Architecture"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10363",
+   "display_name": "Low-power high-performance VLSI design",
+   "score": 0.00039999998989515007,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/openroad",
+   "display_name": "OpenROAD",
+   "score": 0.9909999966621399
+  },
+  {
+   "id": "https://openalex.org/keywords/open-source-eda-tools",
+   "display_name": "open-source EDA tools",
+   "score": 0.9020000100135803
+  },
+  {
+   "id": "https://openalex.org/keywords/logic-synthesis",
+   "display_name": "logic synthesis",
+   "score": 0.8610000014305115
+  },
+  {
+   "id": "https://openalex.org/keywords/floorplanning",
+   "display_name": "floorplanning",
+   "score": 0.9890000224113464
+  },
+  {
+   "id": "https://openalex.org/keywords/placement",
+   "display_name": "placement",
+   "score": 0.8479999899864197
+  },
+  {
+   "id": "https://openalex.org/keywords/clock-tree-synthesis",
+   "display_name": "clock tree synthesis",
+   "score": 0.9990000128746033
+  },
+  {
+   "id": "https://openalex.org/keywords/global-routing",
+   "display_name": "global routing",
+   "score": 0.8809999823570251
+  },
+  {
+   "id": "https://openalex.org/keywords/detailed-routing",
+   "display_name": "detailed routing",
+   "score": 0.9800000190734863
+  },
+  {
+   "id": "https://openalex.org/keywords/static-timing-analysis",
+   "display_name": "static timing analysis",
+   "score": 0.9959999918937683
+  },
+  {
+   "id": "https://openalex.org/keywords/parasitic-extraction",
+   "display_name": "parasitic extraction",
+   "score": 1.0
+  },
+  {
+   "id": "https://openalex.org/keywords/cloud-deployment",
+   "display_name": "cloud deployment",
+   "score": 0.9610000252723694
+  },
+  {
+   "id": "https://openalex.org/keywords/lessons-learned",
+   "display_name": "lessons learned",
+   "score": 0.5849999785423279
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.7424771785736084
+  },
+  {
+   "id": "https://openalex.org/C3018397939",
+   "wikidata": "https://www.wikidata.org/wiki/Q3644502",
+   "display_name": "Open source",
+   "level": 3,
+   "score": 0.5699180960655212
+  },
+  {
+   "id": "https://openalex.org/C130145326",
+   "wikidata": "https://www.wikidata.org/wiki/Q1553985",
+   "display_name": "Floorplan",
+   "level": 2,
+   "score": 0.5034496188163757
+  },
+  {
+   "id": "https://openalex.org/C74172769",
+   "wikidata": "https://www.wikidata.org/wiki/Q1446839",
+   "display_name": "Routing (electronic design automation)",
+   "level": 2,
+   "score": 0.4978454113006592
+  },
+  {
+   "id": "https://openalex.org/C37135326",
+   "wikidata": "https://www.wikidata.org/wiki/Q931942",
+   "display_name": "Design flow",
+   "level": 2,
+   "score": 0.4673362672328949
+  },
+  {
+   "id": "https://openalex.org/C169590947",
+   "wikidata": "https://www.wikidata.org/wiki/Q47506",
+   "display_name": "Compiler",
+   "level": 2,
+   "score": 0.46619004011154175
+  },
+  {
+   "id": "https://openalex.org/C68387754",
+   "wikidata": "https://www.wikidata.org/wiki/Q7271585",
+   "display_name": "Schedule",
+   "level": 2,
+   "score": 0.44142821431159973
+  },
+  {
+   "id": "https://openalex.org/C79974875",
+   "wikidata": "https://www.wikidata.org/wiki/Q483639",
+   "display_name": "Cloud computing",
+   "level": 2,
+   "score": 0.4393141269683838
+  },
+  {
+   "id": "https://openalex.org/C64260653",
+   "wikidata": "https://www.wikidata.org/wiki/Q1194864",
+   "display_name": "Electronic design automation",
+   "level": 2,
+   "score": 0.41591253876686096
+  },
+  {
+   "id": "https://openalex.org/C115903868",
+   "wikidata": "https://www.wikidata.org/wiki/Q80993",
+   "display_name": "Software engineering",
+   "level": 1,
+   "score": 0.3873184621334076
+  },
+  {
+   "id": "https://openalex.org/C118524514",
+   "wikidata": "https://www.wikidata.org/wiki/Q173212",
+   "display_name": "Computer architecture",
+   "level": 1,
+   "score": 0.3403468728065491
+  },
+  {
+   "id": "https://openalex.org/C149635348",
+   "wikidata": "https://www.wikidata.org/wiki/Q193040",
+   "display_name": "Embedded system",
+   "level": 1,
+   "score": 0.3320322036743164
+  },
+  {
+   "id": "https://openalex.org/C111919701",
+   "wikidata": "https://www.wikidata.org/wiki/Q9135",
+   "display_name": "Operating system",
+   "level": 1,
+   "score": 0.275151789188385
+  },
+  {
+   "id": "https://openalex.org/C2777904410",
+   "wikidata": "https://www.wikidata.org/wiki/Q7397",
+   "display_name": "Software",
+   "level": 2,
+   "score": 0.10476341843605042
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1145/3316781.3326334",
+   "doi": "https://doi.org/10.1145/3316781.3326334",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1145/3316781.3326334",
+   "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3316781.3326334",
+   "source": {
+    "id": "https://openalex.org/S4210231368",
+    "display_name": "ACM/IEEE Design Automation Conference (DAC)",
+    "issn_l": "0738-100X",
+    "issn": [
+     "0738-100X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319798",
+    "host_organization_name": "Association for Computing Machinery",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319798"
+    ],
+    "host_organization_lineage_names": [
+     "Association for Computing Machinery"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Proceedings of the 56th Annual Design Automation Conference 2019",
+   "raw_type": "proceedings-article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1145/3316781.3326334",
+  "doi": "https://doi.org/10.1145/3316781.3326334",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1145/3316781.3326334",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3316781.3326334",
+  "source": {
+   "id": "https://openalex.org/S4210231368",
+   "display_name": "ACM/IEEE Design Automation Conference (DAC)",
+   "issn_l": "0738-100X",
+   "issn": [
+    "0738-100X"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/P4310319798",
+   "host_organization_name": "Association for Computing Machinery",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319798"
+   ],
+   "host_organization_lineage_names": [
+    "Association for Computing Machinery"
+   ],
+   "type": "conference"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Proceedings of the 56th Annual Design Automation Conference 2019",
+  "raw_type": "proceedings-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.7207000255584717,
+   "id": "https://metadata.un.org/sdg/9",
+   "display_name": "Industry, innovation and infrastructure"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G29316538",
+   "display_name": null,
+   "funder_award_id": "(Code 001)",
+   "funder_id": "https://openalex.org/F4320321091",
+   "funder_display_name": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior"
+  },
+  {
+   "id": "https://openalex.org/G8466508375",
+   "display_name": null,
+   "funder_award_id": "HR0011-18-2-0032",
+   "funder_id": "https://openalex.org/F4320332180",
+   "funder_display_name": "Defense Advanced Research Projects Agency"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320309652",
+   "display_name": "University of Michigan",
+   "ror": "https://ror.org/00jmfr291"
+  },
+  {
+   "id": "https://openalex.org/F4320321091",
+   "display_name": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+   "ror": "https://ror.org/00x0ma614"
+  },
+  {
+   "id": "https://openalex.org/F4320332180",
+   "display_name": "Defense Advanced Research Projects Agency",
+   "ror": "https://ror.org/02caytj08"
+  },
+  {
+   "id": "https://openalex.org/F4320332603",
+   "display_name": "University of California, San Diego",
+   "ror": "https://ror.org/0168r3w48"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W2946332877.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W2946332877.grobid-xml"
+ },
+ "referenced_works_count": 11,
+ "referenced_works": [
+  "https://openalex.org/W2023550229",
+  "https://openalex.org/W2114772983",
+  "https://openalex.org/W2125831674",
+  "https://openalex.org/W2150786570",
+  "https://openalex.org/W2535521862",
+  "https://openalex.org/W2583345773",
+  "https://openalex.org/W2790830285",
+  "https://openalex.org/W2884307971",
+  "https://openalex.org/W2900068574",
+  "https://openalex.org/W2905943212",
+  "https://openalex.org/W4247848135"
+ ],
+ "related_works": [
+  "https://openalex.org/W3091001012",
+  "https://openalex.org/W3112095301",
+  "https://openalex.org/W4210480475",
+  "https://openalex.org/W3115167365",
+  "https://openalex.org/W2946216466",
+  "https://openalex.org/W3123559382",
+  "https://openalex.org/W3155254349",
+  "https://openalex.org/W4213265846",
+  "https://openalex.org/W3110895593",
+  "https://openalex.org/W3032914005"
+ ],
+ "abstract_inverted_index": {
+  "We": [
+   0,
+   102
+  ],
+  "describe": [
+   1
+  ],
+  "the": [
+   2,
+   17
+  ],
+  "planned": [
+   3
+  ],
+  "Alpha": [
+   4
+  ],
+  "release": [
+   5
+  ],
+  "of": [
+   6,
+   19,
+   21,
+   39,
+   47,
+   66,
+   115
+  ],
+  "OpenROAD,": [
+   7
+  ],
+  "an": [
+   8
+  ],
+  "open-source": [
+   9,
+   59,
+   64,
+   116
+  ],
+  "end-to-end": [
+   10
+  ],
+  "silicon": [
+   11
+  ],
+  "compiler.": [
+   12
+  ],
+  "OpenROAD": [
+   13
+  ],
+  "will": [
+   14
+  ],
+  "help": [
+   15
+  ],
+  "realize": [
+   16
+  ],
+  "goal": [
+   18
+  ],
+  "\"democratization": [
+   20
+  ],
+  "hardware": [
+   22
+  ],
+  "design\",": [
+   23
+  ],
+  "by": [
+   24
+  ],
+  "reducing": [
+   25
+  ],
+  "cost,": [
+   26
+  ],
+  "expertise,": [
+   27
+  ],
+  "schedule": [
+   28
+  ],
+  "and": [
+   29,
+   46,
+   55,
+   79,
+   87,
+   99,
+   119
+  ],
+  "risk": [
+   30
+  ],
+  "barriers": [
+   31
+  ],
+  "that": [
+   32,
+   68
+  ],
+  "confront": [
+   33
+  ],
+  "system": [
+   34
+  ],
+  "designers": [
+   35
+  ],
+  "today.": [
+   36
+  ],
+  "The": [
+   37,
+   58,
+   82
+  ],
+  "development": [
+   38,
+   114
+  ],
+  "open-source,": [
+   40
+  ],
+  "self-driving": [
+   41
+  ],
+  "design": [
+   42
+  ],
+  "tools": [
+   43,
+   67,
+   89,
+   118
+  ],
+  "is": [
+   44
+  ],
+  "in": [
+   45
+  ],
+  "itself": [
+   48
+  ],
+  "a": [
+   49,
+   62
+  ],
+  "\"moon": [
+   50
+  ],
+  "shot\"": [
+   51
+  ],
+  "with": [
+   52,
+   111
+  ],
+  "numerous": [
+   53
+  ],
+  "technical": [
+   54
+  ],
+  "cultural": [
+   56
+  ],
+  "challenges.": [
+   57
+  ],
+  "flow": [
+   60,
+   83
+  ],
+  "incorporates": [
+   61,
+   85
+  ],
+  "compatible": [
+   63
+  ],
+  "set": [
+   65
+  ],
+  "span": [
+   69
+  ],
+  "logic": [
+   70
+  ],
+  "synthesis,": [
+   71,
+   76
+  ],
+  "floorplanning,": [
+   72
+  ],
+  "placement,": [
+   73
+  ],
+  "clock": [
+   74
+  ],
+  "tree": [
+   75
+  ],
+  "global": [
+   77
+  ],
+  "routing": [
+   78
+  ],
+  "detailed": [
+   80
+  ],
+  "routing.": [
+   81
+  ],
+  "also": [
+   84,
+   103
+  ],
+  "analysis": [
+   86
+  ],
+  "support": [
+   88
+  ],
+  "for": [
+   90
+  ],
+  "static": [
+   91
+  ],
+  "timing": [
+   92
+  ],
+  "analysis,": [
+   93,
+   98
+  ],
+  "parasitic": [
+   94
+  ],
+  "extraction,": [
+   95
+  ],
+  "power": [
+   96
+  ],
+  "integrity": [
+   97
+  ],
+  "cloud": [
+   100
+  ],
+  "deployment.": [
+   101
+  ],
+  "note": [
+   104
+  ],
+  "several": [
+   105
+  ],
+  "observed": [
+   106
+  ],
+  "challenges,": [
+   107
+  ],
+  "or": [
+   108
+  ],
+  "\"lessons": [
+   109
+  ],
+  "learned\",": [
+   110
+  ],
+  "respect": [
+   112
+  ],
+  "to": [
+   113
+  ],
+  "EDA": [
+   117
+  ],
+  "flows.": [
+   120
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2946332877",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 146
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 77
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 53
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 37
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 22
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 25
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 18
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 5
+  }
+ ],
+ "updated_date": "2026-12-04T08:57:22.847569",
+ "created_date": "2019-05-29T00:00:00"
+}

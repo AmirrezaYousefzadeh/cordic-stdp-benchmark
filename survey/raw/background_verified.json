@@ -1,0 +1,646 @@
+{
+ "walther1971unified": {
+  "status": "OK-doi",
+  "doi": "10.1145/1478786.1478840",
+  "summary": {
+   "doi": "10.1145/1478786.1478840",
+   "type": "proceedings-article",
+   "title": "A unified algorithm for elementary functions",
+   "authors": [
+    "J. S. Walther"
+   ],
+   "container": "Proceedings of the May 18-20, 1971, spring joint computer conference on - AFIPS '71 (Spring)",
+   "volume": null,
+   "issue": null,
+   "page": "379",
+   "article-number": null,
+   "published": "1971",
+   "print": "1971",
+   "online": "",
+   "issued": "1971",
+   "publisher": "ACM Press"
+  }
+ },
+ "meher2009cordic": {
+  "status": "OK-doi",
+  "doi": "10.1109/tcsi.2009.2025803",
+  "summary": {
+   "doi": "10.1109/tcsi.2009.2025803",
+   "type": "journal-article",
+   "title": "50 Years of CORDIC: Algorithms, Architectures, and Applications",
+   "authors": [
+    "P.K. Meher",
+    "J. Valls",
+    "Tso-Bing Juang",
+    "K. Sridharan",
+    "K. Maharatna"
+   ],
+   "container": "IEEE Transactions on Circuits and Systems I: Regular Papers",
+   "volume": "56",
+   "issue": "9",
+   "page": "1893-1907",
+   "article-number": null,
+   "published": "2009-9",
+   "print": "2009-9",
+   "online": "",
+   "issued": "2009-9",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+  }
+ },
+ "hu1993angle": {
+  "status": "OK-doi",
+  "doi": "10.1109/12.192217",
+  "summary": {
+   "doi": "10.1109/12.192217",
+   "type": "journal-article",
+   "title": "An angle recoding method for CORDIC algorithm implementation",
+   "authors": [
+    "Y.H. Hu",
+    "S. Naganathan"
+   ],
+   "container": "IEEE Transactions on Computers",
+   "volume": "42",
+   "issue": "1",
+   "page": "99-102",
+   "article-number": null,
+   "published": "1993-1",
+   "print": "1993-1",
+   "online": "",
+   "issued": "1993-1",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+  }
+ },
+ "andraka1998survey": {
+  "status": "OK-doi",
+  "doi": "10.1145/275107.275139",
+  "summary": {
+   "doi": "10.1145/275107.275139",
+   "type": "proceedings-article",
+   "title": "A survey of CORDIC algorithms for FPGA based computers",
+   "authors": [
+    "Ray Andraka"
+   ],
+   "container": "Proceedings of the 1998 ACM/SIGDA sixth international symposium on Field programmable gate arrays  - FPGA '98",
+   "volume": null,
+   "issue": null,
+   "page": "191-200",
+   "article-number": null,
+   "published": "1998",
+   "print": "1998",
+   "online": "",
+   "issued": "1998",
+   "publisher": "ACM Press"
+  }
+ },
+ "muller2016elementary": {
+  "status": "OK-doi",
+  "doi": "10.1007/978-1-4899-7983-4",
+  "summary": {
+   "doi": "10.1007/978-1-4899-7983-4",
+   "type": "book",
+   "title": "Elementary Functions",
+   "authors": [
+    "Jean-Michel Muller"
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "page": null,
+   "article-number": null,
+   "published": "2016",
+   "print": "2016",
+   "online": "",
+   "issued": "2016",
+   "publisher": "Birkhäuser Boston"
+  }
+ },
+ "chen1972automatic": {
+  "status": "OK-doi",
+  "doi": "10.1147/rd.164.0380",
+  "summary": {
+   "doi": "10.1147/rd.164.0380",
+   "type": "journal-article",
+   "title": "Automatic Computation of Exponentials, Logarithms, Ratios and Square Roots",
+   "authors": [
+    "T. C. Chen"
+   ],
+   "container": "IBM Journal of Research and Development",
+   "volume": "16",
+   "issue": "4",
+   "page": "380-388",
+   "article-number": null,
+   "published": "1972-7",
+   "print": "1972-7",
+   "online": "",
+   "issued": "1972-7",
+   "publisher": "IBM"
+  }
+ },
+ "diehl2015unsupervised": {
+  "status": "OK-doi",
+  "doi": "10.3389/fncom.2015.00099",
+  "summary": {
+   "doi": "10.3389/fncom.2015.00099",
+   "type": "journal-article",
+   "title": "Unsupervised learning of digit recognition using spike-timing-dependent plasticity",
+   "authors": [
+    "Peter U. Diehl",
+    "Matthew Cook"
+   ],
+   "container": "Frontiers in Computational Neuroscience",
+   "volume": "9",
+   "issue": null,
+   "page": null,
+   "article-number": null,
+   "published": "2015-8-3",
+   "print": "",
+   "online": "2015-8-3",
+   "issued": "2015-8-3",
+   "publisher": "Frontiers Media SA"
+  }
+ },
+ "izhikevich2003simple": {
+  "status": "OK-doi",
+  "doi": "10.1109/tnn.2003.820440",
+  "summary": {
+   "doi": "10.1109/tnn.2003.820440",
+   "type": "journal-article",
+   "title": "Simple model of spiking neurons",
+   "authors": [
+    "E.M. Izhikevich"
+   ],
+   "container": "IEEE Transactions on Neural Networks",
+   "volume": "14",
+   "issue": "6",
+   "page": "1569-1572",
+   "article-number": null,
+   "published": "2003-11",
+   "print": "2003-11",
+   "online": "",
+   "issued": "2003-11",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+  }
+ },
+ "hodgkin1952quantitative": {
+  "status": "OK-doi",
+  "doi": "10.1113/jphysiol.1952.sp004764",
+  "summary": {
+   "doi": "10.1113/jphysiol.1952.sp004764",
+   "type": "journal-article",
+   "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+   "authors": [
+    "A. L. Hodgkin",
+    "A. F. Huxley"
+   ],
+   "container": "The Journal of Physiology",
+   "volume": "117",
+   "issue": "4",
+   "page": "500-544",
+   "article-number": null,
+   "published": "1952-8-28",
+   "print": "1952-8-28",
+   "online": "1952-8-28",
+   "issued": "1952-8-28",
+   "publisher": "Wiley"
+  }
+ },
+ "brette2005adaptive": {
+  "status": "OK-doi",
+  "doi": "10.1152/jn.00686.2005",
+  "summary": {
+   "doi": "10.1152/jn.00686.2005",
+   "type": "journal-article",
+   "title": "Adaptive Exponential Integrate-and-Fire Model as an Effective Description of Neuronal Activity",
+   "authors": [
+    "Romain Brette",
+    "Wulfram Gerstner"
+   ],
+   "container": "Journal of Neurophysiology",
+   "volume": "94",
+   "issue": "5",
+   "page": "3637-3642",
+   "article-number": null,
+   "published": "2005-11",
+   "print": "2005-11",
+   "online": "",
+   "issued": "2005-11",
+   "publisher": "American Physiological Society"
+  }
+ },
+ "fitzhugh1961impulses": {
+  "status": "OK-doi",
+  "doi": "10.1016/s0006-3495(61)86902-6",
+  "summary": {
+   "doi": "10.1016/s0006-3495(61)86902-6",
+   "type": "journal-article",
+   "title": "Impulses and Physiological States in Theoretical Models of Nerve Membrane",
+   "authors": [
+    "Richard FitzHugh"
+   ],
+   "container": "Biophysical Journal",
+   "volume": "1",
+   "issue": "6",
+   "page": "445-466",
+   "article-number": null,
+   "published": "1961-7",
+   "print": "1961-7",
+   "online": "",
+   "issued": "1961-7",
+   "publisher": "Elsevier BV"
+  }
+ },
+ "hindmarsh1984model": {
+  "status": "OK-doi",
+  "doi": "10.1098/rspb.1984.0024",
+  "summary": {
+   "doi": "10.1098/rspb.1984.0024",
+   "type": "journal-article",
+   "title": "A model of neuronal bursting using three coupled first order differential equations",
+   "authors": [
+    "J. L. Hindmarsh",
+    "R. M. Rose"
+   ],
+   "container": "Proceedings of the Royal Society of London. Series B. Biological Sciences",
+   "volume": "221",
+   "issue": "1222",
+   "page": "87-102",
+   "article-number": null,
+   "published": "1984-3-22",
+   "print": "1984-3-22",
+   "online": "",
+   "issued": "1984-3-22",
+   "publisher": "The Royal Society"
+  }
+ },
+ "morrison2008phenomenological": {
+  "status": "OK-doi",
+  "doi": "10.1007/s00422-008-0233-1",
+  "summary": {
+   "doi": "10.1007/s00422-008-0233-1",
+   "type": "journal-article",
+   "title": "Phenomenological models of synaptic plasticity based on spike timing",
+   "authors": [
+    "Abigail Morrison",
+    "Markus Diesmann",
+    "Wulfram Gerstner"
+   ],
+   "container": "Biological Cybernetics",
+   "volume": "98",
+   "issue": "6",
+   "page": "459-478",
+   "article-number": null,
+   "published": "2008-5-20",
+   "print": "2008-6",
+   "online": "2008-5-20",
+   "issued": "2008-5-20",
+   "publisher": "Springer Science and Business Media LLC"
+  }
+ },
+ "pfister2006triplets": {
+  "status": "OK-doi",
+  "doi": "10.1523/jneurosci.1425-06.2006",
+  "summary": {
+   "doi": "10.1523/jneurosci.1425-06.2006",
+   "type": "journal-article",
+   "title": "Triplets of Spikes in a Model of Spike Timing-Dependent Plasticity",
+   "authors": [
+    "Jean-Pascal Pfister",
+    "Wulfram Gerstner"
+   ],
+   "container": "The Journal of Neuroscience",
+   "volume": "26",
+   "issue": "38",
+   "page": "9673-9682",
+   "article-number": null,
+   "published": "2006-9-20",
+   "print": "2006-9-20",
+   "online": "2006-9-20",
+   "issued": "2006-9-20",
+   "publisher": "Society for Neuroscience"
+  }
+ },
+ "bi1998synaptic": {
+  "status": "OK-doi",
+  "doi": "10.1523/jneurosci.18-24-10464.1998",
+  "summary": {
+   "doi": "10.1523/jneurosci.18-24-10464.1998",
+   "type": "journal-article",
+   "title": "Synaptic Modifications in Cultured Hippocampal Neurons: Dependence on Spike Timing, Synaptic Strength, and Postsynaptic Cell Type",
+   "authors": [
+    "Guo-qiang Bi",
+    "Mu-ming Poo"
+   ],
+   "container": "The Journal of Neuroscience",
+   "volume": "18",
+   "issue": "24",
+   "page": "10464-10472",
+   "article-number": null,
+   "published": "1998-12-15",
+   "print": "1998-12-15",
+   "online": "1998-12-15",
+   "issued": "1998-12-15",
+   "publisher": "Society for Neuroscience"
+  }
+ },
+ "querlioz2013immunity": {
+  "status": "OK-doi",
+  "doi": "10.1109/tnano.2013.2250995",
+  "summary": {
+   "doi": "10.1109/tnano.2013.2250995",
+   "type": "journal-article",
+   "title": "Immunity to Device Variations in a Spiking Neural Network With Memristive Nanodevices",
+   "authors": [
+    "Damien Querlioz",
+    "Olivier Bichler",
+    "Philippe Dollfus",
+    "Christian Gamrat"
+   ],
+   "container": "IEEE Transactions on Nanotechnology",
+   "volume": "12",
+   "issue": "3",
+   "page": "288-295",
+   "article-number": null,
+   "published": "2013-5",
+   "print": "2013-5",
+   "online": "",
+   "issued": "2013-5",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+  }
+ },
+ "hazan2018bindsnet": {
+  "status": "OK-doi",
+  "doi": "10.3389/fninf.2018.00089",
+  "summary": {
+   "doi": "10.3389/fninf.2018.00089",
+   "type": "journal-article",
+   "title": "BindsNET: A Machine Learning-Oriented Spiking Neural Networks Library in Python",
+   "authors": [
+    "Hananel Hazan",
+    "Daniel J. Saunders",
+    "Hassaan Khan",
+    "Devdhar Patel",
+    "Darpan T. Sanghavi",
+    "Hava T. Siegelmann",
+    "Robert Kozma"
+   ],
+   "container": "Frontiers in Neuroinformatics",
+   "volume": "12",
+   "issue": null,
+   "page": null,
+   "article-number": "89",
+   "published": "2018-12-12",
+   "print": "",
+   "online": "2018-12-12",
+   "issued": "2018-12-12",
+   "publisher": "Frontiers Media SA"
+  }
+ },
+ "lecun1998gradient": {
+  "status": "OK-doi",
+  "doi": "10.1109/5.726791",
+  "summary": {
+   "doi": "10.1109/5.726791",
+   "type": "journal-article",
+   "title": "Gradient-based learning applied to document recognition",
+   "authors": [
+    "Y. Lecun",
+    "L. Bottou",
+    "Y. Bengio",
+    "P. Haffner"
+   ],
+   "container": "Proceedings of the IEEE",
+   "volume": "86",
+   "issue": "11",
+   "page": "2278-2324",
+   "article-number": null,
+   "published": "1998",
+   "print": "1998",
+   "online": "",
+   "issued": "1998",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+  }
+ },
+ "davies2018loihi": {
+  "status": "OK-doi",
+  "doi": "10.1109/mm.2018.112130359",
+  "summary": {
+   "doi": "10.1109/mm.2018.112130359",
+   "type": "journal-article",
+   "title": "Loihi: A Neuromorphic Manycore Processor with On-Chip Learning",
+   "authors": [
+    "Mike Davies",
+    "Narayan Srinivasa",
+    "Tsung-Han Lin",
+    "Gautham Chinya",
+    "Yongqiang Cao",
+    "Sri Harsha Choday",
+    "Georgios Dimou",
+    "Prasad Joshi",
+    "Nabil Imam",
+    "Shweta Jain",
+    "Yuyun Liao",
+    "Chit-Kwan Lin",
+    "Andrew Lines",
+    "Ruokun Liu",
+    "Deepak Mathaikutty",
+    "Steven McCoy",
+    "Arnab Paul",
+    "Jonathan Tse",
+    "Guruguhanathan Venkataramanan",
+    "Yi-Hsin Weng",
+    "Andreas Wild",
+    "Yoonseok Yang",
+    "Hong Wang"
+   ],
+   "container": "IEEE Micro",
+   "volume": "38",
+   "issue": "1",
+   "page": "82-99",
+   "article-number": null,
+   "published": "2018-1",
+   "print": "2018-1",
+   "online": "",
+   "issued": "2018-1",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+  }
+ },
+ "jin2010implementing": {
+  "status": "OK-doi",
+  "doi": "10.1109/ijcnn.2010.5596372",
+  "summary": {
+   "doi": "10.1109/ijcnn.2010.5596372",
+   "type": "proceedings-article",
+   "title": "Implementing spike-timing-dependent plasticity on SpiNNaker neuromorphic hardware",
+   "authors": [
+    "Xin Jin",
+    "Alexander Rast",
+    "Francesco Galluppi",
+    "Sergio Davies",
+    "Steve Furber"
+   ],
+   "container": "The 2010 International Joint Conference on Neural Networks (IJCNN)",
+   "volume": null,
+   "issue": null,
+   "page": "1-8",
+   "article-number": null,
+   "published": "2010-7",
+   "print": "2010-7",
+   "online": "",
+   "issued": "2010-7",
+   "publisher": "IEEE"
+  }
+ },
+ "frenkel2019odin": {
+  "status": "OK-doi",
+  "doi": "10.1109/tbcas.2018.2880425",
+  "summary": {
+   "doi": "10.1109/tbcas.2018.2880425",
+   "type": "journal-article",
+   "title": "A 0.086-mm&lt;formula&gt;\n                     &lt;tex&gt;$^2$&lt;/tex&gt;\n                  &lt;/formula&gt; 12.7-pJ/SOP 64k-Synapse 256-Neuron Online-Learning Digital Spiking Neuromorphic Processor in 28nm CMOS",
+   "authors": [
+    "Charlotte Frenkel",
+    "Martin Lefebvre",
+    "Jean-Didier Legat",
+    "David Bol"
+   ],
+   "container": "IEEE Transactions on Biomedical Circuits and Systems",
+   "volume": null,
+   "issue": null,
+   "page": "1-1",
+   "article-number": null,
+   "published": "2018",
+   "print": "2018",
+   "online": "",
+   "issued": "2018",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+  }
+ },
+ "cassidy2011combinational": {
+  "status": "DOI-MISMATCH(an oscillator based true random number generator w | amaki) OK-search",
+  "doi": "10.1109/iscas.2011.5937655",
+  "summary": {
+   "doi": "10.1109/iscas.2011.5937655",
+   "type": "proceedings-article",
+   "title": "A combinational digital logic approach to STDP",
+   "authors": [
+    "Andrew Cassidy",
+    "Andreas G. Andreou",
+    "Julius Georgiou"
+   ],
+   "container": "2011 IEEE International Symposium of Circuits and Systems (ISCAS)",
+   "volume": null,
+   "issue": null,
+   "page": "673-676",
+   "article-number": null,
+   "published": "2011-5",
+   "print": "2011-5",
+   "online": "",
+   "issued": "2011-5",
+   "publisher": "IEEE"
+  }
+ },
+ "heidarpour2016cordic": {
+  "status": "OK-doi",
+  "doi": "10.1109/tcsi.2016.2598161",
+  "summary": {
+   "doi": "10.1109/tcsi.2016.2598161",
+   "type": "journal-article",
+   "title": "A CORDIC Based Digital Hardware For Adaptive Exponential Integrate and Fire Neuron",
+   "authors": [
+    "Moslem Heidarpour",
+    "Arash Ahmadi",
+    "Rashid Rashidzadeh"
+   ],
+   "container": "IEEE Transactions on Circuits and Systems I: Regular Papers",
+   "volume": "63",
+   "issue": "11",
+   "page": "1986-1996",
+   "article-number": null,
+   "published": "2016-11",
+   "print": "2016-11",
+   "online": "",
+   "issued": "2016-11",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+  }
+ },
+ "wang2018pipelined": {
+  "status": "OK-search",
+  "doi": "10.1016/j.mejo.2018.04.013",
+  "summary": {
+   "doi": "10.1016/j.mejo.2018.04.013",
+   "type": "journal-article",
+   "title": "A 1-V to 0.29-V sub-100-pJ/operation ultra-low power fast-convergence CORDIC processor in 0.18-μm CMOS",
+   "authors": [
+    "Chao Wang",
+    "Jianwen Luo",
+    "Jun Zhou"
+   ],
+   "container": "Microelectronics Journal",
+   "volume": "76",
+   "issue": null,
+   "page": "52-62",
+   "article-number": null,
+   "published": "2018-6",
+   "print": "2018-6",
+   "online": "",
+   "issued": "2018-6",
+   "publisher": "Elsevier BV"
+  }
+ },
+ "wang2022izhikevich": {
+  "status": "OK-doi",
+  "doi": "10.1109/tbcas.2022.3191004",
+  "summary": {
+   "doi": "10.1109/tbcas.2022.3191004",
+   "type": "journal-article",
+   "title": "A High-Accuracy and Energy-Efficient CORDIC Based Izhikevich Neuron With Error Suppression and Compensation",
+   "authors": [
+    "Jipeng Wang",
+    "Zixuan Peng",
+    "Yi Zhan",
+    "Yujie Li",
+    "Guoyi Yu",
+    "Kwen-Siong Chong",
+    "Chao Wang"
+   ],
+   "container": "IEEE Transactions on Biomedical Circuits and Systems",
+   "volume": "16",
+   "issue": "5",
+   "page": "807-821",
+   "article-number": null,
+   "published": "2022-10",
+   "print": "2022-10",
+   "online": "",
+   "issued": "2022-10",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+  }
+ },
+ "shalan2020openlane": {
+  "status": "OK-doi",
+  "doi": "10.1145/3400302.3415735",
+  "summary": {
+   "doi": "10.1145/3400302.3415735",
+   "type": "proceedings-article",
+   "title": "Building OpenLANE",
+   "authors": [
+    "Mohamed Shalan",
+    "Tim Edwards"
+   ],
+   "container": "Proceedings of the 39th International Conference on Computer-Aided Design",
+   "volume": null,
+   "issue": null,
+   "page": "1-6",
+   "article-number": null,
+   "published": "2020-11-2",
+   "print": "2020-11-2",
+   "online": "2020-12-17",
+   "issued": "2020-11-2",
+   "publisher": "ACM"
+  }
+ },
+ "ajayi2019openroad": {
+  "status": "DOI-MISMATCH(toward an open source digital flow | ajayi)",
+  "doi": null,
+  "summary": {}
+ }
+}

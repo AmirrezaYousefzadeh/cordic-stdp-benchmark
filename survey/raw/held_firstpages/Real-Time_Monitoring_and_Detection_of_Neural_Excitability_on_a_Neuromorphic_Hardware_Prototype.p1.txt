@@ -1,0 +1,70 @@
+IEEE TRANSACTIONS ON INSTRUMENTATION AND MEASUREMENT, VOL. 75, 2026                                                                                     4003615
+
+
+
+
+       Real-Time Monitoring and Detection of Neural
+              Excitability on a Neuromorphic
+                    Hardware Prototype
+                                      Saeed Haghiri , Mohsen Hayati , and Sohrab Majidifar
+
+   Abstract—Biological neuron models provide a valuable                          aspects such as uncertainty and repeatability, enhances the
+framework for studying complex brain phenomena, including                        understanding of neuromorphic systems.
+the emergence of abnormal excitability, prior to invasive exper-                    Autaptic connections can be modeled using differential
+imental procedures. These models offer safe and controlled
+environments for simulating neuronal dynamics and exploring                      equations [6]. These equations enable real-time monitoring of
+functional hypotheses. To improve the precision and respon-                      the feedback loops induced by autaptic connections, capturing
+siveness of such investigations, implementing neuron models on                   their influence on firing patterns [7].
+real time, brain inspired hardware is essential. In this work,                      There are several studies that contribute to autapse model-
+we present a high speed, measurement oriented neuromorphic                       ing. In [8], memristive autapse integration in spiking neural
+system for real-time monitoring and detection of neuronal
+excitability, with a focus on the role of autaptic feedback. The                 network (SNN) training improves spike precision and tem-
+proposed system is realized on a field programmable gate array                   poral distillation; however, challenges in spike efficiency and
+(FPGA) using a fully multiplierless architecture, integrating                    prediction accuracy persist, and real-time hardware imple-
+a coordinate rotation digital computer (CORDIC) method for                       mentation and scalability remain unresolved. Similarly, [9]
+trigonometric computations and piecewise linear approximations                   investigates a two neuron Hopfield network with memristive
+to reduce computational complexity and hardware costs. Our
+design achieves up to 4× speedup and over 70% reduction in                       autapses, showing expanded dynamic range and chaotic behav-
+hardware resources on both Spartan-3 and Virtex-5 platforms.                     ior, but real-time hardware realization and scalability for larger
+This substantial improvement in hardware efficiency enables                      networks remain open issues.
+faster, more accurate, and higher resolution monitoring and                         In [10], an improved Wilson neuron model with memris-
+detection of abnormal spiking behavior in real time. Further-                    tive autapse exhibits spiking, bursting, and chaotic dynamics,
+more, dynamic validation and energy-based analysis demonstrate
+the influence of autaptic strength on the system’s energy and                    but remains limited in scalability and lacks real-time field
+neural activity. Overall, the developed system offers a scalable,                programmable gate array (FPGA) realization. Similarly, [11]
+real time, and cost-effective platform for neuromorphic instru-                  proposes the memristive autapse coupled neuron model
+mentation aimed at next generation brain inspired monitoring                     (MACNM), showing chaotic and bursting behaviors; however,
+and analysis.                                                                    real-time FPGA implementation and large-scale deployment
+  Index Terms—Autapse based, digital electronic architecture                     are still unresolved. In [12], an improved FitzHugh–Nagumo
+implementation, neuronal excitability, real time.                                (FHN) model with memristive autapse demonstrates spik-
+                                                                                 ing, bursting, and hysteresis, yet despite simulation of a
+                          I. I NTRODUCTION                                       500-neuron network, achieving real-time FPGA implemen-
+                                                                                 tation remains challenging due to scalability and parameter
+N     EURONS are the fundamental building blocks of the
+      nervous system [1]. The complex dynamics of neu-
+ronal excitability drive critical cognitive functions requiring
+                                                                                 tuning requirements for real-world systems.
+                                                                                    In [13], an improved FHN model with chemical autapse
+precise real-time monitoring to capture their behavior [2].                      exhibits spiking, bursting, and hysteretic behaviors in a 200 ×
+Autaptic connections—a unique self-linkage where a neuron                        200 network, yet remains limited to simulations without real-
+synapses with itself—significantly influence excitability by                     world implementation. Similarly, [14] analyzes autapse effects
+providing internal feedback that alters firing patterns and sig-                 on chimera states in an Hindmarsh–Rose (HR) network,
+nal intensity [3], [4]. Real-time monitoring and quantification                  showing dependence on coupling strength and autapse gain,
+of autapse-driven excitability provide critical insights into                    but lacking real-world realization. In [15], memristive autapse
+neural dynamics [5]. Monitoring these autaptic effects with                      in the Morris–Lecar (ML) model induces chaotic dynam-
+high accuracy and low latency, while addressing metrological                     ics and multistability; however, real-world implementation of
+                                                                                 these behaviors is still unresolved. The HR with Autapse
+  Received 1 December 2025; revised 27 January 2026; accepted 30 January         (HRA) model in [16] integrates autaptic feedback for real-
+2026. Date of publication 13 February 2026; date of current version 26 Febru-    time tracking of excitability transitions and multistability, yet
+ary 2026. The Associate Editor coordinating the review process was Dr. Nuria
+Novas. (Corresponding author: Mohsen Hayati.)                                    achieving real-time hardware implementation on high speed
+  Saeed Haghiri and Mohsen Hayati are with Razi University, Kermanshah           FPGA platforms remains a major challenge.
+67144-14971, Iran (e-mail: mohsen hayati@yahoo.com).                                Overall, autapse-based models have improved neuronal
+  Sohrab Majidifar is with Kermanshah University of Technology,
+Kermanshah 67156-85420, Iran.                                                    dynamics and multistability control, yet real time and scalable
+  Digital Object Identifier 10.1109/TIM.2026.3664556                             FPGA implementation remains unresolved.
+             1557-9662 © 2026 IEEE. All rights reserved, including rights for text and data mining, and training of artificial intelligence and
+                       similar technologies. Personal use is permitted, but republication/redistribution requires IEEE permission.
+                                     See https://www.ieee.org/publications/rights/index.html for more information.
+          Authorized licensed use limited to: TU Wien Bibliothek. Downloaded on October 04,2026 at 12:21:41 UTC from IEEE Xplore. Restrictions apply.
+

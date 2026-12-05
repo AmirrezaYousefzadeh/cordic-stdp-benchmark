@@ -1,0 +1,423 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     2
+    ]
+   ],
+   "date-time": "2026-12-02T10:54:32Z",
+   "timestamp": 1796208872328,
+   "version": "4.11.3"
+  },
+  "reference-count": 36,
+  "publisher": "Society for Neuroscience",
+  "issue": "38",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2007,
+       3,
+       20
+      ]
+     ],
+     "date-time": "2007-03-20T00:00:00Z",
+     "timestamp": 1174348800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 181,
+    "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "J. Neurosci."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2006,
+     9,
+     20
+    ]
+   ]
+  },
+  "abstract": "<jats:p>Classical experiments on spike timing-dependent plasticity (STDP) use a protocol based on pairs of presynaptic and postsynaptic spikes repeated at a given frequency to induce synaptic potentiation or depression. Therefore, standard STDP models have expressed the weight change as a function of pairs of presynaptic and postsynaptic spike. Unfortunately, those paired-based STDP models cannot account for the dependence on the repetition frequency of the pairs of spike. Moreover, those STDP models cannot reproduce recent triplet and quadruplet experiments. Here, we examine a triplet rule (i.e., a rule which considers sets of three spikes, i.e., two pre and one post or one pre and two post) and compare it to classical pair-based STDP learning rules. With such a triplet rule, it is possible to fit experimental data from visual cortical slices as well as from hippocampal cultures. Moreover, when assuming stochastic spike trains, the triplet learning rule can be mapped to a Bienenstock–Cooper–Munro learning rule.</jats:p>",
+  "DOI": "10.1523/jneurosci.1425-06.2006",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2006,
+     9,
+     20
+    ]
+   ],
+   "date-time": "2006-09-20T14:01:31Z",
+   "timestamp": 1158760891000
+  },
+  "page": "9673-9682",
+  "source": "Crossref",
+  "is-referenced-by-count": 601,
+  "title": [
+   "Triplets of Spikes in a Model of Spike Timing-Dependent Plasticity"
+  ],
+  "prefix": "10.1523",
+  "volume": "26",
+  "author": [
+   {
+    "given": "Jean-Pascal",
+    "family": "Pfister",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wulfram",
+    "family": "Gerstner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "393",
+  "published-online": {
+   "date-parts": [
+    [
+     2006,
+     9,
+     20
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "2023041303210239000_26.38.9673.1",
+    "first-page": "10137",
+    "article-title": "Dynamical model of long-term synaptic plasticity",
+    "volume": "59",
+    "author": "Abarbanel",
+    "year": "2002",
+    "journal-title": "Proc Natl Acad Sci USA"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/347069a0"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.3",
+    "doi-asserted-by": "crossref",
+    "first-page": "10464",
+    "DOI": "10.1523/JNEUROSCI.18-24-10464.1998",
+    "article-title": "Synaptic modifications in cultured hippocampal neurons: dependence on spike timing, synaptic strength, and postsynaptic cell type",
+    "volume": "18",
+    "author": "Bi",
+    "year": "1998",
+    "journal-title": "J Neurosci"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1146/annurev.neuro.24.1.139"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0031-9384(02)00933-2"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s00422-002-0349-7"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.7",
+    "doi-asserted-by": "crossref",
+    "first-page": "32",
+    "DOI": "10.1523/JNEUROSCI.02-01-00032.1982",
+    "article-title": "Theory of the development of neuron selectivity: orientation specificity and binocular interaction in visual cortex",
+    "volume": "2",
+    "author": "Bienenstock",
+    "year": "1982",
+    "journal-title": "J Neurosci"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/089976604773135041"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.9",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Cooper LN Intrator N Blais BS Shouval HZ (2004) Theory of cortical plasticity, Chap 3 (World Scientific, Singapore).",
+    "DOI": "10.1142/5462"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.89.10.4363"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/416433a"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nature03366"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1152/jn.00910.2005"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/383076a0"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.15",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Gerstner W Kistler WK (2002) Spiking neuron models. (Cambridge UP, Cambridge).",
+    "DOI": "10.1017/CBO9780511815706"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0893-6080(05)80003-6"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/089976603321891783"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.18",
+    "doi-asserted-by": "crossref",
+    "first-page": "507",
+    "DOI": "10.1152/jn.2002.88.1.507",
+    "article-title": "A model of spike-timing dependent plasticity: one or two coincidence detectors",
+    "volume": "88",
+    "author": "Karmarkar",
+    "year": "2002",
+    "journal-title": "J Neurophysiology"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1103/PhysRevE.59.4498"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/381526a0"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/089976600300015844"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.86.23.9574"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nn0705-839"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0896-6273(01)00364-6"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.2845577"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.275.5297.213"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.27",
+    "unstructured": "Pfister JP Gerstner W (2006) in Advances in neural information processing systems, Chap 18, Beyond pair-based stdp: a phenomenologicalrule for spike triplet and frequency effects, eds Weiss Y Schölkopf B Platt J (MIT, Cambridge, MA), pp 1083–1090."
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/089976601750541787"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/089976601300014628"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.152343099"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0896-6273(01)00542-6"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/78829"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.33",
+    "doi-asserted-by": "crossref",
+    "first-page": "8812",
+    "DOI": "10.1523/JNEUROSCI.20-23-08812.2000",
+    "article-title": "Stable Hebbian learning from spike timing-dependent plasticity",
+    "volume": "20",
+    "author": "van Rossum",
+    "year": "2000",
+    "journal-title": "J Neurosci"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nn1387"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.35",
+    "doi-asserted-by": "crossref",
+    "first-page": "8558",
+    "DOI": "10.1523/JNEUROSCI.23-24-08558.2003",
+    "article-title": "Supralinear CA2+ influx into dendritic tufts of layer 2/3 neocortical pyramidal neurons in vitro and in vivo",
+    "volume": "23",
+    "author": "Waters",
+    "year": "2003",
+    "journal-title": "J Neurosci"
+   },
+   {
+    "key": "2023041303210239000_26.38.9673.36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/25665"
+   }
+  ],
+  "container-title": [
+   "The Journal of Neuroscience"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://syndication.highwire.org/content/doi/10.1523/JNEUROSCI.1425-06.2006",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     13
+    ]
+   ],
+   "date-time": "2023-04-13T13:36:09Z",
+   "timestamp": 1681392969000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.jneurosci.org/lookup/doi/10.1523/JNEUROSCI.1425-06.2006"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2006,
+     9,
+     20
+    ]
+   ]
+  },
+  "references-count": 36,
+  "journal-issue": {
+   "issue": "38",
+   "published-online": {
+    "date-parts": [
+     [
+      2006,
+      9,
+      20
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2006,
+      9,
+      20
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1523/JNEUROSCI.1425-06.2006"
+  ],
+  "URL": "https://doi.org/10.1523/jneurosci.1425-06.2006",
+  "relation": {},
+  "ISSN": [
+   "0270-6474",
+   "1529-2401"
+  ],
+  "issn-type": [
+   {
+    "value": "0270-6474",
+    "type": "print"
+   },
+   {
+    "value": "1529-2401",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2006,
+     9,
+     20
+    ]
+   ]
+  }
+ }
+}

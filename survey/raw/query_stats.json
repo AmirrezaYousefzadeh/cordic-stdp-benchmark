@@ -1,0 +1,1733 @@
+{
+ "openalex": [
+  {
+   "cordic_visible": 16,
+   "kept": 14,
+   "kept_new": 5,
+   "kept_new_list": [
+    "10.1016/j.ijepes.2026.112106",
+    "10.1016/j.vlsi.2026.102921",
+    "10.1109/tencon61640.2024.10902968",
+    "10.1371/journal.pone.0327595",
+    "10.5954/icarob.2018.os9-3"
+   ],
+   "id": "Q01",
+   "label": "CORDIC spiking neural network",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:spiking neural network,from_publication_date:2008-01-01",
+   "hits": 16,
+   "retrieved": 16
+  },
+  {
+   "cordic_visible": 21,
+   "kept": 19,
+   "kept_new": 10,
+   "kept_new_list": [
+    "10.1016/j.rineng.2026.111810",
+    "10.1016/j.vlsi.2026.102921",
+    "10.1109/access.2026.3662681",
+    "10.1109/fpl.2009.5272558",
+    "10.1109/icecs202256217.2022.9970933",
+    "10.1109/tcsi.2024.3503421",
+    "10.1109/tencon61640.2024.10902968",
+    "10.1371/journal.pone.0327595",
+    "10.5220/0006499102470254",
+    "10.5954/icarob.2018.os9-3"
+   ],
+   "id": "Q02",
+   "label": "CORDIC spiking neuron",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:spiking neuron,from_publication_date:2008-01-01",
+   "hits": 21,
+   "retrieved": 21
+  },
+  {
+   "cordic_visible": 23,
+   "kept": 20,
+   "kept_new": 12,
+   "kept_new_list": [
+    "10.1016/j.ijepes.2026.112106",
+    "10.1016/j.rineng.2026.111810",
+    "10.1016/j.vlsi.2026.102921",
+    "10.1038/s41598-025-01876-5",
+    "10.1109/access.2026.3662681",
+    "10.1109/icecs202256217.2022.9970933",
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2026.3736430",
+    "10.1109/tetci.2023.3300176",
+    "10.1371/journal.pone.0327595"
+   ],
+   "id": "Q03",
+   "label": "CORDIC neuromorphic",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:neuromorphic,from_publication_date:2008-01-01",
+   "hits": 23,
+   "retrieved": 23
+  },
+  {
+   "cordic_visible": 7,
+   "kept": 5,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "Q04",
+   "label": "CORDIC STDP",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:STDP,from_publication_date:2008-01-01",
+   "hits": 7,
+   "retrieved": 7
+  },
+  {
+   "cordic_visible": 5,
+   "kept": 4,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "Q05",
+   "label": "CORDIC spike-timing-dependent plasticity",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:spike timing dependent plasticity,from_publication_date:2008-01-01",
+   "hits": 5,
+   "retrieved": 5
+  },
+  {
+   "cordic_visible": 10,
+   "kept": 9,
+   "kept_new": 6,
+   "kept_new_list": [
+    "10.1016/j.ijepes.2026.112106",
+    "10.1038/s41598-025-01876-5",
+    "10.1109/access.2026.3662681",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004"
+   ],
+   "id": "Q06",
+   "label": "CORDIC Izhikevich",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:Izhikevich,from_publication_date:2008-01-01",
+   "hits": 10,
+   "retrieved": 10
+  },
+  {
+   "cordic_visible": 10,
+   "kept": 10,
+   "kept_new": 7,
+   "kept_new_list": [
+    "10.1007/978-3-642-34475-6_30",
+    "10.1109/tencon61640.2024.10902968",
+    "10.1109/tvlsi.2023.3296057",
+    "10.3389/conf.neuro.11.2009.08.109",
+    "10.5220/0004152605220528",
+    "10.5220/0006499102470254",
+    "10.5954/icarob.2018.os9-3"
+   ],
+   "id": "Q07",
+   "label": "CORDIC Hodgkin-Huxley",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:Hodgkin Huxley,from_publication_date:2008-01-01",
+   "hits": 10,
+   "retrieved": 10
+  },
+  {
+   "cordic_visible": 4,
+   "kept": 4,
+   "kept_new": 4,
+   "kept_new_list": [
+    "10.1016/j.vlsi.2026.102921",
+    "10.1109/icecs202256217.2022.9970933",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/tcsi.2016.2598161"
+   ],
+   "id": "Q08",
+   "label": "CORDIC adaptive exponential integrate-and-fire",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:adaptive exponential integrate and fire,from_publication_date:2008-01-01",
+   "hits": 4,
+   "retrieved": 4
+  },
+  {
+   "cordic_visible": 3,
+   "kept": 3,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1371/journal.pone.0327595"
+   ],
+   "id": "Q09",
+   "label": "CORDIC FitzHugh-Nagumo",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:FitzHugh Nagumo,from_publication_date:2008-01-01",
+   "hits": 3,
+   "retrieved": 3
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 2,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/mwscas53549.2025.11244595"
+   ],
+   "id": "Q10",
+   "label": "CORDIC Hindmarsh-Rose",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:Hindmarsh Rose,from_publication_date:2008-01-01",
+   "hits": 2,
+   "retrieved": 2
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 2,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1109/access.2024.3417613",
+    "10.1109/tcsii.2022.3187623"
+   ],
+   "id": "Q11",
+   "label": "CORDIC Morris-Lecar",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:Morris Lecar,from_publication_date:2008-01-01",
+   "hits": 2,
+   "retrieved": 2
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 2,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/access.2024.3417613"
+   ],
+   "id": "Q12",
+   "label": "CORDIC Wilson neuron",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:Wilson neuron,from_publication_date:2008-01-01",
+   "hits": 2,
+   "retrieved": 2
+  },
+  {
+   "cordic_visible": 3,
+   "kept": 1,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/tbcas.2019.2953631"
+   ],
+   "id": "Q13",
+   "label": "CORDIC astrocyte",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:astrocyte,from_publication_date:2008-01-01",
+   "hits": 3,
+   "retrieved": 3
+  },
+  {
+   "cordic_visible": 36,
+   "kept": 30,
+   "kept_new": 19,
+   "kept_new_list": [
+    "10.1007/978-3-642-34475-6_30",
+    "10.1016/j.rineng.2026.111810",
+    "10.1016/j.vlsi.2026.102921",
+    "10.1109/access.2024.3417613",
+    "10.1109/fpl.2009.5272558",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tcsi.2024.3503421",
+    "10.1109/tcsii.2022.3187623",
+    "10.1109/tencon61640.2024.10902968",
+    "10.1109/tetci.2023.3300176",
+    "10.1109/tvlsi.2023.3296057",
+    "10.3389/conf.neuro.11.2009.08.109",
+    "10.5220/0004152605220528",
+    "10.5220/0006499102470254",
+    "10.5954/icarob.2018.os9-3"
+   ],
+   "id": "Q14",
+   "label": "CORDIC neuron model FPGA",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:neuron model FPGA,from_publication_date:2008-01-01",
+   "hits": 36,
+   "retrieved": 36
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "Q15",
+   "label": "CORDIC leaky integrate-and-fire",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:leaky integrate and fire,from_publication_date:2008-01-01",
+   "hits": 1,
+   "retrieved": 1
+  },
+  {
+   "cordic_visible": 3,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "Q16",
+   "label": "CORDIC synapse",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:synapse,from_publication_date:2008-01-01",
+   "hits": 3,
+   "retrieved": 3
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "Q17",
+   "label": "CORDIC central pattern generator",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:central pattern generator,from_publication_date:2008-01-01",
+   "hits": 1,
+   "retrieved": 1
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "Q18",
+   "label": "CORDIC cerebellar",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:cerebellar,from_publication_date:2008-01-01",
+   "hits": 1,
+   "retrieved": 1
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "Q19",
+   "label": "CORDIC neural population FPGA",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:neural population FPGA,from_publication_date:2008-01-01",
+   "hits": 0,
+   "retrieved": 0
+  },
+  {
+   "cordic_visible": 5,
+   "kept": 5,
+   "kept_new": 3,
+   "kept_new_list": [
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/tcsi.2024.3503421",
+    "10.1109/tetci.2023.3300176"
+   ],
+   "id": "Q20",
+   "label": "multiplierless CORDIC neuron",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:multiplierless neuron,from_publication_date:2008-01-01",
+   "hits": 5,
+   "retrieved": 5
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 2,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1016/j.rineng.2026.111810"
+   ],
+   "id": "Q21",
+   "label": "CORDIC Rulkov",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:Rulkov,from_publication_date:2008-01-01",
+   "hits": 2,
+   "retrieved": 2
+  },
+  {
+   "cordic_visible": 6,
+   "kept": 2,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1016/j.rineng.2026.111810"
+   ],
+   "id": "Q22",
+   "label": "CORDIC memristive / memristor",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:memristive OR memristor,from_publication_date:2008-01-01",
+   "hits": 6,
+   "retrieved": 6
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "Q23",
+   "label": "CORDIC glia / glial / neuro-glial",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:glia OR glial OR neuroglial,from_publication_date:2008-01-01",
+   "hits": 1,
+   "retrieved": 1
+  },
+  {
+   "cordic_visible": 5,
+   "kept": 2,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1016/j.rineng.2026.111810"
+   ],
+   "id": "Q24",
+   "label": "CORDIC bursting",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:bursting,from_publication_date:2008-01-01",
+   "hits": 5,
+   "retrieved": 5
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "Q25",
+   "label": "CORDIC retina / retinal",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:retina OR retinal,from_publication_date:2008-01-01",
+   "hits": 0,
+   "retrieved": 0
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "Q26",
+   "label": "CORDIC hippocampus / hippocampal",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:hippocampus OR hippocampal,from_publication_date:2008-01-01",
+   "hits": 0,
+   "retrieved": 0
+  },
+  {
+   "cordic_visible": 6,
+   "kept": 6,
+   "kept_new": 4,
+   "kept_new_list": [
+    "10.1016/j.vlsi.2026.102921",
+    "10.1109/icecs202256217.2022.9970933",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/tcsi.2016.2598161"
+   ],
+   "id": "Q27",
+   "label": "CORDIC integrate-and-fire",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:integrate and fire,from_publication_date:2008-01-01",
+   "hits": 6,
+   "retrieved": 6
+  },
+  {
+   "cordic_visible": 9,
+   "kept": 7,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1016/j.ijepes.2026.112106"
+   ],
+   "id": "Q28",
+   "label": "CORDIC synaptic / plasticity",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:synaptic OR plasticity,from_publication_date:2008-01-01",
+   "hits": 9,
+   "retrieved": 9
+  },
+  {
+   "cordic_visible": 27,
+   "kept": 23,
+   "kept_new": 12,
+   "kept_new_list": [
+    "10.1016/j.ijepes.2026.112106",
+    "10.1016/j.rineng.2026.111810",
+    "10.1016/j.vlsi.2026.102921",
+    "10.1109/access.2026.3662681",
+    "10.1109/csci58124.2022.00080",
+    "10.1109/fpl.2009.5272558",
+    "10.1109/icecs202256217.2022.9970933",
+    "10.1109/tcsi.2024.3503421",
+    "10.1109/tencon61640.2024.10902968",
+    "10.1371/journal.pone.0327595",
+    "10.5220/0006499102470254",
+    "10.5954/icarob.2018.os9-3"
+   ],
+   "id": "Q29",
+   "label": "CORDIC spike",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:spike,from_publication_date:2008-01-01",
+   "hits": 27,
+   "retrieved": 27
+  },
+  {
+   "cordic_visible": 40,
+   "kept": 29,
+   "kept_new": 18,
+   "kept_new_list": [
+    "10.1007/978-3-642-34475-6_30",
+    "10.1016/j.ijepes.2026.112106",
+    "10.1016/j.vlsi.2026.102921",
+    "10.1038/s41598-025-01876-5",
+    "10.1109/access.2026.3662681",
+    "10.1109/csci58124.2022.00080",
+    "10.1109/icecs202256217.2022.9970933",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/mwscas47672.2021.9531702",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2019.2953631",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tcsi.2026.3736430",
+    "10.1109/tencon61640.2024.10902968",
+    "10.1371/journal.pone.0327595",
+    "10.5220/0006499102470254",
+    "10.5954/icarob.2018.os9-3"
+   ],
+   "id": "Q30",
+   "label": "CORDIC biological / bio-inspired / brain-inspired / biomimetic",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:biological OR biologically OR bioinspired OR \"bio-inspired\" OR \"brain-inspired\" OR biomimetic,from_publication_date:2008-01-01",
+   "hits": 40,
+   "retrieved": 40
+  },
+  {
+   "cordic_visible": 5,
+   "kept": 4,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1007/978-3-642-34475-6_30",
+    "10.5954/icarob.2018.os9-3"
+   ],
+   "id": "Q31",
+   "label": "CORDIC thalamic / basal ganglia / cortical / Purkinje",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:thalamic OR thalamocortical OR \"basal ganglia\" OR cortical OR Purkinje OR cerebellum,from_publication_date:2008-01-01",
+   "hits": 5,
+   "retrieved": 5
+  },
+  {
+   "cordic_visible": 61,
+   "kept": 39,
+   "kept_new": 26,
+   "kept_new_list": [
+    "10.1007/978-3-642-34475-6_30",
+    "10.1016/j.rineng.2026.111810",
+    "10.1016/j.vlsi.2026.102921",
+    "10.1038/s41598-025-01876-5",
+    "10.1109/access.2024.3417613",
+    "10.1109/access.2026.3662681",
+    "10.1109/fpl.2009.5272558",
+    "10.1109/icecs202256217.2022.9970933",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/mwscas53549.2025.11244595",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tcsi.2024.3503421",
+    "10.1109/tcsi.2026.3736430",
+    "10.1109/tcsii.2022.3187623",
+    "10.1109/tencon61640.2024.10902968",
+    "10.1109/tetci.2023.3300176",
+    "10.1109/tvlsi.2023.3296057",
+    "10.1371/journal.pone.0327595",
+    "10.3389/conf.neuro.11.2009.08.109",
+    "10.5220/0004152605220528",
+    "10.5220/0006499102470254",
+    "10.5954/icarob.2018.os9-3"
+   ],
+   "id": "Q32",
+   "label": "CORDIC neuron (superset)",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:neuron,from_publication_date:2008-01-01",
+   "hits": 61,
+   "retrieved": 61
+  },
+  {
+   "cordic_visible": 63,
+   "kept": 40,
+   "kept_new": 27,
+   "kept_new_list": [
+    "10.1007/978-3-642-34475-6_30",
+    "10.1016/j.rineng.2026.111810",
+    "10.1016/j.vlsi.2026.102921",
+    "10.1038/s41598-025-01876-5",
+    "10.1109/access.2024.3417613",
+    "10.1109/access.2026.3662681",
+    "10.1109/csci58124.2022.00080",
+    "10.1109/fpl.2009.5272558",
+    "10.1109/icecs202256217.2022.9970933",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/mwscas53549.2025.11244595",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tcsi.2024.3503421",
+    "10.1109/tcsi.2026.3736430",
+    "10.1109/tcsii.2022.3187623",
+    "10.1109/tencon61640.2024.10902968",
+    "10.1109/tetci.2023.3300176",
+    "10.1109/tvlsi.2023.3296057",
+    "10.1371/journal.pone.0327595",
+    "10.3389/conf.neuro.11.2009.08.109",
+    "10.5220/0004152605220528",
+    "10.5220/0006499102470254",
+    "10.5954/icarob.2018.os9-3"
+   ],
+   "id": "Q33",
+   "label": "CORDIC neuronal / neurons / neural oscillator etc. (superset 'neuronal OR neurons')",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:neuronal OR neurons,from_publication_date:2008-01-01",
+   "hits": 63,
+   "retrieved": 63
+  },
+  {
+   "cordic_visible": 147,
+   "kept": 24,
+   "kept_new": 14,
+   "kept_new_list": [
+    "10.1007/978-3-642-34475-6_30",
+    "10.1016/j.ijepes.2026.112106",
+    "10.1016/j.vlsi.2026.102921",
+    "10.1038/s41598-025-01876-5",
+    "10.1109/csci58124.2022.00080",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tcsi.2026.3736430",
+    "10.1109/tencon61640.2024.10902968",
+    "10.1109/tetci.2023.3300176",
+    "10.1371/journal.pone.0327595",
+    "10.5220/0004152605220528",
+    "10.5954/icarob.2018.os9-3"
+   ],
+   "id": "Q34",
+   "label": "CORDIC neural (superset; also returns the non-spiking neural-network field)",
+   "filter": "title_and_abstract.search.exact:cordic,title_and_abstract.search:neural,from_publication_date:2008-01-01",
+   "hits": 147,
+   "retrieved": 147
+  },
+  {
+   "cordic_visible": 35,
+   "kept": 24,
+   "kept_new": 12,
+   "kept_new_list": [
+    "10.1038/s41598-025-01876-5",
+    "10.1109/access.2024.3417613",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tcsi.2026.3736430",
+    "10.1109/tcsii.2022.3187623",
+    "10.1109/tetci.2023.3300176",
+    "10.1109/tvlsi.2023.3296057",
+    "10.1371/journal.pone.0327595"
+   ],
+   "id": "Q35",
+   "label": "\"coordinate rotation digital computer\" + (neuron OR spiking OR neuromorphic OR synapse OR synaptic)",
+   "filter": "title_and_abstract.search:\"coordinate rotation digital computer\" (neuron OR spiking OR neuromorphic OR synapse OR synaptic),from_publication_date:2008-01-01",
+   "hits": 35,
+   "retrieved": 35
+  }
+ ],
+ "s2": [
+  {
+   "cordic_visible": 6,
+   "kept": 6,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "S01",
+   "endpoint": "paper/search",
+   "query": "CORDIC spiking neural network",
+   "hits": 28636,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 13,
+   "kept": 13,
+   "kept_new": 6,
+   "kept_new_list": [
+    "10.1109/access.2026.3662681",
+    "10.1109/icecs202256217.2022.9970933",
+    "10.1109/tcsi.2024.3503421",
+    "10.1109/tencon61640.2024.10902968",
+    "10.1371/journal.pone.0327595",
+    "10.5220/0006499102470254"
+   ],
+   "id": "S02",
+   "endpoint": "paper/search",
+   "query": "CORDIC spiking neuron",
+   "hits": 99193,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 20,
+   "kept": 19,
+   "kept_new": 10,
+   "kept_new_list": [
+    "10.1016/j.ijepes.2026.112106",
+    "10.1038/s41598-025-01876-5",
+    "10.1109/access.2026.3662681",
+    "10.1109/icecs202256217.2022.9970933",
+    "10.1109/iscas45731.2020.9180463",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2026.3736430",
+    "10.1109/tetci.2023.3300176",
+    "10.1371/journal.pone.0327595"
+   ],
+   "id": "S03",
+   "endpoint": "paper/search",
+   "query": "CORDIC neuromorphic",
+   "hits": 542427,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 6,
+   "kept": 6,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/iscas45731.2020.9180463"
+   ],
+   "id": "S04",
+   "endpoint": "paper/search",
+   "query": "CORDIC STDP",
+   "hits": 518330,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 17,
+   "kept": 12,
+   "kept_new": 9,
+   "kept_new_list": [
+    "10.1016/j.ijepes.2026.112106",
+    "10.1038/s41598-025-01876-5",
+    "10.1109/access.2026.3662681",
+    "10.1109/iscas45731.2020.9180463",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tvlsi.2023.3296057"
+   ],
+   "id": "S06",
+   "endpoint": "paper/search",
+   "query": "CORDIC Izhikevich",
+   "hits": 515624,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 7,
+   "kept": 8,
+   "kept_new": 5,
+   "kept_new_list": [
+    "10.1007/978-3-642-34475-6_30",
+    "10.1109/tencon61640.2024.10902968",
+    "10.1109/tvlsi.2023.3296057",
+    "10.5220/0004152605220528",
+    "10.5220/0006499102470254"
+   ],
+   "id": "S07",
+   "endpoint": "paper/search",
+   "query": "CORDIC Hodgkin-Huxley",
+   "hits": 7600,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 3,
+   "kept": 3,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1371/journal.pone.0327595"
+   ],
+   "id": "S09",
+   "endpoint": "paper/search",
+   "query": "CORDIC FitzHugh-Nagumo",
+   "hits": 4252,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 2,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/mwscas53549.2025.11244595"
+   ],
+   "id": "S10",
+   "endpoint": "paper/search",
+   "query": "CORDIC Hindmarsh-Rose",
+   "hits": 32809,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 2,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1109/access.2024.3417613",
+    "10.1109/tcsii.2022.3187623"
+   ],
+   "id": "S11",
+   "endpoint": "paper/search",
+   "query": "CORDIC Morris-Lecar",
+   "hits": 2336,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 4,
+   "kept": 4,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1109/access.2024.3417613",
+    "10.1109/tcsi.2016.2598161"
+   ],
+   "id": "S12",
+   "endpoint": "paper/search",
+   "query": "CORDIC Wilson neuron",
+   "hits": 81608,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 1,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/tbcas.2019.2953631"
+   ],
+   "id": "S13",
+   "endpoint": "paper/search",
+   "query": "CORDIC astrocyte",
+   "hits": 609558,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 31,
+   "kept": 25,
+   "kept_new": 17,
+   "kept_new_list": [
+    "10.1007/978-3-642-34475-6_30",
+    "10.1038/s41598-025-01876-5",
+    "10.1109/access.2024.3417613",
+    "10.1109/fpl.2009.5272558",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/iscas45731.2020.9180463",
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tcsi.2024.3503421",
+    "10.1109/tcsii.2022.3187623",
+    "10.1109/tetci.2023.3300176",
+    "10.1109/tvlsi.2023.3296057",
+    "10.5220/0004152605220528",
+    "10.5220/0006499102470254"
+   ],
+   "id": "S14",
+   "endpoint": "paper/search",
+   "query": "CORDIC neuron model FPGA",
+   "hits": 13892,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "S16",
+   "endpoint": "paper/search",
+   "query": "CORDIC synapse",
+   "hits": 639130,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "S17",
+   "endpoint": "paper/search",
+   "query": "CORDIC central pattern generator",
+   "hits": 12577,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "S18",
+   "endpoint": "paper/search",
+   "query": "CORDIC cerebellar",
+   "hits": 637315,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 46,
+   "kept": 41,
+   "kept_new": 26,
+   "kept_new_list": [
+    "10.1007/978-3-642-34475-6_30",
+    "10.1016/j.ijepes.2026.112106",
+    "10.1038/s41598-025-01876-5",
+    "10.1109/access.2024.3417613",
+    "10.1109/access.2026.3662681",
+    "10.1109/csci58124.2022.00080",
+    "10.1109/fpl.2009.5272558",
+    "10.1109/icecs202256217.2022.9970933",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/iscas45731.2020.9180463",
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/mwscas53549.2025.11244595",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2019.2953631",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tcsi.2024.3503421",
+    "10.1109/tcsi.2026.3736430",
+    "10.1109/tcsii.2022.3187623",
+    "10.1109/tencon61640.2024.10902968",
+    "10.1109/tetci.2023.3300176",
+    "10.1109/tvlsi.2023.3296057",
+    "10.1371/journal.pone.0327595",
+    "10.5220/0004152605220528",
+    "10.5220/0006499102470254"
+   ],
+   "id": "SB1",
+   "endpoint": "paper/search/bulk",
+   "query": "cordic + (spiking | neuromorphic | stdp | izhikevich | hodgkin | \"integrate and fire\" | fitzhugh | hindmarsh | \"morris lecar\" | rulkov | astrocyte | synapse | synaptic | plasticity | neuron | neurons | neuronal) + (fpga | vlsi | asic | multiplierless | \"field programmable\" | verilog | \"hardware implementation\" | \"digital implementation\" | \"digital hardware\" | \"digital realization\" | \"digital design\")",
+   "hits": 107,
+   "retrieved": 107
+  },
+  {
+   "cordic_visible": 30,
+   "kept": 25,
+   "kept_new": 13,
+   "kept_new_list": [
+    "10.1038/s41598-025-01876-5",
+    "10.1109/access.2024.3417613",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/iscas45731.2020.9180463",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tcsi.2026.3736430",
+    "10.1109/tcsii.2022.3187623",
+    "10.1109/tetci.2023.3300176",
+    "10.1109/tvlsi.2023.3296057",
+    "10.1371/journal.pone.0327595"
+   ],
+   "id": "SB2",
+   "endpoint": "paper/search/bulk",
+   "query": "\"coordinate rotation digital computer\" + (spiking | neuromorphic | neuron | neurons | neuronal | synapse | synaptic | stdp)",
+   "hits": 33,
+   "retrieved": 33
+  }
+ ],
+ "crossref": [
+  {
+   "cordic_visible": 2,
+   "kept": 2,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "C01",
+   "query": "CORDIC spiking neural network",
+   "hits": 1594403,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 3,
+   "kept": 2,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/mwscas53549.2025.11244595"
+   ],
+   "id": "C02",
+   "query": "CORDIC spiking neuron",
+   "hits": 51820,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 34,
+   "kept": 3,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1016/j.ijepes.2026.112106",
+    "10.1109/access.2026.3662681"
+   ],
+   "id": "C03",
+   "query": "CORDIC neuromorphic",
+   "hits": 13911,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 39,
+   "kept": 6,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/iscas45731.2020.9180463"
+   ],
+   "id": "C04",
+   "query": "CORDIC STDP",
+   "hits": 1539,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "C05",
+   "query": "CORDIC spike-timing-dependent plasticity",
+   "hits": 552165,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 50,
+   "kept": 9,
+   "kept_new": 6,
+   "kept_new_list": [
+    "10.1016/j.ijepes.2026.112106",
+    "10.1109/access.2026.3662681",
+    "10.1109/iscas45731.2020.9180463",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004"
+   ],
+   "id": "C06",
+   "query": "CORDIC Izhikevich",
+   "hits": 1161,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 2,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1109/tvlsi.2023.3296057",
+    "10.5220/0004152605220528"
+   ],
+   "id": "C07",
+   "query": "CORDIC Hodgkin-Huxley",
+   "hits": 27556,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 7,
+   "kept": 3,
+   "kept_new": 3,
+   "kept_new_list": [
+    "10.1109/icecs202256217.2022.9970933",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/tcsi.2016.2598161"
+   ],
+   "id": "C08",
+   "query": "CORDIC adaptive exponential integrate-and-fire",
+   "hits": 618581,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 2,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/mpcon69668.2026.11509024"
+   ],
+   "id": "C09",
+   "query": "CORDIC FitzHugh-Nagumo",
+   "hits": 4873,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 1,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/mwscas53549.2025.11244595"
+   ],
+   "id": "C10",
+   "query": "CORDIC Hindmarsh-Rose",
+   "hits": 79334,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 1,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/access.2024.3417613"
+   ],
+   "id": "C11",
+   "query": "CORDIC Morris-Lecar",
+   "hits": 98559,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 46,
+   "kept": 12,
+   "kept_new": 11,
+   "kept_new_list": [
+    "10.1109/access.2024.3417613",
+    "10.1109/access.2026.3662681",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/mwscas53549.2025.11244595",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tcsi.2026.3736430",
+    "10.1109/tvlsi.2023.3296057"
+   ],
+   "id": "C12",
+   "query": "CORDIC Wilson neuron",
+   "hits": 251658,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 26,
+   "kept": 1,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/tbcas.2019.2953631"
+   ],
+   "id": "C13",
+   "query": "CORDIC astrocyte",
+   "hits": 9161,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 83,
+   "kept": 7,
+   "kept_new": 6,
+   "kept_new_list": [
+    "10.1109/access.2024.3417613",
+    "10.1109/iscas45731.2020.9180463",
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/newcas.2018.8585485",
+    "10.5220/0004152605220528",
+    "10.5220/0006499102470254"
+   ],
+   "id": "C14",
+   "query": "CORDIC neuron model FPGA",
+   "hits": 2520861,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "C15",
+   "query": "CORDIC leaky integrate-and-fire",
+   "hits": 151544,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 10,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "C16",
+   "query": "CORDIC synapse",
+   "hits": 11975,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 7,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "C17",
+   "query": "CORDIC central pattern generator",
+   "hits": 871066,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 83,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "id": "C18",
+   "query": "CORDIC cerebellar",
+   "hits": 23926,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 99,
+   "kept": 3,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/iscas45731.2020.9180463"
+   ],
+   "id": "C19",
+   "query": "CORDIC neural population FPGA",
+   "hits": 1288255,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 58,
+   "kept": 13,
+   "kept_new": 11,
+   "kept_new_list": [
+    "10.1109/access.2026.3662681",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/mwscas53549.2025.11244595",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tcsi.2026.3736430",
+    "10.1109/tetci.2023.3300176",
+    "10.1109/tvlsi.2023.3296057"
+   ],
+   "id": "C20",
+   "query": "multiplierless CORDIC neuron",
+   "hits": 39750,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 34,
+   "kept": 12,
+   "kept_new": 10,
+   "kept_new_list": [
+    "10.1109/access.2026.3662681",
+    "10.1109/icta53157.2021.9661975",
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/mwscas53549.2025.11244595",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tcsi.2026.3736430",
+    "10.1109/tvlsi.2023.3296057"
+   ],
+   "id": "C21",
+   "query": "CORDIC Rulkov neuron",
+   "hits": 39601,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 8,
+   "kept": 4,
+   "kept_new": 3,
+   "kept_new_list": [
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/mwscas53549.2025.11244595",
+    "10.1109/newcas.2018.8585485"
+   ],
+   "id": "C22",
+   "query": "CORDIC memristive neuron",
+   "hits": 45900,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 86,
+   "kept": 7,
+   "kept_new": 7,
+   "kept_new_list": [
+    "10.1109/access.2024.3417613",
+    "10.1109/csci58124.2022.00080",
+    "10.1109/mpcon69668.2026.11509024",
+    "10.1109/mwscas53549.2025.11244595",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/tcsi.2016.2598161",
+    "10.1109/tvlsi.2023.3296057"
+   ],
+   "id": "C23",
+   "query": "CORDIC neuron digital implementation",
+   "hits": 1704216,
+   "retrieved": 100
+  },
+  {
+   "cordic_visible": 18,
+   "kept": 1,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/csci58124.2022.00080"
+   ],
+   "id": "C24",
+   "query": "CORDIC synaptic plasticity hardware",
+   "hits": 164097,
+   "retrieved": 100
+  }
+ ],
+ "cites": [
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "abdelhafez2024efficient",
+   "seed_id": "W4401879293",
+   "hits": 2,
+   "retrieved": 2
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "bahrami2024digital",
+   "seed_id": "W4391678300",
+   "hits": 19,
+   "retrieved": 19
+  },
+  {
+   "cordic_visible": 3,
+   "kept": 4,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/tetci.2023.3300176"
+   ],
+   "seed": "bonabi2014fpga",
+   "seed_id": "W2130375252",
+   "hits": 114,
+   "retrieved": 114
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "chen2026efficient",
+   "seed_id": "W7117301047",
+   "hits": 0,
+   "retrieved": 0
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 3,
+   "kept_new": 3,
+   "kept_new_list": [
+    "10.1016/j.ijepes.2026.112106",
+    "10.1016/j.rineng.2026.111810",
+    "10.1016/j.vlsi.2026.102921"
+   ],
+   "seed": "haghiri2026realtime",
+   "seed_id": "W7128779972",
+   "hits": 5,
+   "retrieved": 5
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "hao2019efficient",
+   "seed_id": "W2980378188",
+   "hits": 5,
+   "retrieved": 5
+  },
+  {
+   "cordic_visible": 3,
+   "kept": 2,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/mwscas47672.2021.9531702"
+   ],
+   "seed": "hao2021cordic",
+   "seed_id": "W3103598962",
+   "hits": 11,
+   "retrieved": 11
+  },
+  {
+   "cordic_visible": 31,
+   "kept": 17,
+   "kept_new": 10,
+   "kept_new_list": [
+    "10.1016/j.ijepes.2026.112106",
+    "10.1038/s41598-025-01876-5",
+    "10.1109/access.2024.3417613",
+    "10.1109/access.2026.3662681",
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2019.2953631",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2024.3503421",
+    "10.1109/tetci.2023.3300176",
+    "10.1109/tvlsi.2023.3296057"
+   ],
+   "seed": "heidarpur2019cordic",
+   "seed_id": "W2919634026",
+   "hits": 169,
+   "retrieved": 169
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "huo2026anpot",
+   "seed_id": "W7133332862",
+   "hits": 0,
+   "retrieved": 0
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 2,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/tvlsi.2023.3296057"
+   ],
+   "seed": "khoyratee2019optimized",
+   "seed_id": "W2942026623",
+   "hits": 56,
+   "retrieved": 56
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "kumar2026relance",
+   "seed_id": "W4415964184",
+   "hits": 3,
+   "retrieved": 3
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 2,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "nazari2024efficient",
+   "seed_id": "W4391844780",
+   "hits": 13,
+   "retrieved": 13
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "seyedbarhagh2023deep",
+   "seed_id": "W4383113660",
+   "hits": 5,
+   "retrieved": 5
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "sheng2024energy",
+   "seed_id": "W4405845367",
+   "hits": 1,
+   "retrieved": 1
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "udeji2022fpga",
+   "seed_id": "W4304140723",
+   "hits": 8,
+   "retrieved": 8
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "wang2026adaptive",
+   "seed_id": "W4416843681",
+   "hits": 0,
+   "retrieved": 0
+  },
+  {
+   "cordic_visible": 12,
+   "kept": 4,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1016/j.ijepes.2026.112106",
+    "10.1109/tvlsi.2023.3296057"
+   ],
+   "seed": "wu2021efficient",
+   "seed_id": "W3134747453",
+   "hits": 99,
+   "retrieved": 99
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "wu2025efficient",
+   "seed_id": "W4411725353",
+   "hits": 2,
+   "retrieved": 2
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "yang2019digital",
+   "seed_id": "W2945891288",
+   "hits": 8,
+   "retrieved": 8
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "zakaleh2026lowpower",
+   "seed_id": "W7167616716",
+   "hits": 0,
+   "retrieved": 0
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "zhang2020lowcost",
+   "seed_id": "W2992437543",
+   "hits": 62,
+   "retrieved": 62
+  }
+ ],
+ "refs": [
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "abdelhafez2024efficient",
+   "seed_id": "W4401879293",
+   "hits": 29,
+   "retrieved": 29
+  },
+  {
+   "cordic_visible": 8,
+   "kept": 2,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "bahrami2024digital",
+   "seed_id": "W4391678300",
+   "hits": 52,
+   "retrieved": 52
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 3,
+   "kept_new": 3,
+   "kept_new_list": [
+    "10.1007/978-3-642-34475-6_30",
+    "10.1109/fpl.2009.5272558",
+    "10.5220/0004152605220528"
+   ],
+   "seed": "bonabi2014fpga",
+   "seed_id": "W2130375252",
+   "hits": 33,
+   "retrieved": 33
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "chen2026efficient",
+   "seed_id": "W7117301047",
+   "hits": 29,
+   "retrieved": 29
+  },
+  {
+   "cordic_visible": 5,
+   "kept": 4,
+   "kept_new": 3,
+   "kept_new_list": [
+    "10.1109/tcsi.2024.3503421",
+    "10.1109/tetci.2023.3300176",
+    "10.1109/tvlsi.2023.3296057"
+   ],
+   "seed": "haghiri2026realtime",
+   "seed_id": "W7128779972",
+   "hits": 41,
+   "retrieved": 41
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "hao2019efficient",
+   "seed_id": "W2980378188",
+   "hits": 53,
+   "retrieved": 53
+  },
+  {
+   "cordic_visible": 9,
+   "kept": 5,
+   "kept_new": 3,
+   "kept_new_list": [
+    "10.1007/978-3-642-34475-6_30",
+    "10.1109/newcas.2018.8585485",
+    "10.1109/tcsi.2016.2598161"
+   ],
+   "seed": "hao2021cordic",
+   "seed_id": "W3103598962",
+   "hits": 51,
+   "retrieved": 51
+  },
+  {
+   "cordic_visible": 3,
+   "kept": 2,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1109/newcas.2018.8585485",
+    "10.1109/tcsi.2016.2598161"
+   ],
+   "seed": "heidarpur2019cordic",
+   "seed_id": "W2919634026",
+   "hits": 62,
+   "retrieved": 62
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "huo2026anpot",
+   "seed_id": "W7133332862",
+   "hits": 7,
+   "retrieved": 7
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "khoyratee2019optimized",
+   "seed_id": "W2942026623",
+   "hits": 94,
+   "retrieved": 94
+  },
+  {
+   "cordic_visible": 6,
+   "kept": 4,
+   "kept_new": 3,
+   "kept_new_list": [
+    "10.1109/newcas50681.2021.9462786",
+    "10.1109/tbcas.2022.3191004",
+    "10.1109/tcsi.2016.2598161"
+   ],
+   "seed": "kumar2026relance",
+   "seed_id": "W4415964184",
+   "hits": 15,
+   "retrieved": 15
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 1,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/tbcas.2022.3191004"
+   ],
+   "seed": "nazari2024efficient",
+   "seed_id": "W4391844780",
+   "hits": 39,
+   "retrieved": 39
+  },
+  {
+   "cordic_visible": 11,
+   "kept": 4,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1109/mwscas47672.2021.9531702",
+    "10.1109/tbcas.2019.2953631"
+   ],
+   "seed": "seyedbarhagh2023deep",
+   "seed_id": "W4383113660",
+   "hits": 61,
+   "retrieved": 61
+  },
+  {
+   "cordic_visible": 4,
+   "kept": 3,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/tbcas.2022.3191004"
+   ],
+   "seed": "sheng2024energy",
+   "seed_id": "W4405845367",
+   "hits": 33,
+   "retrieved": 33
+  },
+  {
+   "cordic_visible": 3,
+   "kept": 3,
+   "kept_new": 2,
+   "kept_new_list": [
+    "10.1109/newcas.2018.8585485",
+    "10.1109/newcas50681.2021.9462786"
+   ],
+   "seed": "udeji2022fpga",
+   "seed_id": "W4304140723",
+   "hits": 19,
+   "retrieved": 19
+  },
+  {
+   "cordic_visible": 5,
+   "kept": 2,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/tbcas.2022.3191004"
+   ],
+   "seed": "wang2026adaptive",
+   "seed_id": "W4416843681",
+   "hits": 37,
+   "retrieved": 37
+  },
+  {
+   "cordic_visible": 8,
+   "kept": 2,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/tcsi.2016.2598161"
+   ],
+   "seed": "wu2021efficient",
+   "seed_id": "W3134747453",
+   "hits": 38,
+   "retrieved": 38
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 1,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "wu2025efficient",
+   "seed_id": "W4411725353",
+   "hits": 24,
+   "retrieved": 24
+  },
+  {
+   "cordic_visible": 1,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "yang2019digital",
+   "seed_id": "W2945891288",
+   "hits": 27,
+   "retrieved": 27
+  },
+  {
+   "cordic_visible": 0,
+   "kept": 0,
+   "kept_new": 0,
+   "kept_new_list": [],
+   "seed": "zakaleh2026lowpower",
+   "seed_id": "W7167616716",
+   "hits": 0,
+   "retrieved": 0
+  },
+  {
+   "cordic_visible": 2,
+   "kept": 2,
+   "kept_new": 1,
+   "kept_new_list": [
+    "10.1109/tcsi.2016.2598161"
+   ],
+   "seed": "zhang2020lowcost",
+   "seed_id": "W2992437543",
+   "hits": 28,
+   "retrieved": 28
+  }
+ ],
+ "pool": {
+  "unique_records": 4210,
+  "to_screen": 436,
+  "keyword_positive_read": 84,
+  "kept_held": 16,
+  "kept_new": 31,
+  "excluded_read": 37,
+  "excluded_by_reason": {
+   "non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)": 16,
+   "signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)": 15,
+   "CORDIC arithmetic or software only": 2,
+   "other biological model, not a neuron, synapse or glia model (cardiac pacemaker cell, cochlea)": 2,
+   "thesis (the derived journal papers are covered)": 2
+  },
+  "held_total": 21,
+  "held_found_by_title_abstract": 16
+ }
+}

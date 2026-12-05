@@ -1,0 +1,631 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     23
+    ]
+   ],
+   "date-time": "2026-11-23T09:18:45Z",
+   "timestamp": 1795425525661,
+   "version": "4.10.3"
+  },
+  "reference-count": 36,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2026-12-01T00:00:00Z",
+     "timestamp": 1796083200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2026-12-01T00:00:00Z",
+     "timestamp": 1796083200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       30
+      ]
+     ],
+     "date-time": "2026-06-30T00:00:00Z",
+     "timestamp": 1782777600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Results in Engineering"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.rineng.2026.111810",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     3
+    ]
+   ],
+   "date-time": "2026-07-03T15:17:32Z",
+   "timestamp": 1783091852000
+  },
+  "page": "111810",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "special_numbering": "C",
+  "title": [
+   "Neuroelectromagnetic research with compact Rulkov-Based platforms"
+  ],
+  "prefix": "10.1016",
+  "volume": "32",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-1859-9504",
+    "authenticated-orcid": false,
+    "given": "Sohrab",
+    "family": "Majidifar",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "issue": "9",
+    "key": "10.1016/j.rineng.2026.111810_bib0001",
+    "first-page": "1377",
+    "article-title": "A resource-efficient and high-accuracy CORDIC-based digital implementation of the Hodgkin–Huxley neuron",
+    "volume": "31",
+    "author": "Leigh",
+    "year": "2023",
+    "journal-title": "IEEE Trans. Large Scale Integr. Syst."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.rineng.2026.111810_bib0002",
+    "doi-asserted-by": "crossref",
+    "first-page": "47",
+    "DOI": "10.1109/TBCAS.2017.2753541",
+    "article-title": "Digital implementation of the two-compartmental Pinsky–Rinzel pyramidal neuron model",
+    "volume": "12",
+    "author": "Rahimian",
+    "year": "2018",
+    "journal-title": "IEEE Trans. Biomed. Circuits Syst."
+   },
+   {
+    "key": "10.1016/j.rineng.2026.111810_bib0003",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.rineng.2025.106104",
+    "article-title": "FPGA-based hardware implementation of enhanced insulin delivery system: advancements in biochemical process control for extreme manufacturing applications",
+    "volume": "27",
+    "author": "Chen",
+    "year": "2025",
+    "journal-title": "Results Eng."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.rineng.2026.111810_bib0004",
+    "doi-asserted-by": "crossref",
+    "first-page": "807",
+    "DOI": "10.1109/TBCAS.2022.3191004",
+    "article-title": "A high-accuracy and energy-efficient CORDIC based Izhikevich neuron with error suppression and compensation",
+    "volume": "16",
+    "author": "Wang",
+    "year": "2022",
+    "journal-title": "IEEE Trans. Biomed. Circuits Syst."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.rineng.2026.111810_bib0005",
+    "doi-asserted-by": "crossref",
+    "first-page": "279",
+    "DOI": "10.1109/TETCI.2023.3300176",
+    "article-title": "Multiplierless implementation of Fitz-Hugh Nagumo (FHN) modeling using CORDIC approach",
+    "volume": "8",
+    "author": "Haghiri",
+    "year": "2024",
+    "journal-title": "IEEE Trans. Emerg. Top. Comput. Intell."
+   },
+   {
+    "key": "10.1016/j.rineng.2026.111810_bib0006",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/TCSI.2026.3651736",
+    "article-title": "Autaptic self-feedback for FPGA realization and real-time monitoring of epileptic-like synchrony in cubic–quadratic neuron networks",
+    "author": "Haghiri",
+    "year": "2026",
+    "journal-title": "IEEE Trans. Circuits Syst. I. Reg. Papers"
+   },
+   {
+    "key": "10.1016/j.rineng.2026.111810_bib0007",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.rineng.2025.108484",
+    "article-title": "An image encryption scheme based on an improved hilbert curve and a novel 4D hyper-chaotic system",
+    "volume": "29",
+    "author": "Zou",
+    "year": "2026",
+    "journal-title": "Results Eng."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.rineng.2026.111810_bib0008",
+    "doi-asserted-by": "crossref",
+    "first-page": "1366",
+    "DOI": "10.1109/TBCAS.2022.3214851",
+    "article-title": "Low cost digital implementation of hybrid fitzhugh Nagumo–Morris Lecar neuron model considering electromagnetic flux coupling",
+    "volume": "16",
+    "author": "Majidifar",
+    "year": "2022",
+    "journal-title": "IEEE Trans. Biomed. Circuits Syst."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.rineng.2026.111810_bib0009",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1063/5.0152811",
+    "article-title": "Investigation of an improved FitzHugh–Rinzel neuron and its multiplier-less circuit implementation",
+    "volume": "33",
+    "author": "Tabekoueng",
+    "year": "2023",
+    "journal-title": "Chaos"
+   },
+   {
+    "key": "10.1016/j.rineng.2026.111810_bib0010",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.aeue.2023.154968",
+    "article-title": "FPGA implementation of memristive Hindmarsh–Rose neuron model: low cost and high-performing through hybrid approximation",
+    "volume": "172",
+    "author": "Majidifar",
+    "year": "2023",
+    "journal-title": "AEU Int. J. Electron. Commun."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.rineng.2026.111810_bib0011",
+    "doi-asserted-by": "crossref",
+    "first-page": "792",
+    "DOI": "10.1109/TETCI.2020.2979462",
+    "article-title": "Discrete multiplierless implementation of fractional order Hindmarsh–Rose model",
+    "volume": "5",
+    "author": "Malik",
+    "year": "2021",
+    "journal-title": "IEEE Trans. Emerg. Top. Comput. Intell."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.rineng.2026.111810_bib0012",
+    "doi-asserted-by": "crossref",
+    "first-page": "2690",
+    "DOI": "10.1109/TCSI.2025.3534329",
+    "article-title": "An investigation on the three-dimensional memristive Morris–Lecar model with magnetic induction effects: simulation of biological behaviors and cost-effective digital circuit implementation",
+    "volume": "72",
+    "author": "Sun",
+    "year": "2025",
+    "journal-title": "IEEE Trans. Circuits Syst. I. Reg. Papers"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.rineng.2026.111810_bib0013",
+    "first-page": "136",
+    "article-title": "A digital neuromorphic realization of the 2-D Wilson neuron model",
+    "volume": "66",
+    "author": "Nouri",
+    "year": "2019",
+    "journal-title": "IEEE Trans. Circuits Syst. II Exp. Briefs"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.rineng.2026.111810_bib0014",
+    "doi-asserted-by": "crossref",
+    "first-page": "24",
+    "DOI": "10.1109/TETCI.2018.2849095",
+    "article-title": "Digital hardware implementation of Gaussian Wilson–Cowan neocortex model",
+    "volume": "3",
+    "author": "Gomar",
+    "year": "2019",
+    "journal-title": "IEEE Trans. Emerg. Top. Comput. Intell."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.rineng.2026.111810_bib0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "2336",
+    "DOI": "10.1109/TCSI.2018.2889974",
+    "article-title": "An efficient uniform-segmented neuron model for large-scale neuromorphic circuit design: simulation and FPGA synthesis results",
+    "volume": "66",
+    "author": "Jokar",
+    "year": "2019",
+    "journal-title": "IEEE Trans. Circuits Syst. I. Reg. Papers"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.rineng.2026.111810_bib0016",
+    "doi-asserted-by": "crossref",
+    "first-page": "319",
+    "DOI": "10.1140/epjs/s11734-021-00413-5",
+    "article-title": "Distribution of spiking and bursting in Rulkov’s neuron model",
+    "volume": "231",
+    "author": "Ramírez-Ávila",
+    "year": "2022",
+    "journal-title": "Eur. Phys. J. Spec. Top."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.rineng.2026.111810_bib0017",
+    "doi-asserted-by": "crossref",
+    "first-page": "301",
+    "DOI": "10.1007/s11571-022-09806-1",
+    "article-title": "A discrete Huber-Braun neuron model: from nodal properties to network performance",
+    "volume": "17",
+    "author": "He",
+    "year": "2023",
+    "journal-title": "Cogn. Neurodynamics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.rineng.2026.111810_bib0018",
+    "doi-asserted-by": "crossref",
+    "first-page": "959",
+    "DOI": "10.1007/s11071-021-06853-x",
+    "article-title": "Review on chaotic dynamics of memristive neuron and neural network",
+    "volume": "106",
+    "author": "Lin",
+    "year": "2021",
+    "journal-title": "Nonlinear Dyn."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.rineng.2026.111810_bib0019",
+    "doi-asserted-by": "crossref",
+    "first-page": "1221",
+    "DOI": "10.1007/s11571-021-09764-0",
+    "article-title": "Electromagnetic induction effects on electrical activity within a memristive Wilson neuron model",
+    "volume": "16",
+    "author": "Xu",
+    "year": "2022",
+    "journal-title": "Cogn. Neurodyn."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.rineng.2026.111810_bib0020",
+    "doi-asserted-by": "crossref",
+    "first-page": "359",
+    "DOI": "10.1109/TETCI.2018.2829914",
+    "article-title": "Memristor-based circuit design for neuron with homeostatic plasticity",
+    "volume": "2",
+    "author": "Shi",
+    "year": "2018",
+    "journal-title": "IEEE Trans. Emerg. Top. Comput. Intell."
+   },
+   {
+    "key": "10.1016/j.rineng.2026.111810_bib0021",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.rineng.2025.108377",
+    "article-title": "Bayesian inference reveals hidden dynamics in memristive neuron models and transitions from deterministic stability to stochastic variability",
+    "volume": "29",
+    "author": "Ehsan",
+    "year": "2026",
+    "journal-title": "Results Eng."
+   },
+   {
+    "key": "10.1016/j.rineng.2026.111810_bib0022",
+    "series-title": "Memristive Rulkov Neuron Model with Magnetic Induction Effects",
+    "volume": "18",
+    "author": "Li",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.rineng.2026.111810_bib0023",
+    "doi-asserted-by": "crossref",
+    "first-page": "13503",
+    "DOI": "10.1007/s11071-024-09766-7",
+    "article-title": "Hidden and self-excited firing activities of an improved Rulkov neuron, and its application in information patterns",
+    "volume": "112",
+    "author": "Njitacke",
+    "year": "2024",
+    "journal-title": "Nonlinear Dyn."
+   },
+   {
+    "issue": "8",
+    "key": "10.1016/j.rineng.2026.111810_bib0024",
+    "doi-asserted-by": "crossref",
+    "first-page": "10259",
+    "DOI": "10.1109/TII.2024.3393563",
+    "article-title": "Large-scale memristive Rulkov ring-star neural network with complex spatio-temporal dynamics",
+    "volume": "20",
+    "author": "Li",
+    "year": "2024",
+    "journal-title": "IEEE Trans. Ind. Inform."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.rineng.2026.111810_bib0025",
+    "doi-asserted-by": "crossref",
+    "first-page": "82",
+    "DOI": "10.3390/fractalfract7010082",
+    "article-title": "Multistability and phase synchronization of Rulkov neurons coupled with a locally active discrete memristor",
+    "volume": "7",
+    "author": "Ma",
+    "year": "2023",
+    "journal-title": "Fractal Fract."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.rineng.2026.111810_bib0026",
+    "first-page": "6",
+    "article-title": "Design and analysis of the Morris–Lecar spiking neuron in efficient analog implementation",
+    "volume": "70",
+    "author": "Takaloo",
+    "year": "2023",
+    "journal-title": "IEEE Trans. Circuits Syst. II Exp. Briefs"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.rineng.2026.111810_bib0027",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1103/PhysRevApplied.19.064010",
+    "article-title": "Spintronic Hodgkin-Huxley-analogue neuron implemented with a single magnetic tunnel junction",
+    "volume": "19",
+    "author": "Rodrigues",
+    "year": "2023",
+    "journal-title": "Phys. Rev. Appl."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.rineng.2026.111810_bib0028",
+    "doi-asserted-by": "crossref",
+    "first-page": "1648",
+    "DOI": "10.1109/TCSI.2025.3526585",
+    "article-title": "Spiketrum: an FPGA-based implementation of a neuromorphic cochlea",
+    "volume": "72",
+    "author": "Alsakkal",
+    "year": "2025",
+    "journal-title": "IEEE Trans. Circuits Syst. I. Reg. Papers"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.rineng.2026.111810_bib0029",
+    "doi-asserted-by": "crossref",
+    "first-page": "844",
+    "DOI": "10.1109/TCSI.2024.3503421",
+    "article-title": "Exploring hybrid FitzHugh-Rinzel (FHR) neuron model behavior: cost-effective FPGA implementation for high-frequency and high-precision matching by electromagnetic flux effects",
+    "volume": "72",
+    "author": "Majidifar",
+    "year": "2025",
+    "journal-title": "IEEE Trans. Circuits Syst. I. Reg. Papers"
+   },
+   {
+    "key": "10.1016/j.rineng.2026.111810_bib0030",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/TETCI.2025.3551934",
+    "article-title": "Reconfigurable digital FPGA implementations for neuromorphic computing: a survey on recent advances and future directions",
+    "author": "Farsa",
+    "year": "2025",
+    "journal-title": "IEEE Trans. Emerg. Top. Comput. Intell."
+   },
+   {
+    "key": "10.1016/j.rineng.2026.111810_bib0031",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/TIM.2026.3664556",
+    "article-title": "Real-time monitoring and detection of neural excitability on a neuromorphic hardware prototype",
+    "volume": "75",
+    "author": "Haghiri",
+    "year": "2026",
+    "journal-title": "IEEE Trans. Instrum. Meas."
+   },
+   {
+    "key": "10.1016/j.rineng.2026.111810_bib0032",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.rineng.2025.106702",
+    "article-title": "Breakthrough multiplierless FPGA architecture for high-speed, low-power digital realization of Hindmarsh-Rose neuromorphic dynamics with scalable neural network integration",
+    "volume": "27",
+    "author": "Ge",
+    "year": "2025",
+    "journal-title": "Results Eng."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.rineng.2026.111810_bib0033",
+    "doi-asserted-by": "crossref",
+    "first-page": "1174",
+    "DOI": "10.1109/TCSI.2025.3605258",
+    "article-title": "FPGA implementation of fractional-order hopfield neural network with multi-activation functions",
+    "volume": "73",
+    "author": "Min",
+    "year": "2026",
+    "journal-title": "IEEE Trans. Circuits Syst. I. Reg. Papers"
+   },
+   {
+    "key": "10.1016/j.rineng.2026.111810_bib0034",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.rineng.2026.110791",
+    "article-title": "A hardware-friendly Chialvo model incorporating electromagnetic flux for image encryption and neural network analysis",
+    "volume": "30",
+    "author": "Ghiasi",
+    "year": "2026",
+    "journal-title": "Results Eng."
+   },
+   {
+    "key": "10.1016/j.rineng.2026.111810_bib0035",
+    "doi-asserted-by": "crossref",
+    "first-page": "446",
+    "DOI": "10.1016/j.aej.2026.05.001",
+    "article-title": "Simultaneous effects of temperature and magnetic flux on a network of Huber–Braun neurons: modeling and hardware implementation results",
+    "volume": "145",
+    "author": "Majidifar",
+    "year": "2026",
+    "journal-title": "Alex. Eng. J."
+   },
+   {
+    "issue": "14",
+    "key": "10.1016/j.rineng.2026.111810_bib0036",
+    "doi-asserted-by": "crossref",
+    "first-page": "3049",
+    "DOI": "10.1103/PhysRevLett.80.3049",
+    "article-title": "Robust chaos",
+    "volume": "80",
+    "author": "Banerjee",
+    "year": "1998",
+    "journal-title": "Phys. Rev. Lett."
+   }
+  ],
+  "container-title": [
+   "Results in Engineering"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S259012302602832X?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S259012302602832X?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     23
+    ]
+   ],
+   "date-time": "2026-11-23T09:02:14Z",
+   "timestamp": 1795424534000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S259012302602832X"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "references-count": 36,
+  "alternative-id": [
+   "S259012302602832X"
+  ],
+  "URL": "https://doi.org/10.1016/j.rineng.2026.111810",
+  "relation": {},
+  "ISSN": [
+   "2590-1230"
+  ],
+  "issn-type": [
+   {
+    "value": "2590-1230",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Neuroelectromagnetic research with compact Rulkov-Based platforms",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Results in Engineering",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.rineng.2026.111810",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2026 The Author(s). Published by Elsevier B.V.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "111810"
+ }
+}

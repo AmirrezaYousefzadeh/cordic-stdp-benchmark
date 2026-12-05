@@ -1,0 +1,433 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2026-10-23T22:25:56Z",
+   "timestamp": 1792794356451,
+   "version": "4.5.0"
+  },
+  "reference-count": 41,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2026-01-01T00:00:00Z",
+     "timestamp": 1767225600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2026-01-01T00:00:00Z",
+     "timestamp": 1767225600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2026-01-01T00:00:00Z",
+     "timestamp": 1767225600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Trans. Instrum. Meas."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1109/tim.2026.3664556",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     13
+    ]
+   ],
+   "date-time": "2026-02-13T20:49:22Z",
+   "timestamp": 1771015762000
+  },
+  "page": "1-15",
+  "source": "Crossref",
+  "is-referenced-by-count": 3,
+  "title": [
+   "Real-Time Monitoring and Detection of Neural Excitability on a Neuromorphic Hardware Prototype"
+  ],
+  "prefix": "10.1109",
+  "volume": "75",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-9642-7951",
+    "authenticated-orcid": false,
+    "given": "Saeed",
+    "family": "Haghiri",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Razi University, Kermanshah, Iran"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5734-060X",
+    "authenticated-orcid": false,
+    "given": "Mohsen",
+    "family": "Hayati",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Razi University, Kermanshah, Iran"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9001-6553",
+    "authenticated-orcid": false,
+    "given": "Sohrab",
+    "family": "Majidifar",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Kermanshah University of Technology, Kermanshah, Iran"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tcsi.2024.3503421"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tim.2020.3033057"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.chaos.2024.115857"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.aeue.2025.155679"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tcyb.2023.3270873"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.cjph.2024.04.002"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.chaos.2024.115020"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.knosys.2024.112627"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.aeue.2024.155506"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s11071-022-07738-3"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tie.2022.3225847"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.chaos.2022.112211"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1142/s021812741950202x"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.chaos.2021.111498"
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.aeue.2022.154454"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.aeue.2022.154361"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tim.2025.3568970"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tbcas.2022.3214851"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tim.2025.3556195"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tbcas.2023.3233985"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tim.2025.3561393"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/access.2023.3343156"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tcsii.2024.3353333"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tcsi.2023.3303941"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tcsi.2021.3111202"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tvlsi.2023.3296057"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.chaos.2024.115889"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-024-54525-8"
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tcsi.2024.3400399"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tcsi.2025.3534329"
+   },
+   {
+    "key": "ref31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tbcas.2023.3337335"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tetci.2023.3300176"
+   },
+   {
+    "key": "ref33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2023.1333238"
+   },
+   {
+    "key": "ref34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jestch.2024.101888"
+   },
+   {
+    "key": "ref35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.aej.2025.01.054"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tcsi.2024.3494268"
+   },
+   {
+    "key": "ref37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.aeue.2023.154968"
+   },
+   {
+    "key": "ref38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/icnsc.2007.372797"
+   },
+   {
+    "key": "ref39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tim.2025.3541787"
+   },
+   {
+    "key": "ref40",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tim.2021.3121502"
+   },
+   {
+    "key": "ref41",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tim.2025.3580883"
+   }
+  ],
+  "container-title": [
+   "IEEE Transactions on Instrumentation and Measurement"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/19/11329398/11396331.pdf?arnumber=11396331",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     27
+    ]
+   ],
+   "date-time": "2026-02-27T06:23:37Z",
+   "timestamp": 1772173417000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/11396331/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "references-count": 41,
+  "URL": "https://doi.org/10.1109/tim.2026.3664556",
+  "relation": {},
+  "ISSN": [
+   "0018-9456",
+   "1557-9662"
+  ],
+  "issn-type": [
+   {
+    "value": "0018-9456",
+    "type": "print"
+   },
+   {
+    "value": "1557-9662",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  }
+ }
+}

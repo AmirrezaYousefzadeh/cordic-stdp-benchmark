@@ -1,0 +1,215 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     15
+    ]
+   ],
+   "date-time": "2026-05-15T03:16:39Z",
+   "timestamp": 1778814999137,
+   "version": "3.51.4"
+  },
+  "reference-count": 0,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       14
+      ]
+     ],
+     "date-time": "2026-03-14T00:00:00Z",
+     "timestamp": 1773446400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       14
+      ]
+     ],
+     "date-time": "2026-03-14T00:00:00Z",
+     "timestamp": 1773446400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     14
+    ]
+   ]
+  },
+  "DOI": "10.1109/mpcon69668.2026.11509024",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     15
+    ]
+   ],
+   "date-time": "2026-05-15T03:00:58Z",
+   "timestamp": 1778814058000
+  },
+  "page": "738-743",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Digital Implementation of Cordic-Based Fitzhugh Nagumo Neuron Models on FPGAs"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Trinankur Deb",
+    "family": "Roy",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Indian Institute of Information Technology Guwahati,Department of Electronics and Communication Engineering"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Vamika",
+    "family": "Chaturvedi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Indian Institute of Information Technology Guwahati,Department of Electronics and Communication Engineering"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Babita",
+    "family": "Jajodia",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Indian Institute of Information Technology Guwahati,Department of Electronics and Communication Engineering"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "event": {
+   "name": "2026 IEEE Madhya Pradesh Section Conference (MPCON)",
+   "location": "Gwalior, India",
+   "start": {
+    "date-parts": [
+     [
+      2026,
+      3,
+      14
+     ]
+    ]
+   },
+   "end": {
+    "date-parts": [
+     [
+      2026,
+      3,
+      15
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2026 IEEE Madhya Pradesh Section Conference (MPCON)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/11508117/11506514/11509024.pdf?arnumber=11509024",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     15
+    ]
+   ],
+   "date-time": "2026-05-15T03:04:42Z",
+   "timestamp": 1778814282000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/11509024/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     14
+    ]
+   ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.1109/mpcon69668.2026.11509024",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     14
+    ]
+   ]
+  }
+ }
+}

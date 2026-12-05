@@ -1,0 +1,605 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2026-10-23T23:44:30Z",
+   "timestamp": 1792799070273,
+   "version": "4.5.0"
+  },
+  "reference-count": 54,
+  "publisher": "Association for Computing Machinery (ACM)",
+  "issue": "3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       6,
+       20
+      ]
+     ],
+     "date-time": "2023-06-20T00:00:00Z",
+     "timestamp": 1687219200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+   }
+  ],
+  "funder": [
+   {
+    "name": "University Grants Commission (UGC), Government of India",
+    "award": [
+     "22745"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "22745"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "https://ror.org/04p800546",
+      "id-type": "ROR",
+      "asserted-by": "crossref"
+     }
+    ]
+   },
+   {
+    "name": "Special Manpower Development Program Chip to System Design, Department of Electronics and Information Technology",
+    "id": [
+     {
+      "id": "https://ror.org/02z31cn83",
+      "id-type": "ROR",
+      "asserted-by": "crossref"
+     }
+    ]
+   },
+   {
+    "name": "Ministry of Electronics and Information Technology, Government of India",
+    "id": [
+     {
+      "id": "https://ror.org/036h6g940",
+      "id-type": "ROR",
+      "asserted-by": "crossref"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "dl.acm.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "ACM Trans. Reconfigurable Technol. Syst."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     30
+    ]
+   ]
+  },
+  "abstract": "<jats:p>Practical implementation of deep neural networks (DNNs) demands significant hardware resources, necessitating high computational power and memory bandwidth. While existing field-programmable gate array (FPGA)–based DNN accelerators are primarily optimized for fast single-task performance, cost, energy efficiency, and overall throughput are crucial considerations for their practical use in various applications. This article proposes a performance-centric pipeline Coordinate Rotation Digital Computer (CORDIC)–based MAC unit and implements a scalable CORDIC-based DNN architecture that is area- and power-efficient and has high throughput. The CORDIC-based neuron engine uses bit-rounding to maintain input-output precision and minimal hardware resource overhead. The results demonstrate the versatility of the proposed pipelined MAC, which operates at 460 MHz and allows for higher network throughput. A software-based implementation platform evaluates the proposed MAC operation’s accuracy for more extensive neural networks and complex datasets. The DNN accelerator with parameterized and modular layer-multiplexed architecture is designed. Empirical evaluation through Pareto analysis is used to improve the efficiency of DNN implementations by fixing the arithmetic precision and optimal pipeline stages. The proposed architecture utilizes layer-multiplexing, a technique that effectively reuses a single DNN layer to enhance efficiency while maintaining modularity and adaptability for integrating various network configurations. The proposed CORDIC MAC-based DNN architecture is scalable for any bit-precision network size, and the DNN accelerator is prototyped using the Xilinx Virtex-7 VC707 FPGA board, operating at 66 MHz. The proposed design does not use any Xilinx macros, making it easily adaptable for ASIC implementation. Compared with state-of-the-art designs, the proposed design reduces resource use by 45% and power consumption by 4× without sacrificing performance. The accelerator is validated using the MNIST dataset, achieving 95.06% accuracy, only 0.35% less than other cutting-edge implementations.</jats:p>",
+  "DOI": "10.1145/3596220",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     8
+    ]
+   ],
+   "date-time": "2023-05-08T08:00:39Z",
+   "timestamp": 1683532839000
+  },
+  "page": "1-32",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 25,
+  "title": [
+   "An Empirical Approach to Enhance Performance for Scalable CORDIC-Based Deep Neural Networks"
+  ],
+  "prefix": "10.1145",
+  "volume": "16",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-1046-9457",
+    "authenticated-orcid": false,
+    "given": "Gopal",
+    "family": "Raut",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Indian Institute of Technology Indore, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0000-9121-4618",
+    "authenticated-orcid": false,
+    "given": "Saurabh",
+    "family": "Karkun",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Indian Institute of Technology Indore, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4223-0077",
+    "authenticated-orcid": false,
+    "given": "Santosh Kumar",
+    "family": "Vishvakarma",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Indian Institute of Technology Indore, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "320",
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     20
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_3_1_2_2",
+    "unstructured": "Xilinx LogiCORE IP v12.0"
+   },
+   {
+    "key": "e_1_3_1_3_2",
+    "unstructured": "Martín Abadi Ashish Agarwal Paul Barham Eugene Brevdo Zhifeng Chen Craig Citro Greg S. Corrado et al. 2016. Tensorflow: Large-scale machine learning on heterogeneous distributed systems. arXiv preprint arXiv:1603.04467."
+   },
+   {
+    "key": "e_1_3_1_4_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/LES.2017.2743247"
+   },
+   {
+    "key": "e_1_3_1_5_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/275107.275139"
+   },
+   {
+    "key": "e_1_3_1_6_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3242897"
+   },
+   {
+    "key": "e_1_3_1_7_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JSSC.2016.2616357"
+   },
+   {
+    "key": "e_1_3_1_8_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JETCAS.2019.2910232"
+   },
+   {
+    "key": "e_1_3_1_9_2",
+    "first-page": "1",
+    "article-title": "BitMAC: Bit-serial computation-based efficient multiply-accumulate unit for DNN accelerator",
+    "author": "Chhajed Harsh",
+    "year": "2022",
+    "unstructured": "Harsh Chhajed, Gopal Raut, Narendra Dhakad, Sudheer Vishwakarma, and Santosh Kumar Vishvakarma. 2022. BitMAC: Bit-serial computation-based efficient multiply-accumulate unit for DNN accelerator. Circuits, Systems, and Signal Processing (2022), 1–16.",
+    "journal-title": "Circuits, Systems, and Signal Processing"
+   },
+   {
+    "key": "e_1_3_1_10_2",
+    "article-title": "Reduced-precision memory value approximation for deep learning",
+    "author": "Deng Zhaoxia",
+    "year": "2015",
+    "unstructured": "Zhaoxia Deng, Cong Xu, Qiong Cai, and Paolo Faraboschi. 2015. Reduced-precision memory value approximation for deep learning. Hewlett Packard Labs, HPL-2015-100 (2015).",
+    "journal-title": "Hewlett Packard Labs, HPL-2015-100"
+   },
+   {
+    "key": "e_1_3_1_11_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/VLSID57277.2023.00059"
+   },
+   {
+    "key": "e_1_3_1_12_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/OJCAS.2020.3007334"
+   },
+   {
+    "key": "e_1_3_1_13_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/DAC18074.2021.9586216"
+   },
+   {
+    "key": "e_1_3_1_14_2",
+    "article-title": "ShiftCNN: Generalized low-precision architecture for inference of convolutional neural networks",
+    "author": "Gudovskiy Denis A.",
+    "year": "2017",
+    "unstructured": "Denis A. Gudovskiy and Luca Rigazio. 2017. ShiftCNN: Generalized low-precision architecture for inference of convolutional neural networks. arXiv preprint arXiv:1706.02393 (2017).",
+    "journal-title": "arXiv preprint arXiv:1706.02393"
+   },
+   {
+    "key": "e_1_3_1_15_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.26599/TST.2019.9010019"
+   },
+   {
+    "key": "e_1_3_1_16_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/NAFOSTED.2017.8108073"
+   },
+   {
+    "key": "e_1_3_1_17_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3079856.3080246"
+   },
+   {
+    "key": "e_1_3_1_18_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CASP.2016.7746174"
+   },
+   {
+    "key": "e_1_3_1_19_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MWSCAS.2019.8884809"
+   },
+   {
+    "key": "e_1_3_1_20_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICECS.2018.8617887"
+   },
+   {
+    "key": "e_1_3_1_21_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ESSCIRC.2019.8902824"
+   },
+   {
+    "key": "e_1_3_1_22_2",
+    "article-title": "A 617-TOPS/W all-digital binary neural network accelerator in 10-nm FinFET CMOS",
+    "author": "Knag Phil C.",
+    "year": "2020",
+    "unstructured": "Phil C. Knaget al. 2020. A 617-TOPS/W all-digital binary neural network accelerator in 10-nm FinFET CMOS. IEEE Journal of Solid-State Circuits (2020).",
+    "journal-title": "IEEE Journal of Solid-State Circuits"
+   },
+   {
+    "key": "e_1_3_1_23_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3296957.3173176"
+   },
+   {
+    "key": "e_1_3_1_24_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/s18124500"
+   },
+   {
+    "key": "e_1_3_1_25_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.vlsi.2017.12.009"
+   },
+   {
+    "key": "e_1_3_1_26_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACCESS.2019.2946513"
+   },
+   {
+    "key": "e_1_3_1_27_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/electronics8040382"
+   },
+   {
+    "key": "e_1_3_1_28_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JETCAS.2020.3022920"
+   },
+   {
+    "key": "e_1_3_1_29_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.23919/DATE.2017.7927113"
+   },
+   {
+    "key": "e_1_3_1_30_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCDCS.2017.7959699"
+   },
+   {
+    "key": "e_1_3_1_31_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3233/ICA-170538"
+   },
+   {
+    "key": "e_1_3_1_32_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/PRIME.2019.8787830"
+   },
+   {
+    "key": "e_1_3_1_33_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MNET.2019.8675165"
+   },
+   {
+    "key": "e_1_3_1_34_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/2847263.2847265"
+   },
+   {
+    "key": "e_1_3_1_35_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neucom.2021.11.018"
+   },
+   {
+    "key": "e_1_3_1_36_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ISVLSI49217.2020.00024"
+   },
+   {
+    "key": "e_1_3_1_37_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/OJCAS.2020.3042743"
+   },
+   {
+    "key": "e_1_3_1_38_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3503465"
+   },
+   {
+    "key": "e_1_3_1_39_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/2897937.2906199"
+   },
+   {
+    "key": "e_1_3_1_40_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3352460.3358302"
+   },
+   {
+    "key": "e_1_3_1_41_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JPROC.2017.2761740"
+   },
+   {
+    "key": "e_1_3_1_42_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2020.3019460"
+   },
+   {
+    "key": "e_1_3_1_43_2",
+    "article-title": "High-performance accurate and approximate multipliers for FPGA-based hardware accelerators",
+    "author": "Ullah Salim",
+    "year": "2021",
+    "unstructured": "Salim Ullah, Semeen Rehman, Muhammad Shafique, and Akash Kumar. 2021. High-performance accurate and approximate multipliers for FPGA-based hardware accelerators. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (2021).",
+    "journal-title": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+   },
+   {
+    "key": "e_1_3_1_44_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3020078.3021744"
+   },
+   {
+    "key": "e_1_3_1_45_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCSP.2019.8697985"
+   },
+   {
+    "key": "e_1_3_1_46_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TEC.1959.5222693"
+   },
+   {
+    "key": "e_1_3_1_47_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/1478786.1478840"
+   },
+   {
+    "key": "e_1_3_1_48_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3214306"
+   },
+   {
+    "key": "e_1_3_1_49_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2018.2871198"
+   },
+   {
+    "key": "e_1_3_1_50_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACCESS.2020.3005511"
+   },
+   {
+    "key": "e_1_3_1_51_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TC.2019.2936192"
+   },
+   {
+    "key": "e_1_3_1_52_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1021/acs.jpclett.9b02037"
+   },
+   {
+    "issue": "7",
+    "key": "e_1_3_1_53_2",
+    "first-page": "3176",
+    "article-title": "DANoC: An efficient algorithm and hardware codesign of deep neural networks on chip",
+    "volume": "29",
+    "author": "Zhou Xichuan",
+    "year": "2017",
+    "unstructured": "Xichuan Zhou, Shengli Li, Fang Tang, Shengdong Hu, Zhi Lin, and Lei Zhang. 2017. DANoC: An efficient algorithm and hardware codesign of deep neural networks on chip. IEEE Transactions on Neural Networks and Learning Systems 29, 7 (2017), 3176–3187.",
+    "journal-title": "IEEE Transactions on Neural Networks and Learning Systems"
+   },
+   {
+    "key": "e_1_3_1_54_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JETCAS.2020.3014920"
+   },
+   {
+    "key": "e_1_3_1_55_2",
+    "article-title": "Visualizing deep neural network decisions: Prediction difference analysis",
+    "author": "Zintgraf Luisa M.",
+    "year": "2017",
+    "unstructured": "Luisa M. Zintgraf, Taco S. Cohen, Tameem Adel, and Max Welling. 2017. Visualizing deep neural network decisions: Prediction difference analysis. arXiv preprint arXiv:1702.04595 (2017).",
+    "journal-title": "arXiv preprint arXiv:1702.04595"
+   }
+  ],
+  "container-title": [
+   "ACM Transactions on Reconfigurable Technology and Systems"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://dl.acm.org/doi/10.1145/3596220",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://dl.acm.org/doi/pdf/10.1145/3596220",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     17
+    ]
+   ],
+   "date-time": "2025-06-17T12:47:57Z",
+   "timestamp": 1750164477000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://dl.acm.org/doi/10.1145/3596220"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     20
+    ]
+   ]
+  },
+  "references-count": 54,
+  "journal-issue": {
+   "issue": "3",
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      9,
+      30
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1145/3596220"
+  ],
+  "URL": "https://doi.org/10.1145/3596220",
+  "relation": {},
+  "ISSN": [
+   "1936-7406",
+   "1936-7414"
+  ],
+  "issn-type": [
+   {
+    "value": "1936-7406",
+    "type": "print"
+   },
+   {
+    "value": "1936-7414",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     20
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2022-05-07",
+    "order": 0,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2023-03-27",
+    "order": 1,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2023-06-20",
+    "order": 2,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ }
+}

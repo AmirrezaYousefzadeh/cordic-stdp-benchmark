@@ -1,0 +1,63 @@
+330                                   IRE TRANSACTIONS ON ELECTRONIC COMPUTERS                                                                    September
+                   termines which MXLO form is to be                                             PROGRAMMING CONSIDERATIONS
+                   used at any time, and the programmer                                A study was made to determine how Multiple-
+                   has no control over this.                                        UDOFT with three-address code will compare with the
+14)        DSO: If (A2) <0, 1-*DO,.                                                 one-address code UDOFT. For this study, it was as-
+                If (A2) >0, 0-DOi.                                                  sumed that the Multiple-UDOFT will have a minor
+                Al specifies the proper discrete output,                            cycle equal to that of UDOFT, and that the new in-
+                   and A2 refers only to the arithmetic                             structions will require the same number of minor cycles
+                 registers.                                                         for execution as do the instructions for UDOFT.
+15)       SK: Start nothing new and ignore the address                                 It was found that there will be no saving of time with
+                 part of the word. SK will be used when-                            the three-address code for simple sums of variables be-
+                 ever it is desirable to send nothing new                           cause only one variable can be obtained from the mag-
+                 to the computer, such as after instruc-                            netic-core memory during a given reference cycle. The
+                 tions which require more than one word                             three-address computer will be at least as fast as
+                 cycle for execution; or to fill the drum                           UDOFT for polynomial evaluations. For sums of
+                 when the program does not require the                              squared variables and for033quadrature formula evalu-
+                 full capacity of the drum.                                         ations, it provides a saving on the order of 30 per cent
+   There are two switch-controlled operations which will                            of the time required by one-address UDOFT; and for
+be considered here because of their close relation to the                           updating a set of three time-different values of the same
+instructions. They are Discrete Input and Freeze.                                   variable, the saving is on the order of 25-40 per cent.
+   DSI: The Discrete Input operation provides that the                              These comparisons were made on the basis of a UDOFT
+(A 2) is to be used if the associated DI switch is OFF.                             without subroutines, since the Multiple-UDOFT cannot
+If the switch is ON, "zero" is used instead of (A2).                                have a subroutine structure (because of the drum).
+   Freeze: The Freeze operation which has been de-                                     Under true UDOFT conditions, subroutines would
+scribed earlier is provided to stop the computations in                             be used. This represents a considerable saving in pro-
+mid-flight for a short time (so that the instructor can                             gramming and instruction storage space at the expense
+talk with the student pilot or make certain checks) and                             of computation time. Thus, from the more realistic
+then to resume computations from the same point.                                    comparison of Multiple-UDOFT without subroutines
+During this "cease computation" period, however, the                                vs UDOFT with subroutines, if was found that Multiple-
+computer must continue to multiplex out the analog                                  UDOFT saves on the order of 15 per cent of the time
+outputs so that the instruments will continue to indicate                           required by UDOFT for a typical "flight" path com-
+to indicate the proper quantities.                                                  putation.
+
+
+
+
+       The CORDIC Trigonometric Computing Technique*
+                                                                 JACK E. VOLDERt
+
+
+      Summary-The COordinate Rotation Dlgital Computer(CORDIC)                      or
+is a special-purpose digital computer for real-time airborne computa-                    R    =     KV/X2
+                                                                                                     +Y2
+tion. In this computer, a unique computing technique is employed                                                   = tan-'   Ylx,
+which is especially suitable for solving the trigonometric relation-
+ships involved in plane coordinate rotation and conversion from                     where K is an invariable constant.
+rectangular to polar coordinates. CORDIC is an entire-transfer com-                    This special arithmetic unit is also suitable for other computations
+puter; it contains a special serial arithmetic unit consisting of three             such as multiplication, division, and the conversion between binary
+shift registers, three adder-subtractors, and special interconnections.             and mixed radix number systems. However, only the trigonometric
+B3y use of a prescribed sequence of conditional additions or sub-                   algorithms used in this computer and the instrumentation of these
+tractions, the CORDIC arithmetic unit can be controlled to solve                    algorithms are discussed in tis paper.
+either set of the following equations:
+                                                                                                                  INTRODUCTION
+                                 = K(Y cos+ X sin
+                                                                                         n HE CORDIC computing technique was de-
+                          XT= K(XcosX - Y SiA)                                               veloped especially for use in a real-time digital
+                                                                                          computer where the majority of the computation
+    * Manuscript received by the PGEC, May 25, 1959. Presented                      involved the discontinuous, programmed solution of the
+at the Western Joint Computer Conf., San Francisco, Calif.; March                   trigonometric relationships of navigation equations and
+    t Convair, a Div. of General Dynamics Corp., Fort Worth, Texas.                 a high solution rate for the trigonometric relationships of
+
+      Authorized licensed use limited to: University of Oklahoma Libraries. Downloaded on August 19,2026 at 22:15:47 UTC from IEEE Xplore. Restrictions apply.
+

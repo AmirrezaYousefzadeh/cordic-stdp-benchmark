@@ -1,0 +1,380 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     19
+    ]
+   ],
+   "date-time": "2026-06-19T15:56:14Z",
+   "timestamp": 1781884574569,
+   "version": "3.54.5"
+  },
+  "reference-count": 7,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2024-12-01T00:00:00Z",
+     "timestamp": 1733011200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2024-12-01T00:00:00Z",
+     "timestamp": 1733011200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "61974053"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "61974053"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100012226",
+    "name": "Fundamental Research Funds for the Central Universities, HUST",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "2024JYCXJJ063"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "2024JYCXJJ063"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100012226",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1109/tencon61640.2024.10902968",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     5
+    ]
+   ],
+   "date-time": "2025-03-05T18:40:14Z",
+   "timestamp": 1741200014000
+  },
+  "page": "374-377",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "A Low-Latency and High-Accuracy Dual-Mode Neuron Design for Accelerating Neurological Diseases Simulation and Analysis"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Jiatong",
+    "family": "Guo",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "School of Optical and Electronic Information, Huazhong University of Science and Technology,Wuhan,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jinxiang",
+    "family": "Gao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Integrated Circuits, Huazhong University of Science and Technology,Wuhan,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zixuan",
+    "family": "Shen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Optical and Electronic Information, Huazhong University of Science and Technology,Wuhan,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jipeng",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Optical and Electronic Information, Huazhong University of Science and Technology,Wuhan,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhuo",
+    "family": "Cheng",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Integrated Circuits, Huazhong University of Science and Technology,Wuhan,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jingru",
+    "family": "Jiang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Integrated Circuits, Huazhong University of Science and Technology,Wuhan,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wenjue",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Integrated Circuits, Huazhong University of Science and Technology,Wuhan,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chao",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Optical and Electronic Information, Huazhong University of Science and Technology,Wuhan,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "article-title": "Spiking Neural Networks Learning, Applications, and Analysis",
+    "volume-title": "Ph.D. dissertation, Graduate Dept. Comput. Syst., Univ. Aizu, Aizuwakamatsu, Japan",
+    "author": "Amin",
+    "year": "2006"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fneur.2017.00335"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2020.3026076"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TVLSI.2023.3296057"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2016.2598161"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.mejo.2018.04.013"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICTA60488.2023.10364285"
+   }
+  ],
+  "event": {
+   "name": "TENCON 2024 - 2024 IEEE Region 10 Conference (TENCON)",
+   "location": "Singapore, Singapore",
+   "start": {
+    "date-parts": [
+     [
+      2024,
+      12,
+      1
+     ]
+    ]
+   },
+   "end": {
+    "date-parts": [
+     [
+      2024,
+      12,
+      4
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "TENCON 2024 - 2024 IEEE Region 10 Conference (TENCON)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/10902665/10902666/10902968.pdf?arnumber=10902968",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     6
+    ]
+   ],
+   "date-time": "2025-03-06T06:26:57Z",
+   "timestamp": 1741242417000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/10902968/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     1
+    ]
+   ]
+  },
+  "references-count": 7,
+  "URL": "https://doi.org/10.1109/tencon61640.2024.10902968",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     1
+    ]
+   ]
+  }
+ }
+}

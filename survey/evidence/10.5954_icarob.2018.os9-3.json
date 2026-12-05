@@ -1,0 +1,162 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     20
+    ]
+   ],
+   "date-time": "2026-09-20T16:12:59Z",
+   "timestamp": 1789920779325,
+   "version": "4.0.1"
+  },
+  "reference-count": 0,
+  "publisher": "ALife Robotics Corporation Ltd.",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     2,
+     2
+    ]
+   ]
+  },
+  "DOI": "10.5954/icarob.2018.os9-3",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2019,
+     2,
+     4
+    ]
+   ],
+   "date-time": "2019-02-04T22:52:13Z",
+   "timestamp": 1549320733000
+  },
+  "page": "469-472",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "Real-time Digital Implementation of HH neural network on FPGA: cortical neuron simulation"
+  ],
+  "prefix": "10.5954",
+  "volume": "23",
+  "author": [
+   {
+    "given": "Farad",
+    "family": "Khoyratee",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "IMS Lab, University of Bordeaux"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sylvain",
+    "family": "Saïghi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "IMS Lab, University of Bordeaux"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Timothee",
+    "family": "Levi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "IIS, The University of Tokyo"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "3975",
+  "container-title": [
+   "Proceedings of International Conference on Artificial Life and Robotics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     2,
+     4
+    ]
+   ],
+   "date-time": "2019-02-04T22:52:14Z",
+   "timestamp": 1549320734000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://alife-robotics.co.jp/LP/2018/OS9-3.htm"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     2,
+     2
+    ]
+   ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.5954/icarob.2018.os9-3",
+  "relation": {},
+  "ISSN": [
+   "2188-7829"
+  ],
+  "issn-type": [
+   {
+    "value": "2188-7829",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     2,
+     2
+    ]
+   ]
+  }
+ }
+}

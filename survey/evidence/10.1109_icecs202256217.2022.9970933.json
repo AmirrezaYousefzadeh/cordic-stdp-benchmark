@@ -1,0 +1,317 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     8
+    ]
+   ],
+   "date-time": "2024-09-08T02:12:53Z",
+   "timestamp": 1725761573124
+  },
+  "reference-count": 16,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       10,
+       24
+      ]
+     ],
+     "date-time": "2022-10-24T00:00:00Z",
+     "timestamp": 1666569600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       10,
+       24
+      ]
+     ],
+     "date-time": "2022-10-24T00:00:00Z",
+     "timestamp": 1666569600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     24
+    ]
+   ]
+  },
+  "DOI": "10.1109/icecs202256217.2022.9970933",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2022,
+     12,
+     12
+    ]
+   ],
+   "date-time": "2022-12-12T19:50:02Z",
+   "timestamp": 1670874602000
+  },
+  "page": "1-4",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "Digital Realization of Conductance-Based Adaptive Exponential Integrate-and-Fire Neuron Model"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Mahsasadat",
+    "family": "Seyedbarhagh",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "University of Windsor,Department of Electrical and Computer Engineering,Windsor,Ontario,Canada,N9B 3P4"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Narjes",
+    "family": "Zamani",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Windsor,Department of Electrical and Computer Engineering,Windsor,Ontario,Canada,N9B 3P4"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Arash",
+    "family": "Ahmadi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Windsor,Department of Electrical and Computer Engineering,Windsor,Ontario,Canada,N9B 3P4"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Majid",
+    "family": "Ahmadi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Windsor,Department of Electrical and Computer Engineering,Windsor,Ontario,Canada,N9B 3P4"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2016.2598161"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/1457838.1457886"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/1478786.1478840"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNN.2007.891679"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICTA53157.2021.9661975"
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICNC52316.2021.9608391"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TENSYMP50017.2020.9230770"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1152/jn.00686.2005"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1113/jphysiol.1952.sp004764"
+   },
+   {
+    "key": "ref6",
+    "first-page": "857",
+    "article-title": "Digital implementation of a biological-plausible model for astrocyte ca2+ oscillations",
+    "author": "heidrapur",
+    "year": "0",
+    "journal-title": "IWANN"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/neco_a_01342"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3304103"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2011.00073"
+   },
+   {
+    "key": "ref2",
+    "article-title": "Survey of Neuromorphic Computing and Neural Networks in Hardware",
+    "author": "schuman",
+    "year": "2017",
+    "journal-title": "ArXiv Preprint"
+   },
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s42254-020-0208-2"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2013.2286030"
+   }
+  ],
+  "event": {
+   "name": "2022 29th IEEE International Conference on Electronics, Circuits and Systems (ICECS)",
+   "start": {
+    "date-parts": [
+     [
+      2022,
+      10,
+      24
+     ]
+    ]
+   },
+   "location": "Glasgow, United Kingdom",
+   "end": {
+    "date-parts": [
+     [
+      2022,
+      10,
+      26
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2022 29th IEEE International Conference on Electronics, Circuits and Systems (ICECS)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/9970762/9970770/09970933.pdf?arnumber=9970933",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     1,
+     23
+    ]
+   ],
+   "date-time": "2023-01-23T20:00:44Z",
+   "timestamp": 1674504044000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/9970933/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     24
+    ]
+   ]
+  },
+  "references-count": 16,
+  "URL": "https://doi.org/10.1109/icecs202256217.2022.9970933",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     24
+    ]
+   ]
+  }
+ }
+}

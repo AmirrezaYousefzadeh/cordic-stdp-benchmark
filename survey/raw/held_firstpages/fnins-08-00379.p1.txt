@@ -1,0 +1,78 @@
+                                                                                                        ORIGINAL RESEARCH ARTICLE
+                                                                                                                      published: 21 November 2014
+                                                                                                                      doi: 10.3389/fnins.2014.00379
+
+
+
+FPGA implementation of a biological neural network based
+on the Hodgkin-Huxley neuron model
+Safa Yaghini Bonabi 1*, Hassan Asgharian 2 , Saeed Safari 3 and Majid Nili Ahmadabadi 1,4
+1
+  Cognitive Robotic Lab., School of Electrical and Computer Engineering, College of Engineering, University of Tehran, Tehran, Iran
+2
+  Research Center of Information Technology, Department of Computer Engineering, Iran University of Science and Technology, Tehran, Iran
+3
+  High Performance Embedded Computing Lab., School of Electrical and Computer Engineering, College of Engineering, University of Tehran, Tehran, Iran
+4
+  School of Cognitive Sciences, Institute for Research in Fundamental Sciences, IPM, Tehran, Iran
+
+
+
+Edited by:                              A set of techniques for efficient implementation of Hodgkin-Huxley-based (H-H) model of
+Tim Pearce, University of Leicester,    a neural network on FPGA (Field Programmable Gate Array) is presented. The central
+UK
+                                        implementation challenge is H-H model complexity that puts limits on the network
+Reviewed by:
+                                        size and on the execution speed. However, basics of the original model cannot be
+Alejandro Linares-Barranco,
+University of Seville, Spain            compromised when effect of synaptic specifications on the network behavior is the
+Guillaume Garreau, Johns Hopkins        subject of study. To solve the problem, we used computational techniques such as
+University, USA                         CORDIC (Coordinate Rotation Digital Computer) algorithm and step-by-step integration
+*Correspondence:                        in the implementation of arithmetic circuits. In addition, we employed different techniques
+Safa Yaghini Bonabi, Cognitive
+                                        such as sharing resources to preserve the details of model as well as increasing the
+Robotic Lab., School of Electrical
+and Computer Engineering, College       network size in addition to keeping the network execution speed close to real time
+of Engineering, University of Tehran,   while having high precision. Implementation of a two mini-columns network with 120/30
+North Kargar, Tehran 14395-515, Iran    excitatory/inhibitory neurons is provided to investigate the characteristic of our method
+e-mail: safa.yaghini@ut.ac.ir
+                                        in practice. The implementation techniques provide an opportunity to construct large
+                                        FPGA-based network models to investigate the effect of different neurophysiological
+                                        mechanisms, like voltage-gated channels and synaptic activities, on the behavior of a
+                                        neural network in an appropriate execution time. Additional to inherent properties of
+                                        FPGA, like parallelism and re-configurability, our approach makes the FPGA-based system
+                                        a proper candidate for study on neural control of cognitive robots and systems as well.
+
+                                        Keywords: Hodgkin-Huxley, neural pool, neural network, digital hardware implementation, FPGA
+
+
+
+
+INTRODUCTION                                                                    nature of neural networks is affected which leads to reduc-
+Developing computational tools for simulating the brain net-                    tion of execution speed. Implementing neurons on hardware
+works is of a very special interest, because the models provide                 can provide several benefits; including high-speed modeling of
+powerful means for investigating different characteristics of the               big neural networks and preparing responses in real-time, etc.
+neural system. For example, they can be used to find the effect of              (Indiveri et al., 2011). In the hardware implementation tech-
+malfunctioning voltage-gated channels on network level behav-                   niques, digital implementations are more preferred vs. analog
+iors in specific brain diseases or are employed to track effects                implementations, based on some of the digital advantages such
+of learning on synaptic efficacies and neural behavior. Using the               as noise-robustness, more flexibility, simple real-world interfaces,
+computational tools before undertaking biological experiments                   and easier testability (Muthuramalingam et al., 2008). In addi-
+can also give some insights into the results of experiments. In                 tion, digital implementations are more cost-effective and less
+addition, computational models can be used as controllers for                   time consuming (Gatet et al., 2009). One of the other bene-
+cognitive robots.                                                               fits of the digital implementations is their capability for fast
+    Neurons and neural pools are basis of computational mod-                    development (Indiveri et al., 2011). There are different methods
+els. Neurons receive sensory signals, process the information,                  for digital implementation such as ASIC (Application Specific
+excite/inhibit each other through a complex electrochemical pro-                Integrated Circuit), DSP (Digital Signal Processing), and FPGA
+cess (Kandel et al., 2000). A neural pool is a group of neurons                 (Field Programmable Gate Array). DSP-based implementations
+sharing excitatory or inhibitory property. Neural pools can inhibit             are not suitable for modeling the parallel behavior of the neurons
+or excite each other by means of output signals. Therefore, activity            because of their sequential nature. ASIC implementation is more
+of each neuron can affect the behavior of its pool and other pools              efficient than FPGA in terms of power and area, but it suffers from
+in the brain, so specific behavior of the neural networks emerge                lack of re-configurability (Wanhammar, 1999). FPGA has some
+from interaction of neurons and neural pools (Buzsáki, 2004).                   benefits over DSP and ASIC that we are interested in: it is recon-
+    A neural network can be implemented on software or hard-                    figurable, so it is useful for rapid prototyping of neural networks
+ware. Due to the sequential execution of software, the parallel                 (Wang et al., 2014), and it has parallel processing architecture.
+
+
+
+www.frontiersin.org                                                                                                 November 2014 | Volume 8 | Article 379 | 1
+

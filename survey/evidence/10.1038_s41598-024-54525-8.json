@@ -1,0 +1,680 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     10
+    ]
+   ],
+   "date-time": "2026-11-10T03:31:52Z",
+   "timestamp": 1794281512981,
+   "version": "4.9.0"
+  },
+  "reference-count": 41,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       15
+      ]
+     ],
+     "date-time": "2024-02-15T00:00:00Z",
+     "timestamp": 1707955200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       15
+      ]
+     ],
+     "date-time": "2024-02-15T00:00:00Z",
+     "timestamp": 1707955200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Sci Rep"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Spiking networks, as the third generation of neural networks, are of great interest today due to their low power consumption in cognitive processes. This important characteristic has caused the hardware implementation techniques of spiking networks in the form of neuromorphic systems attract a lot of attention. For the first time, the focus is on the digital implementation based on CORDIC approximation of the Hindmarsh–Rose (HR) neuron so that the hardware implementation cost is lower than previous studies. If the digital design of a neuron is done efficient, the possibility of implementing a population of neurons is provided for the feasibility of low-consumption implementation of high-level cognitive processes in hardware, which is considered in this paper through edge detector, noise removal and image magnification spiking networks based on the proposed CORDIC_HR model. While using less hardware resources, the proposed HR neuron model follows the behavior of the original neuron model in the time domain with much less error than previous study. Also, the complex nonlinear behavior of the original and the proposed model of HR neuron through the bifurcation diagram, phase space and nullcline space analysis under different system parameters was investigated and the good follow-up of the proposed model was confirmed from the original model. In addition to the fact that the individual behavior of the original and the proposed neurons is the same, the functional and behavioral performance of the randomly connected neuronal population of original and proposed neuron model is equal. In general, the main contribution of the paper is in presenting an efficient hardware model, which consumes less hardware resources, follows the behavior of the original model with high accuracy, and has an acceptable performance in image processing applications such as noise removal and edge detection.</jats:p>",
+  "DOI": "10.1038/s41598-024-54525-8",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     15
+    ]
+   ],
+   "date-time": "2024-02-15T11:02:41Z",
+   "timestamp": 1707994961000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 12,
+  "title": [
+   "Efficient digital design of the nonlinear behavior of Hindmarsh–Rose neuron model in large-scale neural population"
+  ],
+  "prefix": "10.1038",
+  "volume": "14",
+  "author": [
+   {
+    "given": "Soheila",
+    "family": "Nazari",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shabnam",
+    "family": "Jamshidi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     15
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "54525_CR1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Gabrié, M., Ganguli, S., Lucibello, C. & Zecchina, R. Neural networks: From the perceptron to deep nets. Preprint at http://arXiv.org/2304.06636 (2023).",
+    "DOI": "10.1142/9789811273926_0024"
+   },
+   {
+    "key": "54525_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "137263",
+    "DOI": "10.1016/j.neulet.2023.137263",
+    "volume": "1",
+    "author": "B Thomasi",
+    "year": "2023",
+    "unstructured": "Thomasi, B. & Gulbransen, B. Mini-review: Intercellular communication between enteric glia and neurons. Neurosci. Lett. 1, 137263 (2023).",
+    "journal-title": "Neurosci. Lett."
+   },
+   {
+    "key": "54525_CR3",
+    "volume-title": "Neuroglia: Function and Pathology",
+    "author": "A Verkhratsky",
+    "year": "2023",
+    "unstructured": "Verkhratsky, A. & Butt, A. Neuroglia: Function and Pathology (Elsevier, 2023)."
+   },
+   {
+    "issue": "7",
+    "key": "54525_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "863",
+    "DOI": "10.3390/brainsci12070863",
+    "volume": "12",
+    "author": "K Yamazaki",
+    "year": "2022",
+    "unstructured": "Yamazaki, K., Vo-Ho, V. K., Bulsara, D. & Le, N. Spiking neural networks and their applications: A review. Brain Sci. 12(7), 863 (2022).",
+    "journal-title": "Brain Sci."
+   },
+   {
+    "issue": "7",
+    "key": "54525_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "2801",
+    "DOI": "10.1109/TNNLS.2020.3045492",
+    "volume": "33",
+    "author": "S Yang",
+    "year": "2021",
+    "unstructured": "Yang, S. et al. BiCoSS: Toward large-scale cognition brain with multigranular neuromorphic architecture. IEEE Trans. Neural Netw. Learn. Syst. 33(7), 2801–2815 (2021).",
+    "journal-title": "IEEE Trans. Neural Netw. Learn. Syst."
+   },
+   {
+    "key": "54525_CR6",
+    "unstructured": "Malcom, K. & Casco-Rodriguez, J. A comprehensive review of spiking neural networks: Interpretation, optimization, efficiency, and best practices. Preprint at http://arXiv.org/2303.10780 (2023)."
+   },
+   {
+    "key": "54525_CR7",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kim, S., Park, S., Na, B. & Yoon, S. Spiking-yolo: Spiking neural network for energy-efficient object detection. In Proc. AAAI Conference on Artificial Intelligence, Vol. 34, 11270-11277 (2020).",
+    "DOI": "10.1609/aaai.v34i07.6787"
+   },
+   {
+    "issue": "1",
+    "key": "54525_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "182",
+    "DOI": "10.1162/neco_a_01245",
+    "volume": "32",
+    "author": "X Ju",
+    "year": "2020",
+    "unstructured": "Ju, X., Fang, B., Yan, R., Xu, X. & Tang, H. An FPGA implementation of deep spiking neural networks for low-power and fast classification. Neural Comput. 32(1), 182–204 (2020).",
+    "journal-title": "Neural Comput."
+   },
+   {
+    "key": "54525_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "79",
+    "DOI": "10.1016/j.neunet.2015.01.005",
+    "volume": "66",
+    "author": "S Nazari",
+    "year": "2015",
+    "unstructured": "Nazari, S., Faez, K., Amiri, M. & Karami, E. A digital implementation of neuron–astrocyte interaction for neuromorphic applications. Neural Netw. 66, 79–90 (2015).",
+    "journal-title": "Neural Netw."
+   },
+   {
+    "key": "54525_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "21",
+    "DOI": "10.1016/j.neulet.2014.07.055",
+    "volume": "582",
+    "author": "S Nazari",
+    "year": "2014",
+    "unstructured": "Nazari, S., Faez, K., Karami, E. & Amiri, M. A digital neurmorphic circuit for a simplified model of astrocyte dynamics. Neurosci. Lett. 582, 21–26 (2014).",
+    "journal-title": "Neurosci. Lett."
+   },
+   {
+    "key": "54525_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "1382",
+    "DOI": "10.1007/s10825-018-1207-8",
+    "volume": "17",
+    "author": "M Amiri",
+    "year": "2018",
+    "unstructured": "Amiri, M., Nazari, S. & Janahmadi, M. Digital configuration of astrocyte stimulation as a new technique to strengthen the impaired astrocytes in the tripartite synapse network. J. Comput. Electron. 17, 1382–1398 (2018).",
+    "journal-title": "J. Comput. Electron."
+   },
+   {
+    "key": "54525_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "891",
+    "DOI": "10.3389/fnins.2018.00891",
+    "volume": "12",
+    "author": "CS Thakur",
+    "year": "2018",
+    "unstructured": "Thakur, C. S. et al. Large-scale neuromorphic spiking array processors: A quest to mimic the brain. Front. Neurosci. 12, 891 (2018).",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "issue": "6",
+    "key": "54525_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "4111",
+    "DOI": "10.1021/acs.nanolett.9b05271",
+    "volume": "20",
+    "author": "TY Wang",
+    "year": "2020",
+    "unstructured": "Wang, T. Y. et al. Three-dimensional nanoscale flexible memristor networks with ultralow power for information transmission and processing application. Nano Lett. 20(6), 4111–4120 (2020).",
+    "journal-title": "Nano Lett."
+   },
+   {
+    "key": "54525_CR14",
+    "doi-asserted-by": "publisher",
+    "first-page": "133451",
+    "DOI": "10.1109/ACCESS.2023.3335387",
+    "volume": "11",
+    "author": "MKQ Jooq",
+    "year": "2023",
+    "unstructured": "Jooq, M. K. Q. et al. High-performance and energy-efficient leaky integrate-and-fire neuron and spike timing-dependent plasticity circuits in 7 nm FinFET technology. IEEE Access 11, 133451–133459 (2023).",
+    "journal-title": "IEEE Access"
+   },
+   {
+    "issue": "1",
+    "key": "54525_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "10",
+    "DOI": "10.3390/jlpea13010010",
+    "volume": "13",
+    "author": "A Bicaku",
+    "year": "2023",
+    "unstructured": "Bicaku, A., Sapounaki, M., Kakarountas, A. & Tasoulis, S. K. A power-efficient neuromorphic digital implementation of neural–glial interactions. J. Low Power Electron. Appl. 13(1), 10 (2023).",
+    "journal-title": "J. Low Power Electron. Appl."
+   },
+   {
+    "issue": "7",
+    "key": "54525_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "2916",
+    "DOI": "10.1109/TCSI.2022.3164068",
+    "volume": "69",
+    "author": "J Cai",
+    "year": "2022",
+    "unstructured": "Cai, J., Bao, H., Chen, M., Xu, Q. & Bao, B. Analog/digital multiplierless implementations for nullcline-characteristics-based piecewise linear Hindmarsh–Rose neuron model. IEEE Trans. Circuits Syst. I Regul. Pap. 69(7), 2916–2927 (2022).",
+    "journal-title": "IEEE Trans. Circuits Syst. I Regul. Pap."
+   },
+   {
+    "key": "54525_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "113442",
+    "DOI": "10.1016/j.chaos.2023.113442",
+    "volume": "171",
+    "author": "X Yu",
+    "year": "2023",
+    "unstructured": "Yu, X., Bao, H., Chen, M. & Bao, B. Energy balance via memristor synapse in Morris–Lecar two-neuron network with FPGA implementation. Chaos Solitons Fract. 171, 113442 (2023).",
+    "journal-title": "Chaos Solitons Fract."
+   },
+   {
+    "key": "54525_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1007/s11063-023-11285-2",
+    "volume": "55",
+    "author": "Y Khakipoor",
+    "year": "2023",
+    "unstructured": "Khakipoor, Y., Khani, F. & Karimian, G. A linear implementation of the Hodgkin–Huxley neuron model on FPGA considering its dynamics. Neural Process. Lett. 55, 1–29 (2023).",
+    "journal-title": "Neural Process. Lett."
+   },
+   {
+    "issue": "7",
+    "key": "54525_CR19",
+    "first-page": "14",
+    "volume": "9",
+    "author": "V Kakkar",
+    "year": "2009",
+    "unstructured": "Kakkar, V. Comparative study on analog and digital neural networks. Int. J. Comput. Sci. Netw. Secur. 9(7), 14–21 (2009).",
+    "journal-title": "Int. J. Comput. Sci. Netw. Secur."
+   },
+   {
+    "key": "54525_CR20",
+    "first-page": "1",
+    "volume": "1",
+    "author": "A Siddique",
+    "year": "2023",
+    "unstructured": "Siddique, A., Vai, M. I. & Pun, S. H. A low-cost, high-throughput neuromorphic computer for online SNN learning. Clust. Comput. 1, 1–18 (2023).",
+    "journal-title": "Clust. Comput."
+   },
+   {
+    "key": "54525_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "104950",
+    "DOI": "10.1016/j.micpro.2023.104950",
+    "volume": "103",
+    "author": "LG de la Fraga",
+    "year": "2023",
+    "unstructured": "de la Fraga, L. G., Ovilla-Martínez, B. & Tlelo-Cuautle, E. Echo state network implementation for chaotic time series prediction. Microprocess. Microsyst. 103, 104950 (2023).",
+    "journal-title": "Microprocess. Microsyst."
+   },
+   {
+    "key": "54525_CR22",
+    "first-page": "1",
+    "volume": "1",
+    "author": "S Haghiri",
+    "year": "2023",
+    "unstructured": "Haghiri, S., Yahya, S. I., Rezaei, A. & Ahmadi, A. Multiplierless low-cost implementation of Hindmarsh–Rose neuron model in case of large-scale realization. Int. J. Circuit Theory Appl. 1, 1 (2023).",
+    "journal-title": "Int. J. Circuit Theory Appl."
+   },
+   {
+    "issue": "3",
+    "key": "54525_CR23",
+    "doi-asserted-by": "publisher",
+    "first-page": "483",
+    "DOI": "10.1002/cta.2596",
+    "volume": "47",
+    "author": "M Amiri",
+    "year": "2019",
+    "unstructured": "Amiri, M., Nazari, S. & Faez, K. Digital realization of the proposed linear model of the Hodgkin–Huxley neuron. Int. J. Circuit Theory Appl. 47(3), 483–497 (2019).",
+    "journal-title": "Int. J. Circuit Theory Appl."
+   },
+   {
+    "issue": "5",
+    "key": "54525_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "807",
+    "DOI": "10.1109/TBCAS.2022.3191004",
+    "volume": "16",
+    "author": "J Wang",
+    "year": "2022",
+    "unstructured": "Wang, J. et al. A high-accuracy and energy-efficient CORDIC based Izhikevich neuron with error suppression and compensation. IEEE Trans. Biomed. Circuits Syst. 16(5), 807–821 (2022).",
+    "journal-title": "IEEE Trans. Biomed. Circuits Syst."
+   },
+   {
+    "key": "54525_CR25",
+    "first-page": "87",
+    "volume": "221",
+    "author": "JL Hindmarsh",
+    "year": "1984",
+    "unstructured": "Hindmarsh, J. L. & Rose, R. M. A model of neuronal bursting using three coupled first order differential equations. Proc. R. Soc. Lond. Ser. B Biol. Sci. 221, 87–102 (1984).",
+    "journal-title": "Proc. R. Soc. Lond. Ser. B Biol. Sci."
+   },
+   {
+    "issue": "1",
+    "key": "54525_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "203",
+    "DOI": "10.1007/s11571-022-09812-3",
+    "volume": "17",
+    "author": "D Chen",
+    "year": "2023",
+    "unstructured": "Chen, D., Li, J., Zeng, W. & He, J. Topology identification and dynamical pattern recognition for Hindmarsh–Rose neuron model via deterministic learning. Cogn. Neurodyn. 17(1), 203–220 (2023).",
+    "journal-title": "Cogn. Neurodyn."
+   },
+   {
+    "issue": "10",
+    "key": "54525_CR27",
+    "doi-asserted-by": "publisher",
+    "first-page": "2037",
+    "DOI": "10.1140/epjs/s11734-022-00452-6",
+    "volume": "231",
+    "author": "E Tlelo-Cuautle",
+    "year": "2022",
+    "unstructured": "Tlelo-Cuautle, E., González-Zapata, A. M., Díaz-Muñoz, J. D., de la Fraga, L. G. & Cruz-Vega, I. Optimization of fractional-order chaotic cellular neural networks by metaheuristics. Eur. Phys. J. Spl. Top. 231(10), 2037–2043 (2022).",
+    "journal-title": "Eur. Phys. J. Spl. Top."
+   },
+   {
+    "issue": "9",
+    "key": "54525_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "787",
+    "DOI": "10.1016/j.crvi.2003.09.011",
+    "volume": "326",
+    "author": "H Korn",
+    "year": "2003",
+    "unstructured": "Korn, H. & Faure, P. Is there chaos in the brain? II. Experimental evidence and related models. Comptes Rendus Biol. 326(9), 787–840 (2003).",
+    "journal-title": "Comptes Rendus Biol."
+   },
+   {
+    "issue": "1",
+    "key": "54525_CR29",
+    "doi-asserted-by": "publisher",
+    "first-page": "5",
+    "DOI": "10.1016/S0306-4522(98)00091-8",
+    "volume": "87",
+    "author": "MI Rabinovich",
+    "year": "1998",
+    "unstructured": "Rabinovich, M. I. & Abarbanel, H. D. I. The role of chaos in neural systems. Neuroscience 87(1), 5–14 (1998).",
+    "journal-title": "Neuroscience"
+   },
+   {
+    "issue": "4",
+    "key": "54525_CR30",
+    "doi-asserted-by": "publisher",
+    "first-page": "379",
+    "DOI": "10.1109/TCNS.2015.2482178",
+    "volume": "3",
+    "author": "X Wu",
+    "year": "2015",
+    "unstructured": "Wu, X., Zhao, X., Lü, J., Tang, L. & Lu, J. A. Identifying topologies of complex dynamical networks with stochastic perturbations. IEEE Trans. Control Netw. Syst. 3(4), 379–389 (2015).",
+    "journal-title": "IEEE Trans. Control Netw. Syst."
+   },
+   {
+    "key": "54525_CR31",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kazemi, A., Ahmadi, A. & Gomar, S. A digital synthesis of Hindmarsh–Rose neuron: A thalamic neuron model of the brain. In 2014 22nd Iranian Conference on Electrical Engineering (ICEE) 238–241 (IEEE, 2014).",
+    "DOI": "10.1109/IranianCEE.2014.6999539"
+   },
+   {
+    "issue": "5",
+    "key": "54525_CR32",
+    "first-page": "463",
+    "volume": "63",
+    "author": "M Hayati",
+    "year": "2015",
+    "unstructured": "Hayati, M., Nouri, M., Abbott, D. & Haghiri, S. Digital multiplierless realization of two-coupled biological Hindmarsh–Rose neuron model. IEEE Trans. Circuits Syst. II Express Briefs 63(5), 463–467 (2015).",
+    "journal-title": "IEEE Trans. Circuits Syst. II Express Briefs"
+   },
+   {
+    "issue": "5",
+    "key": "54525_CR33",
+    "doi-asserted-by": "publisher",
+    "first-page": "1326",
+    "DOI": "10.3390/s20051326",
+    "volume": "20",
+    "author": "E Tlelo-Cuautle",
+    "year": "2020",
+    "unstructured": "Tlelo-Cuautle, E. et al. Chaotic image encryption using hopfield and Hindmarsh–Rose neurons implemented on FPGA. Sensors 20(5), 1326 (2020).",
+    "journal-title": "Sensors"
+   },
+   {
+    "key": "54525_CR34",
+    "doi-asserted-by": "publisher",
+    "first-page": "221",
+    "DOI": "10.1016/j.ins.2018.09.059",
+    "volume": "474",
+    "author": "S Nazari",
+    "year": "2019",
+    "unstructured": "Nazari, S. & Faez, K. Novel systematic mathematical computation based on the spiking frequency gate (SFG): Innovative organization of spiking computer. Inf. Sci. 474, 221–235 (2019).",
+    "journal-title": "Inf. Sci."
+   },
+   {
+    "key": "54525_CR35",
+    "first-page": "1",
+    "volume": "17",
+    "author": "S Nazari",
+    "year": "2022",
+    "unstructured": "Nazari, S., Keyanfar, A. & Van Hulle, M. M. Spiking image processing unit based on neural analog of Boolean logic operations. Cogn. Neurodyn. 17, 1–12 (2022).",
+    "journal-title": "Cogn. Neurodyn."
+   },
+   {
+    "key": "54525_CR36",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1016/j.ins.2022.11.162",
+    "volume": "622",
+    "author": "M Amiri",
+    "year": "2023",
+    "unstructured": "Amiri, M., Jafari, A. H., Makkiabadi, B., Nazari, S. & Van Hulle, M. M. A novel un-supervised burst time dependent plasticity learning approach for biologically pattern recognition networks. Inf. Sci. 622, 1–15 (2023).",
+    "journal-title": "Inf. Sci."
+   },
+   {
+    "key": "54525_CR37",
+    "doi-asserted-by": "publisher",
+    "first-page": "1091097",
+    "DOI": "10.3389/fnins.2023.1091097",
+    "volume": "17",
+    "author": "XR Qiu",
+    "year": "2023",
+    "unstructured": "Qiu, X. R. et al. VTSNN: A virtual temporal spiking neural network. Front. Neurosci. 17, 1091097 (2023).",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "54525_CR38",
+    "doi-asserted-by": "publisher",
+    "first-page": "80",
+    "DOI": "10.1016/j.neucom.2020.04.012",
+    "volume": "403",
+    "author": "Z Tang",
+    "year": "2020",
+    "unstructured": "Tang, Z. et al. Fully memristive spiking-neuron learning framework and its applications on pattern recognition and edge detection. Neurocomputing 403, 80–87 (2020).",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "54525_CR39",
+    "doi-asserted-by": "publisher",
+    "first-page": "517",
+    "DOI": "10.1007/BF01201506",
+    "volume": "17",
+    "author": "BG Mertzios",
+    "year": "1998",
+    "unstructured": "Mertzios, B. G. & Tsirikolias, K. Coordinate logic filters and their applications in image processing and pattern recognition. Circuits Syst. Signal Process. 17, 517–538 (1998).",
+    "journal-title": "Circuits Syst. Signal Process."
+   },
+   {
+    "key": "54525_CR40",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Dwivedy, P., Potnis, A., Soofi, S. & Giri, P. Performance comparison of various filters for removing different image noises. In 2017 International Conference on Recent Innovations in Signal Processing and Embedded Systems (RISE) 181–186 (IEEE, 2017).",
+    "DOI": "10.1109/RISE.2017.8378150"
+   },
+   {
+    "key": "54525_CR41",
+    "doi-asserted-by": "publisher",
+    "first-page": "1513",
+    "DOI": "10.3389/fnins.2022.959626",
+    "volume": "16",
+    "author": "D Ivanov",
+    "year": "2022",
+    "unstructured": "Ivanov, D., Chezhegov, A., Kiselev, M., Grunin, A. & Larionov, D. Neuromorphic artificial intelligence systems. Front. Neurosci. 16, 1513 (2022).",
+    "journal-title": "Front. Neurosci."
+   }
+  ],
+  "container-title": [
+   "Scientific Reports"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41598-024-54525-8.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41598-024-54525-8",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41598-024-54525-8.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     18
+    ]
+   ],
+   "date-time": "2024-02-18T18:12:54Z",
+   "timestamp": 1708279974000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41598-024-54525-8"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     15
+    ]
+   ]
+  },
+  "references-count": 41,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "54525"
+  ],
+  "URL": "https://doi.org/10.1038/s41598-024-54525-8",
+  "relation": {},
+  "ISSN": [
+   "2045-2322"
+  ],
+  "issn-type": [
+   {
+    "value": "2045-2322",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     15
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "5 November 2023",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "13 February 2024",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "15 February 2024",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "The authors declare no competing interests.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "3833"
+ }
+}

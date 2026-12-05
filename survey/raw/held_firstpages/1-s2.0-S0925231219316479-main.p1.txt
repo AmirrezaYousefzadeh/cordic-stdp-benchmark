@@ -1,0 +1,81 @@
+                                                                          Neurocomputing 382 (2020) 106–115
+
+
+
+                                                                      Contents lists available at ScienceDirect
+
+
+                                                                           Neurocomputing
+                                                            journal homepage: www.elsevier.com/locate/neucom
+
+
+
+
+A low-cost and high-speed hardware implementation of spiking
+neural network
+Guohe Zhang a, Bing Li a, Jianxing Wu a, Ran Wang a, Yazhu Lan b, Li Sun a, Shaochong Lei a,
+Hai Li b, Yiran Chen b,∗
+a
+    School of Microelectronics, Xi’an Jiaotong University, Xi’an, China
+b
+    Duke University, Durham, NC, USA
+
+
+
+
+a r t i c l e             i n f o                            a b s t r a c t
+
+Article history:                                             Spiking neural network (SNN) is a neuromorphic system based on the information process and store
+Received 8 August 2019                                       procedure of biological neurons. In this paper, a low-cost and high-speed implementation for a spiking
+Revised 14 November 2019
+                                                             neural network based on FPGA is proposed. The LIF (Leaky-Integrate–Fire) neuron model and tempotron
+Accepted 22 November 2019
+                                                             supervised learning rules are used to construct the SNN which can be applied to the classiﬁcation of
+Available online 4 December 2019
+                                                             pictures. A combined circuit instead of lookup table implementation method is proposed to realize the
+Communicated by Dr. Wen Wujie                                complex computing of kernel function in LIF neuron model. In addition, this work replaces the multi-
+                                                             plication operations in the weights training with the arithmetic shift, which can speed up the training
+Keywords:
+Spiking neural network                                       eﬃciency and reduce the consumption of computing resources. Experimental results based on Vertix-7
+Neurons                                                      FPGA shows that the classiﬁcation accuracy is approximately 96% and the average time for classifying a
+Hardware implementation                                      sample is 0.576us at the maximum frequency 178 MHz which achieves approximately 908,578 speedup
+Speed-up                                                     compared with the software implementation on Matlab.
+Leaky-Integrate–Fire
+Tempotron supervised learning rules
+                                                                                                                             © 2019 Elsevier B.V. All rights reserved.
+
+
+
+
+1. Introduction                                                                              neurons as a basic unit of SNNs processing information are highly
+                                                                                             biomimetic. This spiking-driven computer system is close to the
+    In the past few decades, spiking neural networks have gained                             processing of biological neurons, and the study of spiking neu-
+increasing attention due to their application in simulating com-                             ral networks helps to explore the working mode of the biological
+plex neural circuits and exploring various neural phenomena,                                 brains. Since the spiking neurons take into account the time in-
+such as neural plasticity, visual systems, auditory systems, neural                          formation of the input signal, part of the information lost in the
+oscillations, and many other important neurological functions                                binary coding process can be compensated to a certain extent by
+[1]. Currently, typical artiﬁcial intelligence applications use the                          the information of the time dimension. Therefore, the SNNs have
+learning functions of SNNs for classiﬁer and autonomous control.                             better recognition ability and robustness in theory.
+SNNs represent a powerful tool in neuroscience that allows the                                   Although SNNs have proven to be the closest network to
+simulation of living neuronal function and attempts to gather clues                          the biological nervous system, the learning mechanism of the
+about the characteristics of living tissue from the ﬁtted neural                             biological cranial nervous system is still unclear, so the study of
+network features.                                                                            learning methods is not mature [3]. Spiking neurons transmit sig-
+    SNNs are known as the third generation of artiﬁcial intelli-                             nals in the form of discrete spiking. The non-differentiable nature
+gence neural networks, simulating the way biological neurons store                           of the response function makes it diﬃcult for SNNs to directly
+and process information in parallel, overcoming the shortcomings                             apply gradient-backward based backpropagation algorithms for
+of traditional neural networks based on the von Neumann ar-                                  effective training [4]. Existing learning algorithms are generally
+chitecture system [2], whose eﬃciency is very impressive in the                              ineﬃcient and not fully compatible with the biomimetic features
+task of complex operations or processing huge information. Pulsed                            of SNNs. Therefore, the search for a new algorithm to play the
+                                                                                             powerful computing power of spiking neurons has become one
+                                                                                             of the hotspots in the ﬁeld of artiﬁcial intelligence. Since the
+    ∗
+     Corresponding author.                                                                   neurodynamics model of SNNs uses time-coded spiking informa-
+     E-mail addresses: zhangguohe@xjtu.edu.cn (G. Zhang), libing888@stu.xjtu.edu.cn
+                                                                                             tion as input, powerful parallel computing capability is required.
+(B. Li), wjx18829040915@stu.xjtu.edu.cn (J. Wu), ranwang234@163.com (R. Wang),
+yazhu.lan@duke.edu (Y. Lan), sl_lxa@mail.nwpu.edu.cn (L. Sun), leisc@xjtu.edu.cn             The processor of traditional computing architecture has very low
+ (S. Lei), hai.li@duke.edu (H. Li), yiran.chen@duke.edu (Y. Chen).                           computational eﬃciency when running SNNs. In addition, the size
+
+https://doi.org/10.1016/j.neucom.2019.11.045
+0925-2312/© 2019 Elsevier B.V. All rights reserved.
+

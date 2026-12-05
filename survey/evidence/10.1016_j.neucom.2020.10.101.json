@@ -1,0 +1,809 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     13
+    ]
+   ],
+   "date-time": "2025-10-13T20:10:13Z",
+   "timestamp": 1760386213911,
+   "version": "build-2065373602"
+  },
+  "reference-count": 52,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2021-01-01T00:00:00Z",
+     "timestamp": 1609459200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2021-01-01T00:00:00Z",
+     "timestamp": 1609459200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100006606",
+    "name": "Natural Science Foundation of Tianjin City",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100006606",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Neurocomputing"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.neucom.2020.10.101",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     11
+    ]
+   ],
+   "date-time": "2020-11-11T16:04:23Z",
+   "timestamp": 1605110663000
+  },
+  "page": "373-388",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 9,
+  "special_numbering": "C",
+  "title": [
+   "A CORDIC based real-time implementation and analysis of a respiratory central pattern generator"
+  ],
+  "prefix": "10.1016",
+  "volume": "423",
+  "author": [
+   {
+    "given": "Xinyu",
+    "family": "Hao",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Shuangming",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Bin",
+    "family": "Deng",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Jiang",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Xile",
+    "family": "Wei",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yanqiu",
+    "family": "Che",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0005",
+    "doi-asserted-by": "crossref",
+    "first-page": "537",
+    "DOI": "10.1007/s00422-006-0125-1",
+    "article-title": "Oscillations and oscillatory behavior in small neural circuits",
+    "volume": "95",
+    "author": "Selverston",
+    "year": "2006",
+    "journal-title": "Biol. Cybern."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0010",
+    "doi-asserted-by": "crossref",
+    "first-page": "56",
+    "DOI": "10.1177/1073858410396101",
+    "article-title": "Central pattern generators of the mammalian spinal cord",
+    "volume": "18",
+    "author": "Frigon",
+    "year": "2012",
+    "journal-title": "Neuroscientist"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "2146",
+    "DOI": "10.1152/jn.90958.2008",
+    "article-title": "Multiple rhythmic states in a model of the respiratory central pattern generator",
+    "volume": "101",
+    "author": "Rubin",
+    "year": "2009",
+    "journal-title": "J. Neurophysiol."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0020",
+    "doi-asserted-by": "crossref",
+    "first-page": "R986",
+    "DOI": "10.1016/S0960-9822(01)00581-4",
+    "article-title": "Central pattern generators and the control of rhythmic movements",
+    "volume": "11",
+    "author": "Marder",
+    "year": "2001",
+    "journal-title": "Curr. Biol."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0025",
+    "doi-asserted-by": "crossref",
+    "first-page": "441",
+    "DOI": "10.1109/TNNLS.2013.2280596",
+    "article-title": "A survey on CPG-inspired control models and system Implementation",
+    "volume": "25",
+    "author": "Yu",
+    "year": "2014",
+    "journal-title": "IEEE Trans. Neural Networks Learning"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0030",
+    "doi-asserted-by": "crossref",
+    "unstructured": "D.M. Maynard, A.I. Selverston, Organization of the stomatogastric ganglion of the spiny lobster, (1974).",
+    "DOI": "10.1007/BF00696155"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0035",
+    "doi-asserted-by": "crossref",
+    "first-page": "223",
+    "DOI": "10.1007/BF00337411",
+    "article-title": "Pattern generation in the lobster (Panulirus) stomatogastric ganglion",
+    "volume": "33",
+    "author": "Hartline",
+    "year": "1979",
+    "journal-title": "Biol. Cybern."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0040",
+    "doi-asserted-by": "crossref",
+    "first-page": "281",
+    "DOI": "10.1023/A:1011216131638",
+    "article-title": "A model of a segmental oscillator in the leech heartbeat neuronal network",
+    "volume": "10",
+    "author": "Hill",
+    "year": "2001",
+    "journal-title": "J. Comput. Neurosci."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0045",
+    "doi-asserted-by": "crossref",
+    "first-page": "1105",
+    "DOI": "10.1152/physrev.1979.59.4.1105",
+    "article-title": "Neurogenesis of respiratory rhythm in the mammal",
+    "volume": "59",
+    "author": "Cohen",
+    "year": "1979",
+    "journal-title": "Physiol. Rev."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0050",
+    "doi-asserted-by": "crossref",
+    "first-page": "131",
+    "DOI": "10.1016/S0034-5687(00)00155-9",
+    "article-title": "Respiratory rhythm generation in neonatal and adult mammals: the hybrid pacemaker–network model",
+    "volume": "122",
+    "author": "Smith",
+    "year": "2000",
+    "journal-title": "Respir. Physiol."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0055",
+    "doi-asserted-by": "crossref",
+    "first-page": "726",
+    "DOI": "10.1126/science.1683005",
+    "article-title": "Pre-B?tzinger complex: a brainstem region that may generate respiratory rhythm in mammals",
+    "volume": "254",
+    "author": "Smith",
+    "year": "1991",
+    "journal-title": "Science"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0060",
+    "doi-asserted-by": "crossref",
+    "first-page": "3370",
+    "DOI": "10.1152/jn.00985.2007",
+    "article-title": "Spatial and functional architecture of the mammalian brain stem respiratory network: a hierarchy of three oscillatory mechanisms",
+    "volume": "98",
+    "author": "Smith",
+    "year": "2007",
+    "journal-title": "J. Neurophysiol."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0065",
+    "doi-asserted-by": "crossref",
+    "first-page": "201",
+    "DOI": "10.1016/S0079-6123(06)65013-9",
+    "article-title": "Spatial organization and state-dependent mechanisms for respiratory rhythm and pattern generation",
+    "volume": "165",
+    "author": "Rybak",
+    "year": "2007",
+    "journal-title": "Prog. Brain Res."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0070",
+    "doi-asserted-by": "crossref",
+    "first-page": "1619",
+    "DOI": "10.1002/j.2040-4603.2012.tb00445.x",
+    "article-title": "Computational models and emergent properties of respiratory neural networks",
+    "volume": "2",
+    "author": "Lindsey",
+    "year": "2012",
+    "journal-title": "Compr. Physiol."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0075",
+    "doi-asserted-by": "crossref",
+    "first-page": "1276",
+    "DOI": "10.1111/j.1460-9568.2011.07825.x",
+    "article-title": "Computational modelling of 5-HT receptor-mediated reorganization of the brainstem respiratory network",
+    "volume": "34",
+    "author": "Shevtsova",
+    "year": "2011",
+    "journal-title": "Eur. J. Neurosci."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0080",
+    "doi-asserted-by": "crossref",
+    "first-page": "607",
+    "DOI": "10.1007/s10827-010-0281-0",
+    "article-title": "Interacting oscillations in neural control of breathing: modeling and qualitative analysis",
+    "volume": "30",
+    "author": "Rubin",
+    "year": "2011",
+    "journal-title": "J. Comput. Neurosci."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0085",
+    "unstructured": "M. Heidarpur, Spiking Neural Networks: Modification and Digital Implementation, (2020)."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0090",
+    "series-title": "IEEE International Conference on Robotics & Automation",
+    "article-title": "Toward biomorphic control using custom aVLSI CPG chips",
+    "author": "Lewis",
+    "year": "2000"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0095",
+    "doi-asserted-by": "crossref",
+    "first-page": "129",
+    "DOI": "10.1016/j.neunet.2012.08.017",
+    "article-title": "An analog implementation of biologically plausible neurons using CCII building blocks",
+    "volume": "36",
+    "author": "Sharifipoor",
+    "year": "2012",
+    "journal-title": "Neural Networks"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0100",
+    "doi-asserted-by": "crossref",
+    "first-page": "79",
+    "DOI": "10.1016/j.neunet.2015.01.005",
+    "article-title": "A digital implementation of neuron-astrocyte interaction for neuromorphic applications",
+    "volume": "66",
+    "author": "Nazari",
+    "year": "2015",
+    "journal-title": "Neural Networks"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0105",
+    "doi-asserted-by": "crossref",
+    "first-page": "62",
+    "DOI": "10.1016/j.neunet.2015.07.017",
+    "article-title": "Cost-efficient FPGA implementation of basal ganglia and their Parkinsonian analysis",
+    "volume": "71",
+    "author": "Yang",
+    "year": "2015",
+    "journal-title": "Neural Networks"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0110",
+    "doi-asserted-by": "crossref",
+    "first-page": "274",
+    "DOI": "10.1016/j.neucom.2015.11.026",
+    "article-title": "Digital implementations of thalamocortical neuron models and its application in thalamocortical control using FPGA for Parkinson׳s disease",
+    "volume": "177",
+    "author": "Yang",
+    "year": "2016",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0115",
+    "doi-asserted-by": "crossref",
+    "first-page": "2991",
+    "DOI": "10.1109/TCSI.2012.2206463",
+    "article-title": "Biologically inspired spiking neurons: piecewise linear models and digital implementation",
+    "volume": "59",
+    "author": "Soleimani",
+    "year": "2012",
+    "journal-title": "IEEE Trans. Circuits Syst. I Regul. Pap."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0120",
+    "doi-asserted-by": "crossref",
+    "unstructured": "S. Hassan, K.N. Salama, H. Mostafa, An Approximate Multiplier Based Hardware Implementation of the Izhikevich Model, international midwest symposium on circuits and systems, (2018), pp. 492-495.",
+    "DOI": "10.1109/MWSCAS.2018.8624028"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0125",
+    "first-page": "804",
+    "article-title": "A digital neuromorphic realization of pair-based and triplet-based spike-timing-dependent synaptic plasticity",
+    "volume": "65",
+    "author": "Nouri",
+    "year": "2018",
+    "journal-title": "IEEE Trans. Circuits Syst. II Express Briefs"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0130",
+    "unstructured": "S. Yang, W. Jiang, B. Deng, L. Chen, H. Li, C. Fietkiewicz, K.A. Loparo, Real-Time Neuromorphic System for Large-Scale Conductance-Based Spiking Neural Networks, IEEE Transactions on Cybernetics, PP (2018) pp. 1–14"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0135",
+    "doi-asserted-by": "crossref",
+    "unstructured": "J. Volder, The CORDIC Computing Technique, fall joint computer conference (1959) pp. 257–261.",
+    "DOI": "10.1145/1457838.1457886"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0140",
+    "doi-asserted-by": "crossref",
+    "unstructured": "J.S. Walther, A unified algorithm for elementary functions, national computer conference, (1971), pp. 379–385.",
+    "DOI": "10.1145/1478786.1478840"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0145",
+    "doi-asserted-by": "crossref",
+    "unstructured": "B. Ermentrout, Reduction of Conductance-Based Models with Slow Synapses to Neural Nets. (1994).",
+    "DOI": "10.1162/neco.1994.6.4.679"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0150",
+    "doi-asserted-by": "crossref",
+    "first-page": "382",
+    "DOI": "10.1152/jn.1999.82.1.382",
+    "article-title": "Models of respiratory rhythm generation in the pre-Bötzinger complex. I. Bursting pacemaker neurons",
+    "volume": "82",
+    "author": "Butera",
+    "year": "1999",
+    "journal-title": "J. Neurophysiol."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0155",
+    "doi-asserted-by": "crossref",
+    "first-page": "398",
+    "DOI": "10.1152/jn.1999.82.1.398",
+    "article-title": "Models of respiratory rhythm generation in the pre-Botzinger complex. II. Populations of coupled pacemaker neurons",
+    "volume": "82",
+    "author": "Butera",
+    "year": "1999",
+    "journal-title": "J. Neurophysiol."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0160",
+    "doi-asserted-by": "crossref",
+    "first-page": "1893",
+    "DOI": "10.1109/TCSI.2009.2025803",
+    "article-title": "50 Years of CORDIC: Algorithms, Architectures, and Applications",
+    "volume": "56",
+    "author": "Meher",
+    "year": "2009",
+    "journal-title": "IEEE Trans. Circuits Syst. I Regul. Pap."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0165",
+    "doi-asserted-by": "crossref",
+    "first-page": "107",
+    "DOI": "10.1023/A:1008162721424",
+    "article-title": "The story of unified cordic",
+    "volume": "25",
+    "author": "Walther",
+    "year": "2000",
+    "journal-title": "J. Vlsi Signal Process. Syst. Signal Image Video Technol."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0170",
+    "doi-asserted-by": "crossref",
+    "first-page": "453",
+    "DOI": "10.1049/iet-cds:20060289",
+    "article-title": "Low-power and high-quality Cordic-based Loeffler DCT for signal processing",
+    "volume": "1",
+    "author": "Sun",
+    "year": "2007",
+    "journal-title": "IET Circuits Devices Syst."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0175",
+    "series-title": "International Conference on Reconfigurable Computing & Fpgas",
+    "article-title": "Fixed-point CORDIC-based QR decomposition by givens rotations on FPGA",
+    "author": "Chen",
+    "year": "2011"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0180",
+    "first-page": "875",
+    "article-title": "Discretization error in simulation of one-dimensional reflecting Brownian motion",
+    "volume": "5",
+    "author": "Asmussen",
+    "year": "1995",
+    "journal-title": "Annal. Appl. Probab."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0185",
+    "doi-asserted-by": "crossref",
+    "first-page": "63",
+    "DOI": "10.1016/j.neucom.2017.03.028",
+    "article-title": "A real-time FPGA implementation of a biologically inspired central pattern generator network",
+    "volume": "244",
+    "author": "Qi",
+    "year": "2017",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0190",
+    "doi-asserted-by": "crossref",
+    "first-page": "91",
+    "DOI": "10.1016/j.jphysparis.2011.09.004",
+    "article-title": "The role of the asymptotic dynamics in the design of FPGA-based hardware implementations of gIF-type neural networks",
+    "volume": "105",
+    "author": "Rostro-Gonzalez",
+    "year": "2011",
+    "journal-title": "J. Physiol. Paris"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0195",
+    "doi-asserted-by": "crossref",
+    "first-page": "580",
+    "DOI": "10.1007/s11227-012-0860-0",
+    "article-title": "FPGA implementation of an exact dot product and its application in variable-precision floating-point arithmetic",
+    "volume": "64",
+    "author": "Lei",
+    "year": "2013",
+    "journal-title": "J. Supercomput."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0200",
+    "doi-asserted-by": "crossref",
+    "first-page": "40152",
+    "DOI": "10.1038/srep40152",
+    "article-title": "Efficient implementation of a real-time estimation system for thalamocortical hidden Parkinsonian properties",
+    "volume": "7",
+    "author": "Yang",
+    "year": "2017",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0205",
+    "doi-asserted-by": "crossref",
+    "first-page": "24",
+    "DOI": "10.1109/TETCI.2018.2849095",
+    "article-title": "Digital hardware implementation of Gaussian Wilson-Cowan neocortex model",
+    "volume": "3",
+    "author": "Gomar",
+    "year": "2019",
+    "journal-title": "IEEE Trans. Emerg. Top. Comput. Intell."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0210",
+    "doi-asserted-by": "crossref",
+    "first-page": "106",
+    "DOI": "10.1016/j.neucom.2019.11.045",
+    "article-title": "A low-cost and high-speed hardware implementation of spiking neural network",
+    "volume": "382",
+    "author": "Zhang",
+    "year": "2020",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0215",
+    "first-page": "130",
+    "article-title": "A low power CORDIC-based hardware implementation of Izhikevich neuron model",
+    "author": "Elnabawy",
+    "year": "2018",
+    "journal-title": "IEEE Int. New Circuits"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0220",
+    "doi-asserted-by": "crossref",
+    "first-page": "1986",
+    "DOI": "10.1109/TCSI.2016.2598161",
+    "article-title": "A CORDIC based digital hardware for adaptive exponential integrate and fire neuron",
+    "volume": "63",
+    "author": "Heidarpour",
+    "year": "2016",
+    "journal-title": "IEEE Trans. Circuits Syst. I Regul. Pap."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0225",
+    "doi-asserted-by": "crossref",
+    "unstructured": "S.Y. Bonabi, H. Asgharian, R. Bakhtiari, S. Safari, M.N. Ahmadabadi, FPGA Implementation of a Cortical Network Based on the Hodgkin-Huxley Neuron Model, (2012).",
+    "DOI": "10.1007/978-3-642-34475-6_30"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0230",
+    "first-page": "379",
+    "article-title": "FPGA implementation of a biological neural network based on the Hodgkin-Huxley neuron model",
+    "volume": "8",
+    "author": "Safa",
+    "year": "2014",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0235",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3389/fnins.2016.00275",
+    "article-title": "Bio-inspired controller on an FPGA applied to closed-loop diaphragmatic stimulation",
+    "volume": "10",
+    "author": "Zbrzeski",
+    "year": "2016",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0240",
+    "doi-asserted-by": "crossref",
+    "first-page": "273",
+    "DOI": "10.3389/fnins.2016.00273",
+    "article-title": "Qualitative-modeling-based silicon neurons and their networks",
+    "volume": "10",
+    "author": "Kohno",
+    "year": "2016",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0245",
+    "doi-asserted-by": "crossref",
+    "first-page": "47",
+    "DOI": "10.1016/j.neucom.2015.03.090",
+    "article-title": "A CPG system based on spiking neurons for hexapod robot locomotion",
+    "volume": "170",
+    "author": "Rostro-Gonzalez",
+    "year": "2015",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0250",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3389/fnbot.2016.00006",
+    "article-title": "Design of spiking central pattern generators for multiple locomotion gaits in hexapod robots by Christiansen grammar evolution",
+    "volume": "10",
+    "author": "Espinal",
+    "year": "2016",
+    "journal-title": "Front. Neurorob."
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0255",
+    "doi-asserted-by": "crossref",
+    "first-page": "8301",
+    "DOI": "10.1109/ACCESS.2017.2696985",
+    "article-title": "A FPGA-based neuromorphic locomotion system for multi-legged robots",
+    "volume": "5",
+    "author": "Guerra-Hernandez",
+    "year": "2017",
+    "journal-title": "IEEE Access"
+   },
+   {
+    "key": "10.1016/j.neucom.2020.10.101_b0260",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.cnsns.2019.105047",
+    "article-title": "Numerical detection of patterns in CPGs: Gait patterns in insect movement",
+    "volume": "82",
+    "author": "Barrio",
+    "year": "2020",
+    "journal-title": "Commun. Nonlinear Sci. Numer. Simul."
+   }
+  ],
+  "container-title": [
+   "Neurocomputing"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0925231220317148?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0925231220317148?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     13
+    ]
+   ],
+   "date-time": "2025-10-13T19:41:58Z",
+   "timestamp": 1760384518000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0925231220317148"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     1
+    ]
+   ]
+  },
+  "references-count": 52,
+  "alternative-id": [
+   "S0925231220317148"
+  ],
+  "URL": "https://doi.org/10.1016/j.neucom.2020.10.101",
+  "relation": {},
+  "ISSN": [
+   "0925-2312"
+  ],
+  "issn-type": [
+   {
+    "type": "print",
+    "value": "0925-2312"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     1
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "A CORDIC based real-time implementation and analysis of a respiratory central pattern generator",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Neurocomputing",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.neucom.2020.10.101",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2020 Elsevier B.V. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ]
+ }
+}

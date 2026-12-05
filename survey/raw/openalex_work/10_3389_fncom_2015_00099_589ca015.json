@@ -1,0 +1,1617 @@
+{
+ "id": "https://openalex.org/W1570411240",
+ "doi": "https://doi.org/10.3389/fncom.2015.00099",
+ "title": "Unsupervised learning of digit recognition using spike-timing-dependent plasticity",
+ "display_name": "Unsupervised learning of digit recognition using spike-timing-dependent plasticity",
+ "alternate_titles": [],
+ "publication_year": 2015,
+ "publication_date": "2015-08-03",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W1570411240",
+  "doi": "https://doi.org/10.3389/fncom.2015.00099",
+  "mag": "1570411240",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/26941637",
+  "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/4522567"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.3389/fncom.2015.00099",
+  "doi": "https://doi.org/10.3389/fncom.2015.00099",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.3389/fncom.2015.00099",
+  "pdf_url": "https://www.frontiersin.org/articles/10.3389/fncom.2015.00099/pdf",
+  "source": {
+   "id": "https://openalex.org/S19778766",
+   "display_name": "Frontiers in Computational Neuroscience",
+   "issn_l": "1662-5188",
+   "issn": [
+    "1662-5188"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "jufo-1",
+    "ki-jl-1",
+    "norway-1",
+    "oarl",
+    "poland-70",
+    "russia-white-list-2",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320527",
+   "host_organization_name": "Frontiers Media",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320527"
+   ],
+   "host_organization_lineage_names": [
+    "Frontiers Media"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Frontiers in Computational Neuroscience",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W1570411240"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "datacite",
+  "doaj",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://www.frontiersin.org/articles/10.3389/fncom.2015.00099/pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5078958616",
+    "display_name": "Peter U. Diehl",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6683-3011",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6683-3011"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I202697423",
+     "display_name": "University of Zurich",
+     "ror": "https://ror.org/02crff812",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I202697423"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I35440088",
+     "display_name": "ETH Zurich",
+     "ror": "https://ror.org/05a28rw58",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I35440088"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4405256566",
+     "display_name": "Institute of Neuroinformatics",
+     "ror": "https://ror.org/04a7xee56",
+     "country_code": "CH",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I202697423",
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I35440088",
+      "https://openalex.org/I4405256566"
+     ]
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Peter U. Diehl",
+   "raw_affiliation_strings": [
+    "Institute of Neuroinformatics, ETH Zurich and University Zurich Zurich, Switzerland",
+    "Institute of Neuroinformatics, ETH Zurich and University Zurich, Winterthurerstrasse 190, Zurich, CH-8057, Switzerland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Neuroinformatics, ETH Zurich and University Zurich Zurich, Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I202697423",
+      "https://openalex.org/I35440088",
+      "https://openalex.org/I4405256566"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Institute of Neuroinformatics, ETH Zurich and University Zurich, Winterthurerstrasse 190, Zurich, CH-8057, Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I202697423",
+      "https://openalex.org/I35440088",
+      "https://openalex.org/I4405256566"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5052947420",
+    "display_name": "Matthew Cook",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I202697423",
+     "display_name": "University of Zurich",
+     "ror": "https://ror.org/02crff812",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I202697423"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I35440088",
+     "display_name": "ETH Zurich",
+     "ror": "https://ror.org/05a28rw58",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I35440088"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4405256566",
+     "display_name": "Institute of Neuroinformatics",
+     "ror": "https://ror.org/04a7xee56",
+     "country_code": "CH",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I202697423",
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I35440088",
+      "https://openalex.org/I4405256566"
+     ]
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Matthew Cook",
+   "raw_affiliation_strings": [
+    "Institute of Neuroinformatics, ETH Zurich and University Zurich Zurich, Switzerland",
+    "Institute of Neuroinformatics, ETH Zurich and University Zurich, Winterthurerstrasse 190, Zurich, CH-8057, Switzerland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Neuroinformatics, ETH Zurich and University Zurich Zurich, Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I202697423",
+      "https://openalex.org/I35440088",
+      "https://openalex.org/I4405256566"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Institute of Neuroinformatics, ETH Zurich and University Zurich, Winterthurerstrasse 190, Zurich, CH-8057, Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I202697423",
+      "https://openalex.org/I35440088",
+      "https://openalex.org/I4405256566"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 3,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5078958616"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I202697423",
+  "https://openalex.org/I35440088",
+  "https://openalex.org/I4405256566"
+ ],
+ "apc_list": {
+  "value": 3150,
+  "currency": "CHF",
+  "value_usd": 3801
+ },
+ "apc_paid": {
+  "value": 1848,
+  "currency": "EUR",
+  "value_usd": 2051
+ },
+ "fwci": 26.0729,
+ "has_fulltext": true,
+ "cited_by_count": 1798,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.9979355,
+  "is_in_top_1_percent": true,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": "9",
+  "issue": null,
+  "first_page": "99",
+  "last_page": "99"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10502",
+  "display_name": "Advanced Memory and Neural Computing",
+  "score": 0.9164999723434448,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10502",
+   "display_name": "Advanced Memory and Neural Computing",
+   "score": 0.9164999723434448,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10581",
+   "display_name": "Neural dynamics and brain function",
+   "score": 0.06159999966621399,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2805",
+    "display_name": "Cognitive Neuroscience"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/28",
+    "display_name": "Neuroscience"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10320",
+   "display_name": "Neural Networks and Applications",
+   "score": 0.010300000198185444,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/spiking-neural-networks",
+   "display_name": "spiking neural networks",
+   "score": 0.8640000224113464
+  },
+  {
+   "id": "https://openalex.org/keywords/spike-timing-dependent-plasticity",
+   "display_name": "spike-timing-dependent plasticity",
+   "score": 0.9300000071525574
+  },
+  {
+   "id": "https://openalex.org/keywords/unsupervised-learning",
+   "display_name": "unsupervised learning",
+   "score": 0.9430000185966492
+  },
+  {
+   "id": "https://openalex.org/keywords/digit-recognition",
+   "display_name": "digit recognition",
+   "score": 0.9980000257492065
+  },
+  {
+   "id": "https://openalex.org/keywords/conductance-based-synapses",
+   "display_name": "conductance-based synapses",
+   "score": 0.8840000033378601
+  },
+  {
+   "id": "https://openalex.org/keywords/lateral-inhibition",
+   "display_name": "lateral inhibition",
+   "score": 0.9980000257492065
+  },
+  {
+   "id": "https://openalex.org/keywords/biologically-plausible-learning-rules",
+   "display_name": "biologically plausible learning rules",
+   "score": 0.828000009059906
+  },
+  {
+   "id": "https://openalex.org/keywords/mnist",
+   "display_name": "MNIST",
+   "score": 0.7509999871253967
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C11731999",
+   "wikidata": "https://www.wikidata.org/wiki/Q9067355",
+   "display_name": "Spiking neural network",
+   "level": 3,
+   "score": 0.8162505626678467
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.7790910005569458
+  },
+  {
+   "id": "https://openalex.org/C159919123",
+   "wikidata": "https://www.wikidata.org/wiki/Q7577157",
+   "display_name": "Spike-timing-dependent plasticity",
+   "level": 4,
+   "score": 0.7251372337341309
+  },
+  {
+   "id": "https://openalex.org/C190502265",
+   "wikidata": "https://www.wikidata.org/wiki/Q17069496",
+   "display_name": "MNIST database",
+   "level": 3,
+   "score": 0.7177112698554993
+  },
+  {
+   "id": "https://openalex.org/C154945302",
+   "wikidata": "https://www.wikidata.org/wiki/Q11660",
+   "display_name": "Artificial intelligence",
+   "level": 1,
+   "score": 0.6024513244628906
+  },
+  {
+   "id": "https://openalex.org/C119857082",
+   "wikidata": "https://www.wikidata.org/wiki/Q2539",
+   "display_name": "Machine learning",
+   "level": 1,
+   "score": 0.5353911519050598
+  },
+  {
+   "id": "https://openalex.org/C63479239",
+   "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+   "display_name": "Robustness (evolution)",
+   "level": 3,
+   "score": 0.5289808511734009
+  },
+  {
+   "id": "https://openalex.org/C50644808",
+   "wikidata": "https://www.wikidata.org/wiki/Q192776",
+   "display_name": "Artificial neural network",
+   "level": 2,
+   "score": 0.4441830813884735
+  },
+  {
+   "id": "https://openalex.org/C185798385",
+   "wikidata": "https://www.wikidata.org/wiki/Q1161707",
+   "display_name": "Benchmark (surveying)",
+   "level": 2,
+   "score": 0.4161002039909363
+  },
+  {
+   "id": "https://openalex.org/C153180895",
+   "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+   "display_name": "Pattern recognition (psychology)",
+   "level": 2,
+   "score": 0.375390887260437
+  },
+  {
+   "id": "https://openalex.org/C98229152",
+   "wikidata": "https://www.wikidata.org/wiki/Q1551556",
+   "display_name": "Synaptic plasticity",
+   "level": 3,
+   "score": 0.17553532123565674
+  },
+  {
+   "id": "https://openalex.org/C170493617",
+   "wikidata": "https://www.wikidata.org/wiki/Q208467",
+   "display_name": "Receptor",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C104317684",
+   "wikidata": "https://www.wikidata.org/wiki/Q7187",
+   "display_name": "Gene",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C55493867",
+   "wikidata": "https://www.wikidata.org/wiki/Q7094",
+   "display_name": "Biochemistry",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C13280743",
+   "wikidata": "https://www.wikidata.org/wiki/Q131089",
+   "display_name": "Geodesy",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C205649164",
+   "wikidata": "https://www.wikidata.org/wiki/Q1071",
+   "display_name": "Geography",
+   "level": 0,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 10,
+ "locations": [
+  {
+   "id": "doi:10.3389/fncom.2015.00099",
+   "doi": "https://doi.org/10.3389/fncom.2015.00099",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3389/fncom.2015.00099",
+   "pdf_url": "https://www.frontiersin.org/articles/10.3389/fncom.2015.00099/pdf",
+   "source": {
+    "id": "https://openalex.org/S19778766",
+    "display_name": "Frontiers in Computational Neuroscience",
+    "issn_l": "1662-5188",
+    "issn": [
+     "1662-5188"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "oarl",
+     "poland-70",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320527",
+    "host_organization_name": "Frontiers Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320527"
+    ],
+    "host_organization_lineage_names": [
+     "Frontiers Media"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Frontiers in Computational Neuroscience",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:europepmc.org:3748702",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/4522567",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400806",
+    "display_name": "Europe PMC (PubMed Central)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1303153112",
+    "host_organization_name": "European Bioinformatics Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/I1303153112"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": null,
+   "raw_type": "Text"
+  },
+  {
+   "id": "pmh:oai:pubmedcentral.nih.gov:4522567",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4522567/",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764455111",
+    "display_name": "PubMed Central",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Front Comput Neurosci",
+   "raw_type": "Text"
+  },
+  {
+   "id": "pmid:26941637",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/26941637",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Frontiers in computational neuroscience",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:www.research-collection.ethz.ch:20.500.11850/97347",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://hdl.handle.net/20.500.11850/97347",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402302",
+    "display_name": "Repository for Publications and Research Data (ETH Zurich)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I35440088",
+    "host_organization_name": "ETH Zurich",
+    "host_organization_lineage": [
+     "https://openalex.org/I35440088"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Frontiers in Computational Neuroscience, 9",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:5f7a3c7ecdf34766b6a5686f19632238",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/5f7a3c7ecdf34766b6a5686f19632238",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Frontiers in Computational Neuroscience, Vol 9 (2015)",
+   "raw_type": "article"
+  },
+  {
+   "id": "pmh:oai:www.zora.uzh.ch:20.500.14742/117698",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.zora.uzh.ch/handle/20.500.14742/117698",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401281",
+    "display_name": "Zurich Open Repository and Archive (University of Zurich)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I202697423",
+    "host_organization_name": "University of Zurich",
+    "host_organization_lineage": [
+     "https://openalex.org/I202697423"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Diehl, P. U., & Cook, M. (2015). Unsupervised learning of digit recognition using spike-timing-dependent plasticity. Frontiers in Computational Neuroscience, 9:99. https://doi.org/10.3389/fncom.2015.00099",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "doi:10.3929/ethz-b-000097347",
+   "doi": "https://doi.org/10.3929/ethz-b-000097347",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3929/ethz-b-000097347",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407051236",
+    "display_name": "ETH Zürich Research Collection",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article-journal"
+  },
+  {
+   "id": "doi:10.5167/uzh-107763",
+   "doi": "https://doi.org/10.5167/uzh-107763",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.5167/uzh-107763",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401281",
+    "display_name": "Zurich Open Repository and Archive (University of Zurich)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I202697423",
+    "host_organization_name": "University of Zurich",
+    "host_organization_lineage": [
+     "https://openalex.org/I202697423"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "JournalArticle"
+  },
+  {
+   "id": "doi:10.5167/uzh-121701",
+   "doi": "https://doi.org/10.5167/uzh-121701",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.5167/uzh-121701",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401281",
+    "display_name": "Zurich Open Repository and Archive (University of Zurich)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I202697423",
+    "host_organization_name": "University of Zurich",
+    "host_organization_lineage": [
+     "https://openalex.org/I202697423"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "JournalArticle"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.3389/fncom.2015.00099",
+  "doi": "https://doi.org/10.3389/fncom.2015.00099",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.3389/fncom.2015.00099",
+  "pdf_url": "https://www.frontiersin.org/articles/10.3389/fncom.2015.00099/pdf",
+  "source": {
+   "id": "https://openalex.org/S19778766",
+   "display_name": "Frontiers in Computational Neuroscience",
+   "issn_l": "1662-5188",
+   "issn": [
+    "1662-5188"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "jufo-1",
+    "ki-jl-1",
+    "norway-1",
+    "oarl",
+    "poland-70",
+    "russia-white-list-2",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320527",
+   "host_organization_name": "Frontiers Media",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320527"
+   ],
+   "host_organization_lineage_names": [
+    "Frontiers Media"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Frontiers in Computational Neuroscience",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G460090119",
+   "display_name": "Adaptive Relational Networks: A Detailed Model for Effective Cortical Computation",
+   "funder_award_id": "143337",
+   "funder_id": "https://openalex.org/F4320320924",
+   "funder_display_name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung"
+  },
+  {
+   "id": "https://openalex.org/G993971353",
+   "display_name": null,
+   "funder_award_id": "200021",
+   "funder_id": "https://openalex.org/F4320320924",
+   "funder_display_name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320320924",
+   "display_name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+   "ror": "https://ror.org/00yjd3n13"
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W1570411240.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W1570411240.grobid-xml"
+ },
+ "referenced_works_count": 50,
+ "referenced_works": [
+  "https://openalex.org/W180242331",
+  "https://openalex.org/W1541021194",
+  "https://openalex.org/W1645800954",
+  "https://openalex.org/W1975072631",
+  "https://openalex.org/W1975412204",
+  "https://openalex.org/W1990517717",
+  "https://openalex.org/W2002700944",
+  "https://openalex.org/W2003400208",
+  "https://openalex.org/W2007815184",
+  "https://openalex.org/W2008008156",
+  "https://openalex.org/W2009514331",
+  "https://openalex.org/W2011355020",
+  "https://openalex.org/W2015701831",
+  "https://openalex.org/W2016574277",
+  "https://openalex.org/W2018027127",
+  "https://openalex.org/W2018256572",
+  "https://openalex.org/W2032832574",
+  "https://openalex.org/W2038511109",
+  "https://openalex.org/W2049391753",
+  "https://openalex.org/W2072500593",
+  "https://openalex.org/W2074589580",
+  "https://openalex.org/W2078586116",
+  "https://openalex.org/W2088192327",
+  "https://openalex.org/W2100495367",
+  "https://openalex.org/W2106852952",
+  "https://openalex.org/W2110654393",
+  "https://openalex.org/W2112408199",
+  "https://openalex.org/W2112796928",
+  "https://openalex.org/W2113536146",
+  "https://openalex.org/W2121458485",
+  "https://openalex.org/W2124985614",
+  "https://openalex.org/W2129936377",
+  "https://openalex.org/W2130360162",
+  "https://openalex.org/W2136040261",
+  "https://openalex.org/W2138754805",
+  "https://openalex.org/W2138913040",
+  "https://openalex.org/W2140034255",
+  "https://openalex.org/W2140833774",
+  "https://openalex.org/W2147101007",
+  "https://openalex.org/W2150389614",
+  "https://openalex.org/W2155377787",
+  "https://openalex.org/W2158766867",
+  "https://openalex.org/W2162827630",
+  "https://openalex.org/W2164258820",
+  "https://openalex.org/W2165396124",
+  "https://openalex.org/W2316898842",
+  "https://openalex.org/W2766736793",
+  "https://openalex.org/W4253020087",
+  "https://openalex.org/W4255229883",
+  "https://openalex.org/W7099678435"
+ ],
+ "related_works": [
+  "https://openalex.org/W7095254775",
+  "https://openalex.org/W2899603070",
+  "https://openalex.org/W2556793986",
+  "https://openalex.org/W7100254313",
+  "https://openalex.org/W2604594744",
+  "https://openalex.org/W3083893447",
+  "https://openalex.org/W2790480056",
+  "https://openalex.org/W2411638330",
+  "https://openalex.org/W2048785307",
+  "https://openalex.org/W2960894448"
+ ],
+ "abstract_inverted_index": {
+  "In": [
+   0
+  ],
+  "order": [
+   1
+  ],
+  "to": [
+   2,
+   17,
+   33,
+   44,
+   66,
+   81,
+   109,
+   165
+  ],
+  "understand": [
+   3
+  ],
+  "how": [
+   4,
+   39,
+   58
+  ],
+  "the": [
+   5,
+   23,
+   166,
+   179,
+   201,
+   209,
+   217,
+   234
+  ],
+  "mammalian": [
+   6
+  ],
+  "neocortex": [
+   7
+  ],
+  "is": [
+   8,
+   53,
+   120,
+   183
+  ],
+  "performing": [
+   9
+  ],
+  "computations,": [
+   10
+  ],
+  "two": [
+   11
+  ],
+  "things": [
+   12
+  ],
+  "are": [
+   13,
+   42
+  ],
+  "necessary;": [
+   14
+  ],
+  "we": [
+   15,
+   31,
+   151,
+   194
+  ],
+  "need": [
+   16,
+   32
+  ],
+  "have": [
+   18
+  ],
+  "a": [
+   19,
+   35,
+   78,
+   103,
+   110,
+   114,
+   155
+  ],
+  "good": [
+   20
+  ],
+  "understanding": [
+   21,
+   37
+  ],
+  "of": [
+   22,
+   38,
+   131,
+   204,
+   211,
+   219,
+   233,
+   237
+  ],
+  "available": [
+   24
+  ],
+  "neuronal": [
+   25
+  ],
+  "processing": [
+   26
+  ],
+  "units": [
+   27
+  ],
+  "and": [
+   28,
+   30,
+   106,
+   142,
+   158,
+   222
+  ],
+  "mechanisms,": [
+   29,
+   238
+  ],
+  "gain": [
+   34
+  ],
+  "better": [
+   36,
+   184
+  ],
+  "those": [
+   40
+  ],
+  "mechanisms": [
+   41,
+   88,
+   123
+  ],
+  "combined": [
+   43
+  ],
+  "build": [
+   45
+  ],
+  "functioning": [
+   46
+  ],
+  "systems.": [
+   47
+  ],
+  "Therefore,": [
+   48
+  ],
+  "in": [
+   49,
+   57,
+   102,
+   242
+  ],
+  "recent": [
+   50
+  ],
+  "years": [
+   51
+  ],
+  "there": [
+   52
+  ],
+  "an": [
+   54,
+   143
+  ],
+  "increasing": [
+   55
+  ],
+  "interest": [
+   56
+  ],
+  "spiking": [
+   59,
+   145
+  ],
+  "neural": [
+   60,
+   245
+  ],
+  "networks": [
+   61
+  ],
+  "(SNN)": [
+   62
+  ],
+  "can": [
+   63
+  ],
+  "be": [
+   64
+  ],
+  "used": [
+   65,
+   195,
+   221
+  ],
+  "perform": [
+   67
+  ],
+  "complex": [
+   68
+  ],
+  "computations": [
+   69
+  ],
+  "or": [
+   70
+  ],
+  "solve": [
+   71
+  ],
+  "pattern": [
+   72
+  ],
+  "recognition": [
+   73,
+   118
+  ],
+  "tasks.": [
+   74
+  ],
+  "However,": [
+   75
+  ],
+  "it": [
+   76
+  ],
+  "remains": [
+   77
+  ],
+  "challenging": [
+   79
+  ],
+  "task": [
+   80
+  ],
+  "design": [
+   82
+  ],
+  "SNNs": [
+   83
+  ],
+  "which": [
+   84,
+   119,
+   182,
+   239
+  ],
+  "use": [
+   85,
+   154
+  ],
+  "biologically": [
+   86
+  ],
+  "plausible": [
+   87
+  ],
+  "(especially": [
+   89
+  ],
+  "for": [
+   90,
+   116,
+   226
+  ],
+  "learning": [
+   91,
+   171,
+   229
+  ],
+  "new": [
+   92
+  ],
+  "patterns),": [
+   93
+  ],
+  "since": [
+   94
+  ],
+  "most": [
+   95,
+   148
+  ],
+  "such": [
+   96
+  ],
+  "SNN": [
+   97,
+   115,
+   187
+  ],
+  "architectures": [
+   98
+  ],
+  "rely": [
+   99
+  ],
+  "on": [
+   100,
+   122,
+   178
+  ],
+  "training": [
+   101
+  ],
+  "rate-based": [
+   104
+  ],
+  "network": [
+   105,
+   206,
+   213
+  ],
+  "subsequent": [
+   107
+  ],
+  "conversion": [
+   108
+  ],
+  "SNN.": [
+   111
+  ],
+  "We": [
+   112
+  ],
+  "present": [
+   113,
+   161
+  ],
+  "digit": [
+   117
+  ],
+  "based": [
+   121
+  ],
+  "with": [
+   124,
+   136,
+   216
+  ],
+  "increased": [
+   125
+  ],
+  "biological": [
+   126,
+   244
+  ],
+  "plausibility,": [
+   127
+  ],
+  "i.e.,": [
+   128
+  ],
+  "conductance-based": [
+   129
+  ],
+  "instead": [
+   130
+  ],
+  "current-based": [
+   132
+  ],
+  "synapses,": [
+   133
+  ],
+  "spike-timing-dependent": [
+   134
+  ],
+  "plasticity": [
+   135
+  ],
+  "time-dependent": [
+   137
+  ],
+  "weight": [
+   138
+  ],
+  "change,": [
+   139
+  ],
+  "lateral": [
+   140
+  ],
+  "inhibition,": [
+   141
+  ],
+  "adaptive": [
+   144
+  ],
+  "threshold.": [
+   146
+  ],
+  "Unlike": [
+   147
+  ],
+  "other": [
+   149
+  ],
+  "systems,": [
+   150
+  ],
+  "do": [
+   152,
+   159
+  ],
+  "not": [
+   153,
+   160
+  ],
+  "teaching": [
+   156
+  ],
+  "signal": [
+   157
+  ],
+  "any": [
+   162
+  ],
+  "class": [
+   163
+  ],
+  "labels": [
+   164
+  ],
+  "network.": [
+   167
+  ],
+  "Using": [
+   168
+  ],
+  "this": [
+   169
+  ],
+  "unsupervised": [
+   170
+  ],
+  "scheme,": [
+   172
+  ],
+  "our": [
+   173,
+   205,
+   212
+  ],
+  "architecture": [
+   174
+  ],
+  "achieves": [
+   175
+  ],
+  "95%": [
+   176
+  ],
+  "accuracy": [
+   177
+  ],
+  "MNIST": [
+   180
+  ],
+  "benchmark,": [
+   181
+  ],
+  "than": [
+   185
+  ],
+  "previous": [
+   186
+  ],
+  "implementations": [
+   188
+  ],
+  "without": [
+   189
+  ],
+  "supervision.": [
+   190
+  ],
+  "The": [
+   191
+  ],
+  "fact": [
+   192
+  ],
+  "that": [
+   193
+  ],
+  "no": [
+   196
+  ],
+  "domain-specific": [
+   197
+  ],
+  "knowledge": [
+   198
+  ],
+  "points": [
+   199
+  ],
+  "toward": [
+   200
+  ],
+  "general": [
+   202
+  ],
+  "applicability": [
+   203,
+   241
+  ],
+  "design.": [
+   207
+  ],
+  "Also,": [
+   208
+  ],
+  "performance": [
+   210,
+   225
+  ],
+  "scales": [
+   214
+  ],
+  "well": [
+   215
+  ],
+  "number": [
+   218
+  ],
+  "neurons": [
+   220
+  ],
+  "shows": [
+   223
+  ],
+  "similar": [
+   224
+  ],
+  "four": [
+   227
+  ],
+  "different": [
+   228
+  ],
+  "rules,": [
+   230
+  ],
+  "indicating": [
+   231
+  ],
+  "robustness": [
+   232
+  ],
+  "full": [
+   235
+  ],
+  "combination": [
+   236
+  ],
+  "suggests": [
+   240
+  ],
+  "heterogeneous": [
+   243
+  ],
+  "networks.": [
+   246
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1570411240",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 199
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 216
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 212
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 223
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 208
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 214
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 169
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 144
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 114
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 65
+  },
+  {
+   "year": 2016,
+   "cited_by_count": 30
+  },
+  {
+   "year": 2015,
+   "cited_by_count": 4
+  }
+ ],
+ "updated_date": "2026-12-04T08:57:22.847569",
+ "created_date": "2016-06-24T00:00:00"
+}

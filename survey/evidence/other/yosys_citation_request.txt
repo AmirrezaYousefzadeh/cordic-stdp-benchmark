@@ -1,0 +1,3 @@
+Source: https://yosyshq.net/yosys/documentation.html  (fetched 2026-12-04)
+
+In papers and reports, please refer to Yosys as follows: Claire Wolf. Yosys Open SYnthesis Suite. https://yosyshq.net/yosys/ , e.g. using the following BibTeX code: @MISC{Yosys, author = {Claire Wolf}, title = {Yosys Open SYnthesis Suite}, howpublished = "\url{https://yosyshq.net/yosys/}" } 

@@ -1,0 +1,792 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     24
+    ]
+   ],
+   "date-time": "2026-10-24T17:46:26Z",
+   "timestamp": 1792863986774,
+   "version": "4.5.0"
+  },
+  "reference-count": 51,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       9
+      ]
+     ],
+     "date-time": "2024-02-09T00:00:00Z",
+     "timestamp": 1707436800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       9
+      ]
+     ],
+     "date-time": "2024-02-09T00:00:00Z",
+     "timestamp": 1707436800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Sci Rep"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title><jats:p>The paramount concern of highly accurate energy-efficient computing in machines with significant cognitive capabilities aims to enhance the accuracy and efficiency of bio-inspired Spiking Neural Networks (SNNs). This paper addresses this main objective by introducing a novel spatial power spike-timing-dependent plasticity (Spatial-Pow-STDP) learning rule as a digital block with high accuracy in a bio-inspired SNN model. Motivated by the demand for precise and accelerated computation that reduces high-cost resources in neural network applications, this paper presents a methodology based on COordinate Rotation DIgital Computer (CORDIC) definitions. The proposed designs of CORDIC algorithms for exponential (Exp CORDIC), natural logarithm (Ln CORDIC), and arbitrary power function (Pow CORDIC) are meticulously detailed and evaluated to ensure optimal acceleration and accuracy, which respectively show average errors near 10<jats:sup>–9</jats:sup>, 10<jats:sup>–6</jats:sup>, and 10<jats:sup>–5</jats:sup> with 4, 4, and 6 iterations. The engineered architectures for the Exp, Ln, and Pow CORDIC implementations are illustrated and assessed, showcasing the efficiency achieved through high frequency, leading to the introduction of a Spatial-Pow-STDP learning block design based on Pow CORDIC that facilitates efficient and accurate hardware computation with 6.93 × 10<jats:sup>–3</jats:sup> average error with 9 iterations. The proposed learning mechanism integrates this structure into a large-scale spatiotemporal SNN consisting of three layers with reduced hyper-parameters, enabling unsupervised training in an event-based paradigm using excitatory and inhibitory synapses. As a result, the application of the developed methodology and equations in the computational SNN model for image classification reveals superior accuracy and convergence speed compared to existing spiking networks by achieving up to 97.5%, 97.6%, 93.4%, and 93% accuracy, respectively, when trained on the MNIST, EMNIST digits, EMNIST letters, and CIFAR10 datasets with 6, 2, 2, and 6 training epochs.</jats:p>",
+  "DOI": "10.1038/s41598-024-54043-7",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     9
+    ]
+   ],
+   "date-time": "2024-02-09T18:02:41Z",
+   "timestamp": 1707501761000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 12,
+  "title": [
+   "Digital design of a spatial-pow-STDP learning block with high accuracy utilizing pow CORDIC for large-scale image classifier spatiotemporal SNN"
+  ],
+  "prefix": "10.1038",
+  "volume": "14",
+  "author": [
+   {
+    "given": "Mohammad Kazem",
+    "family": "Bahrami",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Soheila",
+    "family": "Nazari",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     9
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "issue": "18",
+    "key": "54043_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "e2008173118",
+    "DOI": "10.1073/pnas.2008173118",
+    "volume": "118",
+    "author": "WB Levy",
+    "year": "2021",
+    "unstructured": "Levy, W. B. & Calvert, V. G. Communication consumes 35 times more energy than computation in the human cortex, but both costs are needed to predict synapse number. Proc. Natl. Acad. Sci. 118(18), e2008173118 (2021).",
+    "journal-title": "Proc. Natl. Acad. Sci."
+   },
+   {
+    "issue": "2",
+    "key": "54043_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "23",
+    "DOI": "10.3390/jlpea11020023",
+    "volume": "11",
+    "author": "DA Nguyen",
+    "year": "2021",
+    "unstructured": "Nguyen, D. A., Tran, X. T. & Iacopi, F. A review of algorithms and hardware implementations for spiking neural networks. J. Low Power Electron. Appl. 11(2), 23 (2021).",
+    "journal-title": "J. Low Power Electron. Appl."
+   },
+   {
+    "issue": "12",
+    "key": "54043_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1145/3571155",
+    "volume": "55",
+    "author": "N Rathi",
+    "year": "2023",
+    "unstructured": "Rathi, N. et al. Exploring neuromorphic computing based on spiking neural networks: Algorithms to hardware. ACM Comput. Surv. 55(12), 1–49 (2023).",
+    "journal-title": "ACM Comput. Surv."
+   },
+   {
+    "issue": "7",
+    "key": "54043_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "863",
+    "DOI": "10.3390/brainsci12070863",
+    "volume": "12",
+    "author": "K Yamazaki",
+    "year": "2022",
+    "unstructured": "Yamazaki, K., Vo-Ho, V. K., Bulsara, D. & Le, N. Spiking neural networks and their applications: A review. Brain Sci. 12(7), 863 (2022).",
+    "journal-title": "Brain Sci."
+   },
+   {
+    "key": "54043_CR5",
+    "first-page": "599",
+    "volume": "2020",
+    "author": "A Mathew",
+    "year": "2021",
+    "unstructured": "Mathew, A., Amudha, P. & Sivakumari, S. Deep learning techniques: An overview. Adv. Mach. Learn. Technol. Appl. Proc. AMLTA 2020, 599–608 (2021).",
+    "journal-title": "Adv. Mach. Learn. Technol. Appl. Proc. AMLTA"
+   },
+   {
+    "issue": "6",
+    "key": "54043_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "97",
+    "DOI": "10.1109/MSP.2019.2933719",
+    "volume": "36",
+    "author": "B Rajendran",
+    "year": "2019",
+    "unstructured": "Rajendran, B., Sebastian, A., Schmuker, M., Srinivasa, N. & Eleftheriou, E. Low-power neuromorphic hardware for signal processing applications: A review of architectural and system-level design approaches. IEEE Signal Process. Magaz. 36(6), 97–110 (2019).",
+    "journal-title": "IEEE Signal Process. Magaz."
+   },
+   {
+    "issue": "07",
+    "key": "54043_CR7",
+    "first-page": "11270",
+    "volume": "34",
+    "author": "S Kim",
+    "year": "2020",
+    "unstructured": "Kim, S., Park, S., Na, B. & Yoon, S. Spiking-yolo: Spiking neural network for energy-efficient object detection. Proc. AAAI Conf. Artif. Intell. 34(07), 11270–11277 (2020).",
+    "journal-title": "Proc. AAAI Conf. Artif. Intell."
+   },
+   {
+    "issue": "6",
+    "key": "54043_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "141",
+    "DOI": "10.1109/MSP.2012.2211477",
+    "volume": "29",
+    "author": "L Deng",
+    "year": "2012",
+    "unstructured": "Deng, L. The mnist database of handwritten digit images for machine learning research [best of the web]. IEEE Signal Process. Magaz. 29(6), 141–142 (2012).",
+    "journal-title": "IEEE Signal Process. Magaz."
+   },
+   {
+    "key": "54043_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "2921",
+    "DOI": "10.1109/IJCNN.2017.7966217",
+    "volume-title": "2017 International Joint Conference on Neural Networks (IJCNN)",
+    "author": "G Cohen",
+    "year": "2017",
+    "unstructured": "Cohen, G., Afshar, S., Tapson, J. & Van Schaik, A. EMNIST: Extending MNIST to handwritten letters. In 2017 International Joint Conference on Neural Networks (IJCNN) (eds Cohen, G. et al.) 2921–2926 (IEEE, 2017)."
+   },
+   {
+    "key": "54043_CR10",
+    "unstructured": "Krizhevsky, A., & Hinton, G. Learning multiple layers of features from tiny images. (2009)."
+   },
+   {
+    "issue": "15",
+    "key": "54043_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "3169",
+    "DOI": "10.3390/app9153169",
+    "volume": "9",
+    "author": "A Baldominos",
+    "year": "2019",
+    "unstructured": "Baldominos, A., Saez, Y. & Isasi, P. A survey of handwritten character recognition with mnist and emnist. Appl. Sci. 9(15), 3169 (2019).",
+    "journal-title": "Appl. Sci."
+   },
+   {
+    "key": "54043_CR12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s10489-023-04553-0",
+    "author": "LY Niu",
+    "year": "2023",
+    "unstructured": "Niu, L. Y., Wei, Y., Liu, W. B., Long, J. Y. & Xue, T. H. Research progress of spiking neural network in image classification: A review. Appl. Intell. https://doi.org/10.1007/s10489-023-04553-0 (2023).",
+    "journal-title": "Appl. Intell."
+   },
+   {
+    "key": "54043_CR13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2020.00119",
+    "author": "C Lee",
+    "year": "2020",
+    "unstructured": "Lee, C., Sarwar, S. S., Panda, P., Srinivasan, G. & Roy, K. Enabling spike-based backpropagation for training deep neural network architectures. Front. Neurosci. https://doi.org/10.3389/fnins.2020.00119 (2020).",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "54043_CR14",
+    "doi-asserted-by": "publisher",
+    "first-page": "110166",
+    "DOI": "10.1016/j.asoc.2023.110166",
+    "volume": "137",
+    "author": "M Nobari",
+    "year": "2023",
+    "unstructured": "Nobari, M. & Jahanirad, H. FPGA-based implementation of deep neural network using stochastic computing. Appl. Soft Comput. 137, 110166 (2023).",
+    "journal-title": "Appl. Soft Comput."
+   },
+   {
+    "key": "54043_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "43",
+    "DOI": "10.1016/j.sysarc.2017.01.003",
+    "volume": "77",
+    "author": "D Ma",
+    "year": "2017",
+    "unstructured": "Ma, D. et al. Darwin: A neuromorphic hardware co-processor based on spiking neural networks. J. Syst. Archit. 77, 43–51 (2017).",
+    "journal-title": "J. Syst. Archit."
+   },
+   {
+    "issue": "6",
+    "key": "54043_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "1320",
+    "DOI": "10.1109/TBCAS.2021.3122549",
+    "volume": "15",
+    "author": "B Deng",
+    "year": "2021",
+    "unstructured": "Deng, B., Fan, Y., Wang, J. & Yang, S. Reconstruction of a fully paralleled auditory spiking neural network and FPGA implementation. IEEE Trans. Biomed. Circuits Syst. 15(6), 1320–1331 (2021).",
+    "journal-title": "IEEE Trans. Biomed. Circuits Syst."
+   },
+   {
+    "issue": "9",
+    "key": "54043_CR17",
+    "first-page": "1582",
+    "volume": "66",
+    "author": "EZ Farsa",
+    "year": "2019",
+    "unstructured": "Farsa, E. Z., Ahmadi, A., Maleki, M. A., Gholami, M. & Rad, H. N. A low-cost high-speed neuromorphic hardware based on spiking neural network. IEEE Trans. Circuits Syst. II Express Briefs 66(9), 1582–1586 (2019).",
+    "journal-title": "IEEE Trans. Circuits Syst. II Express Briefs"
+   },
+   {
+    "issue": "11",
+    "key": "54043_CR18",
+    "first-page": "2697",
+    "volume": "67",
+    "author": "H Asgari",
+    "year": "2020",
+    "unstructured": "Asgari, H., Maybodi, B. M. N., Payvand, M. & Azghadi, M. R. Low-energy and fast spiking neural network for context-dependent learning on FPGA. IEEE Trans. Circuits Syst. II Express Briefs 67(11), 2697–2701 (2020).",
+    "journal-title": "IEEE Trans. Circuits Syst. II Express Briefs"
+   },
+   {
+    "issue": "4",
+    "key": "54043_CR19",
+    "doi-asserted-by": "publisher",
+    "first-page": "1543",
+    "DOI": "10.1109/TCSI.2021.3052885",
+    "volume": "68",
+    "author": "S Li",
+    "year": "2021",
+    "unstructured": "Li, S. et al. A fast and energy-efficient SNN processor with adaptive clock/event-driven computation scheme and online learning. IEEE Trans. Circuits Syst. I Regul. Pap. 68(4), 1543–1552 (2021).",
+    "journal-title": "IEEE Trans. Circuits Syst. I Regul. Pap."
+   },
+   {
+    "issue": "6",
+    "key": "54043_CR20",
+    "doi-asserted-by": "publisher",
+    "first-page": "2553",
+    "DOI": "10.1109/TCSI.2022.3160693",
+    "volume": "69",
+    "author": "Y Liu",
+    "year": "2022",
+    "unstructured": "Liu, Y., Chen, Y., Ye, W. & Gui, Y. FPGA-NHAP: A general FPGA-based neuromorphic hardware acceleration platform with high speed and low power. IEEE Trans. Circuits Syst. I Regul. Pap. 69(6), 2553–2566 (2022).",
+    "journal-title": "IEEE Trans. Circuits Syst. I Regul. Pap."
+   },
+   {
+    "issue": "8",
+    "key": "54043_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "3988",
+    "DOI": "10.1109/TNNLS.2021.3055421",
+    "volume": "33",
+    "author": "W Guo",
+    "year": "2021",
+    "unstructured": "Guo, W., Yantır, H. E., Fouda, M. E., Eltawil, A. M. & Salama, K. N. Toward the optimal design and FPGA implementation of spiking neural networks. IEEE Trans. Neural Netw. Learn. Syst. 33(8), 3988–4002 (2021).",
+    "journal-title": "IEEE Trans. Neural Netw. Learn. Syst."
+   },
+   {
+    "key": "54043_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "207",
+    "DOI": "10.1023/A:1020205217934",
+    "volume": "32",
+    "author": "J Valls",
+    "year": "2002",
+    "unstructured": "Valls, J., Kuhlmann, M. & Parhi, K. K. Evaluation of CORDIC algorithms for FPGA design. J. VLSI Signal Process. Syst. Signal Image Video Technol. 32, 207–222 (2002).",
+    "journal-title": "J. VLSI Signal Process. Syst. Signal Image Video Technol."
+   },
+   {
+    "key": "54043_CR23",
+    "doi-asserted-by": "publisher",
+    "first-page": "2252",
+    "DOI": "10.1109/VETECS.2000.851673",
+    "volume-title": "VTC2000-Spring 2000. IEEE 51st Vehicular Technology Conference Proceedings (Cat No. 00CH37026)",
+    "author": "JF Cheng",
+    "year": "2000",
+    "unstructured": "Cheng, J. F. & Ottosson, T. Linearly approximated log-MAP algorithms for turbo decoding. In VTC2000-Spring 2000. IEEE 51st Vehicular Technology Conference Proceedings (Cat No. 00CH37026) Vol. 3 (eds Cheng, J. F. & Ottosson, T.) 2252–2256 (IEEE, 2000)."
+   },
+   {
+    "issue": "9",
+    "key": "54043_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "1893",
+    "DOI": "10.1109/TCSI.2009.2025803",
+    "volume": "56",
+    "author": "PK Meher",
+    "year": "2009",
+    "unstructured": "Meher, P. K., Valls, J., Juang, T. B., Sridharan, K. & Maharatna, K. 50 years of CORDIC: Algorithms, architectures, and applications. IEEE Trans. Circuits Syst. I Regul. Pap. 56(9), 1893–1907 (2009).",
+    "journal-title": "IEEE Trans. Circuits Syst. I Regul. Pap."
+   },
+   {
+    "key": "54043_CR25",
+    "unstructured": "Orhan, E. The leaky integrate-and-fire neuron model. (3), 1-6 (2012)."
+   },
+   {
+    "issue": "6",
+    "key": "54043_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "1437",
+    "DOI": "10.1162/neco.2007.19.6.1437",
+    "volume": "19",
+    "author": "A Morrison",
+    "year": "2007",
+    "unstructured": "Morrison, A., Aertsen, A. & Diesmann, M. Spike-timing-dependent plasticity in balanced random networks. Neural Computat. 19(6), 1437–1467 (2007).",
+    "journal-title": "Neural Computat."
+   },
+   {
+    "issue": "2",
+    "key": "54043_CR27",
+    "doi-asserted-by": "publisher",
+    "first-page": "694",
+    "DOI": "10.1007/s12559-022-10097-1",
+    "volume": "15",
+    "author": "M Amiri",
+    "year": "2023",
+    "unstructured": "Amiri, M., Jafari‬, A. H., Makkiabadi, B. & Nazari, S. A novel unsupervised spatial-temporal learning mechanism in a bio-inspired spiking neural network. Cognit. Computat. 15(2), 694–709 (2023).",
+    "journal-title": "Cognit. Computat."
+   },
+   {
+    "issue": "12",
+    "key": "54043_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "e1000239",
+    "DOI": "10.1371/journal.pcbi.1000239",
+    "volume": "4",
+    "author": "A Mazzoni",
+    "year": "2008",
+    "unstructured": "Mazzoni, A., Panzeri, S., Logothetis, N. K. & Brunel, N. Encoding of naturalistic stimuli by local field potential spectra in networks of excitatory and inhibitory neurons. PLoS Computat. Biol. 4(12), e1000239 (2008).",
+    "journal-title": "PLoS Computat. Biol."
+   },
+   {
+    "key": "54043_CR29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fncom.2015.00099",
+    "author": "PU Diehl",
+    "year": "2015",
+    "unstructured": "Diehl, P. U. & Cook, M. Unsupervised learning of digit recognition using spike-timing-dependent plasticity. Front. Comput. Neurosci. https://doi.org/10.3389/fncom.2015.00099 (2015).",
+    "journal-title": "Front. Comput. Neurosci."
+   },
+   {
+    "key": "54043_CR30",
+    "doi-asserted-by": "publisher",
+    "first-page": "170",
+    "DOI": "10.1016/j.visres.2014.12.002",
+    "volume": "111",
+    "author": "P Werginz",
+    "year": "2015",
+    "unstructured": "Werginz, P., Benav, H., Zrenner, E. & Rattay, F. Modeling the response of ON and OFF retinal bipolar cells during electric stimulation. Vis. Res. 111, 170–181 (2015).",
+    "journal-title": "Vis. Res."
+   },
+   {
+    "issue": "2",
+    "key": "54043_CR31",
+    "doi-asserted-by": "publisher",
+    "first-page": "343",
+    "DOI": "10.1016/0006-8993(90)91388-W",
+    "volume": "510",
+    "author": "JF Fohlmeister",
+    "year": "1990",
+    "unstructured": "Fohlmeister, J. F., Coleman, P. A. & Miller, R. F. Modeling the repetitive firing of retinal ganglion cells. Brain Res. 510(2), 343–345 (1990).",
+    "journal-title": "Brain Res."
+   },
+   {
+    "issue": "12",
+    "key": "54043_CR32",
+    "doi-asserted-by": "publisher",
+    "first-page": "2816",
+    "DOI": "10.1109/TVLSI.2018.2829918",
+    "volume": "26",
+    "author": "JK Eshraghian",
+    "year": "2018",
+    "unstructured": "Eshraghian, J. K. et al. Neuromorphic vision hybrid rram-cmos architecture. IEEE Trans. Very Large Scale Integr. VLSI Syst. 26(12), 2816–2829 (2018).",
+    "journal-title": "IEEE Trans. Very Large Scale Integr. VLSI Syst."
+   },
+   {
+    "issue": "6",
+    "key": "54043_CR33",
+    "doi-asserted-by": "publisher",
+    "first-page": "1149",
+    "DOI": "10.1016/S0896-6273(01)00542-6",
+    "volume": "32",
+    "author": "PJ Sjöström",
+    "year": "2001",
+    "unstructured": "Sjöström, P. J., Turrigiano, G. G. & Nelson, S. B. Rate, timing, and cooperativity jointly determine cortical synaptic plasticity. Neuron 32(6), 1149–1164 (2001).",
+    "journal-title": "Neuron"
+   },
+   {
+    "issue": "2",
+    "key": "54043_CR34",
+    "doi-asserted-by": "publisher",
+    "first-page": "141",
+    "DOI": "10.1111/j.1467-7687.2004.00331.x",
+    "volume": "7",
+    "author": "Y Munakata",
+    "year": "2004",
+    "unstructured": "Munakata, Y. & Pfaffly, J. Hebbian learning and development. Dev. Sci. 7(2), 141–148 (2004).",
+    "journal-title": "Dev. Sci."
+   },
+   {
+    "key": "54043_CR35",
+    "doi-asserted-by": "publisher",
+    "first-page": "774",
+    "DOI": "10.3389/fnins.2018.00774",
+    "volume": "12",
+    "author": "M Pfeiffer",
+    "year": "2018",
+    "unstructured": "Pfeiffer, M. & Pfeil, T. Deep learning with spiking neurons: Opportunities and challenges. Front. Neurosci. 12, 774 (2018).",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "issue": "6",
+    "key": "54043_CR36",
+    "doi-asserted-by": "publisher",
+    "first-page": "1048",
+    "DOI": "10.1016/j.neuron.2020.09.005",
+    "volume": "107",
+    "author": "GR Yang",
+    "year": "2020",
+    "unstructured": "Yang, G. R. & Wang, X. J. Artificial neural networks for neuroscientists: A primer. Neuron 107(6), 1048–1070 (2020).",
+    "journal-title": "Neuron"
+   },
+   {
+    "issue": "7",
+    "key": "54043_CR37",
+    "doi-asserted-by": "publisher",
+    "first-page": "951",
+    "DOI": "10.1016/j.neuropharm.2010.01.008",
+    "volume": "58",
+    "author": "DM Lovinger",
+    "year": "2010",
+    "unstructured": "Lovinger, D. M. Neurotransmitter roles in synaptic modulation, plasticity and learning in the dorsal striatum. Neuropharmacology 58(7), 951–961 (2010).",
+    "journal-title": "Neuropharmacology"
+   },
+   {
+    "issue": "3",
+    "key": "54043_CR38",
+    "doi-asserted-by": "publisher",
+    "first-page": "288",
+    "DOI": "10.1109/TNANO.2013.2250995",
+    "volume": "12",
+    "author": "D Querlioz",
+    "year": "2013",
+    "unstructured": "Querlioz, D., Bichler, O., Dollfus, P. & Gamrat, C. Immunity to device variations in a spiking neural network with memristive nanodevices. IEEE Trans. Nanotechnol. 12(3), 288–295 (2013).",
+    "journal-title": "IEEE Trans. Nanotechnol."
+   },
+   {
+    "issue": "1",
+    "key": "54043_CR39",
+    "doi-asserted-by": "publisher",
+    "first-page": "119",
+    "DOI": "10.19026/rjaset.6.4045",
+    "volume": "6",
+    "author": "S Wang",
+    "year": "2013",
+    "unstructured": "Wang, S., Shang, Y., Ding, H., Wang, C. & Hu, J. An FPGA implementation of the natural logarithm based on CORDIC algorithm. Res. J. Appl. Sci. Eng. Technol. 6(1), 119–122 (2013).",
+    "journal-title": "Res. J. Appl. Sci. Eng. Technol."
+   },
+   {
+    "issue": "9",
+    "key": "54043_CR40",
+    "doi-asserted-by": "publisher",
+    "first-page": "2156",
+    "DOI": "10.1109/TVLSI.2019.2919557",
+    "volume": "27",
+    "author": "Y Luo",
+    "year": "2019",
+    "unstructured": "Luo, Y. et al. Generalized hyperbolic CORDIC and its logarithmic and exponential computation with arbitrary fixed base. IEEE Trans. Very Large Integr. (VLSI) Syst. 27(9), 2156–2169 (2019).",
+    "journal-title": "IEEE Trans. Very Large Integr. (VLSI) Syst."
+   },
+   {
+    "issue": "6",
+    "key": "54043_CR41",
+    "doi-asserted-by": "publisher",
+    "first-page": "2522",
+    "DOI": "10.1109/TCSI.2021.3061766",
+    "volume": "68",
+    "author": "J Wu",
+    "year": "2021",
+    "unstructured": "Wu, J. et al. Efficient design of spiking neural network with STDP learning based on fast CORDIC. IEEE Trans. Circuits Syst. I Regul. Pap. 68(6), 2522–2534 (2021).",
+    "journal-title": "IEEE Trans. Circuits Syst. I Regul. Pap."
+   },
+   {
+    "issue": "7",
+    "key": "54043_CR42",
+    "doi-asserted-by": "publisher",
+    "first-page": "2651",
+    "DOI": "10.1109/TCSI.2019.2899356",
+    "volume": "66",
+    "author": "M Heidarpur",
+    "year": "2019",
+    "unstructured": "Heidarpur, M., Ahmadi, A., Ahmadi, M. & Azghadi, M. R. CORDIC-SNN: On-FPGA STDP learning with izhikevich neurons. IEEE Trans. Circuits Syst. I Regul. Pap. 66(7), 2651–2661 (2019).",
+    "journal-title": "IEEE Trans. Circuits Syst. I Regul. Pap."
+   },
+   {
+    "issue": "8",
+    "key": "54043_CR43",
+    "doi-asserted-by": "publisher",
+    "first-page": "3293",
+    "DOI": "10.1109/TCSI.2021.3081517",
+    "volume": "68",
+    "author": "H Chen",
+    "year": "2021",
+    "unstructured": "Chen, H. et al. Low-complexity high-precision method and architecture for computing the logarithm of complex numbers. IEEE Trans. Circuits Syst. I Regul. Papers 68(8), 3293–3304 (2021).",
+    "journal-title": "IEEE Trans. Circuits Syst. I Regul. Papers"
+   },
+   {
+    "issue": "5",
+    "key": "54043_CR44",
+    "doi-asserted-by": "publisher",
+    "first-page": "2551",
+    "DOI": "10.1007/s00034-019-01277-w",
+    "volume": "39",
+    "author": "S Mopuri",
+    "year": "2020",
+    "unstructured": "Mopuri, S. & Acharyya, A. Configurable rotation matrix of hyperbolic CORDIC for any logarithm and its inverse computation. Circuits Syst. Signal Process. 39(5), 2551–2573 (2020).",
+    "journal-title": "Circuits Syst. Signal Process."
+   },
+   {
+    "key": "54043_CR45",
+    "doi-asserted-by": "publisher",
+    "first-page": "196",
+    "DOI": "10.1016/j.neucom.2018.10.066",
+    "volume": "330",
+    "author": "S Nazari",
+    "year": "2019",
+    "unstructured": "Nazari, S. Spiking pattern recognition using informative signal of image and unsupervised biologically plausible learning. Neurocomputing 330, 196–211 (2019).",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "54043_CR46",
+    "doi-asserted-by": "publisher",
+    "first-page": "105430",
+    "DOI": "10.1016/j.engappai.2022.105430",
+    "volume": "116",
+    "author": "S Nazari",
+    "year": "2022",
+    "unstructured": "Nazari, S., Keyanfar, A. & Van Hulle, M. M. Neuromorphic circuit based on the un-supervised learning of biologically inspired spiking neural network for pattern recognition. Eng. Appl. Artif. Intell. 116, 105430 (2022).",
+    "journal-title": "Eng. Appl. Artif. Intell."
+   },
+   {
+    "key": "54043_CR47",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kabir, H. D., Abdar, M., Khosravi, A., Jalali, S. M. J., Atiya, A. F., Nahavandi, S., & Srinivasan, D. Spinalnet: Deep neural network with gradual input. IEEE Transactions on Artificial Intelligence, (2022).",
+    "DOI": "10.1109/TAI.2022.3185179"
+   },
+   {
+    "key": "54043_CR48",
+    "unstructured": "Vaila, R., Chiasson, J., & Saxena, V. A deep unsupervised feature learning spiking neural network with binarized classification layers for the EMNIST classification. In: IEEE transactions on emerging topics in computational intelligence, (2020)."
+   },
+   {
+    "key": "54043_CR49",
+    "unstructured": "Rathi, N., & Roy, K. Diet-snn: A low-latency spiking neural network with direct input encoding and leakage and threshold optimization. In: IEEE Transactions on Neural Networks and Learning Systems, (2021)."
+   },
+   {
+    "key": "54043_CR50",
+    "doi-asserted-by": "publisher",
+    "first-page": "95",
+    "DOI": "10.3389/fnins.2019.00095",
+    "volume": "13",
+    "author": "A Sengupta",
+    "year": "2019",
+    "unstructured": "Sengupta, A., Ye, Y., Wang, R., Liu, C. & Roy, K. Going deeper in spiking neural networks: VGG and residual architectures. Front. Neurosci. 13, 95 (2019).",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "54043_CR51",
+    "unstructured": "Zhang, W., Li, P. Temporal spike sequence learning via backpropagation for deep spiking neural networks. Preprint at https://arXiv.org/quant-ph/2002.10085 (2020)."
+   }
+  ],
+  "container-title": [
+   "Scientific Reports"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41598-024-54043-7.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41598-024-54043-7",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41598-024-54043-7.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     12
+    ]
+   ],
+   "date-time": "2024-02-12T22:02:08Z",
+   "timestamp": 1707775328000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41598-024-54043-7"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     9
+    ]
+   ]
+  },
+  "references-count": 51,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "54043"
+  ],
+  "URL": "https://doi.org/10.1038/s41598-024-54043-7",
+  "relation": {},
+  "ISSN": [
+   "2045-2322"
+  ],
+  "issn-type": [
+   {
+    "value": "2045-2322",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     9
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "24 November 2023",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "7 February 2024",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "9 February 2024",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "The authors declare no competing interests.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "3388"
+ }
+}

@@ -1,0 +1,673 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     2
+    ]
+   ],
+   "date-time": "2026-12-02T23:09:18Z",
+   "timestamp": 1796252958129,
+   "version": "4.11.3"
+  },
+  "reference-count": 32,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2026-08-01T00:00:00Z",
+     "timestamp": 1785542400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2026-08-01T00:00:00Z",
+     "timestamp": 1785542400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       3
+      ]
+     ],
+     "date-time": "2026-08-03T00:00:00Z",
+     "timestamp": 1785715200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 2,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100018553",
+    "name": "Science and Technology Plan Project of Wenzhou Municipality",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "ZY2024025"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "ZY2024025"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100018553",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100004731",
+    "name": "Natural Science Foundation of Zhejiang Province",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "LQ24F030013"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "LQ24F030013"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100004731",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "International Journal of Electrical Power &amp; Energy Systems"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     8
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.ijepes.2026.112106",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     28
+    ]
+   ],
+   "date-time": "2026-08-28T14:59:50Z",
+   "timestamp": 1787929190000
+  },
+  "page": "112106",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "special_numbering": "C",
+  "title": [
+   "Energy-efficient neuromorphic computing: A multiplier-free CORDIC Engine for high-speed Izhikevich realization on FPGAs"
+  ],
+  "prefix": "10.1016",
+  "volume": "181",
+  "author": [
+   {
+    "given": "Huan",
+    "family": "Chen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Daicheng",
+    "family": "Lin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhili",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yisu",
+    "family": "Ge",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jun",
+    "family": "Sun",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0007-4752-3502",
+    "authenticated-orcid": false,
+    "given": "Xiaotian",
+    "family": "Pan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Guodao",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xinjun",
+    "family": "Miao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b1",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/TBCAS.2018.2868746",
+    "article-title": "Multiplierless implementation of noisy Izhikevich neuron with low cost digital design",
+    "author": "Haghiri",
+    "year": "2018",
+    "journal-title": "IEEE Trans Biomed Circuits Syst"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.ijepes.2026.112106_b2",
+    "article-title": "Error analysis in detection of soil moisture using triad spectroscopy sensor",
+    "volume": "10",
+    "author": "Saha",
+    "year": "2026",
+    "journal-title": "IEEE Sensors Lett"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b3",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.aeue.2025.155816",
+    "article-title": "Application of an innovative FPGA-optimized model on pancreatic β-cells: Validation via Lyapunov analysis and equilibrium stability",
+    "author": "Ghanbarpour",
+    "year": "2025",
+    "journal-title": "AEU-Int J Electron Commun"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.ijepes.2026.112106_b4",
+    "doi-asserted-by": "crossref",
+    "first-page": "1569",
+    "DOI": "10.1109/TNN.2003.820440",
+    "article-title": "Simple model of spiking neurons",
+    "volume": "14",
+    "author": "Izhikevich",
+    "year": "2003",
+    "journal-title": "IEEE Trans Neural Netw"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b5",
+    "series-title": "Methods in Neuronal Modeling",
+    "isbn-type": "print",
+    "author": "Koch",
+    "year": "1998",
+    "ISBN": "https://id.crossref.org/isbn/0262112310"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b6",
+    "series-title": "Computational neuroscience",
+    "article-title": "Dynamical systems in neuroscience: The geometry of excitability and bursting",
+    "author": "Izhikevich",
+    "year": "2006"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.ijepes.2026.112106_b7",
+    "doi-asserted-by": "crossref",
+    "first-page": "8427",
+    "DOI": "10.4249/scholarpedia.8427",
+    "article-title": "Adaptive exponential integrate-and-fire model",
+    "volume": "4",
+    "author": "Gerstner",
+    "year": "2009",
+    "journal-title": "Scholarpedia"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.ijepes.2026.112106_b8",
+    "first-page": "463",
+    "article-title": "Digital multiplierless realization of two coupled biological Hindmarsh-Rose neuron model",
+    "volume": "63",
+    "author": "Hayati",
+    "year": "2016",
+    "journal-title": "IEEE Trans Circuits Syst II"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.ijepes.2026.112106_b9",
+    "doi-asserted-by": "crossref",
+    "first-page": "500",
+    "DOI": "10.1113/jphysiol.1952.sp004764",
+    "article-title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+    "volume": "117",
+    "author": "Hodgkin",
+    "year": "1952",
+    "journal-title": "J Physiol"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.ijepes.2026.112106_b10",
+    "first-page": "445",
+    "article-title": "Impulses and physiological states in theoretical models of nerve membrane",
+    "volume": "1",
+    "author": "FitzHugh",
+    "year": "1961",
+    "journal-title": "J Physiol"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b11",
+    "first-page": "193",
+    "article-title": "Voltage oscillations in the barnacle giant muscle fiber",
+    "volume": "35",
+    "author": "Morris",
+    "year": "1981",
+    "journal-title": "J Physiol"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b12",
+    "article-title": "Autaptic self-feedback for FPGA realization and real-time monitoring of epileptic-like synchrony in cubic–quadratic neuron networks",
+    "author": "S. haghiri",
+    "year": "2026",
+    "journal-title": "IEEE Trans Circuits Syst I"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b13",
+    "article-title": "Real time monitoring and detection of neural excitability on a neuromorphic hardware prototype",
+    "author": "S. haghiri",
+    "year": "2026",
+    "journal-title": "IEEE Trans Instrum Meas"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b14",
+    "doi-asserted-by": "crossref",
+    "first-page": "446",
+    "DOI": "10.1016/j.aej.2026.05.001",
+    "article-title": "Simultaneous effects of temperature and magnetic flux on a network of Huber–Braun neurons: Modeling and hardware implementation results",
+    "volume": "145",
+    "author": "Majidifar",
+    "year": "2026",
+    "journal-title": "Alex Eng J"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.ijepes.2026.112106_b15",
+    "doi-asserted-by": "crossref",
+    "first-page": "844",
+    "DOI": "10.1109/TCSI.2024.3503421",
+    "article-title": "Exploring hybrid Fitzhugh-Rinzel (FHR) neuron model behavior: Cost-effective FPGA implementation for high-frequency and high-precision matching by electromagnetic flux effects",
+    "volume": "72",
+    "author": "Majidifar",
+    "year": "2025",
+    "journal-title": "IEEE Trans Circuits Syst I Regul Pap"
+   },
+   {
+    "issue": "12",
+    "key": "10.1016/j.ijepes.2026.112106_b16",
+    "doi-asserted-by": "crossref",
+    "first-page": "2991",
+    "DOI": "10.1109/TCSI.2012.2206463",
+    "article-title": "Biologically inspired spiking neurons: Piecewise linear models and digital implementation",
+    "volume": "59",
+    "author": "Soleimani",
+    "year": "2012",
+    "journal-title": "IEEE Trans Circuits Syst I, Reg Pap"
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.ijepes.2026.112106_b17",
+    "doi-asserted-by": "crossref",
+    "first-page": "1986",
+    "DOI": "10.1109/TCSI.2016.2598161",
+    "article-title": "A CORDIC based digital hardware for adaptive exponential integrate and fire neuron",
+    "volume": "63",
+    "author": "Heidarpour",
+    "year": "2016",
+    "journal-title": "IEEE Trans Circuits Syst I, Reg Pap"
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.ijepes.2026.112106_b18",
+    "doi-asserted-by": "crossref",
+    "first-page": "2651",
+    "DOI": "10.1109/TCSI.2019.2899356",
+    "article-title": "CORDIC-SNN: On-FPGA STDP learning with Izhikevich neurons",
+    "volume": "66",
+    "author": "Heidarpour",
+    "year": "2019",
+    "journal-title": "IEEE Trans Circuits Syst I Regul Pap"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.ijepes.2026.112106_b19",
+    "doi-asserted-by": "crossref",
+    "first-page": "215",
+    "DOI": "10.1007/s10015-014-0160-2",
+    "article-title": "Silicon neuron: Digital hardware implementation of the quartic model",
+    "volume": "19",
+    "author": "Grassia",
+    "year": "2014",
+    "journal-title": "Artif Life Robot"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b20",
+    "article-title": "Digital hardware implementation of Morris-Lecar, Izhikevich, and Hodgkin–Huxley neuron models with high accuracy and low resources",
+    "author": "Ghanbarpour",
+    "year": "2023",
+    "journal-title": "IEEE Trans Circuits Syst I"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b21",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.ijepes.2025.111500",
+    "article-title": "Nonlinear analysis and multiplier-free digital realization of a modified 4D Wilson neural model for real-time neuromorphic applications",
+    "volume": "174",
+    "author": "Chen",
+    "year": "2026",
+    "journal-title": "Int J Electr Power Energy Syst"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b22",
+    "article-title": "A high-accuracy and energy-efficient CORDIC based Izhikevich neuron with error suppression and compensation",
+    "author": "Wang",
+    "year": "2022",
+    "journal-title": "IEEE Trans Biomed Circuits Syst"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b23",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1007/s11071-023-08394-x",
+    "article-title": "The input-dependent variable sampling (I-DEVS) energy-efficient digital neuron implementation method",
+    "author": "Leigh",
+    "year": "2023",
+    "journal-title": "Nonlinear Dynam"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.ijepes.2026.112106_b24",
+    "doi-asserted-by": "crossref",
+    "first-page": "1366",
+    "DOI": "10.1109/TBCAS.2022.3214851",
+    "article-title": "Low cost digital implementation of hybrid FitzHugh Nagumo-morris Lecar neuron model considering electromagnetic flux coupling",
+    "volume": "16",
+    "author": "Majidifar",
+    "year": "2022",
+    "journal-title": "IEEE Trans Biomed Circuits Syst"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b25",
+    "article-title": "Digital system implementation and large-scale approach in neuronal modeling using adex biological neuron",
+    "author": "Chaudhary",
+    "year": "2024",
+    "journal-title": "IEEE Trans Circuits Syst II: Express Briefs"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b26",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.aeue.2024.155561",
+    "article-title": "Creative and accurate method for optimal hardware implementation of neurons and biological cells: Application in FPGA-based implementation of cardiac pacemaker cell",
+    "author": "Ghanbarpour",
+    "year": "2024",
+    "journal-title": "AEU-Int J Electron Commun"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b27",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.aeue.2024.155456",
+    "article-title": "Low-error, high-speed, and large-scale hardware implementation of retinal photoreceptor cells: Cone and rod cells",
+    "author": "Ghanbarpour",
+    "year": "2024",
+    "journal-title": "AEU-Int J Electron Commun"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b28",
+    "article-title": "FPGA implementation of nerve cell using Izhikevich neuronal model as spike generator (SG)",
+    "author": "Islam",
+    "year": "2023",
+    "journal-title": "IEEE Access"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b29",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Peng Z, Wang J, Zhan Y, Min R, Yu G, Luo J, Chong KS, Wang C. A High-Accuracy and Energy-Efficient CORDIC based Izhikevich Neuron. In: 2021 19th IEEE international new circuits and systems conference. NEWCAS, 2021.",
+    "DOI": "10.1109/NEWCAS50681.2021.9462786"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.ijepes.2026.112106_b30",
+    "doi-asserted-by": "crossref",
+    "first-page": "2522",
+    "DOI": "10.1109/TCSI.2021.3061766",
+    "article-title": "Efficient design of spiking neural network with STDP learning based on fast CORDIC",
+    "volume": "68",
+    "author": "Wu",
+    "year": "2021",
+    "journal-title": "IEEE Trans Circuits Syst I Reg Pap"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b31",
+    "doi-asserted-by": "crossref",
+    "first-page": "797",
+    "DOI": "10.1016/j.ijepes.2018.07.022",
+    "article-title": "Design and implementation of flexible numerical overcurrent relay on FPGA",
+    "volume": "104",
+    "author": "Mitra",
+    "year": "2019",
+    "journal-title": "Int J Electr Power Energy Syst"
+   },
+   {
+    "key": "10.1016/j.ijepes.2026.112106_b32",
+    "doi-asserted-by": "crossref",
+    "first-page": "33",
+    "DOI": "10.1016/j.ijepes.2014.11.030",
+    "article-title": "FPGA based on-line artificial neural network selective harmonic elimination PWM technique",
+    "volume": "68",
+    "author": "Guellal",
+    "year": "2015",
+    "journal-title": "Int J Electr Power Energy Syst"
+   }
+  ],
+  "container-title": [
+   "International Journal of Electrical Power &amp; Energy Systems"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S014206152600548X?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S014206152600548X?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     2
+    ]
+   ],
+   "date-time": "2026-12-02T22:47:23Z",
+   "timestamp": 1796251643000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S014206152600548X"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8
+    ]
+   ]
+  },
+  "references-count": 32,
+  "alternative-id": [
+   "S014206152600548X"
+  ],
+  "URL": "https://doi.org/10.1016/j.ijepes.2026.112106",
+  "relation": {},
+  "ISSN": [
+   "0142-0615"
+  ],
+  "issn-type": [
+   {
+    "value": "0142-0615",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     8
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Energy-efficient neuromorphic computing: A multiplier-free CORDIC Engine for high-speed Izhikevich realization on FPGAs",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "International Journal of Electrical Power & Energy Systems",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.ijepes.2026.112106",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2026 The Authors. Published by Elsevier Ltd.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "112106"
+ }
+}

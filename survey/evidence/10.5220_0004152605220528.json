@@ -1,0 +1,120 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     21
+    ]
+   ],
+   "date-time": "2025-09-21T18:22:35Z",
+   "timestamp": 1758478955387
+  },
+  "reference-count": 0,
+  "publisher": "SciTePress - Science and and Technology Publications",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "DOI": "10.5220/0004152605220528",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2012,
+     11,
+     14
+    ]
+   ],
+   "date-time": "2012-11-14T06:31:36Z",
+   "timestamp": 1352874696000
+  },
+  "page": "522-528",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+   "FPGA Implementation of Hodgkin-Huxley Neuron Model"
+  ],
+  "prefix": "10.5220",
+  "member": "3171",
+  "event": {
+   "name": "International Conference on Neural Computation Theory and Applications",
+   "start": {
+    "date-parts": [
+     [
+      2012,
+      10,
+      5
+     ]
+    ]
+   },
+   "location": "Barcelona, Spain",
+   "end": {
+    "date-parts": [
+     [
+      2012,
+      10,
+      7
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "Proceedings of the 4th International Joint Conference on Computational Intelligence"
+  ],
+  "original-title": [
+   "english"
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2012,
+     11,
+     14
+    ]
+   ],
+   "date-time": "2012-11-14T06:31:58Z",
+   "timestamp": 1352874718000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.scitepress.org/DigitalLibrary/Link.aspx?doi=10.5220/0004152605220528"
+   }
+  },
+  "subtitle": [
+   ""
+  ],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.5220/0004152605220528",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  }
+ }
+}

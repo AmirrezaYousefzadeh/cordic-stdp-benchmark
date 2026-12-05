@@ -1,0 +1,467 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     20
+    ]
+   ],
+   "date-time": "2026-11-20T18:50:56Z",
+   "timestamp": 1795200656734,
+   "version": "4.10.3"
+  },
+  "reference-count": 38,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "11",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       1
+      ]
+     ],
+     "date-time": "2025-11-01T00:00:00Z",
+     "timestamp": 1761955200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "name": "MCIN/AEI/10",
+    "award": [
+     "0000DONOTUSETHIS0000.13039/501100011033"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "0000DONOTUSETHIS0000.13039/501100011033"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "“ERDF A way of making Europe”",
+    "award": [
+     "Project PID2021-126991NA-I00"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "Project PID2021-126991NA-I00"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "MCIN/AEI/ 10",
+    "award": [
+     "0000DONOTUSETHIS0000.13039/501100011033"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "0000DONOTUSETHIS0000.13039/501100011033"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "“ESF Investing in your future”",
+    "award": [
+     "RYC2018-025384-I"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "RYC2018-025384-I"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Trans. Circuits Syst. I"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     11
+    ]
+   ]
+  },
+  "DOI": "10.1109/tcsi.2025.3560802",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     22
+    ]
+   ],
+   "date-time": "2025-04-22T13:44:40Z",
+   "timestamp": 1745329480000
+  },
+  "page": "6948-6961",
+  "source": "Crossref",
+  "is-referenced-by-count": 4,
+  "title": [
+   "Uniformly Distributed CORDIC"
+  ],
+  "prefix": "10.1109",
+  "volume": "72",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5739-3544",
+    "authenticated-orcid": false,
+    "given": "Mario",
+    "family": "Garrido",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Electronic Engineering, ETSI de Telecomunicaci&#x00F3;n, Universidad Polit&#x00E9;cnica de Madrid, Madrid, Spain"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Daniel",
+    "family": "Medina",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electronic Engineering, ETSI de Telecomunicaci&#x00F3;n, Universidad Polit&#x00E9;cnica de Madrid, Madrid, Spain"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9461-8906",
+    "authenticated-orcid": false,
+    "given": "Pedro",
+    "family": "Paz",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electronic Engineering, ETSI de Telecomunicaci&#x00F3;n, Universidad Polit&#x00E9;cnica de Madrid, Madrid, Spain"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3833-524X",
+    "authenticated-orcid": false,
+    "given": "Marisa",
+    "family": "López-Vallejo",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electronic Engineering, ETSI de Telecomunicaci&#x00F3;n, Universidad Polit&#x00E9;cnica de Madrid, Madrid, Spain"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TEC.1959.5222693"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2003.816923"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TC.2013.173"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/82.943326"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TVLSI.2011.2158459"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2009.2037391"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s00034-013-9638-8"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/iSES47678.2019.00077"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICASSP.2006.1660834"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TVLSI.2020.3035514"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/12.83660"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICACCI.2018.8554883"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCCAS.2006.284703"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICASSP.2007.366185"
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2015.2483422"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/APCCAS.2012.6419086"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/275107.275139"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2009.2025803"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1142/S0218126623300027"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2003.811439"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0141-9331(01)00106-5"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s11265-012-0657-7"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCSP.2019.8698040"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1587/elex.17.20200409"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.vlsi.2021.01.005"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s00034-023-02452-w"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2020.2978765"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCE-Taiwan58799.2023.10226942"
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/s22197489"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2023.3262353"
+   },
+   {
+    "key": "ref31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2014.2304664"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1049/el.2010.3055"
+   },
+   {
+    "key": "ref33",
+    "volume-title": "Calculus of a Single Variable: Early Tsranscendental Functions",
+    "author": "Larson",
+    "year": "2006"
+   },
+   {
+    "key": "ref34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2018.2823780"
+   },
+   {
+    "key": "ref35",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1007/978-3-031-42808-1",
+    "volume-title": "Application-Specific Arithmetic—Computing Just Right for the Reconfigurable Computer and the Dark Silicon Era",
+    "author": "Dinechin",
+    "year": "2024"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2023.3241859"
+   },
+   {
+    "key": "ref37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2023.3327814"
+   },
+   {
+    "key": "ref38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ISCAS.2007.378201"
+   }
+  ],
+  "container-title": [
+   "IEEE Transactions on Circuits and Systems I: Regular Papers"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/8919/11217317/10972359.pdf?arnumber=10972359",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     27
+    ]
+   ],
+   "date-time": "2026-03-27T19:54:12Z",
+   "timestamp": 1774641252000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/10972359/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11
+    ]
+   ]
+  },
+  "references-count": 38,
+  "journal-issue": {
+   "issue": "11"
+  },
+  "URL": "https://doi.org/10.1109/tcsi.2025.3560802",
+  "relation": {},
+  "ISSN": [
+   "1549-8328",
+   "1558-0806"
+  ],
+  "issn-type": [
+   {
+    "value": "1549-8328",
+    "type": "print"
+   },
+   {
+    "value": "1558-0806",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     11
+    ]
+   ]
+  }
+ }
+}

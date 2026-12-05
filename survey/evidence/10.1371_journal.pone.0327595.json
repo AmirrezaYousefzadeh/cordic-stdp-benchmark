@@ -1,0 +1,750 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     1
+    ]
+   ],
+   "date-time": "2026-05-01T12:07:28Z",
+   "timestamp": 1777637248954,
+   "version": "3.51.4"
+  },
+  "reference-count": 49,
+  "publisher": "Public Library of Science (PLoS)",
+  "issue": "8",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       8,
+       20
+      ]
+     ],
+     "date-time": "2025-08-20T00:00:00Z",
+     "timestamp": 1755648000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "www.plosone.org"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "PLoS One"
+  ],
+  "abstract": "<jats:p>Neuromorphic computing has got more attention in various tasks during recent years. The main goal of this field is to explore neural functionality in the brain. The studies of spiking neurons and Spiking Neural Networks (SNNs) are vital to understand how brain-inspired neural system work. In this paper, the modified Fitzhugh-Nagumo (FHN) model is proposed based on Coordinate Rotation Digital Computer (CORDIC) algorithm to emulate biological behaviors of the original neuron model. The presented CORDIC method eliminates multipliers by using adder and shifter operations, which provides efficient digital hardware implementation of the FHN model. Error analysis and dynamic assessments confirm that the CORDIC-based FHN model is capable to follow the biological behaviors of the original model with high accuracy. Additionally, to further check the compatibility of the CORDIC-based FHN model with the original model, chaotic behaviors of both models on bifurcation and maximum Lyapunov exponent diagrams are investigated. Considering that the CORDIC-based FHN model has a high compatibility with the original model, its superiority over the original model is the possibility of hardware implementation with low power consumption. To analyze further, two cost functions are defined based on operation frequency, power, and error to confirm the efficiency of the proposed hardware compared to previous studies. As a result of its low power consumption, minimal error rates, and high-frequency capabilities, the proposed hardware demonstrates effectiveness and utility across a range of applications, including the simulation of learning processes in the nervous system that are based on nonlinear and chaotic behaviors.</jats:p>",
+  "DOI": "10.1371/journal.pone.0327595",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     20
+    ]
+   ],
+   "date-time": "2025-08-20T17:43:11Z",
+   "timestamp": 1755711791000
+  },
+  "page": "e0327595",
+  "update-policy": "https://doi.org/10.1371/journal.pone.corrections_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "A dynamic examination of the digital circuit implementing the Fitzhugh-Nagumo neuron model with emphasis on low power consumption and high precision"
+  ],
+  "prefix": "10.1371",
+  "volume": "20",
+  "author": [
+   {
+    "given": "Mehdi",
+    "family": "Nadiri Andabili",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3028-1718",
+    "authenticated-orcid": true,
+    "given": "Soheila",
+    "family": "Nazari",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Tohid",
+    "family": "Moosazadeh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "340",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     20
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "pone.0327595.ref001",
+    "article-title": "A survey of neuromorphic computing and neural networks in hardware",
+    "author": "CD Schuman",
+    "year": "2017",
+    "journal-title": "arXiv preprint"
+   },
+   {
+    "key": "pone.0327595.ref002",
+    "article-title": "Brain-inspired spiking neural networks",
+    "volume-title": "Biomimetics",
+    "author": "K Ahmed",
+    "year": "2020"
+   },
+   {
+    "issue": "7",
+    "key": "pone.0327595.ref003",
+    "doi-asserted-by": "crossref",
+    "first-page": "863",
+    "DOI": "10.3390/brainsci12070863",
+    "article-title": "Spiking neural networks and their applications: a review",
+    "volume": "12",
+    "author": "K Yamazaki",
+    "year": "2022",
+    "journal-title": "Brain Sci"
+   },
+   {
+    "key": "pone.0327595.ref004",
+    "doi-asserted-by": "crossref",
+    "first-page": "167",
+    "DOI": "10.1007/978-3-642-03156-4_17",
+    "article-title": "Third generation neural networks: Spiking neural networks",
+    "volume-title": "Advances in computational intelligence",
+    "author": "S Ghosh-Dastidar",
+    "year": "2009"
+   },
+   {
+    "key": "pone.0327595.ref005",
+    "doi-asserted-by": "crossref",
+    "first-page": "99",
+    "DOI": "10.3389/fncom.2015.00099",
+    "article-title": "Unsupervised learning of digit recognition using spike-timing-dependent plasticity",
+    "volume": "9",
+    "author": "PU Diehl",
+    "year": "2015",
+    "journal-title": "Front Comput Neurosci"
+   },
+   {
+    "key": "pone.0327595.ref006",
+    "doi-asserted-by": "crossref",
+    "first-page": "196",
+    "DOI": "10.1016/j.neucom.2018.10.066",
+    "article-title": "Spiking pattern recognition using informative signal of image and unsupervised biologically plausible learning",
+    "volume": "330",
+    "author": "S Nazari",
+    "year": "2019",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "pone.0327595.ref007",
+    "doi-asserted-by": "crossref",
+    "first-page": "10",
+    "DOI": "10.1016/j.neucom.2019.11.007",
+    "article-title": "NeuroPod: a real-time neuromorphic spiking CPG applied to robotics",
+    "volume": "381",
+    "author": "D Gutierrez-Galan",
+    "year": "2020",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "issue": "4",
+    "key": "pone.0327595.ref008",
+    "doi-asserted-by": "crossref",
+    "first-page": "041004",
+    "DOI": "10.1088/1741-2552/aceca3",
+    "article-title": "Neuromorphic applications in medicine",
+    "volume": "20",
+    "author": "K Aboumerhi",
+    "year": "2023",
+    "journal-title": "J Neural Eng"
+   },
+   {
+    "issue": "4",
+    "key": "pone.0327595.ref009",
+    "doi-asserted-by": "crossref",
+    "first-page": "500",
+    "DOI": "10.1113/jphysiol.1952.sp004764",
+    "article-title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+    "volume": "117",
+    "author": "AL Hodgkin",
+    "year": "1952",
+    "journal-title": "J Physiol"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0327595.ref010",
+    "doi-asserted-by": "crossref",
+    "first-page": "193",
+    "DOI": "10.1016/S0006-3495(81)84782-0",
+    "article-title": "Voltage oscillations in the barnacle giant muscle fiber",
+    "volume": "35",
+    "author": "C Morris",
+    "year": "1981",
+    "journal-title": "Biophys J"
+   },
+   {
+    "issue": "4",
+    "key": "pone.0327595.ref011",
+    "doi-asserted-by": "crossref",
+    "first-page": "375",
+    "DOI": "10.1006/jtbi.1999.1002",
+    "article-title": "Simplified dynamics of human and mammalian neocortical neurons",
+    "volume": "200",
+    "author": "HR Wilson",
+    "year": "1999",
+    "journal-title": "J Theor Biol"
+   },
+   {
+    "issue": "1288",
+    "key": "pone.0327595.ref012",
+    "doi-asserted-by": "crossref",
+    "first-page": "267",
+    "DOI": "10.1098/rspb.1989.0049",
+    "article-title": "The assembly of ionic currents in a thalamic neuron. I. The three-dimensional model",
+    "volume": "237",
+    "author": "RM Rose",
+    "year": "1989",
+    "journal-title": "Proc R Soc Lond B Biol Sci"
+   },
+   {
+    "issue": "6",
+    "key": "pone.0327595.ref013",
+    "doi-asserted-by": "crossref",
+    "first-page": "445",
+    "DOI": "10.1016/S0006-3495(61)86902-6",
+    "article-title": "Impulses and physiological states in theoretical models of nerve membrane",
+    "volume": "1",
+    "author": "R Fitzhugh",
+    "year": "1961",
+    "journal-title": "Biophys J"
+   },
+   {
+    "issue": "6",
+    "key": "pone.0327595.ref014",
+    "doi-asserted-by": "crossref",
+    "first-page": "1569",
+    "DOI": "10.1109/TNN.2003.820440",
+    "article-title": "Simple model of spiking neurons",
+    "volume": "14",
+    "author": "EM Izhikevich",
+    "year": "2003",
+    "journal-title": "IEEE Trans Neural Netw"
+   },
+   {
+    "key": "pone.0327595.ref015",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1017/CBO9780511815706",
+    "volume-title": "Spiking neuron models: Single neurons, populations, plasticity",
+    "author": "W Gerstner",
+    "year": "2002"
+   },
+   {
+    "issue": "5",
+    "key": "pone.0327595.ref016",
+    "doi-asserted-by": "crossref",
+    "first-page": "3637",
+    "DOI": "10.1152/jn.00686.2005",
+    "article-title": "Adaptive exponential integrate-and-fire model as an effective description of neuronal activity",
+    "volume": "94",
+    "author": "R Brette",
+    "year": "2005",
+    "journal-title": "J Neurophysiol"
+   },
+   {
+    "issue": "9",
+    "key": "pone.0327595.ref017",
+    "doi-asserted-by": "crossref",
+    "first-page": "3104",
+    "DOI": "10.1002/cta.3322",
+    "article-title": "Implementation of Izhikevich neuron based on stochastic computing using a novel inspired Omega‐Flip stochastic number generator",
+    "volume": "50",
+    "author": "MA Hedayatpour",
+    "year": "2022",
+    "journal-title": "Int J Circuit Theory Apps"
+   },
+   {
+    "issue": "12",
+    "key": "pone.0327595.ref018",
+    "first-page": "2991",
+    "article-title": "Biologically inspired spiking neurons: piecewise linear models and digital implementation",
+    "volume": "59",
+    "author": "H Soleimani",
+    "year": "2012",
+    "journal-title": "IEEE Trans Circuits Syst I"
+   },
+   {
+    "issue": "3",
+    "key": "pone.0327595.ref019",
+    "doi-asserted-by": "crossref",
+    "first-page": "275",
+    "DOI": "10.1006/jtbi.1994.1025",
+    "article-title": "Bifurcation, chaos and suppression of chaos in FitzHugh-Nagumo nerve conduction model equation",
+    "volume": "166",
+    "author": "S Rajasekar",
+    "year": "1994",
+    "journal-title": "J Theor Biol"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0327595.ref020",
+    "doi-asserted-by": "crossref",
+    "first-page": "279",
+    "DOI": "10.1109/TETCI.2023.3300176",
+    "article-title": "Multiplierless implementation of Fitz-Hugh Nagumo (FHN) modeling using CORDIC approach",
+    "volume": "8",
+    "author": "S Haghiri",
+    "year": "2024",
+    "journal-title": "IEEE Trans Emerg Top Comput Intell"
+   },
+   {
+    "issue": "9",
+    "key": "pone.0327595.ref021",
+    "doi-asserted-by": "crossref",
+    "first-page": "8737",
+    "DOI": "10.1007/s11071-023-08274-4",
+    "article-title": "Dynamical analysis of an improved FitzHugh-Nagumo neuron model with multiplier-free implementation",
+    "volume": "111",
+    "author": "Q Xu",
+    "year": "2023",
+    "journal-title": "Nonlin Dyn"
+   },
+   {
+    "key": "pone.0327595.ref022",
+    "doi-asserted-by": "crossref",
+    "first-page": "627221",
+    "DOI": "10.3389/fnins.2021.627221",
+    "article-title": "Neuromorphic analog implementation of neural engineering framework-inspired spiking neuron for high-dimensional representation",
+    "volume": "15",
+    "author": "A Hazan",
+    "year": "2021",
+    "journal-title": "Front Neurosci"
+   },
+   {
+    "issue": "12",
+    "key": "pone.0327595.ref023",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1145/3571155",
+    "article-title": "Exploring neuromorphic computing based on spiking neural networks: algorithms to hardware",
+    "volume": "55",
+    "author": "N Rathi",
+    "year": "2023",
+    "journal-title": "ACM Computing Surveys"
+   },
+   {
+    "issue": "15",
+    "key": "pone.0327595.ref024",
+    "doi-asserted-by": "crossref",
+    "first-page": "2963",
+    "DOI": "10.3390/electronics13152963",
+    "article-title": "A survey on neuromorphic architectures for running artificial intelligence algorithms",
+    "volume": "13",
+    "author": "SA Wahid",
+    "year": "2024",
+    "journal-title": "Electronics"
+   },
+   {
+    "issue": "5",
+    "key": "pone.0327595.ref025",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1093/nsr/nwad283",
+    "article-title": "Digital neuromorphic technology: current and future prospects",
+    "volume": "11",
+    "author": "S Furber",
+    "year": "2023",
+    "journal-title": "Natl Sci Rev"
+   },
+   {
+    "issue": "2",
+    "key": "pone.0327595.ref026",
+    "doi-asserted-by": "crossref",
+    "first-page": "135",
+    "DOI": "10.1561/1000000005",
+    "article-title": "FPGA architecture: survey and challenges",
+    "volume": "2",
+    "author": "I Kuon",
+    "year": "2008",
+    "journal-title": "FNT Electron Design Autom"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0327595.ref027",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1166/jctn.2018.7119",
+    "article-title": "Robotic controller: ASIC versus FPGA–a review",
+    "volume": "15",
+    "author": "FSM Alkhafaji",
+    "year": "2018",
+    "journal-title": "J Comput Theor Nanosci"
+   },
+   {
+    "issue": "4",
+    "key": "pone.0327595.ref028",
+    "doi-asserted-by": "crossref",
+    "first-page": "479",
+    "DOI": "10.26599/TST.2019.9010019",
+    "article-title": "Hardware implementation of spiking neural networks on FPGA",
+    "volume": "25",
+    "author": "J Han",
+    "year": "2020",
+    "journal-title": "Tinshhua Sci Technol"
+   },
+   {
+    "key": "pone.0327595.ref029",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1109/MAPR53640.2021.9585245",
+    "article-title": "A review of SNN implementation on FPGA.",
+    "volume-title": "2021 International Conference on Multimedia Analysis and Pattern Recognition (MAPR)",
+    "author": "QT Pham",
+    "year": "2021"
+   },
+   {
+    "issue": "3",
+    "key": "pone.0327595.ref030",
+    "doi-asserted-by": "crossref",
+    "first-page": "483",
+    "DOI": "10.1002/cta.2596",
+    "article-title": "Digital realization of the proposed linear model of the Hodgkin‐Huxley neuron",
+    "volume": "47",
+    "author": "M Amiri",
+    "year": "2019",
+    "journal-title": "Int J Circ Theory Apps"
+   },
+   {
+    "key": "pone.0327595.ref031",
+    "first-page": "1",
+    "article-title": "Chaotic dynamics and complexity in real and physical systems",
+    "volume-title": "Advances in Dynamical Systems Theory, Models, Algorithms and Applications",
+    "author": "MK Das",
+    "year": "2021"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0327595.ref032",
+    "doi-asserted-by": "crossref",
+    "first-page": "5",
+    "DOI": "10.1016/S0306-4522(98)00091-8",
+    "article-title": "The role of chaos in neural systems",
+    "volume": "87",
+    "author": "MI Rabinovich",
+    "year": "1998",
+    "journal-title": "Neuroscience"
+   },
+   {
+    "issue": "2",
+    "key": "pone.0327595.ref033",
+    "doi-asserted-by": "crossref",
+    "first-page": "918",
+    "DOI": "10.1016/j.chaos.2007.01.061",
+    "article-title": "Bifurcation and synchronization of synaptically coupled FHN models with time delay",
+    "volume": "39",
+    "author": "Q Wang",
+    "year": "2009",
+    "journal-title": "Chaos Solitons Fractals"
+   },
+   {
+    "issue": "8",
+    "key": "pone.0327595.ref034",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1063/5.0086994",
+    "article-title": "Noise-induced stabilization of the FitzHugh–Nagumo neuron dynamics: multistability and transient chaos",
+    "volume": "32",
+    "author": "C Manchein",
+    "year": "2022",
+    "journal-title": "Chaos: An Interdiscip J Nonlin Sci"
+   },
+   {
+    "key": "pone.0327595.ref035",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1016/j.physrep.2024.09.014",
+    "article-title": "Six decades of the FitzHugh–Nagumo model: a guide through its spatio-temporal dynamics and influence across disciplines",
+    "volume": "1096",
+    "author": "D Cebrián-Lacasa",
+    "year": "2024",
+    "journal-title": "Phys Rep"
+   },
+   {
+    "key": "pone.0327595.ref036",
+    "doi-asserted-by": "crossref",
+    "first-page": "114802",
+    "DOI": "10.1016/j.chaos.2024.114802",
+    "article-title": "Stability and complexity evaluation of attractors in a controllable piezoelectric Fitzhugh-Nagumo circuit",
+    "volume": "182",
+    "author": "G Huang",
+    "year": "2024",
+    "journal-title": "Chaos Solitons Fractals"
+   },
+   {
+    "key": "pone.0327595.ref037",
+    "volume-title": "Nonlinear dynamics and chaos: with applications to physics, biology, chemistry, and engineering",
+    "author": "SH Strogatz",
+    "year": "1994"
+   },
+   {
+    "key": "pone.0327595.ref038",
+    "doi-asserted-by": "crossref",
+    "first-page": "170",
+    "DOI": "10.1117/12.886911",
+    "article-title": "FPGA implementation of a modified FitzHugh-Nagumo neuron based causal neural network for compact internal representation of dynamic environments.",
+    "volume-title": "Bioelectronics, Biomedical, and Bioinspired Systems V; and Nanotechnology V",
+    "author": "L Salas-Paracuellos",
+    "year": "2011"
+   },
+   {
+    "key": "pone.0327595.ref039",
+    "doi-asserted-by": "crossref",
+    "first-page": "288",
+    "DOI": "10.1109/ICCSCE.2014.7072732",
+    "article-title": "FPGA-in-the-loop co-simulation of reentrant arrhythmia mechanism in one dimensional (1D) ring-shaped based on FitzHugh-Nagumo model.",
+    "volume-title": "2014 IEEE International Conference on Control System, Computing and Engineering (ICCSCE 2014).",
+    "author": "NA Adon",
+    "year": "2014"
+   },
+   {
+    "key": "pone.0327595.ref040",
+    "doi-asserted-by": "crossref",
+    "first-page": "468",
+    "DOI": "10.1016/j.neucom.2015.03.084",
+    "article-title": "Digital multiplierless implementation of the biological FitzHugh–Nagumo model",
+    "volume": "165",
+    "author": "M Nouri",
+    "year": "2015",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "issue": "2",
+    "key": "pone.0327595.ref041",
+    "doi-asserted-by": "crossref",
+    "first-page": "518",
+    "DOI": "10.1109/TBCAS.2015.2450837",
+    "article-title": "A digital realization of astrocyte and neural glial interactions",
+    "volume": "10",
+    "author": "M Hayati",
+    "year": "2015",
+    "journal-title": "IEEE Trans Biomed Circ Syst"
+   },
+   {
+    "issue": "7",
+    "key": "pone.0327595.ref042",
+    "first-page": "2662",
+    "article-title": "Multiplierless digital implementation of time-varying FitzHugh–Nagumo model",
+    "volume": "66",
+    "author": "A Zahedi",
+    "year": "2019",
+    "journal-title": "IEEE Trans Circ Syst I"
+   },
+   {
+    "issue": "6",
+    "key": "pone.0327595.ref043",
+    "doi-asserted-by": "crossref",
+    "first-page": "563",
+    "DOI": "10.1080/02564602.2020.1800526",
+    "article-title": "FPGA-based experimental validations of electrical activities in two adjacent FitzHugh–Nagumo neurons coupled by memristive electromagnetic induction",
+    "volume": "38",
+    "author": "Q Xu",
+    "year": "2021",
+    "journal-title": "IETE Technical Review"
+   },
+   {
+    "issue": "2",
+    "key": "pone.0327595.ref044",
+    "doi-asserted-by": "crossref",
+    "first-page": "88",
+    "DOI": "10.51537/chaos.1101581",
+    "article-title": "The FPGA-based realization of the electromagnetic effect defined FitzHugh-Nagumo neuron model",
+    "volume": "4",
+    "author": "N Korkmaz",
+    "year": "2022",
+    "journal-title": "Chaos Theory Appl"
+   },
+   {
+    "issue": "2",
+    "key": "pone.0327595.ref045",
+    "doi-asserted-by": "crossref",
+    "first-page": "451",
+    "DOI": "10.1109/TBCAS.2023.3337335",
+    "article-title": "High-matching and low-cost realization of the FHN neuron model on reconfigurable FPGA Board",
+    "volume": "18",
+    "author": "Y Ge",
+    "year": "2024",
+    "journal-title": "IEEE Trans Biomed Circuits Syst"
+   },
+   {
+    "key": "pone.0327595.ref046",
+    "doi-asserted-by": "crossref",
+    "first-page": "79",
+    "DOI": "10.1016/j.neunet.2015.01.005",
+    "article-title": "A digital implementation of neuron–astrocyte interaction for neuromorphic applications",
+    "volume": "66",
+    "author": "S Nazari",
+    "year": "2015",
+    "journal-title": "Neural Netw"
+   },
+   {
+    "key": "pone.0327595.ref047",
+    "doi-asserted-by": "crossref",
+    "first-page": "191",
+    "DOI": "10.1145/275107.275139",
+    "article-title": "A survey of CORDIC algorithms for FPGA based computers",
+    "volume-title": "Proceedings of the 1998 ACM/SIGDA sixth international symposium on Field programmable gate arrays",
+    "author": "R Andraka",
+    "year": "1998"
+   },
+   {
+    "issue": "9",
+    "key": "pone.0327595.ref048",
+    "first-page": "1893",
+    "article-title": "50 years of CORDIC: algorithms, architectures, and applications",
+    "volume": "56",
+    "author": "PK Meher",
+    "year": "2009",
+    "journal-title": "IEEE Trans Circuits Syst I"
+   },
+   {
+    "key": "pone.0327595.ref049",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1155/2010/794891",
+    "article-title": "CORDIC architectures: a survey",
+    "volume": "2010",
+    "author": "B Lakshmi",
+    "year": "2010",
+    "journal-title": "VLSI Design"
+   }
+  ],
+  "container-title": [
+   "PLOS One"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://dx.plos.org/10.1371/journal.pone.0327595",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     20
+    ]
+   ],
+   "date-time": "2025-08-20T17:43:20Z",
+   "timestamp": 1755711800000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://dx.plos.org/10.1371/journal.pone.0327595"
+   }
+  },
+  "subtitle": [],
+  "editor": [
+   {
+    "given": "Farooq Ahmad",
+    "family": "Khanday",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "editor",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     20
+    ]
+   ]
+  },
+  "references-count": 49,
+  "journal-issue": {
+   "issue": "8",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      8,
+      20
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1371/journal.pone.0327595",
+  "relation": {},
+  "ISSN": [
+   "1932-6203"
+  ],
+  "issn-type": [
+   {
+    "value": "1932-6203",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     20
+    ]
+   ]
+  }
+ }
+}

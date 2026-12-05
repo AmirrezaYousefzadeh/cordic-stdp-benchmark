@@ -1,0 +1,477 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     4
+    ]
+   ],
+   "date-time": "2026-03-04T14:10:10Z",
+   "timestamp": 1772633410581,
+   "version": "3.50.1"
+  },
+  "reference-count": 9,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       2,
+       15
+      ]
+     ],
+     "date-time": "2026-02-15T00:00:00Z",
+     "timestamp": 1771113600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       2,
+       15
+      ]
+     ],
+     "date-time": "2026-02-15T00:00:00Z",
+     "timestamp": 1771113600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "NSFC",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "62574117,62334014"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "62574117,62334014"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100012166",
+    "name": "National Key R&D Program of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "2018AAA0103100"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "2018AAA0103100"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100012166",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     15
+    ]
+   ]
+  },
+  "DOI": "10.1109/isscc49663.2026.11409049",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     3
+    ]
+   ],
+   "date-time": "2026-03-03T20:50:24Z",
+   "timestamp": 1772571024000
+  },
+  "page": "606-608",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "36.4 ANP-OT: A 0.17nW/Synapse 0.46pJ/SOP Neuromorphic Olfactory Processor with On-Chip Transfer Learning for Non-Invasive Cross-Hospital Cross-Pulmonary-Disease Diagnosis"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Dexuan",
+    "family": "Huo",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Tsinghua University,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Ziyi",
+    "family": "Cheng",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Tsinghua University,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Jilin",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Tsinghua University,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yumeng",
+    "family": "Jiang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Beijing Tsinghua Changgung Hospital,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Lushuo",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Hebei Medical University Third Hospital,Shijiazhuang,China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Hui",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Hebei Medical University Third Hospital,Shijiazhuang,China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Na",
+    "family": "Ma",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Beijing Tsinghua Changgung Hospital,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Zebin",
+    "family": "Huang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Beijing Tsinghua Changgung Hospital,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Minggui",
+    "family": "Lin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Beijing Tsinghua Changgung Hospital,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yunxia",
+    "family": "Zhao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Hebei Medical University Third Hospital,Shijiazhuang,China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Zhihua",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Tsinghua University,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Kea-Tiong",
+    "family": "Tang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National Tsing Hua University,Hsinchu,Taiwan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Hong",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Tsinghua University,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41565-020-0723-4"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s42256-020-0159-4"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/jssc.2025.3530513"
+   },
+   {
+    "key": "ref4",
+    "first-page": "350",
+    "article-title": "20.2 A $67 \\mu ~\\mathrm{W} /$ Channel, $0.13 \\text{nW} /$ Synapse/b Nose-on-a-Chip for Noninvasive Diagnosis of Diseases with On-Chip Incremental Learning",
+    "author": "Huo",
+    "year": "2025",
+    "journal-title": "ISSCC"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/jssc.2024.3426319"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/ISSCC42614.2022.9731734",
+    "article-title": "ReckOn: A 28 nm Sub-mm2 Task-Agnostic Spiking Recurrent Neural Network Processor Enabling On-Chip Learning over Second-Long Timescales",
+    "volume-title": "ISSCC",
+    "author": "Frenkel",
+    "year": "2022"
+   },
+   {
+    "key": "ref7",
+    "article-title": "Electronic nose (FOX) recording of 20 chemicals. v1. CSIRO",
+    "volume-title": "Data Collection",
+    "author": "Berna",
+    "year": "2015"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.snb.2013.05.027"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/s23052433"
+   }
+  ],
+  "event": {
+   "name": "2026 IEEE International Solid-State Circuits Conference (ISSCC)",
+   "location": "San Francisco, CA, USA",
+   "start": {
+    "date-parts": [
+     [
+      2026,
+      2,
+      15
+     ]
+    ]
+   },
+   "end": {
+    "date-parts": [
+     [
+      2026,
+      2,
+      19
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2026 IEEE International Solid-State Circuits Conference (ISSCC)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/11408863/11408946/11409049.pdf?arnumber=11409049",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     4
+    ]
+   ],
+   "date-time": "2026-03-04T07:20:56Z",
+   "timestamp": 1772608856000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/11409049/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     15
+    ]
+   ]
+  },
+  "references-count": 9,
+  "URL": "https://doi.org/10.1109/isscc49663.2026.11409049",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     15
+    ]
+   ]
+  }
+ }
+}

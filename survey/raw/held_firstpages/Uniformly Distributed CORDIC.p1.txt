@@ -1,0 +1,84 @@
+6948                                         IEEE TRANSACTIONS ON CIRCUITS AND SYSTEMS—I: REGULAR PAPERS, VOL. 72, NO. 11, NOVEMBER 2025
+
+
+
+
+                            Uniformly Distributed CORDIC
+                            Mario Garrido , Senior Member, IEEE, Daniel Medina, Pedro Paz ,
+                                    and Marisa López-Vallejo , Senior Member, IEEE
+
+
+
+   Abstract— This paper presents the uniformly distributed (UD)
+coordinate rotation digital computer (CORDIC). It receives this
+name because the distance between its rotation angles is uniform.
+The paper presents two versions of the UD CORDIC: the binary
+UD CORDIC and the canonical signed digit (CSD) UD CORDIC.
+Both simplify the control part of the CORDIC by obtaining the
+micro-rotation directions straightforwardly from the binary rep-
+resentation of the rotation angle, with the particularity that, in the
+CSD UD CORDIC, the binary representation is transformed first
+into a CSD number. Compared to previous CORDIC approaches
+that simplify the control part, the proposed rotators further
+simplify the micro-rotation stages. This is achieved by using more
+efficient angles for the micro-rotations in the binary UD CORDIC           Fig. 1.   Basic architecture of the CORDIC algorithm.
+and by merging consecutive micro-rotation stages in the CSD
+UD CORDIC. Thus, the simplification of the control part of the             micro-rotations by these angles can be calculated with only
+rotators, the careful selection of the micro-rotation angles, and
+their optimized shift-and-add implementation results in CORDIC             two adders and shift operations. In fact, in pipelined imple-
+architectures that require the smallest number of adders among             mentations of the CORDIC algorithm, the shifts are constant
+pipelined CORDIC implementations for a given resolution so far.            and simply consist of hard-wired connections, which do not
+Additionally, experimental results of the proposed approach on             have any hardware cost.
+field-programmable gate array (FPGA) and application-specific                 Through the years, many improvements to the origi-
+integrated circuit (ASIC) are provided, showing improvements
+with respect to previous approaches in multiple figures of merit,          nal CORDIC have been proposed. One such improvement
+mostly area, clock frequency, and power consumption.                       is to combine several micro-rotation stages into a single
+                                                                           stage [2], [3], which reduces the latency of the CORDIC.
+  Index Terms— Coordinate rotation digital computer
+(CORDIC), uniformly distributed (UD) angles, micro-rotation,               Another alternative is to skip and/or repeat micro-rotations [4].
+canonical signed digit (CSD), digital circuit, pipelined.                  In other approaches, the micro-rotations are represented by
+                                                                           Taylor series approximations [5], [6], [7], [8] or are divided
+                          I. I NTRODUCTION
+                                                                           into a coarse and a fine part [9], [10]. Other works add
+T     HE coordinate rotation digital computer (CORDIC) [1],
+      [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13],
+[14], [15], [16], [17], [18], [19], [20], [21], [22], [23], [24],
+                                                                           more angles to each micro-rotation stage, as in the redundant
+                                                                           CORDIC [11]. Furthermore, some works focus on reducing
+                                                                           the rotation memory [9], [13], [14] or compensating the scaling
+[25], [26], [27], [28], [29], [30] is a well-known algorithm to
+                                                                           factor of the CORDIC [5], [6]. And other solutions propose
+calculate rotations in hardware. Fig. 1 shows the basic structure
+                                                                           new sets of micro-rotations with faster convergence [15], [16].
+of the CORDIC algorithm. The input x + j y is rotated by an
+                                                                           Finally, reviews of CORDIC techniques are available
+input angle θ by means of a series of M micro-rotations by the
+                                                                           in [17], [18], and [19].
+angles αi , i = 0, . . . , M −1, where the sum of the angles αi is
+                                                                              As can be observed, there is a large variety of approaches
+equal to θ. This allows for selecting angles αi that are rotated
+                                                                           that deal with different topics related to the CORDIC rotator.
+easily by shift-and-add operations, which results in resource-
+                                                                           Although most of them target the micro-rotation stages, some
+efficient implementations.
+                                                                           of them focus on simplifying the control block, which provides
+   The original CORDIC algorithm [1] relies on angles of
+                                                                           the control signals δi for the CORDIC stages, being the exact
+the form αi = tan−1 (2−i ), being i a natural number. The
+                                                                           rotation angles at each micro-rotation stage obtained as δi αi .
+  Received 6 October 2024; revised 20 January 2025 and 20 March               For implementing the control block, there are three main
+2025; accepted 7 April 2025. Date of publication 22 April 2025; date       approaches. The first alternative is to use a memory [9], [20]
+of current version 27 October 2025. This work was supported in part
+by MCIN/AEI/10.13039/501100011033 and “ERDF A way of making                where the δi values are stored. A second approach is to
+Europe” under Project PID2021-126991NA-I00 and in part by MCIN/AEI/        calculate the remaining angle [1], [15]. This is the most
+10.13039/501100011033 and “ESF Investing in your future” under Grant       common approach in the literature. It compares the remaining
+RYC2018-025384-I. This article was recommended by Associate Editor
+S. Perri. (Corresponding author: Mario Garrido.)                           rotation angle at each stage to one or several thresholds to
+  The authors are with the Department of Electronic Engineering, ETSI de   determine the δi values. The third alternative is to obtain all
+Telecomunicación, Universidad Politécnica de Madrid, 28040 Madrid, Spain   the δi values from θ directly instead of calculating them from
+(e-mail: mario.garrido@upm.es; daniel.medina.merino@alumnos.upm.es;
+p.pazm@alumnos.upm.es; m.lopez.vallejo@upm.es).                            the remaining angles [8], [14], [21], [22], [23], [24]. This
+  Digital Object Identifier 10.1109/TCSI.2025.3560802                      idea relies on the fact that some consecutive micro-rotation
+             © 2025 The Authors. This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License.
+                                    For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/
+

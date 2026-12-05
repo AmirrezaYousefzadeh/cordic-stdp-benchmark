@@ -1,0 +1,435 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     10
+    ]
+   ],
+   "date-time": "2026-11-10T03:54:44Z",
+   "timestamp": 1794282884158,
+   "version": "4.9.0"
+  },
+  "reference-count": 36,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "9",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2023-09-01T00:00:00Z",
+     "timestamp": 1693526400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2023-09-01T00:00:00Z",
+     "timestamp": 1693526400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2023-09-01T00:00:00Z",
+     "timestamp": 1693526400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Trans. VLSI Syst."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     9
+    ]
+   ]
+  },
+  "DOI": "10.1109/tvlsi.2023.3296057",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     1
+    ]
+   ],
+   "date-time": "2023-08-01T14:37:46Z",
+   "timestamp": 1690900666000
+  },
+  "page": "1377-1388",
+  "source": "Crossref",
+  "is-referenced-by-count": 19,
+  "title": [
+   "A Resource-Efficient and High-Accuracy CORDIC-Based Digital Implementation of the Hodgkin–Huxley Neuron"
+  ],
+  "prefix": "10.1109",
+  "volume": "31",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-9098-4650",
+    "authenticated-orcid": false,
+    "given": "Alexander J.",
+    "family": "Leigh",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "SHIELD Automotive Cybersecurity Centre of Excellence, University of Windsor, Windsor, Canada"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4116-0778",
+    "authenticated-orcid": false,
+    "given": "Moslem",
+    "family": "Heidarpur",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "SHIELD Automotive Cybersecurity Centre of Excellence, University of Windsor, Windsor, Canada"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8512-6427",
+    "authenticated-orcid": false,
+    "given": "Mitra",
+    "family": "Mirhassani",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "SHIELD Automotive Cybersecurity Centre of Excellence, University of Windsor, Windsor, Canada"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2019.00377"
+   },
+   {
+    "key": "ref35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCT46805.2019.8947169"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2018.00698"
+   },
+   {
+    "key": "ref34",
+    "author": "izhikevich",
+    "year": "2007",
+    "journal-title": "Dynamical Systems in Neuroscience The Geometry of Excitability and Bursting"
+   },
+   {
+    "key": "ref15",
+    "first-page": "522",
+    "article-title": "FPGA implementation of the Hodgkin&#x2013;Huxley neuron model",
+    "author": "bonabi",
+    "year": "2012",
+    "journal-title": "Proc 4th Int Joint Conf Comp Intell"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s10015-017-0397-7"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fneur.2017.00335"
+   },
+   {
+    "key": "ref31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2022.3187623"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/1457838.1457886"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2020.3026076"
+   },
+   {
+    "key": "ref33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1523/JNEUROSCI.20-08-03006.2000"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNSRE.2020.2980475"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2022.3191004"
+   },
+   {
+    "key": "ref2",
+    "article-title": "Spiking neural networks learning, applications, and analysis",
+    "author": "amin",
+    "year": "2006"
+   },
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2016.2539352"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2018.2837055"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2010.2048566"
+   },
+   {
+    "key": "ref19",
+    "first-page": "153",
+    "article-title": "Realistic modeling of neurons and networks: Towards brain simulation",
+    "volume": "3",
+    "author": "d’angelo",
+    "year": "2013",
+    "journal-title": "Funct Neurol"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/FPL.2009.5272558"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2021.3061766"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2015.2433471"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s11071-017-3584-0"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2019.2899356"
+   },
+   {
+    "key": "ref20",
+    "first-page": "145",
+    "article-title": "A 0.086-mm2 12.7-Pj/SOP 64k-synapse 256-neuron online-learning digital spiking neuromorphic processor in 28-nm CMOS",
+    "volume": "13",
+    "author": "frenkel",
+    "year": "2019",
+    "journal-title": "IEEE Trans Biomed Circuits Syst"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/BIOCAS.2007.4463312"
+   },
+   {
+    "key": "ref21",
+    "first-page": "97",
+    "author": "postnova",
+    "year": "2012",
+    "journal-title": "Conductance-Based Models for the Evaluation of Brain Functions Disorders and Drug Effects"
+   },
+   {
+    "key": "ref28",
+    "author": "wells",
+    "year": "2010",
+    "journal-title": "Introduction to Biological Signal Processing and Computational Neuroscience"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1098/rsif.2008.0166"
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ISSPIT.2018.8642781"
+   },
+   {
+    "key": "ref8",
+    "first-page": "620",
+    "article-title": "Recherches quantitatives sur l&#x2019;excitation &#x00E9;lectrique des nerfs trait&#x00E9;e comme une polarisation",
+    "volume": "9",
+    "author": "lapicque",
+    "year": "1907",
+    "journal-title": "J Physiol Pathol G&#x00E9;n&#x00E9;rale"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0006-3495(72)86068-5"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNN.2004.832719"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0006-3495(81)84782-0"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1113/jphysiol.1952.sp004764"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1152/jn.00686.2005"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNN.2003.820440"
+   }
+  ],
+  "container-title": [
+   "IEEE Transactions on Very Large Scale Integration (VLSI) Systems"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/92/10229811/10198357.pdf?arnumber=10198357",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     18
+    ]
+   ],
+   "date-time": "2023-09-18T14:17:33Z",
+   "timestamp": 1695046653000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/10198357/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     9
+    ]
+   ]
+  },
+  "references-count": 36,
+  "journal-issue": {
+   "issue": "9"
+  },
+  "URL": "https://doi.org/10.1109/tvlsi.2023.3296057",
+  "relation": {},
+  "ISSN": [
+   "1063-8210",
+   "1557-9999"
+  ],
+  "issn-type": [
+   {
+    "value": "1063-8210",
+    "type": "print"
+   },
+   {
+    "value": "1557-9999",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     9
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,58 @@
+Received 29 July 2024, accepted 22 August 2024, date of publication 26 August 2024, date of current version 5 September 2024.
+Digital Object Identifier 10.1109/ACCESS.2024.3450194
+
+
+
+
+Efficient FPGA Realization of the Memristive
+Wilson Neuron Model in the Face of
+Electromagnetic Interference
+MOHAMMED ABDEL-HAFEZ 1 , (Senior Member, IEEE),
+FAWWAZ HAZZAZI 2 , (Member, IEEE), LEWIS NKENYEREYE 3 ,
+IBRAHIM MAHARIQ4,5 , (Member, IEEE),
+MUHAMMAD AKMAL CHAUDHARY 6 , (Senior Member, IEEE),
+AND MAHER ASSAAD 6
+1 Department of Electrical and Communication Engineering, United Arab Emirates University, Al Ain, United Arab Emirates
+2 Department of Electrical Engineering, College of Engineering, Prince Sattam Bin Abdulaziz University, Al-Kharj 11492, Saudi Arabia
+3 Department of Computer and Information Security, Sejong University, Seoul 05006, South Korea
+4 Electrical and Computer Engineering Department, Gulf University for Science and Technology, Mishref 32093, Kuwait
+5 Department of Medical Research, China Medical University Hospital, China Medical University, Taichung 404, Taiwan
+6 Department of Electrical and Computer Engineering, College of Engineering and Information Technology, Ajman University, Ajman, United Arab Emirates
+
+Corresponding authors: Mohammed Abdel-Hafez (mhafez@uaeu.ac.ae) and Lewis Nkenyereye (nkenyele@sejong.ac.kra)
+
+
+
+  ABSTRACT Hardware implementation of new neuron models or improved conventional neuron models has
+  made a significant contribution to neuromorphic development. One of the important factors considered to
+  improve the conventional neuron models is to explore the impact of electromagnetic energy on neurons.
+  In this work the efficient FPGA implementation of memristive Wilson (MW) neuron model using two
+  approximate MW model is presented. For the first approximate MW (AMW1) model in a hybrid method,
+  piecewise linear (PWL) and CORDIC functions have been used to provide a multiplierless and accurate
+  model. The PWL approximation method is used to provide the second approximate MW (AMW2) model.
+  Results of the FPGA implementation for both the MW and AMW models illustrate that, the AMW1 model
+  with an overall saving of 79%, and the AMW2 model with an overall saving of 69% are appropriate options
+  for large scale implementations. The average NRMSE for the AMW1 model is 0.57%, while for the AMW2
+  model it is 1.23%. The maximum frequency of AMW2 model is 91.5% better than AMW1 model and realizes
+  high frequency implementation.
+
+
+  INDEX TERMS Memristive Wilson neuron model, piecewise linear model, electromagnetic radiation,
+  hyperbolic transformation.
+
+I. INTRODUCTION                                                                                  resemblance of the neuron model to an actual neuron, the
+The brain, with all its complexity, is made up of billions                                       ability to produce various output patterns and the level of
+of neurons. To understand the complex functioning of the                                         computational complexity, neuron models can be categorized
+brain, one must understand the structure and performance                                         into three distinct groups. The first category includes basic
+of neurons [1], [2], as well as how neurons communicate                                          biological models whose parameters are calculated based on
+through synaptic pathways [3], [4]. Therefore, various                                           the measurable variables of neurons. Complex and precise
+mathematical models have been presented for neurons.                                             models such as Hodgkin-Huxley [5], [6] or simple and
+These models often consist of coupled differential equations                                     descriptive models such as Integrate and Fire [7], [8] are in
+that relate the main variables of a neuron [5], [6], [7],                                        this category. The second category is related to non-biological
+[8], [9], [10], [11], [12], [13], [14], [15]. Based on the                                       models whose parameters are defined in such a way as to
+                                                                                                 generate diverse spiking patterns. The most famous model of
+   The associate editor coordinating the review of this manuscript and                           this category is Izhikevich neuron model [9], [10]. The third
+approving it for publication was Ludovico Minati             .                                   category includes hybrid models, which increase the benefits
+                                  2024 The Authors. This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License.
+VOLUME 12, 2024                                      For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/                         119973
+

@@ -1,0 +1,1190 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     21
+    ]
+   ],
+   "date-time": "2026-10-21T16:21:48Z",
+   "timestamp": 1792599708819,
+   "version": "4.5.0"
+  },
+  "reference-count": 97,
+  "publisher": "Frontiers Media SA",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2019,
+       4,
+       24
+      ]
+     ],
+     "date-time": "2019-04-24T00:00:00Z",
+     "timestamp": 1556064000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "frontiersin.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Front. Neurosci."
+  ],
+  "DOI": "10.3389/fnins.2019.00377",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     24
+    ]
+   ],
+   "date-time": "2019-04-24T01:01:10Z",
+   "timestamp": 1556067670000
+  },
+  "update-policy": "https://doi.org/10.3389/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 56,
+  "title": [
+   "Optimized Real-Time Biomimetic Neural Network on FPGA for Bio-hybridization"
+  ],
+  "prefix": "10.3389",
+  "volume": "13",
+  "author": [
+   {
+    "given": "Farad",
+    "family": "Khoyratee",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Filippo",
+    "family": "Grassia",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sylvain",
+    "family": "Saïghi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Timothée",
+    "family": "Levi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1965",
+  "published-online": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     24
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "B1",
+    "doi-asserted-by": "publisher",
+    "first-page": "698",
+    "DOI": "10.3389/fnins.2018.00698",
+    "article-title": "A scalable FPGA architecture for randomly connected networks of hodgkin-huxley neurons",
+    "volume": "12",
+    "author": "Akbarzadeh-Sherbaf",
+    "year": "2018",
+    "journal-title": "Front. Neurosci"
+   },
+   {
+    "key": "B2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1290",
+    "DOI": "10.1126/science.1119055",
+    "article-title": "Combined analog and action potential coding in hippocampal mossy fibers",
+    "volume": "311",
+    "author": "Alle",
+    "year": "2006",
+    "journal-title": "Science"
+   },
+   {
+    "key": "B3",
+    "doi-asserted-by": "publisher",
+    "first-page": "215",
+    "DOI": "10.3389/fnins.2013.00215",
+    "article-title": "Real-time biomimetic central pattern generators in an FPGA for hybrid experiments",
+    "volume": "7",
+    "author": "Ambroise",
+    "year": "2013",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B4",
+    "article-title": "A survey of CORDIC algorithms for FPGA based computers",
+    "author": "Andraka",
+    "year": "1998",
+    "journal-title": "ACM/SIGDA International Symposium on Field Programmable Gate Arrays – FPG."
+   },
+   {
+    "key": "B5",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/IJCNN.2012.6252637",
+    "article-title": "Building block of a programmable neuromorphic substrate: a digital neurosynaptic core",
+    "volume-title": "Proceedings of the International Joint Conference on Neural Networks",
+    "author": "Arthur",
+    "year": "2012"
+   },
+   {
+    "key": "B6",
+    "doi-asserted-by": "publisher",
+    "first-page": "122",
+    "DOI": "10.3389/fncir.2012.00122",
+    "article-title": "Carbon nanotube-based multi electrode arrays for neuronal interfacing: progress and prospects",
+    "volume": "6",
+    "author": "Bareket-Keren",
+    "year": "2012",
+    "journal-title": "Front. Neural Circuits"
+   },
+   {
+    "key": "B7",
+    "doi-asserted-by": "publisher",
+    "first-page": "684",
+    "DOI": "10.1016/j.neunet.2005.07.011",
+    "article-title": "Experimental study of electrical fitzhugh-nagumo neurons with modified excitability",
+    "volume": "19",
+    "author": "Binczak",
+    "year": "2006",
+    "journal-title": "Neural Net."
+   },
+   {
+    "key": "B8",
+    "doi-asserted-by": "publisher",
+    "first-page": "379",
+    "DOI": "10.3389/fnins.2014.00379",
+    "article-title": "FPGA implementation of a biological neural network based on the Hodgkin-Huxley neuron model",
+    "volume": "8",
+    "author": "Bonabi",
+    "year": "2014",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B9",
+    "doi-asserted-by": "publisher",
+    "first-page": "40",
+    "DOI": "10.3389/fncir.2013.00040",
+    "article-title": "In vitro large-scale experimental and theoretical studies for the realization of bi-directional brain-prostheses",
+    "volume": "7",
+    "author": "Bonifazi",
+    "year": "2013",
+    "journal-title": "Front. Neural Circuits"
+   },
+   {
+    "key": "B10",
+    "doi-asserted-by": "publisher",
+    "first-page": "151",
+    "DOI": "10.3389/fnsys.2015.00151",
+    "article-title": "Philosophy of the spike: rate-based vs. spike-based theories of the brain",
+    "volume": "9",
+    "author": "Brette",
+    "year": "2015",
+    "journal-title": "Front. Syst. Neurosci"
+   },
+   {
+    "key": "B11",
+    "doi-asserted-by": "publisher",
+    "first-page": "3637",
+    "DOI": "10.1152/jn.00686.2005",
+    "article-title": "Adaptive exponential integrate-and-fire model as an effective description of neuronal activity",
+    "volume": "94",
+    "author": "Brette",
+    "year": "2005",
+    "journal-title": "J. Neurophysiol."
+   },
+   {
+    "key": "B12",
+    "doi-asserted-by": "publisher",
+    "first-page": "041002",
+    "DOI": "10.1088/1741-2552/aa67a9",
+    "article-title": "Neuromorphic neural interfaces: from neurophysiological inspiration to biohybrid coupling with nervous systems",
+    "volume": "14",
+    "author": "Broccard",
+    "year": "2017",
+    "journal-title": "J. Neural Eng."
+   },
+   {
+    "key": "B13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1101/514836",
+    "article-title": "A neuroprosthetic system to restore neuronal communication in modular networks",
+    "author": "Buccelli",
+    "year": "2019",
+    "journal-title": "bioRxiv"
+   },
+   {
+    "key": "B14",
+    "doi-asserted-by": "publisher",
+    "first-page": "284",
+    "DOI": "10.1038/nature20118",
+    "article-title": "A brain–spine interface alleviating gait deficits after spinal cord injury in primates",
+    "volume": "539",
+    "author": "Capogrosso",
+    "year": "2016",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "B15",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/CISS.2011.5766099",
+    "article-title": "Design of a one million neuron single FPGA neuromorphic system for real-time multimodal scene analysis",
+    "volume-title": "45th Annual Conference on Information Sciences and Systems, CISS 2011",
+    "author": "Cassidy",
+    "year": "2011"
+   },
+   {
+    "key": "B16",
+    "doi-asserted-by": "publisher",
+    "first-page": "3949",
+    "DOI": "10.1109/EMBC.2015.7319258.",
+    "article-title": "Bidirectional neural interface: closed-loop feedback control for hybrid neural systems",
+    "volume": "2015",
+    "author": "Chou",
+    "year": "2014",
+    "journal-title": "Conf. Proc. IEEE. Eng. Med. Biol. Soc."
+   },
+   {
+    "key": "B17",
+    "doi-asserted-by": "publisher",
+    "first-page": "811",
+    "DOI": "10.1038/nn.2842",
+    "article-title": "Measuring and interpreting neuronal correlations",
+    "volume": "14",
+    "author": "Cohen",
+    "year": "2013",
+    "journal-title": "Nat. Neurosci."
+   },
+   {
+    "key": "B18",
+    "doi-asserted-by": "publisher",
+    "first-page": "63",
+    "DOI": "10.1038/nrn3361",
+    "article-title": "What are the mechanisms for analogue and digital signalling in the brain?",
+    "volume": "14",
+    "author": "Debanne",
+    "year": "2013",
+    "journal-title": "Nat. Rev. Neurosci."
+   },
+   {
+    "key": "B19",
+    "first-page": "1",
+    "volume-title": "Kinetic Models of Synaptic Transmission. Methods I Neuronal Modeling.",
+    "author": "Destexhe",
+    "year": "1998"
+   },
+   {
+    "key": "B20",
+    "doi-asserted-by": "publisher",
+    "first-page": "13",
+    "DOI": "10.1016/S0306-4522(01)00344-X",
+    "article-title": "Fluctuating synaptic conductances recreate in vivo-like activity in neocortical neurons",
+    "volume": "107",
+    "author": "Destexhe",
+    "year": "2001",
+    "journal-title": "Neuroscience"
+   },
+   {
+    "key": "B21",
+    "doi-asserted-by": "publisher",
+    "first-page": "27",
+    "DOI": "10.3389/fncir.2013.00027",
+    "article-title": "Assisted closed-loop optimization of SSVEP-BCI efficiency",
+    "volume": "7",
+    "author": "Fernandez-Vargas",
+    "year": "2013",
+    "journal-title": "Front. Neural Circuits"
+   },
+   {
+    "key": "B22",
+    "doi-asserted-by": "publisher",
+    "first-page": "2454",
+    "DOI": "10.1109/TC.2012.142",
+    "article-title": "Overview of the SpiNNaker system architecture",
+    "volume": "62",
+    "author": "Furber",
+    "year": "2013",
+    "journal-title": "IEEE Trans. Comput."
+   },
+   {
+    "key": "B23",
+    "doi-asserted-by": "publisher",
+    "first-page": "73",
+    "DOI": "10.3390/jlpea3020073",
+    "article-title": "Low power dendritic computation for wordspotting",
+    "volume": "3",
+    "author": "George",
+    "year": "2013",
+    "journal-title": "Low Power Electron. Appl."
+   },
+   {
+    "key": "B24",
+    "doi-asserted-by": "publisher",
+    "first-page": "1430",
+    "DOI": "10.4249/scholarpedia.1430",
+    "article-title": "NEST (NEural Simulation Tool)",
+    "volume": "2",
+    "author": "Gewaltig",
+    "year": "2007",
+    "journal-title": "Scholarpedia"
+   },
+   {
+    "key": "B25",
+    "doi-asserted-by": "publisher",
+    "first-page": "192",
+    "DOI": "10.3389/neuro.01.026.2009",
+    "article-title": "The Brian simulator",
+    "volume": "3",
+    "author": "Goodman",
+    "year": "2009",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B26",
+    "doi-asserted-by": "publisher",
+    "first-page": "134",
+    "DOI": "10.3389/fnins.2011.00134",
+    "article-title": "Tunable neuromimetic integrated system for emulating cortical neuron models",
+    "volume": "5",
+    "author": "Grassia",
+    "year": "2011",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B27",
+    "doi-asserted-by": "publisher",
+    "first-page": "409",
+    "DOI": "10.1016/j.jphysparis.2017.02.002",
+    "article-title": "Digital hardware implementation of a stochastic two-dimensional neuron model",
+    "volume": "110",
+    "author": "Grassia",
+    "year": "2016",
+    "journal-title": "J. Physiol. Paris"
+   },
+   {
+    "key": "B28",
+    "doi-asserted-by": "publisher",
+    "first-page": "53",
+    "DOI": "10.1007/s10015-012-0016-6",
+    "article-title": "Bifurcation analysis in a silicon neuron",
+    "volume": "17",
+    "author": "Grassia",
+    "year": "2012",
+    "journal-title": "Artificial Life Robot."
+   },
+   {
+    "key": "B29",
+    "first-page": "33",
+    "volume-title": "The Cortical Neuron",
+    "author": "Gutnick",
+    "year": "2012"
+   },
+   {
+    "key": "B30",
+    "doi-asserted-by": "publisher",
+    "first-page": "367",
+    "DOI": "10.1209/0295-5075/23/5/011",
+    "article-title": "Phase dynamics for weakly coupled hodgkin–huxley neurons",
+    "volume": "23",
+    "author": "Hansel",
+    "year": "1993",
+    "journal-title": "Europhys. Lett."
+   },
+   {
+    "key": "B31",
+    "article-title": "Transistor channel dendrites implementing hmm classifiers",
+    "author": "Hasler",
+    "year": "2007",
+    "journal-title": "IEEE International Symposium on Circuits and Systems."
+   },
+   {
+    "key": "B32",
+    "doi-asserted-by": "publisher",
+    "first-page": "401",
+    "DOI": "10.1016/0022-5193(78)90168-6",
+    "article-title": "Bifurcation of periodic solutions of the Hodgkin-Huxley model of the squid giant axon",
+    "volume": "71",
+    "author": "Hassard",
+    "year": "1978",
+    "journal-title": "J. Theor. Biol."
+   },
+   {
+    "key": "B33",
+    "volume-title": "Theory and Appli-Cations of Hopf Bifurcation",
+    "author": "Hassard",
+    "year": "1981"
+   },
+   {
+    "key": "B34",
+    "doi-asserted-by": "publisher",
+    "first-page": "525",
+    "DOI": "10.1137/S0036144500378302",
+    "article-title": "An algorithmic introduction to numerical simulation of stochastic differential equations",
+    "volume": "43",
+    "author": "Higham",
+    "year": "2001",
+    "journal-title": "SIAM Rev."
+   },
+   {
+    "key": "B35",
+    "doi-asserted-by": "publisher",
+    "first-page": "123",
+    "DOI": "10.1177/107385840100700207",
+    "article-title": "N.T. NEURON: a tool for neuroscientists",
+    "volume": "7",
+    "author": "Hines",
+    "year": "2001",
+    "journal-title": "Neuroscientist"
+   },
+   {
+    "key": "B36",
+    "doi-asserted-by": "publisher",
+    "first-page": "372",
+    "DOI": "10.1038/nature11076",
+    "article-title": "Reach and grasp by people with tetraplegia using a neurally controlled robotic arm",
+    "volume": "485",
+    "author": "Hochberg",
+    "year": "2012",
+    "journal-title": "Nat. Methods"
+   },
+   {
+    "key": "B37",
+    "doi-asserted-by": "publisher",
+    "first-page": "165",
+    "DOI": "10.1113/jphysiol.1948.sp004260",
+    "article-title": "The local electric changes associated with repetitive action in a non medullated axon",
+    "volume": "107",
+    "author": "Hodgkin",
+    "year": "1948",
+    "journal-title": "J. Physiol."
+   },
+   {
+    "key": "B38",
+    "doi-asserted-by": "publisher",
+    "first-page": "500",
+    "DOI": "10.1113/jphysiol.1952.sp004764",
+    "article-title": "A quantitative description of membrane current and its applications to conduction and excitation in nerve",
+    "volume": "117",
+    "author": "Hodgkin",
+    "year": "1952",
+    "journal-title": "J. Physiol."
+   },
+   {
+    "key": "B39",
+    "article-title": "Detrented Partial Cross Correlation for Brain Connectivity Analysis",
+    "author": "Ide",
+    "year": "2017",
+    "journal-title": "31st Conference on Neural Information Processing Systems. NIPS 2017, Long Beach, US"
+   },
+   {
+    "key": "B40",
+    "first-page": "3371",
+    "article-title": "Spike-based learning in VLSI networks of integrate-and fire neurons",
+    "author": "Indiveri",
+    "year": "2007",
+    "journal-title": "IEEE International Symposium on Circuits and Systems, New Orleans, US"
+   },
+   {
+    "key": "B41",
+    "doi-asserted-by": "publisher",
+    "first-page": "73",
+    "DOI": "10.3389/fnins.2011.00073",
+    "article-title": "Neuromorphic silicon neuron circuits",
+    "volume": "5",
+    "author": "Indiveri",
+    "year": "2001",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B42",
+    "doi-asserted-by": "publisher",
+    "first-page": "1171",
+    "DOI": "10.1142/S0218127400000840",
+    "article-title": "Neural excitability, spiking and bursting",
+    "volume": "10",
+    "author": "Izhikevich",
+    "year": "2000",
+    "journal-title": "IJBC"
+   },
+   {
+    "key": "B43",
+    "doi-asserted-by": "publisher",
+    "first-page": "1569",
+    "DOI": "10.1109/TNN.2003.820440",
+    "article-title": "Simple model of spiking neurons",
+    "volume": "14",
+    "author": "Izhikevich",
+    "year": "2003",
+    "journal-title": "IEEE Trans. Neural Net."
+   },
+   {
+    "key": "B44",
+    "doi-asserted-by": "publisher",
+    "first-page": "2",
+    "DOI": "10.3389/fninf.2018.00002",
+    "article-title": "Extremely scalable spiking neural network simulation code: from laptops to exascale computers",
+    "volume": "12",
+    "author": "Jordan",
+    "year": "2018",
+    "journal-title": "Front. Neuroinformatics"
+   },
+   {
+    "key": "B45",
+    "doi-asserted-by": "publisher",
+    "first-page": "67",
+    "DOI": "10.3389/fnins.2016.00067",
+    "article-title": "Generation of locomotor-like activity in the isolated rat spinal cord using intraspinal electrical microstimulation driven by a digital neuromorphic CPG",
+    "volume": "10",
+    "author": "Joucla",
+    "year": "2016",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B46",
+    "doi-asserted-by": "publisher",
+    "first-page": "319",
+    "DOI": "10.1109/7333.948461",
+    "article-title": "Real-time interaction between a Neuromorphic Electronic Circuit and the Spinal Cord",
+    "volume": "9",
+    "author": "Jung",
+    "year": "2001",
+    "journal-title": "IEEE Trans. Neural Syst. Rehabil. Eng."
+   },
+   {
+    "key": "B47",
+    "doi-asserted-by": "publisher",
+    "first-page": "1441",
+    "DOI": "10.1016/j.stemcr.2017.09.021",
+    "article-title": "Generation of a motor nerve organoid with human stem cell-derived neurons",
+    "volume": "9",
+    "author": "Kawada",
+    "year": "2017",
+    "journal-title": "Stem Cell Rep."
+   },
+   {
+    "key": "B48",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.3389/fnins.2016.00273",
+    "article-title": "Qualitative-modeling-based silicon neurons and their networks",
+    "volume": "10",
+    "author": "Kohno",
+    "year": "2016",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B49",
+    "doi-asserted-by": "publisher",
+    "first-page": "78",
+    "DOI": "10.3389/fninf.2014.00078",
+    "article-title": "Spiking network simulation code for petascale computers",
+    "volume": "8",
+    "author": "Kunkel",
+    "year": "2014",
+    "journal-title": "Front. Neuroinformatics"
+   },
+   {
+    "key": "B50",
+    "doi-asserted-by": "publisher",
+    "first-page": "854",
+    "DOI": "10.1038/nature00825",
+    "article-title": "Feedback inhibition controls spike transfer in hybrid thalamic circuits",
+    "volume": "417",
+    "author": "Le Masson",
+    "year": "2002",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "B51",
+    "doi-asserted-by": "publisher",
+    "first-page": "7",
+    "DOI": "10.3389/fnins.2018.00026",
+    "article-title": "Closed-loop systems for next-generation neuroprostheses",
+    "volume": "12",
+    "author": "Levi",
+    "year": "",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B52",
+    "doi-asserted-by": "publisher",
+    "first-page": "146",
+    "DOI": "10.3390/mi7080146",
+    "article-title": "Microfluidic neurons, a new way in neuromorphic engineering?",
+    "volume": "7",
+    "author": "Levi",
+    "year": "2016",
+    "journal-title": "Micromachines"
+   },
+   {
+    "key": "B53",
+    "doi-asserted-by": "publisher",
+    "first-page": "10",
+    "DOI": "10.1007/s10015-017-0397-7",
+    "article-title": "Digital implementation of Hodgkin–Huxley neuron model for neurological diseases studies",
+    "volume": "23",
+    "author": "Levi",
+    "year": "",
+    "journal-title": "J. Artif. Life Robot. Springer Nat."
+   },
+   {
+    "key": "B54",
+    "first-page": "241",
+    "article-title": "Neuromimetic integrated circuits, VLSI circuits for biomedical applications, artech house",
+    "author": "Levi",
+    "year": "2008",
+    "journal-title": "Iniewski K"
+   },
+   {
+    "key": "B55",
+    "doi-asserted-by": "publisher",
+    "first-page": "577",
+    "DOI": "10.1109/TCSII.2018.2824827",
+    "article-title": "Development and applications of biomimetic neuronal networks toward brainmorphic artificial intelligence",
+    "volume": "65",
+    "author": "Levi",
+    "year": "",
+    "journal-title": "IEEE Trans. Circuits Syst."
+   },
+   {
+    "key": "B56",
+    "doi-asserted-by": "publisher",
+    "first-page": "1256",
+    "DOI": "10.1016/S0006-3495(68)86554-3",
+    "article-title": "Statistical analysis of membrane potential fluctuations",
+    "volume": "8",
+    "author": "Levitan",
+    "year": "1968",
+    "journal-title": "Biophys. J."
+   },
+   {
+    "key": "B57",
+    "doi-asserted-by": "publisher",
+    "first-page": "1305",
+    "DOI": "10.1109/TNN.2004.832725",
+    "article-title": "Temporal coding in a silicon network of integrate-and fire neurons",
+    "volume": "15",
+    "author": "Liu",
+    "year": "2004",
+    "journal-title": "IEEE Trans. Neural Net."
+   },
+   {
+    "key": "B58",
+    "doi-asserted-by": "publisher",
+    "first-page": "515",
+    "DOI": "10.1038/354515a0",
+    "article-title": "A Silicon neuron",
+    "volume": "1991",
+    "author": "Mahowald",
+    "year": "1991",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "B59",
+    "doi-asserted-by": "publisher",
+    "first-page": "1797",
+    "DOI": "10.1162/089976699300015972",
+    "article-title": "Detecting and estimating signals in noisy cable structures. I: neuronal noise sources",
+    "volume": "11",
+    "author": "Manwani",
+    "year": "1999",
+    "journal-title": "Neural Comput."
+   },
+   {
+    "key": "B60",
+    "doi-asserted-by": "publisher",
+    "first-page": "50",
+    "DOI": "10.1038/scientificamerican0612-50",
+    "article-title": "The human brain project",
+    "volume": "306",
+    "author": "Markram",
+    "year": "2012",
+    "journal-title": "Sci. Am."
+   },
+   {
+    "key": "B61",
+    "doi-asserted-by": "publisher",
+    "first-page": "668",
+    "DOI": "10.1126/science.1254642",
+    "article-title": "A million spiking-neuron integrated circuit with a scalable communication network and interface",
+    "volume": "345",
+    "author": "Merolla",
+    "year": "2014",
+    "journal-title": "Science"
+   },
+   {
+    "key": "B62",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.3389/fnins.2016.00181",
+    "article-title": "Simple cortical and thalamic neuron models for digital arithmetic circuit implementation",
+    "volume": "10",
+    "author": "Nanami",
+    "year": "2016",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B63",
+    "doi-asserted-by": "publisher",
+    "first-page": "918",
+    "DOI": "10.1109/TBCAS.2018.2837055",
+    "article-title": "Hodgkin-huxley neuron and fpaa dynamics",
+    "volume": "12",
+    "author": "Natarajan",
+    "year": "2018",
+    "journal-title": "IEEE Trans Biomed Circuits Syst"
+   },
+   {
+    "key": "B64",
+    "doi-asserted-by": "publisher",
+    "first-page": "1717",
+    "DOI": "10.1016/j.neucom.2006.10.101",
+    "article-title": "Serial interval statistics of spontaneous activity in cortical neurons in vivo and in vitro",
+    "volume": "70",
+    "author": "Nawrot",
+    "year": "2007",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "B65",
+    "doi-asserted-by": "publisher",
+    "first-page": "79",
+    "DOI": "10.1016/j.neunet.2015.01.005",
+    "article-title": "A digital implementation of neuron-astrocyte interaction for neuromorphic applications",
+    "volume": "66",
+    "author": "Nazari",
+    "year": "2015",
+    "journal-title": "Neural Net."
+   },
+   {
+    "key": "B66",
+    "doi-asserted-by": "publisher",
+    "first-page": "530",
+    "DOI": "10.1038/nrn2653",
+    "article-title": "Principles of neural ensemble physiology underlying the operation of brain-machine interfaces",
+    "volume": "10",
+    "author": "Nicolelis",
+    "year": "2009",
+    "journal-title": "Nat. Rev. Neurosci."
+   },
+   {
+    "key": "B67",
+    "doi-asserted-by": "publisher",
+    "first-page": "57",
+    "DOI": "10.3389/fncir.2013.00057",
+    "article-title": "Restoration of upper limb movement via artificial corticospinal and musculospinal connections in a monkey with spinal cord injury",
+    "volume": "7",
+    "author": "Nishimura",
+    "year": "2013",
+    "journal-title": "Front. Neural Circuits"
+   },
+   {
+    "key": "B68",
+    "doi-asserted-by": "publisher",
+    "first-page": "833",
+    "DOI": "10.1109/12.609274",
+    "article-title": "Division algorithms and implementations",
+    "volume": "46",
+    "author": "Obermann",
+    "year": "1997",
+    "journal-title": "IEEE Trans. Comput."
+   },
+   {
+    "key": "B69",
+    "doi-asserted-by": "publisher",
+    "first-page": "88",
+    "DOI": "10.3389/fncir.2012.00088",
+    "article-title": "Closing the loop in primate prefrontal cortex: inter-laminar processing",
+    "volume": "6",
+    "author": "Opris",
+    "year": "2012",
+    "journal-title": "Front. Neural Circuits"
+   },
+   {
+    "key": "B70",
+    "doi-asserted-by": "crossref",
+    "first-page": "202",
+    "DOI": "10.1109/ASAP.2016.7760794",
+    "article-title": "Pipelined FPGA implementation of numerical integration of the Hodgkin-Huxley model",
+    "author": "Osorio",
+    "year": "2016",
+    "journal-title": "2016 IEEE 27th International Conference on Application-specific Systems, Architectures and Processors (ASAP). London, United Kingdom"
+   },
+   {
+    "key": "B71",
+    "doi-asserted-by": "publisher",
+    "first-page": "87",
+    "DOI": "10.3389/fncir.2013.00087",
+    "article-title": "Adaptive enhancement of learning protocol in hippocampal cultured networks grown on multielectrode arrays",
+    "volume": "7",
+    "author": "Pimashkin",
+    "year": "2013",
+    "journal-title": "Front. Neural Circuits"
+   },
+   {
+    "key": "B72",
+    "doi-asserted-by": "publisher",
+    "first-page": "427",
+    "DOI": "10.1007/s00422-008-0263-8",
+    "article-title": "Minimal Hodgkin-Huxley type models for different classes of cortical and thalamic neurons",
+    "volume": "99",
+    "author": "Pospischil",
+    "year": "2008",
+    "journal-title": "Biol. Cybern."
+   },
+   {
+    "key": "B73",
+    "doi-asserted-by": "publisher",
+    "first-page": "2013",
+    "DOI": "10.3389/fncir.2014.00115",
+    "article-title": "Closed-loop neuroscience and neuroengineering",
+    "volume": "8",
+    "author": "Potter",
+    "year": "2014",
+    "journal-title": "Front. Neural Circuits"
+   },
+   {
+    "key": "B74",
+    "doi-asserted-by": "publisher",
+    "first-page": "141",
+    "DOI": "10.3389/fnins.2015.00141",
+    "article-title": "A reconfigurable on-line learning spiking neuromorphic processor comprising 256 neurons and 128K synapses",
+    "volume": "9",
+    "author": "Qiao",
+    "year": "2015",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B75",
+    "first-page": "1967",
+    "article-title": "A location-independent direct link neuromorphic interface",
+    "author": "Rast",
+    "year": "2013",
+    "journal-title": "Proceedings of the International Joint Conference on Neural Networks, Dallas, US"
+   },
+   {
+    "key": "B76",
+    "first-page": "3355",
+    "article-title": "Neuromimetic ICs with analog cores: an alternative for simulating spiking neural networks",
+    "author": "Renaud",
+    "year": "2007",
+    "journal-title": "IEEE International Symposium on Circuits and Systems, New-Orleans, USA"
+   },
+   {
+    "key": "B77",
+    "first-page": "451",
+    "article-title": "FPGA Implementation of Izhikevich Spiking Neural Networks for Character Recognition",
+    "author": "Rice",
+    "year": "2009",
+    "journal-title": "International Conference on Reconfigurable Computing and FPGAs, Cancun, Mexico"
+   },
+   {
+    "key": "B78",
+    "volume-title": "Analysis of Neural Excitability and Oscillations. Methods in Neural Engineering",
+    "author": "Rinzel",
+    "year": "1989"
+   },
+   {
+    "key": "B79",
+    "doi-asserted-by": "publisher",
+    "first-page": "38",
+    "DOI": "10.3389/fncir.2013.00038",
+    "article-title": "Nanowire electrodes for high-density stimulation and measurement of neural circuits",
+    "volume": "7",
+    "author": "Robinson",
+    "year": "2013",
+    "journal-title": "Front. Neural Circuits"
+   },
+   {
+    "key": "B80",
+    "first-page": "813",
+    "article-title": "A reconfigurable accelerator for neuromorphic object recognition",
+    "author": "Sabarad",
+    "year": "2012",
+    "journal-title": "Proceedings of the Asia and South Pacific Design Automation Conference. ASP-DAC, Sidney, Australia"
+   },
+   {
+    "key": "B81",
+    "first-page": "3367",
+    "article-title": "Modeling synaptic plasticity within networks of highly accelerated I&F neurons",
+    "volume-title": "IEEE International Symposium on Circuits and Systems",
+    "author": "Schemmel",
+    "year": "2007"
+   },
+   {
+    "key": "B82",
+    "first-page": "1709.04179",
+    "article-title": "A geographically distributed bio-hybrid neural network with memristive plasticity",
+    "author": "Serb",
+    "year": "2017",
+    "journal-title": "arXiv:"
+   },
+   {
+    "key": "B83",
+    "doi-asserted-by": "publisher",
+    "first-page": "3293",
+    "DOI": "10.1523/JNEUROSCI.4399-14.2015",
+    "article-title": "Granger causality analysis in neurosicence and neuroimaging",
+    "volume": "35",
+    "author": "Seth",
+    "year": "2015",
+    "journal-title": "J. Neurosci."
+   },
+   {
+    "key": "B84",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/EMBC.2014.6943634",
+    "article-title": "Towards a miniaturized brain-machine-spinal cord interface (bmsi) for restoration of function after spinal cord injury",
+    "volume-title": "36th Annual International Conference of the IEEE Engineering in Medicine and Biology Society.",
+    "author": "Shahdoost",
+    "year": "2014"
+   },
+   {
+    "key": "B85",
+    "doi-asserted-by": "publisher",
+    "first-page": "5427",
+    "DOI": "10.1523/JNEUROSCI.4449-03.2004",
+    "article-title": "Using a hybrid neural system to reveal regulation of neuronal network activity by an intrinsic current",
+    "volume": "24",
+    "author": "Sorensen",
+    "year": "2004",
+    "journal-title": "J. Neurosci."
+   },
+   {
+    "key": "B86",
+    "doi-asserted-by": "publisher",
+    "first-page": "389",
+    "DOI": "10.1038/nrn1668",
+    "article-title": "Neuronal variability: noise or part of the signal?",
+    "volume": "6",
+    "author": "Stein",
+    "year": "2005",
+    "journal-title": "Nat. Rev. Neurosci."
+   },
+   {
+    "key": "B87",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/FPL.2009.5272492",
+    "article-title": "High speed fixed point dividers for FPGAs",
+    "volume-title": "International Conference on Field Programmable Logic and Applications",
+    "author": "Sutter",
+    "year": "2009"
+   },
+   {
+    "key": "B88",
+    "volume-title": "Introduction to Theoretical Neurobiology",
+    "author": "Tuckwell",
+    "year": "1988"
+   },
+   {
+    "key": "B89",
+    "doi-asserted-by": "publisher",
+    "first-page": "137",
+    "DOI": "10.1007/s004220100283",
+    "article-title": "A spatial stochastic neuronal model with Ornstein–Uhlenbeck input current",
+    "volume": "86",
+    "author": "Tuckwell",
+    "year": "2002",
+    "journal-title": "Biol. Cybern"
+   },
+   {
+    "key": "B90",
+    "doi-asserted-by": "publisher",
+    "first-page": "291",
+    "DOI": "10.3389/fnins.2018.00291",
+    "article-title": "Performance comparison of the digital neuromorphic hardware SpiNNaker and the neural network simulation software NEST for a full-scale cortical microcircuit model",
+    "volume": "12",
+    "author": "Van Albada",
+    "year": "2018",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B91",
+    "doi-asserted-by": "publisher",
+    "first-page": "438",
+    "DOI": "10.3389/fnins.2016.00438",
+    "article-title": "Trends and challenges in neuroengineering: toward “Intelligent” neuroprostheses through Brain-“BrainInspiredSystems” communication",
+    "volume": "10",
+    "author": "Vassanelli",
+    "year": "2016",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B92",
+    "article-title": "Silicon spike-based synaptic array and address-event transceiver",
+    "volume-title": "IEEE International Symposium on Circuits and Systems",
+    "author": "Vogelstein",
+    "year": "2004"
+   },
+   {
+    "key": "B93",
+    "doi-asserted-by": "publisher",
+    "first-page": "87",
+    "DOI": "10.3389/fncir.2012.00087",
+    "article-title": "Coupling BCI and cortical stimulation for brain-state-dependent stimulation: methods for spectral estimation in the presence of stimulation after-effects",
+    "volume": "6",
+    "author": "Walter",
+    "year": "2012",
+    "journal-title": "Front. Neural Circuits"
+   },
+   {
+    "key": "B94",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.3389/fnins.2013.00014",
+    "article-title": "An FPGA implementation of a polychronous spiking neural network with delay adaptation",
+    "volume": "7",
+    "author": "Wang",
+    "year": "2013",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B95",
+    "doi-asserted-by": "publisher",
+    "first-page": "225",
+    "DOI": "10.1098/rspb.1976.0075",
+    "article-title": "The effects of changing levels of arousal on the spontaneous activity of cortical neurones I. Sleep and wakefulness",
+    "volume": "194",
+    "author": "Webb",
+    "year": "1976",
+    "journal-title": "Proc. R. Soc. Lond. B Biol. Sci."
+   },
+   {
+    "key": "B96",
+    "doi-asserted-by": "publisher",
+    "first-page": "27707",
+    "DOI": "10.1038/srep27707",
+    "article-title": "Detrented partial-cross-correlation analysis: a new method for analyzing correlations in complex system",
+    "volume": "6",
+    "author": "Yuan",
+    "year": "2015",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "B97",
+    "doi-asserted-by": "publisher",
+    "first-page": "1186",
+    "DOI": "10.1016/j.neucom.2017.09.065",
+    "article-title": "An overview on restricted boltzmann machines",
+    "volume": "275",
+    "author": "Zhang",
+    "year": "2018",
+    "journal-title": "Neurocomputing"
+   }
+  ],
+  "container-title": [
+   "Frontiers in Neuroscience"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://www.frontiersin.org/article/10.3389/fnins.2019.00377/full",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     24
+    ]
+   ],
+   "date-time": "2019-04-24T01:01:17Z",
+   "timestamp": 1556067677000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.frontiersin.org/article/10.3389/fnins.2019.00377/full"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     24
+    ]
+   ]
+  },
+  "references-count": 97,
+  "alternative-id": [
+   "10.3389/fnins.2019.00377"
+  ],
+  "URL": "https://doi.org/10.3389/fnins.2019.00377",
+  "relation": {},
+  "ISSN": [
+   "1662-453X"
+  ],
+  "issn-type": [
+   {
+    "value": "1662-453X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     24
+    ]
+   ]
+  },
+  "article-number": "377"
+ }
+}

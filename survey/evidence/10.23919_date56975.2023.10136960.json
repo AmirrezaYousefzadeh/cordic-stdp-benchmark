@@ -1,0 +1,260 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     19
+    ]
+   ],
+   "date-time": "2026-06-19T16:38:06Z",
+   "timestamp": 1781887086860,
+   "version": "3.54.5"
+  },
+  "reference-count": 6,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2023-04-01T00:00:00Z",
+     "timestamp": 1680307200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2023-04-01T00:00:00Z",
+     "timestamp": 1680307200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     4
+    ]
+   ]
+  },
+  "DOI": "10.23919/date56975.2023.10136960",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     2
+    ]
+   ],
+   "date-time": "2023-06-02T19:32:57Z",
+   "timestamp": 1685734377000
+  },
+  "page": "1-2",
+  "source": "Crossref",
+  "is-referenced-by-count": 8,
+  "title": [
+   "An Ultra-Low-Power Serial Implementation for Sigmoid and Tanh Using CORDIC Algorithm"
+  ],
+  "prefix": "10.23919",
+  "author": [
+   {
+    "given": "Yaoxing",
+    "family": "Chang",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "CSEM SA,Switzerland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Petar",
+    "family": "Jokic",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "CSEM SA,Switzerland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Stephane",
+    "family": "Emery",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "CSEM SA,Switzerland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Luca",
+    "family": "Benini",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "ETH Zurich,Switzerland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/IJCNN.1993.716806"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MCSoC2018.2018.00045"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/11816157_80"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TEC.1959.5222693"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ISCAS45731.2020.9180864"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ISVLSI49217.2020.00024"
+   }
+  ],
+  "event": {
+   "name": "2023 Design, Automation & Test in Europe Conference & Exhibition (DATE)",
+   "location": "Antwerp, Belgium",
+   "start": {
+    "date-parts": [
+     [
+      2023,
+      4,
+      17
+     ]
+    ]
+   },
+   "end": {
+    "date-parts": [
+     [
+      2023,
+      4,
+      19
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2023 Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/10136870/10136706/10136960.pdf?arnumber=10136960",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     1
+    ]
+   ],
+   "date-time": "2024-03-01T06:23:31Z",
+   "timestamp": 1709274211000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/10136960/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     4
+    ]
+   ]
+  },
+  "references-count": 6,
+  "URL": "https://doi.org/10.23919/date56975.2023.10136960",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     4
+    ]
+   ]
+  }
+ }
+}

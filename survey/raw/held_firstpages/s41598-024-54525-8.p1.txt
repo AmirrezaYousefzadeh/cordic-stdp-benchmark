@@ -1,0 +1,61 @@
+                                                                                                      www.nature.com/scientificreports
+
+
+
+
+                OPEN             Efficient digital design
+                                 of the nonlinear behavior
+                                 of Hindmarsh–Rose neuron model
+                                 in large‑scale neural population
+                                 Soheila Nazari * & Shabnam Jamshidi
+                                 Spiking networks, as the third generation of neural networks, are of great interest today due to their
+                                 low power consumption in cognitive processes. This important characteristic has caused the hardware
+                                 implementation techniques of spiking networks in the form of neuromorphic systems attract a
+                                 lot of attention. For the first time, the focus is on the digital implementation based on CORDIC
+                                 approximation of the Hindmarsh–Rose (HR) neuron so that the hardware implementation cost is lower
+                                 than previous studies. If the digital design of a neuron is done efficient, the possibility of implementing
+                                 a population of neurons is provided for the feasibility of low-consumption implementation of high-
+                                 level cognitive processes in hardware, which is considered in this paper through edge detector, noise
+                                 removal and image magnification spiking networks based on the proposed CORDIC_HR model.
+                                 While using less hardware resources, the proposed HR neuron model follows the behavior of the
+                                 original neuron model in the time domain with much less error than previous study. Also, the complex
+                                 nonlinear behavior of the original and the proposed model of HR neuron through the bifurcation
+                                 diagram, phase space and nullcline space analysis under different system parameters was investigated
+                                 and the good follow-up of the proposed model was confirmed from the original model. In addition
+                                 to the fact that the individual behavior of the original and the proposed neurons is the same, the
+                                 functional and behavioral performance of the randomly connected neuronal population of original
+                                 and proposed neuron model is equal. In general, the main contribution of the paper is in presenting
+                                 an efficient hardware model, which consumes less hardware resources, follows the behavior of
+                                 the original model with high accuracy, and has an acceptable performance in image processing
+                                 applications such as noise removal and edge detection.
+
+                                 Keywords Hindmarsh–Rose (HR) neuron, CORDIC_HR model, Digital design, Spiking frequency gate
+                                 based on CORDIC_HR, Spiking image processing
+
+                                 The perceptron or McCulloch–Pitts neuron was the first neural n      ­ etwork1. Second-generation neural networks
+                                 comprise of neurons that apply non-linear activation functions to the sum of the weighted inputs, producing a
+                                 continuous value ­output1. Neurons have been identified as the most important part in the vast world of biologi-
+                                 cal components of the nervous ­system2. Neurons are connected through excitatory and inhibitory synapses and
+                                 form the dominant interactions of the nervous ­system2. Of course, in this complex system, there are also glial
+                                 cells that play a supporting role for neurons and are connected to each other through gap ­junctions3. Spiking
+                                 neural networks (SNNs) as the third generation of neural networks was proposed to better emulate real biological
+                                 nervous systems through spike-based information encoding and t­ ransmission4.
+                                     Despites the high number of neurons and biological elements and many synaptic connections, the human
+                                 nervous system consumes 10 to 20 W of power even in high-level cognitive ­processes5. The unique characteristics
+                                 of the low power consumption of the nervous system is something that today’s intelligence machines do not
+                                 have, and spiking networks, by adapting the neural system calculations, aim to achieve ­this6–8. In fact, spiking
+                                 networks have much lower power consumption than second and first generations neural networks due to their
+                                 event-based and asynchronous nature so that spiking Yolo network consumes almost 280 times less energy than
+                                 deep ­Yolo7. Therefore, the hardware implementation of spiking networks is of great importance.
+                                                                                    ­ eurons9, ­astrocytes10,11, and s­ ynapses9 as the main components
+                                     Nevertheless, the efficient hardware design of n
+                                 of the spiking neural networks is important. Considering the limitation of hardware resources and the size of the
+
+
+                                 Faculty of Electrical Engineering, Shahid Beheshti University, Tehran, Iran. *email: soheilanazari21@yahoo.com
+
+
+Scientific Reports |   (2024) 14:3833                | https://doi.org/10.1038/s41598-024-54525-8                                                    1
+
+                                                                                                                                                Vol.:(0123456789)
+

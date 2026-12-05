@@ -1,0 +1,75 @@
+IEEE TRANSACTIONS ON CIRCUITS AND SYSTEMS–I: REGULAR PAPERS, VOL. 66, NO. 7, JULY 2019                                                                 2651
+
+
+
+
+              CORDIC-SNN: On-FPGA STDP Learning
+                    With Izhikevich Neurons
+                   Moslem Heidarpur, Student Member, IEEE, Arash Ahmadi , Senior Member, IEEE,
+                     Majid Ahmadi , Life Fellow, IEEE, and Mostafa Rahimi Azghadi, Member, IEEE
+
+
+
+
+   Abstract— This paper proposes a neuromorphic platform                           Current neuromorphic research has led to the devel-
+for on-FPGA online spike timing dependant plasticity (STDP)                     opment of a plethora of models to mimic real neurons
+learning, based on the COordinate Rotation DIgital Com-                         with different levels of abstraction in biological details.
+puter (CORDIC) algorithms. The implemented platform com-
+prises two main components. First, the Izhikevich neuron model                  Biologically-plausible models, such as Hodgkin Huxley [16]
+is modified for implementation using the CORDIC algorithm,                      describe cellular phenomena and properties of the individual
+simulated to ensure the model accuracy, described as hardware,                  biological components. Such low-level models, impose more
+and implemented on FPGA. Second, the STDP learning algo-                        computation cost, making it difficult to simulate large-scale
+rithm is adapted and optimized using the CORDIC method,                         networks. On the other hand, biologically-inspired models
+synthesized for hardware, and implemented to perform on-FPGA
+online learning on a network of CORDIC Izhikevich neurons to                    such as Izhikevich [17] and models in [18]–[22], aim to
+demonstrate competitive Hebbian learning. The implementation                    mimic the biological neurons to the best degree of accuracy.
+results are compared with the original model and state-of-the-art               Such models can reproduce most of the firing patterns of real
+to verify accuracy, effectiveness, and higher speed of the system.              neurons and are easier to couple to other spike-oriented units.
+These comparisons confirm that the proposed neuromorphic                        Moreover, high-level Integrate and Fire (IF) [23] is another
+system offers better performance and higher accuracy while
+being straightforward to implement and suitable to scale.                       computationally efficient neural model, but cannot exhibit
+                                                                                many essential features of the biological neurons as observed
+  Index Terms— Izhikevich neuron, biological neuron model,                      in experiments [24]. As far as neuromorphic computing is
+CORDIC, digital implementation, neuromorphic, STDP, FPGA,
+online, on-FPGA, spiking neural network.                                        concerned, simpler models are cheaper, faster, and more
+                                                                                energy efficient. Nevertheless, the choice of models depends
+                                                                                on the application of the device to be designed. To perform
+                          I. I NTRODUCTION
+                                                                                computations with SNNs only a simple IF or Exponential
+
+H     IGHLY parallel, energy efficient, fault tolerant, and
+      compact neuromorphic learning systems promise alter-
+native devices for solving engineering problems [1] and pow-
+                                                                                IF (EIF) may be enough to act as a thresholding box.
+                                                                                However, for research in neuroscience, biologically plausible
+                                                                                models have higher flexibility in mimicking biology. Here,
+erful tools to understand properties of biological neural                       we have chosen the Izhikevich neuron for simulation and Field
+networks [2]. Several such systems have already been intro-                     Programmable Gate Array (FPGA) implementation, because
+duced and used [3]–[7] for various applications such as pattern                 while being computationally efficient, it produces biologically
+cognition, signal processing, and autonomous robots [8]–[13].                   plausible firing patterns.
+   These neuromorphic systems typically include a large num-                       After selecting the neuron model, a proper Spiking Neural
+ber of neurons, synapses and their interconnecting structure                    Network (SNN) topology should be chosen. This depends
+on hardware. They provide real-time simulation, regardless of                   on a number of factors such as the level of abstrac-
+the size of the network, are parallel, and energy efficient [14].               tion, the targeted application, available hardware, and the
+The performance of such systems at a higher level depends on                    learning algorithm. A variety of spiking network topolo-
+the neuron, synapse and learning models and at a lower level                    gies have been used in neuromorphic systems such as
+on the circuits realizing such units [15].                                      recurrent [25], feed-forward [26], winner-take-all [27], and
+  Manuscript received October 11, 2018; revised January 17, 2019; accepted      probabilistic [28]. Subsequently, the SNN learning method
+February 2, 2019. Date of publication March 5, 2019; date of current version    should be selected based on factors such as network topology,
+June 18, 2019. This paper was recommended by Associate Editor A. James.         whether the learning should be on-chip or off-chip, be super-
+(Corresponding author: Arash Ahmadi.)
+  M. Heidarpur, A. Ahmadi, and M. Ahmadi are with the Department of             vised or unsupervised, etc. Previous hardware implementa-
+Electrical and Computer Engineering, University of Windsor, Windsor,            tions of SNN adopt many of these approaches [29]–[32].
+ON N9B 3P4, Canada (e-mail: heidarp@uwindsor.ca; m.ahmadi@                      Among them, Spike-Timing Dependent Plasticity (STDP)
+uwindsor.ca; arash.ahamadi@uwindsor.ca).
+  M. Rahimi Azghadi is with the College of Science and Engineering,             is the most favored for unsupervised online training of
+James Cook University, Townsville, QLD 4814, Australia (e-mail:                 feed-forward networks which is believed to be closer to
+mostafa.rahimiazghadi@jcu.edu.au).                                              biology [33]. As a result, many neuromorphic architectures
+  Color versions of one or more of the figures in this paper are available
+online at http://ieeexplore.ieee.org.                                           have used various techniques to implement STDP-based spik-
+  Digital Object Identifier 10.1109/TCSI.2019.2899356                           ing networks [34]–[39]. Similarly, this paper uses a novel
+                      1549-8328 © 2019 IEEE. Personal use is permitted, but republication/redistribution requires IEEE permission.
+                           See http://www.ieee.org/publications_standards/publications/rights/index.html for more information.
+
+         Authorized licensed use limited to: TU Wien Bibliothek. Downloaded on October 04,2026 at 09:59:11 UTC from IEEE Xplore. Restrictions apply.
+

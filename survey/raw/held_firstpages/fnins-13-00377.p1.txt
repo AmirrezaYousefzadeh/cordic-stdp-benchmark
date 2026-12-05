@@ -1,0 +1,64 @@
+                                                                                                                                               ORIGINAL RESEARCH
+                                                                                                                                                published: 24 April 2019
+                                                                                                                                         doi: 10.3389/fnins.2019.00377
+
+
+
+
+                                            Optimized Real-Time Biomimetic
+                                            Neural Network on FPGA for
+                                            Bio-hybridization
+                                            Farad Khoyratee 1*, Filippo Grassia 2 , Sylvain Saïghi 1 and Timothée Levi 1,3*
+                                            1
+                                             Laboratoire de l’Intégration du Matériau au Système, Bordeaux INP, CNRS UMR 5218, University of Bordeaux, Talence,
+                                            France, 2 LTI Laboratory, EA 3899, University of Picardie Jules Verne, Amiens, France, 3 Institute of Industrial Science,
+                                            The University of Tokyo, Tokyo, Japan
+
+
+
+                                            Neurological diseases can be studied by performing bio-hybrid experiments using
+                                            a real-time biomimetic Spiking Neural Network (SNN) platform. The Hodgkin-Huxley
+                                            model offers a set of equations including biophysical parameters which can serve as
+                           Edited by:       a base to represent different classes of neurons and affected cells. Also, connecting the
+                     Mikhail Lebedev,       artificial neurons to the biological cells would allow us to understand the effect of the
+        Duke University, United States
+                                            SNN stimulation using different parameters on nerve cells. Thus, designing a real-time
+                       Reviewed by:
+                                            SNN could useful for the study of simulations of some part of the brain. Here, we
+                           Shifei Ding,
+       China University of Mining and       present a different approach to optimize the Hodgkin-Huxley equations adapted for Field
+                  Technology, China         Programmable Gate Array (FPGA) implementation. The equations of the conductance
+                   Doo Seok Jeong,
+     Hanyang University, South Korea        have been unified to allow the use of same functions with different parameters for all ionic
+                 *Correspondence:           channels. The low resources and high-speed implementation also include features, such
+                     Farad Khoyratee        as synaptic noise using the Ornstein–Uhlenbeck process and different synapse receptors
+       farad.khoyratee@u-bordeaux.fr
+                                            including AMPA, GABAa, GABAb, and NMDA receptors. The platform allows real-time
+                        Timothée Levi
+          timothee.levi@u-bordeaux.fr       modification of the neuron parameters and can output different cortical neuron families
+                                            like Fast Spiking (FS), Regular Spiking (RS), Intrinsically Bursting (IB), and Low Threshold
+                   Specialty section:
+                                            Spiking (LTS) neurons using a Digital to Analog Converter (DAC). Gaussian distribution of
+         This article was submitted to
+                     Neuroprosthetics,      the synaptic noise highlights similarities with the biological noise. Also, cross-correlation
+               a section of the journal     between the implementation and the model shows strong correlations, and bifurcation
+            Frontiers in Neuroscience
+                                            analysis reproduces similar behavior compared to the original Hodgkin-Huxley model.
+       Received: 03 December 2018
+           Accepted: 02 April 2019
+                                            The implementation of one core of calculation uses 3% of resources of the FPGA
+           Published: 24 April 2019         and computes in real-time 500 neurons with 25,000 synapses and synaptic noise
+                             Citation:      which can be scaled up to 15,000 using all resources. This is the first step toward
+  Khoyratee F, Grassia F, Saïghi S and
+                                            neuromorphic system which can be used for the simulation of bio-hybridization and
+   Levi T (2019) Optimized Real-Time
+ Biomimetic Neural Network on FPGA          for the study of neurological disorders or the advanced research on neuroprosthesis
+                 for Bio-hybridization.     to regain lost function.
+             Front. Neurosci. 13:377.
+      doi: 10.3389/fnins.2019.00377         Keywords: Hodgkin-Huxley, neuromorphic, biomimetic, neural diseases, spiking neural network, bio-hybrid
+
+
+
+
+Frontiers in Neuroscience | www.frontiersin.org                                    1                                                 April 2019 | Volume 13 | Article 377
+

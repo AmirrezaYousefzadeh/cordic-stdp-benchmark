@@ -1,6 +1,7 @@
 # Spec: exponential units, batch 2 (the methods of the surveyed papers)
 
-Status: draft 3, 2026-12-04 (draft 1 of 2026-11-13 was a proposal; draft 2 is what is implemented; draft 3 adds the
+Status: draft 4, 2026-12-05 (draft 4: an input whose output underflows makes no step; the hardware does the same).
+Draft 3, 2026-12-04 (draft 1 of 2026-11-13 was a proposal; draft 2 is what is implemented; draft 3 adds the
 clarifications asked for by the independent test agent, marked "clarified").
 Implementation: `model/exp_units.py`. Tests: `tests/test_exp_units_batch2.py`, written by a separate agent from this
 spec only. Same formats, reference, error definition and rounding rules as batch 1 (`specs/exp_units.md`, draft 3,
@@ -25,7 +26,7 @@ number of steps therefore depends on the input.
 2. **Constants** for the indices i = 1 … W:
    - A_i = round(atanh(2^−i)·2^W);
    - E⁺_i = round(e^(+atanh 2^−i)·2^W) and E⁻_i = round(e^(−atanh 2^−i)·2^W).
-3. **Steps.** Y = 2^W and z = −r. The stop threshold is T = 2^max(W − s, 0), with s = `stop_bits` (default Fo + 1).
+3. **Steps.** If q > Fo + 1 the output is 0 (step 4) and no step is made. Otherwise Y = 2^W and z = −r. The stop threshold is T = 2^max(W − s, 0), with s = `stop_bits` (default Fo + 1).
    At most M = `max_iters` steps are made (default W + 2). While |z| ≥ T and fewer than M steps were made:
    - a = |z|; p = bit length of a (2^(p−1) ≤ a < 2^p); b = bit p−2 of a if p ≥ 2, else 0 (the bit below the leading
      one);
@@ -33,8 +34,8 @@ number of steps therefore depends on the input.
    - if z ≥ 0: Y = (Y·E⁺_i) >> W and z = z − A_i; otherwise: Y = (Y·E⁻_i) >> W and z = z + A_i.
 4. **Output.** If q > Fo + 1 the output is 0. Otherwise y = rounding shift of Y by q + g, limited to [0, 2^Fo].
 5. With `return_iters=True` the function returns the tuple (y, steps), where steps is an int64 array with the shape
-   of n: the number of steps made for each input. Clarified: the steps are made and counted for every input, also
-   when step 4 gives 0. `stop_bits`, `max_iters` and `tail_bits` are integers ≥ 0, and only None selects a default
+   of n: the number of steps made for each input. An input with q > Fo + 1 makes 0 steps (draft 4; draft 3 counted the steps
+   of such inputs, which a hardware unit has no reason to make). `stop_bits`, `max_iters` and `tail_bits` are integers ≥ 0, and only None selects a default
    (`stop_bits` = 0 gives T = 2^W; `max_iters` = 0 makes no step). The default limit W + 2 is a safety limit: the
    loop needs fewer steps.
 

@@ -1,0 +1,472 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     6
+    ]
+   ],
+   "date-time": "2026-11-06T22:06:14Z",
+   "timestamp": 1794002774423,
+   "version": "4.8.0"
+  },
+  "reference-count": 46,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2021-01-01T00:00:00Z",
+     "timestamp": 1609459200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001501",
+    "name": "University Grant Commission",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100001501",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "name": "Government of India and the HiPEAC Collaboration Grant, European FP7 ICT Cooperation Program",
+    "id": [
+     {
+      "id": "https://ror.org/036h6g940",
+      "id-type": "ROR",
+      "asserted-by": "crossref"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Open J. Circuits Syst."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "DOI": "10.1109/ojcas.2020.3042743",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2021,
+     1,
+     25
+    ]
+   ],
+   "date-time": "2021-01-25T17:19:15Z",
+   "timestamp": 1611595155000
+  },
+  "page": "170-181",
+  "source": "Crossref",
+  "is-referenced-by-count": 43,
+  "title": [
+   "RECON: Resource-Efficient CORDIC-Based Neuron Architecture"
+  ],
+  "prefix": "10.1109",
+  "volume": "2",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-1046-9457",
+    "authenticated-orcid": false,
+    "given": "Gopal",
+    "family": "Raut",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6522-5628",
+    "authenticated-orcid": false,
+    "given": "Shubham",
+    "family": "Rai",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4223-0077",
+    "authenticated-orcid": false,
+    "given": "Santosh Kumar",
+    "family": "Vishvakarma",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7125-1737",
+    "authenticated-orcid": false,
+    "given": "Akash",
+    "family": "Kumar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/1457838.1457886"
+   },
+   {
+    "key": "ref38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/SOCC.2018.8618488"
+   },
+   {
+    "key": "ref33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCE-TW46550.2019.8991981"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/PACRIM.1997.620380"
+   },
+   {
+    "key": "ref31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1103/PhysRevX.5.041030"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.23919/DATE.2017.7927113"
+   },
+   {
+    "key": "ref37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICGCE.2013.6823433"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2012.2215778"
+   },
+   {
+    "key": "ref35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TVLSI.2012.2232321"
+   },
+   {
+    "key": "ref34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACSSC.2016.7869646"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3289602.3293925"
+   },
+   {
+    "key": "ref40",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ASAP.1997.606820"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/FTFC.2012.6231717"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2009.2025803"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2008.2010169"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CESA.2006.4281704"
+   },
+   {
+    "key": "ref15",
+    "first-page": "568",
+    "article-title": "Low-power behavioral synthesis optimization using multiple precision arithmetic",
+    "author": "ercegovac",
+    "year": "1999",
+    "journal-title": "Proc IEEE Design Autom Conf"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICASSP.2015.7178146"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCONS.2017.8250763"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICSCN.2007.350771"
+   },
+   {
+    "key": "ref19",
+    "first-page": "111",
+    "article-title": "Performance analysis of various activation functions in generalized mlp architectures of neural networks",
+    "volume": "1",
+    "author": "karlik",
+    "year": "2011",
+    "journal-title": "Int J Artif Intell Expert Syst"
+   },
+   {
+    "key": "ref28",
+    "author": "gudovskiy",
+    "year": "2017",
+    "journal-title": "ShiftCNN Generalized Low-Precision Architecture for Inference of Convolutional Neural Networks"
+   },
+   {
+    "key": "ref4",
+    "author": "simonyan",
+    "year": "2014",
+    "journal-title": "Very Deep Convolutional Networks for Large-scale Image Recognition"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICASSP.2018.8461627"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3020078.3021744"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/1557019.1557060"
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ESSCIRC.2019.8902824"
+   },
+   {
+    "key": "ref5",
+    "first-page": "1",
+    "article-title": "An FPGA-based neural network for computer vision applications",
+    "author": "pottathuparambil",
+    "year": "2011",
+    "journal-title": "Proc Workshop Comput Vis Low Power Reconfig Architect (FPL)"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2006.884574"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/FPT.2016.7929192"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-1-4471-7452-3_28"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/IPDPSW.2018.00031"
+   },
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1021/ci500747n"
+   },
+   {
+    "key": "ref46",
+    "year": "0",
+    "journal-title": "Cadence"
+   },
+   {
+    "key": "ref20",
+    "first-page": "319",
+    "article-title": "An efficient design of 16 bit MAC unit using vedic mathematics",
+    "author": "vamsi",
+    "year": "2019",
+    "journal-title": "Proc IEEE Int Conf Commun Signal Process (ICCSP)"
+   },
+   {
+    "key": "ref45",
+    "year": "0",
+    "journal-title": "Communities Mentor"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s00034-018-0811-y"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/1950413.1950419"
+   },
+   {
+    "key": "ref42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/ietfec/e90-a.9.2006"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.micpro.2015.05.012"
+   },
+   {
+    "key": "ref41",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TVLSI.2019.2919557"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-981-32-9767-8_28"
+   },
+   {
+    "key": "ref44",
+    "year": "0",
+    "journal-title": "Synopsys"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICMDCS.2017.8211704"
+   },
+   {
+    "key": "ref43",
+    "first-page": "8",
+    "article-title": "Implementation of high-speed fixed-point dividers on FPGA",
+    "volume": "6",
+    "author": "sorokin",
+    "year": "2006",
+    "journal-title": "J Comput Sci Technol"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "crossref",
+    "first-page": "5500",
+    "DOI": "10.1016/j.ijleo.2016.03.042",
+    "article-title": "Hardware design and implementation of a novel ANN-based CHAOTIC generator in FPGA",
+    "volume": "127",
+    "author": "alç?n",
+    "year": "2016",
+    "journal-title": "Optik"
+   }
+  ],
+  "container-title": [
+   "IEEE Open Journal of Circuits and Systems"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/8784029/9314963/09335308.pdf?arnumber=9335308",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2021,
+     12,
+     17
+    ]
+   ],
+   "date-time": "2021-12-17T14:59:07Z",
+   "timestamp": 1639753147000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/9335308/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "references-count": 46,
+  "URL": "https://doi.org/10.1109/ojcas.2020.3042743",
+  "relation": {},
+  "ISSN": [
+   "2644-1225"
+  ],
+  "issn-type": [
+   {
+    "value": "2644-1225",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  }
+ }
+}

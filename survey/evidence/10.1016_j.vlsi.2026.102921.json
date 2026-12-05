@@ -1,0 +1,699 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ],
+   "date-time": "2026-12-01T15:07:57Z",
+   "timestamp": 1796137677866,
+   "version": "4.11.3"
+  },
+  "reference-count": 26,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2027,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2027-01-01T00:00:00Z",
+     "timestamp": 1798761600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2027,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2027-01-01T00:00:00Z",
+     "timestamp": 1798761600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2027,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2027-01-01T00:00:00Z",
+     "timestamp": 1798761600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-017"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2027,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2027-01-01T00:00:00Z",
+     "timestamp": 1798761600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2027,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2027-01-01T00:00:00Z",
+     "timestamp": 1798761600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-012"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2027,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2027-01-01T00:00:00Z",
+     "timestamp": 1798761600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2027,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2027-01-01T00:00:00Z",
+     "timestamp": 1798761600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-004"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100004731",
+    "name": "Natural Science Foundation of Zhejiang Province",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "LTGY24H090010"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "LTGY24H090010"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100004731",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100008990",
+    "name": "Science and Technology Department of Zhejiang Province",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "2022KY1433"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "2022KY1433"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100008990",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Integration"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2027,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.vlsi.2026.102921",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2026-10-23T07:05:36Z",
+   "timestamp": 1792739136000
+  },
+  "page": "102921",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "special_numbering": "C",
+  "title": [
+   "A resource-efficient time-multiplexed neuromorphic architecture for closed-loop anesthesia regulation"
+  ],
+  "prefix": "10.1016",
+  "volume": "112",
+  "author": [
+   {
+    "given": "Chuanguang",
+    "family": "Wang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0008-3165-2219",
+    "authenticated-orcid": false,
+    "given": "Yupeng",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fang",
+    "family": "Zheng",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jianwei",
+    "family": "Zhou",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0004-5732-1806",
+    "authenticated-orcid": false,
+    "given": "Xinquan",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xianglin",
+    "family": "Hao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaotian",
+    "family": "Pan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sufang",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b1",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.cpsurg.2026.101985",
+    "article-title": "The effect of anesthesia depth monitoring on postoperative delirium in elderly patients: A systematic review and meta-analysis",
+    "author": "Bi",
+    "year": "2026",
+    "journal-title": "Curr. Probl. Surg."
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b2",
+    "series-title": "StatPearls [Internet]",
+    "article-title": "Intraoperative and anesthesia awareness",
+    "author": "Bullard",
+    "year": "2026"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.vlsi.2026.102921_b3",
+    "first-page": "525",
+    "article-title": "Hemodynamic stability and emergence characteristics of propofol versus sevoflurane anesthesia in day-care surgeries: A prospective comparative study",
+    "volume": "8",
+    "author": "Muthuvel",
+    "year": "2026",
+    "journal-title": "Int. J. Acad. Med. Pharm."
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b4",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/ACCESS.2020.3037725",
+    "article-title": "Closed-loop control of anesthesia: Survey on actual trends, challenges and perspectives",
+    "volume": "8",
+    "author": "Ghita",
+    "year": "2020",
+    "journal-title": "IEEE Access"
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.vlsi.2026.102921_b5",
+    "doi-asserted-by": "crossref",
+    "first-page": "5647",
+    "DOI": "10.3390/app16115647",
+    "article-title": "A survey of patient simulators for safe anesthesia: Advancing closed-loop control systems",
+    "volume": "16",
+    "author": "Tudor",
+    "year": "2026",
+    "journal-title": "Appl. Sci."
+   },
+   {
+    "issue": "16",
+    "key": "10.1016/j.vlsi.2026.102921_b6",
+    "doi-asserted-by": "crossref",
+    "first-page": "2799",
+    "DOI": "10.1016/j.neuron.2024.06.011",
+    "article-title": "Propofol anesthesia destabilizes neural dynamics across cortex",
+    "volume": "112",
+    "author": "Eisen",
+    "year": "2024",
+    "journal-title": "Neuron"
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b7",
+    "article-title": "An interpretable deep actor-critic framework for automated propofol dosing during general anesthesia",
+    "volume": "13",
+    "author": "Zhang",
+    "year": "2025",
+    "journal-title": "IEEE Access"
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b8",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.7554/eLife.60824",
+    "article-title": "Neural effects of propofol-induced unconsciousness and its reversal using thalamic stimulation",
+    "volume": "10",
+    "author": "Bastos",
+    "year": "2021",
+    "journal-title": "ELife"
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.vlsi.2026.102921_b9",
+    "doi-asserted-by": "crossref",
+    "first-page": "863",
+    "DOI": "10.3390/brainsci12070863",
+    "article-title": "Spiking neural networks and their applications: A review",
+    "volume": "12",
+    "author": "Yamazaki",
+    "year": "2022",
+    "journal-title": "Brain Sci."
+   },
+   {
+    "issue": "9",
+    "key": "10.1016/j.vlsi.2026.102921_b10",
+    "doi-asserted-by": "crossref",
+    "first-page": "1016",
+    "DOI": "10.1109/JPROC.2023.3308088",
+    "article-title": "Training spiking neural networks using lessons from deep learning",
+    "volume": "111",
+    "author": "Eshraghian",
+    "year": "2023",
+    "journal-title": "Proc. IEEE"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.vlsi.2026.102921_b11",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1145/3304103",
+    "article-title": "Spiking neural networks hardware implementations and challenges: A survey",
+    "volume": "15",
+    "author": "Bouvier",
+    "year": "2019",
+    "journal-title": "ACM J. Emerg. Technol. Comput. Syst. (JETC)"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.vlsi.2026.102921_b12",
+    "doi-asserted-by": "crossref",
+    "first-page": "1206",
+    "DOI": "10.1109/TCSI.2013.2286030",
+    "article-title": "Digital multiplierless implementation of biological adaptive-exponential neuron model",
+    "volume": "61",
+    "author": "Gomar",
+    "year": "2013",
+    "journal-title": "IEEE Trans. Circuits Syst. I. Regul. Pap."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.vlsi.2026.102921_b13",
+    "doi-asserted-by": "crossref",
+    "first-page": "911",
+    "DOI": "10.1109/JPROC.2021.3067593",
+    "article-title": "Advancing neuromorphic computing with Loihi: A survey of results and outlook",
+    "volume": "109",
+    "author": "Davies",
+    "year": "2021",
+    "journal-title": "Proc. IEEE"
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b14",
+    "doi-asserted-by": "crossref",
+    "first-page": "255",
+    "DOI": "10.1038/s41586-021-04362-w",
+    "article-title": "Brain-inspired computing needs a master plan",
+    "volume": "604",
+    "author": "Mehonic",
+    "year": "2022",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b15",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/TIM.2026.3664556",
+    "article-title": "Real time monitoring and detection of neural excitability on a neuromorphic hardware prototype",
+    "author": "Haghiri",
+    "year": "2026",
+    "journal-title": "IEEE Trans. Instrum. Meas."
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b16",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/TCSI.2026.3651736",
+    "article-title": "Autaptic self-feedback for FPGA realization and real-time monitoring of epileptic-like synchrony in cubic–quadratic neuron networks",
+    "author": "Haghiri",
+    "year": "2026",
+    "journal-title": "IEEE Trans. Circuits Syst.-I"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.vlsi.2026.102921_b17",
+    "doi-asserted-by": "crossref",
+    "first-page": "1366",
+    "DOI": "10.1109/TBCAS.2022.3214851",
+    "article-title": "Low cost digital implementation of hybrid FitzHugh Nagumo-Morris Lecar neuron model considering electromagnetic flux coupling",
+    "volume": "16",
+    "author": "Majidifar",
+    "year": "2022",
+    "journal-title": "IEEE Trans. Biomed. Circuits Syst."
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b18",
+    "first-page": "154",
+    "article-title": "FPGA implementation of memristive Hindmarsh–Rose neuron model: Low cost and high-performing through hybrid approximation",
+    "volume": "172",
+    "author": "Majidifar",
+    "year": "2023",
+    "journal-title": "AEU"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.vlsi.2026.102921_b19",
+    "doi-asserted-by": "crossref",
+    "first-page": "844",
+    "DOI": "10.1109/TCSI.2024.3503421",
+    "article-title": "Exploring hybrid FitzHugh-Rinzel (FHR) neuron model behavior: Cost-effective FPGA implementation for high-frequency and high-precision matching by electromagnetic flux effects",
+    "volume": "72",
+    "author": "Majidifar",
+    "year": "2025",
+    "journal-title": "IEEE Trans. Circuits Syst. I. Regul. Pap."
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b20",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.vlsi.2026.102845",
+    "article-title": "FPGA-driven investigation of disturbed hopfield neural network dynamics and its PRNG application",
+    "author": "Boya",
+    "year": "2026",
+    "journal-title": "Integration"
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b21",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.vlsi.2026.102699",
+    "article-title": "Optimization and FPGA implementation of echo state networks to predict the chaotic Lorenz system",
+    "volume": "109",
+    "author": "Cureño-Ramirez",
+    "year": "2026",
+    "journal-title": "Integration"
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b22",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.vlsi.2026.102654",
+    "article-title": "A resource-constrained CNN accelerator for real-time license plate character recognition on FPGA platforms",
+    "volume": "108",
+    "author": "Nardes",
+    "year": "2026",
+    "journal-title": "Integration"
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b23",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/TCSI.2025.3534329",
+    "article-title": "An investigation on the three-dimensional memristive Morris–Lecar model with magnetic induction effects: Simulation of biological behaviors and cost-effective digital circuit implementation",
+    "author": "Sun",
+    "year": "2025",
+    "journal-title": "IEEE Trans. Circuits Syst. I. Regul. Pap."
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b24",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.vlsi.2026.102731",
+    "article-title": "A dual-neuron second-order memristor-based Hopfield neural network with controllable extreme multistability and its application in image encryption",
+    "volume": "109",
+    "author": "Wang",
+    "year": "2026",
+    "journal-title": "Integration"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.vlsi.2026.102921_b25",
+    "doi-asserted-by": "crossref",
+    "first-page": "1181",
+    "DOI": "10.1109/TBCAS.2022.3213600",
+    "article-title": "Investigation on the Wilson neuronal model: Optimized approximation and digital multiplierless implementation",
+    "volume": "16",
+    "author": "Zhang",
+    "year": "2022",
+    "journal-title": "IEEE Trans. Biomed. Circuits Syst."
+   },
+   {
+    "key": "10.1016/j.vlsi.2026.102921_b26",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/TCSI.2023.3303941",
+    "article-title": "Digital hardware implementation of Morris-Lecar, Izhikevich, and Hodgkin–Huxley neuron models with high accuracy and low resources",
+    "author": "Ghanbarpour",
+    "year": "2023",
+    "journal-title": "IEEE Trans. Circuits Syst. I. Regul. Pap."
+   }
+  ],
+  "container-title": [
+   "Integration"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0167926026002762?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0167926026002762?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ],
+   "date-time": "2026-12-01T14:28:30Z",
+   "timestamp": 1796135310000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0167926026002762"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2027,
+     1
+    ]
+   ]
+  },
+  "references-count": 26,
+  "alternative-id": [
+   "S0167926026002762"
+  ],
+  "URL": "https://doi.org/10.1016/j.vlsi.2026.102921",
+  "relation": {},
+  "ISSN": [
+   "0167-9260"
+  ],
+  "issn-type": [
+   {
+    "value": "0167-9260",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2027,
+     1
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "A resource-efficient time-multiplexed neuromorphic architecture for closed-loop anesthesia regulation",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Integration",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.vlsi.2026.102921",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2026 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "102921"
+ }
+}

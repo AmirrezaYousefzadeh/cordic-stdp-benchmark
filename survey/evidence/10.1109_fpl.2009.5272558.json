@@ -1,0 +1,283 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     22
+    ]
+   ],
+   "date-time": "2025-03-22T09:15:33Z",
+   "timestamp": 1742634933860,
+   "version": "3.28.0"
+  },
+  "reference-count": 15,
+  "publisher": "IEEE",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2009,
+     8
+    ]
+   ]
+  },
+  "DOI": "10.1109/fpl.2009.5272558",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2009,
+     9,
+     30
+    ]
+   ],
+   "date-time": "2009-09-30T18:42:09Z",
+   "timestamp": 1254336129000
+  },
+  "page": "26-31",
+  "source": "Crossref",
+  "is-referenced-by-count": 9,
+  "title": [
+   "A biophysically accurate floating point somatic neuroprocessor"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Yiwei",
+    "family": "Zhang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Jose",
+    "family": "Nunez-Yanez",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Joe",
+    "family": "McGeehan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Edward",
+    "family": "Regan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Stephen",
+    "family": "Kelly",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "15",
+    "article-title": "an introduction to the mathmatics of neurons",
+    "author": "hoppensteadt",
+    "year": "1986",
+    "journal-title": "Cambridge University Press"
+   },
+   {
+    "key": "13",
+    "article-title": "a fixed-point implementation of the neural logrithm based on the expanded hyperbolic cordic algorithm",
+    "volume": "37",
+    "author": "llamocca-obrego?n",
+    "year": "2007",
+    "journal-title": "Lat Am Appl Res"
+   },
+   {
+    "key": "14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/72.977304"
+   },
+   {
+    "key": "11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/275107.275139"
+   },
+   {
+    "journal-title": "Xilinx UG431 XtremeDSP DSP48A for Spartan-3A",
+    "year": "0",
+    "key": "12"
+   },
+   {
+    "key": "3",
+    "article-title": "the book of genesis: exploring realistic neural models with the general neural simulation system",
+    "author": "bower",
+    "year": "1998",
+    "journal-title": "Springer-Verlag New York Inc"
+   },
+   {
+    "key": "2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/neco.1997.9.6.1179"
+   },
+   {
+    "key": "1",
+    "article-title": "spiking neuron models: single neurons, populations, plasticity",
+    "author": "gertner",
+    "year": "2002",
+    "journal-title": "Cambridge University Press"
+   },
+   {
+    "key": "10",
+    "first-page": "569",
+    "author": "mascagni",
+    "year": "1998",
+    "journal-title": "Numerical Methods for Neuronal Modeling in Methods in Neuronal Modeling From Ions to Networks"
+   },
+   {
+    "key": "7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/FPL.2008.4629989"
+   },
+   {
+    "key": "6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s10827-007-0038-6"
+   },
+   {
+    "key": "5",
+    "doi-asserted-by": "crossref",
+    "first-page": "80",
+    "DOI": "10.1126/science.1127240",
+    "article-title": "modeling single-neuron dynamics and computations: a balance of detail and abstraction",
+    "volume": "314",
+    "author": "andreas",
+    "year": "2006",
+    "journal-title": "Science"
+   },
+   {
+    "key": "4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1113/jphysiol.1952.sp004764"
+   },
+   {
+    "year": "0",
+    "key": "9"
+   },
+   {
+    "key": "8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neucom.2006.11.029"
+   }
+  ],
+  "event": {
+   "name": "2009 International Conference on Field Programmable Logic and Applications (FPL)",
+   "start": {
+    "date-parts": [
+     [
+      2009,
+      8,
+      31
+     ]
+    ]
+   },
+   "location": "Prague, Czech Republic",
+   "end": {
+    "date-parts": [
+     [
+      2009,
+      9,
+      2
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2009 International Conference on Field Programmable Logic and Applications"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx5/5247666/5272229/05272558.pdf?arnumber=5272558",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2017,
+     6,
+     19
+    ]
+   ],
+   "date-time": "2017-06-19T00:17:23Z",
+   "timestamp": 1497831443000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://ieeexplore.ieee.org/document/5272558/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     8
+    ]
+   ]
+  },
+  "references-count": 15,
+  "URL": "https://doi.org/10.1109/fpl.2009.5272558",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2009,
+     8
+    ]
+   ]
+  }
+ }
+}

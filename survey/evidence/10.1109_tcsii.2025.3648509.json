@@ -1,0 +1,561 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     2
+    ]
+   ],
+   "date-time": "2026-03-02T22:11:33Z",
+   "timestamp": 1772489493210,
+   "version": "3.50.1"
+  },
+  "reference-count": 30,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2026-03-01T00:00:00Z",
+     "timestamp": 1772323200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2026-03-01T00:00:00Z",
+     "timestamp": 1772323200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2026-03-01T00:00:00Z",
+     "timestamp": 1772323200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100004731",
+    "name": "Natural Science Foundation of Zhejiang Province",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "LQ24F030013"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "LQ24F030013"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100004731",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "name": "Wenzhou Major Scientific and Technological Innovation",
+    "award": [
+     "ZY2024025"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "ZY2024025"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Wenzhou Key Laboratory of Cardiopulmonary and Brain Resuscitation and Rehabilitation Application Transformation"
+   },
+   {
+    "name": "Jiaxing City Science and Technology Plan Project",
+    "award": [
+     "2024AY40027"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "2024AY40027"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Key Laboratory Open Fund of Fujian Province",
+    "award": [
+     "KYZ286825007"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "KYZ286825007"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Deanship of Research and Graduate Studies at King Khalid University for funding this work through Large Research Project",
+    "award": [
+     "RGP2/415/46"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "RGP2/415/46"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Trans. Circuits Syst. II"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     3
+    ]
+   ]
+  },
+  "DOI": "10.1109/tcsii.2025.3648509",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     26
+    ]
+   ],
+   "date-time": "2025-12-26T18:25:51Z",
+   "timestamp": 1766773551000
+  },
+  "page": "298-302",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Efficient Multiplierless FPGA Architecture for Brain-Inspired Rulkov Neuron Mapping"
+  ],
+  "prefix": "10.1109",
+  "volume": "73",
+  "author": [
+   {
+    "given": "Huan",
+    "family": "Chen",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Emergency, Wenzhou Central Hospital, Wenzhou Medical University, Wenzhou, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Xiaojun",
+    "family": "Ji",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Cardiology, Wenzhou Central Hospital, Wenzhou Medical University, Wenzhou, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Jun",
+    "family": "Sun",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Neurosurgery, Wenzhou Central Hospital, Wenzhou Medical University, Wenzhou, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Mohammad Sh.",
+    "family": "Daoud",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "College of Engineering, Al Ain University, Abu Dhabi, United Arab Emirates"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7739-0105",
+    "authenticated-orcid": false,
+    "given": "Abdulilah",
+    "family": "Mohammad Mayet",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Electrical Engineering Department, College of Engineering, King Khalid University, Abha, Saudi Arabia"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Xiaotian",
+    "family": "Pan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Media and Design, Hangzhou Dianzi University, Hangzhou, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0356-9660",
+    "authenticated-orcid": false,
+    "given": "Chaochao",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Provincial Key Laboratory of Multimodal Perceiving and Intelligent Systems, Jiaxing University, Jiaxing, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6264-5854",
+    "authenticated-orcid": false,
+    "given": "Guodao",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute of Intelligent Media Computing, Hangzhou Dianzi University, Hangzhou, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Xinjun",
+    "family": "Miao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Emergency, Wenzhou Central Hospital, Wenzhou, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.26599/TST.2021.9010010"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TIE.2020.3022539"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neucom.2016.06.015"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2016.2583920"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s10825-018-1207-8"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s10825-014-0643-3"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-642-58552-4_8"
+   },
+   {
+    "key": "ref8",
+    "volume-title": "Methods in Neuronal Modeling",
+    "author": "Koch",
+    "year": "1998"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0006-3495(61)86902-6"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2018.2869319"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.4249/scholarpedia.8427"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2015.2505258"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2020.3026076"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1140/epjs/s11734-021-00413-5"
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1103/PhysRevE.65.041922"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2012.2206463"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jtbi.2022.111164"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s11071-021-06453-9"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNNLS.2018.2877454"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2022.3203929"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tbcas.2023.3337335"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2022.3213600"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2023.3251579"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.aeue.2024.155283"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s11571-022-09866-3"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TII.2021.3086819"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s11431-023-2432-1"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tcsi.2024.3400399"
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2023.1333238"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-024-54525-8"
+   }
+  ],
+  "container-title": [
+   "IEEE Transactions on Circuits and Systems II: Express Briefs"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/8920/11417352/11316103.pdf?arnumber=11316103",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     2
+    ]
+   ],
+   "date-time": "2026-03-02T20:58:45Z",
+   "timestamp": 1772485125000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/11316103/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3
+    ]
+   ]
+  },
+  "references-count": 30,
+  "journal-issue": {
+   "issue": "3"
+  },
+  "URL": "https://doi.org/10.1109/tcsii.2025.3648509",
+  "relation": {},
+  "ISSN": [
+   "1549-7747",
+   "1558-3791"
+  ],
+  "issn-type": [
+   {
+    "value": "1549-7747",
+    "type": "print"
+   },
+   {
+    "value": "1558-3791",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     3
+    ]
+   ]
+  }
+ }
+}

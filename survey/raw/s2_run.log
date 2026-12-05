@@ -1,0 +1,27 @@
+SB1 total=107 retrieved=107  cordic + (spiking | neuromorphic | stdp | izhikevich | hodgkin | "integrate and 
+SB2 total=33 retrieved=33  "coordinate rotation digital computer" + (spiking | neuromorphic | neuron | neur
+S01 total=28636 retrieved=100  CORDIC spiking neural network
+S02 total=99193 retrieved=100  CORDIC spiking neuron
+S03 total=542427 retrieved=100  CORDIC neuromorphic
+S04 total=518330 retrieved=100  CORDIC STDP
+S05 FAILED HTTP 429
+S06 total=515624 retrieved=100  CORDIC Izhikevich
+S07 total=7600 retrieved=100  CORDIC Hodgkin-Huxley
+S08 FAILED HTTP 429
+S09 total=4252 retrieved=100  CORDIC FitzHugh-Nagumo
+S10 total=32809 retrieved=100  CORDIC Hindmarsh-Rose
+S11 total=2336 retrieved=100  CORDIC Morris-Lecar
+S12 total=81608 retrieved=100  CORDIC Wilson neuron
+S13 total=609558 retrieved=100  CORDIC astrocyte
+S14 total=13892 retrieved=100  CORDIC neuron model FPGA
+S15 FAILED HTTP 429
+S16 total=639130 retrieved=100  CORDIC synapse
+S17 total=12577 retrieved=100  CORDIC central pattern generator
+S18 total=637315 retrieved=100  CORDIC cerebellar
+S19 total=2507 retrieved=100  CORDIC neural population FPGA
+S20 total=51112 retrieved=100  multiplierless CORDIC neuron
+S21 total=51300 retrieved=100  CORDIC Rulkov neuron
+S22 total=52621 retrieved=100  CORDIC memristive neuron
+S23 total=4557 retrieved=100  CORDIC neuron digital implementation
+S24 total=2703 retrieved=100  CORDIC synaptic plasticity hardware
+done

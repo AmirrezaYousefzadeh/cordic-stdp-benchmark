@@ -1,0 +1,429 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     14
+    ]
+   ],
+   "date-time": "2026-11-14T22:28:18Z",
+   "timestamp": 1794695298779,
+   "version": "4.9.1"
+  },
+  "publisher-location": "Cham",
+  "reference-count": 11,
+  "publisher": "Springer International Publishing",
+  "isbn-type": [
+   {
+    "value": "9783030941406",
+    "type": "print"
+   },
+   {
+    "value": "9783030941413",
+    "type": "electronic"
+   }
+  ],
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2022-01-01T00:00:00Z",
+     "timestamp": 1640995200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.springer.com/tdm"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2022-01-01T00:00:00Z",
+     "timestamp": 1640995200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://www.springer.com/tdm"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "DOI": "10.1007/978-3-030-94141-3_2",
+  "type": "book-chapter",
+  "created": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     17
+    ]
+   ],
+   "date-time": "2022-01-17T08:02:54Z",
+   "timestamp": 1642406574000
+  },
+  "page": "13-20",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "Calculation of Activation Functions in FPGA-Based Neuroprocessors Using the Cordic Algorithm"
+  ],
+  "prefix": "10.1007",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-6456-4794",
+    "authenticated-orcid": false,
+    "given": "Ilya",
+    "family": "Tarasov",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3339-1530",
+    "authenticated-orcid": false,
+    "given": "Dmitry",
+    "family": "Potekhin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     17
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "2_CR1",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Woo, M.: The world's biggest computer chip. Engineering 6 (2019). https://doi.org/10.1016/j.eng.2019.11.001",
+    "DOI": "10.1016/j.eng.2019.11.001"
+   },
+   {
+    "key": "2_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1145/3436892",
+    "volume": "15",
+    "author": "Z Daokun",
+    "year": "2021",
+    "unstructured": "Daokun, Z., Yin, J., Zhu, X., Zhang, C.: Search efficient binary network embedding. ACM Trans. Knowl. Discov. Data 15, 1–27 (2021). https://doi.org/10.1145/3436892",
+    "journal-title": "ACM Trans. Knowl. Discov. Data"
+   },
+   {
+    "issue": "5",
+    "key": "2_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "531",
+    "DOI": "10.1007/s11265-020-01606-2",
+    "volume": "93",
+    "author": "M Véstias",
+    "year": "2020",
+    "unstructured": "Véstias, M.: Efficient design of pruned convolutional neural networks on FPGA. J. Sig. Process. Syst. 93(5), 531–544 (2020). https://doi.org/10.1007/s11265-020-01606-2",
+    "journal-title": "J. Sig. Process. Syst."
+   },
+   {
+    "key": "2_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "107899",
+    "DOI": "10.1016/j.patcog.2021.107899",
+    "volume": "115",
+    "author": "S-K Yeom",
+    "year": "2021",
+    "unstructured": "Yeom, S.-K., et al.: Pruning by explaining: a novel criterion for deep neural network pruning. Pattern Recogn. 115, 107899 (2021). https://doi.org/10.1016/j.patcog.2021.107899",
+    "journal-title": "Pattern Recogn."
+   },
+   {
+    "key": "2_CR5",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Esser, S.K., Merolla, P., Arthur, J., Cassidy, A., Appuswamy, R. et al.: Convolutional networks for fast, energy-efficient neuromorphic computing. In: Proceedings of the National Academy of Sciences of the United States of America 113 (2016). https://doi.org/10.1073/pnas.1604850113",
+    "DOI": "10.1073/pnas.1604850113"
+   },
+   {
+    "key": "2_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "82",
+    "DOI": "10.1109/MM.2018.112130359",
+    "volume": "38",
+    "author": "M Davies",
+    "year": "2018",
+    "unstructured": "Davies, M., Srinivasa, N., Lin, T.-H., Chinya, G., Cao, Y., Choday, S.H., et al.: A neuromorphic many-core processor with on-chip learning. IEEE Micro 38, 82–99 (2018)",
+    "journal-title": "IEEE Micro"
+   },
+   {
+    "key": "2_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "68",
+    "DOI": "10.5369/JSST.2019.29.1.68",
+    "volume": "29",
+    "author": "J Lee",
+    "year": "2020",
+    "unstructured": "Lee, J., Kim, K.: Low power neuromorphic hardware design and implementation based on asynchronous design methodology. J. Sens. Sci. Technol. 29, 68–73 (2020). https://doi.org/10.5369/JSST.2019.29.1.68",
+    "journal-title": "J. Sens. Sci. Technol."
+   },
+   {
+    "key": "2_CR8",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Sorokin S.A., Benenson M.Z., Sorokin A.P.: Methods for evaluating the performance of heterogeneous computer systems. Russ. Technol. J. 5(6), 11–19 (2017). (In Russ.) https://doi.org/10.32362/2500-316X-2017-5-6-11-1",
+    "DOI": "10.32362/2500-316X-2017-5-6-11-1"
+   },
+   {
+    "key": "2_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "30",
+    "DOI": "10.1109/MM.2018.022071133",
+    "volume": "38",
+    "author": "S Davidson",
+    "year": "2018",
+    "unstructured": "Davidson, S., Xie, S., Torng, C., Al-Hawai, K., Rovinski, A., Ajayi, T., et al.: The celerity open-source 511-core RISC-V tiered accelerator fabric: fast architectures and design methodologies for fast chips. IEEE Micro 38, 30–41 (2018). https://doi.org/10.1109/MM.2018.022071133",
+    "journal-title": "IEEE Micro"
+   },
+   {
+    "key": "2_CR10",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Volder, J.E.: The CORDIC computing technique. In: Proceedings of the Western Joint Computer Conference, pp. 257–261. National Joint Computer Committee, San Francisco, California, USA (1959)",
+    "DOI": "10.1145/1457838.1457886"
+   },
+   {
+    "key": "2_CR11",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Tarasov, I.E., Potekhin, D.S.: VLSI architecture with a configurable data processing path based on serial distributed arithmetic. J. Phys. Conf. Ser. 1565, 012001 (2020)",
+    "DOI": "10.1088/1742-6596/1615/1/012001"
+   }
+  ],
+  "container-title": [
+   "Communications in Computer and Information Science",
+   "High-Performance Computing Systems and Technologies in Scientific Research, Automation of Control and Production"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/978-3-030-94141-3_2",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     16
+    ]
+   ],
+   "date-time": "2024-09-16T09:13:10Z",
+   "timestamp": 1726477990000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://link.springer.com/10.1007/978-3-030-94141-3_2"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "ISBN": [
+   "9783030941406",
+   "9783030941413"
+  ],
+  "references-count": 11,
+  "URL": "https://doi.org/10.1007/978-3-030-94141-3_2",
+  "relation": {
+   "is-part-of": [
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1007/978-3-030-94141-3",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "1865-0929",
+   "1865-0937"
+  ],
+  "issn-type": [
+   {
+    "value": "1865-0929",
+    "type": "print"
+   },
+   {
+    "value": "1865-0937",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "17 January 2022",
+    "order": 1,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ChapterHistory",
+     "label": "Chapter History"
+    }
+   },
+   {
+    "value": "HPCST",
+    "order": 1,
+    "name": "conference_acronym",
+    "label": "Conference Acronym",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "International Conference on High-Performance Computing Systems and Technologies in Scientific Research, Automation of Control and Production",
+    "order": 2,
+    "name": "conference_name",
+    "label": "Conference Name",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "Barnaul",
+    "order": 3,
+    "name": "conference_city",
+    "label": "Conference City",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "Russia",
+    "order": 4,
+    "name": "conference_country",
+    "label": "Conference Country",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "2021",
+    "order": 5,
+    "name": "conference_year",
+    "label": "Conference Year",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "21 May 2021",
+    "order": 7,
+    "name": "conference_start_date",
+    "label": "Conference Start Date",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "22 May 2021",
+    "order": 8,
+    "name": "conference_end_date",
+    "label": "Conference End Date",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "11",
+    "order": 9,
+    "name": "conference_number",
+    "label": "Conference Number",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "hpcst2021",
+    "order": 10,
+    "name": "conference_id",
+    "label": "Conference ID",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   },
+   {
+    "value": "http://konf.asu.ru/hpcst/",
+    "order": 11,
+    "name": "conference_url",
+    "label": "Conference URL",
+    "group": {
+     "name": "ConferenceInfo",
+     "label": "Conference Information"
+    }
+   }
+  ]
+ }
+}

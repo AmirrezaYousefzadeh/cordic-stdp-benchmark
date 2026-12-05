@@ -1,0 +1,393 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     30
+    ]
+   ],
+   "date-time": "2024-10-30T10:49:09Z",
+   "timestamp": 1730285349007,
+   "version": "3.28.0"
+  },
+  "reference-count": 27,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2019-03-01T00:00:00Z",
+     "timestamp": 1551398400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2019-03-01T00:00:00Z",
+     "timestamp": 1551398400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2019,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2019-03-01T00:00:00Z",
+     "timestamp": 1551398400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2019,
+     3
+    ]
+   ]
+  },
+  "DOI": "10.1109/ner.2019.8716932",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2019,
+     5,
+     20
+    ]
+   ],
+   "date-time": "2019-05-20T22:46:49Z",
+   "timestamp": 1558392409000
+  },
+  "page": "542-545",
+  "source": "Crossref",
+  "is-referenced-by-count": 5,
+  "title": [
+   "Digital Implementation of the Retinal Spiking Neural Network under Light Stimulation"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Shuangming",
+    "family": "Yang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Jiang",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Bin",
+    "family": "Deng",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Huiyan",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yanqiu",
+    "family": "Che",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref10",
+    "DOI": "10.1002/cne.22546"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref11",
+    "DOI": "10.1523/JNEUROSCI.0616-11.2011"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref12",
+    "DOI": "10.1111/j.1460-9568.2010.07484.x"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref13",
+    "DOI": "10.1016/j.visres.2006.09.021"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref14",
+    "DOI": "10.1016/j.visres.2008.08.010"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref15",
+    "DOI": "10.1109/TVLSI.2012.2232321"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref16",
+    "DOI": "10.1109/TCSI.2005.849136"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref17",
+    "DOI": "10.1016/j.neunet.2015.07.017"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref18",
+    "DOI": "10.1016/j.neucom.2015.11.026"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref19",
+    "DOI": "10.1016/j.neunet.2017.07.012"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref4",
+    "DOI": "10.1038/nature12346"
+   },
+   {
+    "key": "ref27",
+    "first-page": "1254",
+    "article-title": "Numerical simulation of neuronal spike patterns in a retinal network model",
+    "volume": "6",
+    "author": "wang",
+    "year": "2011",
+    "journal-title": "Neural Regeneration Research"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref3",
+    "DOI": "10.1523/JNEUROSCI.08-02-00623.1988"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref6",
+    "DOI": "10.1126/science.181.4101.747"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref5",
+    "DOI": "10.1007/BF00344763"
+   },
+   {
+    "key": "ref8",
+    "first-page": "876",
+    "article-title": "Influence of blue light on photoreceptors in a live retinal explant system",
+    "volume": "17",
+    "author": "roehlecke",
+    "year": "2011",
+    "journal-title": "Mol Vis"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref7",
+    "DOI": "10.1016/j.preteyeres.2009.05.003"
+   },
+   {
+    "key": "ref2",
+    "first-page": "971",
+    "article-title": "Extreme Diversity among Amacrine Cells",
+    "volume": "20",
+    "author": "macneil",
+    "year": "1998",
+    "journal-title": "Implications for Function Neuron"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref9",
+    "DOI": "10.1016/j.preteyeres.2008.03.003"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref1",
+    "DOI": "10.1152/physrev.1991.71.2.447"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref20",
+    "DOI": "10.1038/srep40152"
+   },
+   {
+    "key": "ref22",
+    "article-title": "Design of Hidden-property-based Variable Universe Fuzzy Control for Movement Disorders and Its Efficient Reconfigurable Implementation",
+    "author": "yang",
+    "year": "2018",
+    "journal-title": "IEEE Transactions on Fuzzy Systems"
+   },
+   {
+    "key": "ref21",
+    "article-title": "Real-Time Neuromorphic System for Large-Scale Conductance-Based Spiking Neural Networks",
+    "author": "yang",
+    "year": "2018",
+    "journal-title": "IEEE Transactions on Cybernetics"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref24",
+    "DOI": "10.1016/j.neucom.2018.07.006"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref23",
+    "DOI": "10.1016/j.neucom.2017.12.031"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref26",
+    "DOI": "10.1109/TEC.1959.5222693"
+   },
+   {
+    "doi-asserted-by": "publisher",
+    "key": "ref25",
+    "DOI": "10.1016/j.physa.2017.11.155"
+   }
+  ],
+  "event": {
+   "name": "2019 9th International IEEE/EMBS Conference on Neural Engineering (NER)",
+   "start": {
+    "date-parts": [
+     [
+      2019,
+      3,
+      20
+     ]
+    ]
+   },
+   "location": "San Francisco, CA, USA",
+   "end": {
+    "date-parts": [
+     [
+      2019,
+      3,
+      23
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2019 9th International IEEE/EMBS Conference on Neural Engineering (NER)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/8712471/8716881/08716932.pdf?arnumber=8716932",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2022,
+     7,
+     18
+    ]
+   ],
+   "date-time": "2022-07-18T15:32:08Z",
+   "timestamp": 1658158328000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/8716932/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     3
+    ]
+   ]
+  },
+  "references-count": 27,
+  "URL": "https://doi.org/10.1109/ner.2019.8716932",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     3
+    ]
+   ]
+  }
+ }
+}

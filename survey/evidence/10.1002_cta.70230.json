@@ -1,0 +1,509 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     20
+    ]
+   ],
+   "date-time": "2026-08-20T18:24:19Z",
+   "timestamp": 1787250259801,
+   "version": "build-2736575974"
+  },
+  "reference-count": 38,
+  "publisher": "Wiley",
+  "issue": "7",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2025-12-01T00:00:00Z",
+     "timestamp": 1764547200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2025-12-01T00:00:00Z",
+     "timestamp": 1764547200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "onlinelibrary.wiley.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Circuit Theory &amp;amp; Apps"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     7
+    ]
+   ]
+  },
+  "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>The performance of neuromorphic systems is primarily determined by the interplay between neurons and learning models. Achieving an optimal trade‐off between their computational accuracy and hardware implementation complexity represents a fundamental challenge in pursuing brain‐like neural network designs. This paper introduces a two‐stage pipelined design for spiking neural networks (SNNs) utilizing an adaptive coordinate rotation digital computer (CORDIC) algorithm. Our approach begins with leveraging the adaptive CORDIC method to efficiently approximate square‐term computations in the Izhikevich neuron model, as well as the exponential calculations involved in the spike timing‐dependent plasticity (STDP) algorithm. In addition, a low‐overhead hardware circuit was developed to record the timing of spike firing. FPGA‐based online learning is subsequently implemented on an adaptive CORDIC Izhikevich neuron network. Performance is assessed regarding resource utilization, power efficiency, operational frequency, and computational accuracy, and the results are benchmarked against the latest advancements in the field. This design utilizes 199 look‐up tables (LUTs) and 336 registers per neuron, achieving a remarkably low power consumption of 4.6 mW. It operates at a maximum frequency of 434.7 MHz, with an average computation latency of 74 ns for a single MPI (message passing interface). Additionally, the STDP mechanism attains a peak operating frequency of 287.2 MHz. These results confirm the precision of the adaptive CORDIC‐based SNN, highlighting its superior performance in high‐speed operation, energy efficiency, and minimal area. Owing to these characteristics, the proposed design is particularly well‐suited for resource‐constrained, latency‐sensitive applications such as edge computing, autonomous robotics, and real‐time sensor processing.</jats:p>",
+  "DOI": "10.1002/cta.70230",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     1
+    ]
+   ],
+   "date-time": "2025-12-01T08:12:45Z",
+   "timestamp": 1764576765000
+  },
+  "page": "4046-4064",
+  "update-policy": "https://doi.org/10.1002/crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "An Adaptive Pipelined CORDIC Approach for Izhikevich Neurons and STDP Learning"
+  ],
+  "prefix": "10.1002",
+  "volume": "54",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0005-6865-3723",
+    "authenticated-orcid": false,
+    "given": "Yiman",
+    "family": "Wang",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Institute of Microelectronics of the Chinese Academy of Sciences University of Chinese Academy of Sciences  Beijing China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jingyu",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute of Microelectronics of the Chinese Academy of Sciences University of Chinese Academy of Sciences  Beijing China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jiaxu",
+    "family": "Cong",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute of Microelectronics of the Chinese Academy of Sciences University of Chinese Academy of Sciences  Beijing China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Delong",
+    "family": "Shang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute of Microelectronics of the Chinese Academy of Sciences University of Chinese Academy of Sciences  Beijing China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "311",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     1
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_2_9_2_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CICC53496.2022.9772783"
+   },
+   {
+    "key": "e_1_2_9_3_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/adma.202003610"
+   },
+   {
+    "key": "e_1_2_9_4_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2015.2474396"
+   },
+   {
+    "key": "e_1_2_9_5_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neunet.2018.12.002"
+   },
+   {
+    "key": "e_1_2_9_6_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1609/aaai.v33i01.33011311"
+   },
+   {
+    "key": "e_1_2_9_7_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2018.00331"
+   },
+   {
+    "key": "e_1_2_9_8_1",
+    "unstructured": "K.Patel E.Hunsberger S.Batir andC.Eliasmith “A Spiking Neural Network for Image Segmentation ” arXiv preprint arXiv:210608921 (2021)."
+   },
+   {
+    "key": "e_1_2_9_9_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2018.2834558"
+   },
+   {
+    "key": "e_1_2_9_10_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/LRA.2018.2793357"
+   },
+   {
+    "key": "e_1_2_9_11_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neucom.2023.126805"
+   },
+   {
+    "key": "e_1_2_9_12_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-022-31157-y"
+   },
+   {
+    "key": "e_1_2_9_13_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fncom.2015.00099"
+   },
+   {
+    "key": "e_1_2_9_14_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.procs.2018.01.075"
+   },
+   {
+    "key": "e_1_2_9_15_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNNLS.2019.2899936"
+   },
+   {
+    "key": "e_1_2_9_16_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNNLS.2020.3045492"
+   },
+   {
+    "key": "e_1_2_9_17_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MM.2018.112130359"
+   },
+   {
+    "key": "e_1_2_9_18_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JPROC.2014.2314454"
+   },
+   {
+    "key": "e_1_2_9_19_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1113/jphysiol.1952.sp004764"
+   },
+   {
+    "key": "e_1_2_9_20_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s00422-006-0068-6"
+   },
+   {
+    "key": "e_1_2_9_21_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNN.2003.820440"
+   },
+   {
+    "key": "e_1_2_9_22_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2022.3191004"
+   },
+   {
+    "key": "e_1_2_9_23_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2019.2899356"
+   },
+   {
+    "key": "e_1_2_9_24_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2018.2868746"
+   },
+   {
+    "key": "e_1_2_9_25_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2012.2206463"
+   },
+   {
+    "key": "e_1_2_9_26_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/electronics13050909"
+   },
+   {
+    "issue": "4",
+    "key": "e_1_2_9_27_1",
+    "first-page": "1398",
+    "article-title": "A Low‐Cost High‐Throughput Digital Design of Biorealistic Spiking Neuron",
+    "volume": "68",
+    "author": "Pu J.",
+    "year": "2020",
+    "journal-title": "IEEE Transactions on Circuits and Systems II: Express Briefs"
+   },
+   {
+    "key": "e_1_2_9_28_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/math10040612"
+   },
+   {
+    "key": "e_1_2_9_29_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/9781119507369"
+   },
+   {
+    "key": "e_1_2_9_30_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/IJCNN.2018.8489263"
+   },
+   {
+    "issue": "6",
+    "key": "e_1_2_9_31_1",
+    "first-page": "804",
+    "article-title": "A Digital Neuromorphic Realization of Pair‐Based and Triplet‐Based Spike‐Timing‐Dependent Synaptic Plasticity",
+    "volume": "65",
+    "author": "Nouri M.",
+    "year": "2017",
+    "journal-title": "IEEE Transactions on Circuits and Systems II: Express Briefs"
+   },
+   {
+    "key": "e_1_2_9_32_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2018.2881753"
+   },
+   {
+    "key": "e_1_2_9_33_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.mejo.2018.04.013"
+   },
+   {
+    "key": "e_1_2_9_34_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TC.2009.190"
+   },
+   {
+    "key": "e_1_2_9_35_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2009.2025803"
+   },
+   {
+    "key": "e_1_2_9_36_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2020.2984932"
+   },
+   {
+    "issue": "1",
+    "key": "e_1_2_9_37_1",
+    "first-page": "145",
+    "article-title": "A 0.086‐mm2 12.7‐pJ/SOP 64k‐Synapse 256‐Neuron Online‐Learning Digital Spiking Neuromorphic Processor in 28‐nm CMOS",
+    "volume": "13",
+    "author": "Frenkel C.",
+    "year": "2018",
+    "journal-title": "IEEE Transactions on Biomedical Circuits and Systems"
+   },
+   {
+    "key": "e_1_2_9_38_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neunet.2007.12.037"
+   },
+   {
+    "key": "e_1_2_9_39_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-030-30487-4_55"
+   }
+  ],
+  "container-title": [
+   "International Journal of Circuit Theory and Applications"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/cta.70230",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/cta.70230",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/cta.70230",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     20
+    ]
+   ],
+   "date-time": "2026-08-20T17:31:20Z",
+   "timestamp": 1787247080000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://onlinelibrary.wiley.com/doi/10.1002/cta.70230"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     1
+    ]
+   ]
+  },
+  "references-count": 38,
+  "journal-issue": {
+   "issue": "7",
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      7
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1002/cta.70230"
+  ],
+  "URL": "https://doi.org/10.1002/cta.70230",
+  "archive": [
+   "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+   "0098-9886",
+   "1097-007X"
+  ],
+  "issn-type": [
+   {
+    "value": "0098-9886",
+    "type": "print"
+   },
+   {
+    "value": "1097-007X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     1
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2025-03-27",
+    "order": 0,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2025-11-10",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2025-12-01",
+    "order": 3,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ }
+}

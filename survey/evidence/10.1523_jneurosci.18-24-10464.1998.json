@@ -1,0 +1,554 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T10:04:29Z",
+   "timestamp": 1796378669946,
+   "version": "4.11.3"
+  },
+  "reference-count": 61,
+  "publisher": "Society for Neuroscience",
+  "issue": "24",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       1999,
+       6,
+       15
+      ]
+     ],
+     "date-time": "1999-06-15T00:00:00Z",
+     "timestamp": 929404800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 182,
+    "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "J. Neurosci."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1998,
+     12,
+     15
+    ]
+   ]
+  },
+  "abstract": "<jats:p>In cultures of dissociated rat hippocampal neurons, persistent potentiation and depression of glutamatergic synapses were induced by correlated spiking of presynaptic and postsynaptic neurons. The relative timing between the presynaptic and postsynaptic spiking determined the direction and the extent of synaptic changes. Repetitive postsynaptic spiking within a time window of 20 msec after presynaptic activation resulted in long-term potentiation (LTP), whereas postsynaptic spiking within a window of 20 msec before the repetitive presynaptic activation led to long-term depression (LTD). Significant LTP occurred only at synapses with relatively low initial strength, whereas the extent of LTD did not show obvious dependence on the initial synaptic strength. Both LTP and LTD depended on the activation of NMDA receptors and were absent in cases in which the postsynaptic neurons were GABAergic in nature. Blockade of L-type calcium channels with nimodipine abolished the induction of LTD and reduced the extent of LTP. These results underscore the importance of precise spike timing, synaptic strength, and postsynaptic cell type in the activity-induced modification of central synapses and suggest that Hebb’s rule may need to incorporate a quantitative consideration of spike timing that reflects the narrow and asymmetric window for the induction of synaptic modification.</jats:p>",
+  "DOI": "10.1523/jneurosci.18-24-10464.1998",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2018,
+     4,
+     2
+    ]
+   ],
+   "date-time": "2018-04-02T23:10:57Z",
+   "timestamp": 1522710657000
+  },
+  "page": "10464-10472",
+  "source": "Crossref",
+  "is-referenced-by-count": 4273,
+  "title": [
+   "Synaptic Modifications in Cultured Hippocampal Neurons: Dependence on Spike Timing, Synaptic Strength, and Postsynaptic Cell Type"
+  ],
+  "prefix": "10.1523",
+  "volume": "18",
+  "author": [
+   {
+    "given": "Guo-qiang",
+    "family": "Bi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mu-ming",
+    "family": "Poo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "393",
+  "published-online": {
+   "date-parts": [
+    [
+     1998,
+     12,
+     15
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "2023041302403680000_18.24.10464.1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/376074a0"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/346724a0"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/387278a0"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1523/JNEUROSCI.02-01-00032.1982"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/361031a0"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1113/jphysiol.1973.sp010273"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.7909958"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1146/annurev.ne.13.030190.002355"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.9",
+    "doi-asserted-by": "crossref",
+    "first-page": "2553",
+    "DOI": "10.1152/jn.1995.73.6.2553",
+    "article-title": "Different Ca2+ channels in soma and dendrites of hippocampal pyramidal neurons mediate spike-induced Ca2+ influx.",
+    "volume": "73",
+    "author": "Christie",
+    "year": "1995",
+    "journal-title": "J Neurophysiol"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.10",
+    "doi-asserted-by": "crossref",
+    "first-page": "1651",
+    "DOI": "10.1152/jn.1997.77.3.1651",
+    "article-title": "Contribution of voltage-gated Ca2+ channels to homosynaptic long-term depression in the CA1 region in vitro.",
+    "volume": "77",
+    "author": "Christie",
+    "year": "1997",
+    "journal-title": "J Neurophysiol"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.11",
+    "doi-asserted-by": "crossref",
+    "first-page": "169",
+    "DOI": "10.1101/lm.3.2-3.160",
+    "article-title": "The role of dendritic action potentials and Ca2+ influx in the induction of homosynaptic long-term depression in hippocampal CA1 pyramidal neurons.",
+    "volume": "3",
+    "author": "Christie",
+    "year": "1996",
+    "journal-title": "Learning Memory"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.12",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Churchland PS Sejnowski TJ (1992) The computational brain. (MIT, Cambridge, MA).",
+    "DOI": "10.7551/mitpress/2010.001.0001"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/neu.480250304"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1469-7793.1998.237bu.x"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0896-6273(00)80026-4"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/32448"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.275.5307.1805"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.89.10.4363"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/373155a0"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/41267"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1023/A:1008820728122"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/BF01185422"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0896-6273(00)80027-6"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/BF00656997"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.25",
+    "unstructured": "Hebb DO (1949) The organization of behavior. (Wiley, New York)."
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/BF02414907"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/43119"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/376033a0"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1085/jgp.92.2.145"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1146/annurev.ne.19.030196.001121"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.31",
+    "doi-asserted-by": "crossref",
+    "first-page": "85",
+    "DOI": "10.3758/BF03333113",
+    "article-title": "A neuronal model of classical conditioning.",
+    "volume": "16",
+    "author": "Klopf",
+    "year": "1988",
+    "journal-title": "Psychobiology"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0306-4522(83)90010-6"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1146/annurev.ne.18.030195.001535"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.86.23.9574"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.35",
+    "doi-asserted-by": "crossref",
+    "first-page": "1475",
+    "DOI": "10.1097/00001756-199704140-00030",
+    "article-title": "Alpha isoform of calcium-calmodulin dependent protein kinase II (CAM II kinase-alpha) restricted to excitatory synapses in the CA1 region of rat hippocampus.",
+    "volume": "8",
+    "author": "Liu",
+    "year": "1997",
+    "journal-title": "NeuroReport"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.93.14.7332"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.279.5355.1368"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1113/jphysiol.1995.sp020862"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.275.5297.209"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.40",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.7770778"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.41",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0166-2236(93)90197-T"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0896-6273(92)90227-5"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.275.5297.213"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.44",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0896-6273(00)80269-X"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.45",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.94.16.8918"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.46",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0896-6273(92)90248-C"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.47",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0896-6273(00)80081-1"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.48",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/377115a0"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.49",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0165-0270(91)90017-T"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.50",
+    "unstructured": "Rieke F Warland D de Ruyter van Steveninck R Bialek W (1997) Spikes: exploring the neural code. (MIT, Cambridge, MA)."
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.51",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0959-4388(91)90018-3"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.52",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.95.6.3245"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.53",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1073/pnas.70.4.997"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.54",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0960-9822(00)00153-6"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.55",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1037/0033-295X.88.2.135"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.56",
+    "doi-asserted-by": "crossref",
+    "first-page": "187",
+    "DOI": "10.1007/BF00341933",
+    "article-title": "Simple neural models of classical conditioning.",
+    "volume": "55",
+    "author": "Tesauro",
+    "year": "1986",
+    "journal-title": "Biol Cybern"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.57",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0896-6273(00)80141-5"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.58",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/syn.890180206"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.59",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/375682a0"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.60",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/25665"
+   },
+   {
+    "key": "2023041302403680000_18.24.10464.61",
+    "doi-asserted-by": "crossref",
+    "first-page": "191",
+    "DOI": "10.1111/j.1749-6632.1991.tb36492.x",
+    "article-title": "Presynaptic calcium in transmitter release and posttetanic potentiation.",
+    "volume": "635",
+    "author": "Zucker",
+    "year": "1991",
+    "journal-title": "Ann NY Acad Sci"
+   }
+  ],
+  "container-title": [
+   "The Journal of Neuroscience"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://syndication.highwire.org/content/doi/10.1523/JNEUROSCI.18-24-10464.1998",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     13
+    ]
+   ],
+   "date-time": "2023-04-13T08:25:57Z",
+   "timestamp": 1681374357000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.jneurosci.org/lookup/doi/10.1523/JNEUROSCI.18-24-10464.1998"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1998,
+     12,
+     15
+    ]
+   ]
+  },
+  "references-count": 61,
+  "journal-issue": {
+   "issue": "24",
+   "published-online": {
+    "date-parts": [
+     [
+      1998,
+      12,
+      15
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      1998,
+      12,
+      15
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1523/JNEUROSCI.18-24-10464.1998"
+  ],
+  "URL": "https://doi.org/10.1523/jneurosci.18-24-10464.1998",
+  "relation": {},
+  "ISSN": [
+   "0270-6474",
+   "1529-2401"
+  ],
+  "issn-type": [
+   {
+    "value": "0270-6474",
+    "type": "print"
+   },
+   {
+    "value": "1529-2401",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1998,
+     12,
+     15
+    ]
+   ]
+  }
+ }
+}

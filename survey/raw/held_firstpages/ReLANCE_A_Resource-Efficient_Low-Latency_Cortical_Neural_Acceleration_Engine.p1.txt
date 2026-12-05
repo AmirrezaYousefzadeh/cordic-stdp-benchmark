@@ -1,0 +1,89 @@
+IEEE TRANSACTIONS ON VERY LARGE SCALE INTEGRATION (VLSI) SYSTEMS, VOL. 34, NO. 6, JUNE 2026                                                            2025
+
+
+
+                       ReLANCE: A Resource-Efficient Low-Latency Cortical
+                                 Neural Acceleration Engine
+  Sonu Kumar , Arjun S. Nair , Bhawna Chaudhary , Mukul Lokhande , and Santosh Kumar Vishvakarma
+
+
+    Abstract—This brief presents a cortical neural pool (CNP) archi-
+tecture incorporating a high-speed, resource-efficient CORDIC-based
+Hodgkin–Huxley (RCHH) neuron. The design employs modular CORDIC
+stages with a latency–area tradeoff and introduces a constraint-aware
+modular parallelism (CAMP) scheme with precision and stability han-
+dling. The FPGA implementation achieves 24.5% lower LUT utilization
+and 35.2% faster execution than prior designs while reducing normalized
+root-mean-square error (NRMSE) by 70%. The CNP engine provides
+2.85× higher throughput (12.69 GOPS) than a functionally equivalent
+CORDIC-based DNN accelerator with only 0.35% accuracy degradation
+on MNIST. These results demonstrate a biologically accurate, resource-
+efficient cortical neural acceleration engine (NCE) that employs modular
+CORDIC stages with a latency–area tradeoff, making it suitable for
+resource-constrained edge-AI systems. The implementation is publicly
+available at https://github.com/mukullokhande99/CNP RCHH
+   Index Terms—CORDIC algorithm, FPGA accelerators,
+Hodgkin–Huxley (H&H) neuron, neuromorphic hardware, spik-
+ing neural networks (SNNs).
+                                                                                Fig. 1. SNN applications for resource-constrained wearables [6].
+                         I. I NTRODUCTION
+                                                                                (H&H) [9], [11], and Izhikevich [12], for spiking implementations.
+   Artificial intelligence (AI) has become an essential component of
+                                                                                Various design techniques such as CORDIC-based base-2 function
+modern sensory computing systems. Deep neural networks (DNNs)
+                                                                                evaluation [10], [12], multiplier-less computation, piecewise linear
+enable many daily applications; however, their deployment is limited
+                                                                                (PWL) approximation, and ROM-based implementations have been
+by high computational complexity and large hardware resource
+                                                                                proposed to improve hardware efficiency. These approaches enable
+requirements [1], [2], [3]. Further, heavy data dependency results
+                                                                                low-power inference with high parallel throughput while maintaining
+in high power consumption and latency, making real-time event-
+                                                                                comparable detection accuracy. However, a systematic evaluation of
+driven operation difficult at the edge [4], [5]. Spiking neural networks
+                                                                                SNN topology and its comparison with the DNN counterpart in terms
+(SNNs) provide a promising alternative through event-driven spike-
+                                                                                of FPGA resource utilization and real-time application performance
+based processing similar to biological neurons, leading to reduced
+                                                                                remains limited. Therefore, this work evaluates SNN architectures,
+computation and memory access [6], [7]. However, efficient imple-
+                                                                                compares them with equivalent DNN models, and analyses their real-
+mentation on resource-constrained platforms (Fig. 1) such as smart
+                                                                                time hardware utilization and application-level performance.
+wearables requires careful hardware–software co-design. The grow-
+                                                                                   The major contributions of this brief are as follows.
+ing scale of AI models further motivates edge-AI solutions. For
+example, the ViT-G model [8] requires 2.86 GMACs per inference                     1) Resource-Efficient CORDIC-Enhanced HH Neuron (RCHH): A
+for ImageNet (224 × 224 × 3) inputs and contains 184 B parameters,                    CORDIC-based H&H neuron with optimized stage allocation
+highlighting the need for low-power, low-latency, and area-efficient                  and constraint-aware scheduling for rate computation is pro-
+near-sensor architectures for quantised inference.                                    posed. The design achieves 24.5% LUT reduction and 35.2%
+   Several prior works [9], [10], [11] have explored neuromorphic                     speed improvement on an Xilinx VC707 FPGA, compared to
+hardware accelerators implemented on ASICs and FPGAs under                            the iterative CORDIC H&H implementation [9], while reduc-
+resource constraints. These studies investigated different neuron mod-                ing normalized root-mean-square error (NRMSE) by 70%.
+els, including leaky integrate-and-fire (LIF) [8], Hodgkin–Huxley                  2) Cortical Neural Pool Architecture: The RCHH neuron is
+                                                                                      extended to a modular CNP with precision- and stability-aware
+  Received 19 October 2025; revised 26 January 2026 and 23 February                   control. The controller overlaps high-latency division opera-
+2026; accepted 30 March 2026. Date of publication 8 April 2026; date                  tions with low-latency exponential computations and performs
+of current version 1 June 2026. This work was supported by the Special                concurrent state updates, improving hardware utilization and
+Manpower Development Program for Chip to Start-Up (SMDP-C2S), Ministry                eliminating neuron-update stalls.
+of Electronics and Information Technology (MeitY), Government of India,            3) DNN Comparison and System-Level Evaluation: A 64-neuron
+under Grant EE-9/2/21 - R&DE. The work of Sonu Kumar and Santosh                      CNP is implemented and compared with a functionally equiv-
+Kumar Vishvakarma was supported by the Department of Science and                      alent CORDIC-based DNN accelerator [13]. The proposed
+Technology (DST), Government of India, for the INSPIRE Ph.D. Fellowship.              system achieves 2.85× higher throughput (12.69 GOPS) with
+(Arjun S. Nair and Bhawna Chaudhary contributed equally to this work.)
+                                                                                      only 0.35% accuracy degradation on MNIST. The scalability of
+(Corresponding author: Santosh Kumar Vishvakarma.)
+  Sonu Kumar and Santosh Kumar Vishvakarma are with the Centre for                    SNN models to 1024 neurons and beyond is discussed, and the
+Advanced Electronics, Indian Institute of Technology (IIT) Indore, Indore             implementation is released as open source: https://github.com/
+453552, India (e-mail: skvishvakarma@iiti.ac.in).                                     mukullokhande99/CNP RCHH
+  Arjun S. Nair and Bhawna Chaudhary are with the NSDCS Research Group,
+Department of Electrical Engineering, IIT Indore, Indore 453552, India.                    II. P ROPOSED R E LANCE A RCHITECTURE
+  Mukul Lokhande was with the NSDCS Research Group, Department of
+Electrical Engineering, IIT Indore, Indore 453552, India. He is now with           ReLANCE revisits classical CORDIC architectures using a
+Qualcomm Technologies Inc., Bengaluru 560066, India.                            spiking-inspired processing paradigm to enable efficient, low-latency
+  Digital Object Identifier 10.1109/TVLSI.2026.3680055                          AI acceleration for edge workloads. The proposed RCHH neuron
+             1063-8210 © 2026 IEEE. All rights reserved, including rights for text and data mining, and training of artificial intelligence and
+                       similar technologies. Personal use is permitted, but republication/redistribution requires IEEE permission.
+                                     See https://www.ieee.org/publications/rights/index.html for more information.
+         Authorized licensed use limited to: TU Wien Bibliothek. Downloaded on October 04,2026 at 10:00:01 UTC from IEEE Xplore. Restrictions apply.
+

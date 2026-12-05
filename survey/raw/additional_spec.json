@@ -1,0 +1,262 @@
+[
+ {
+  "key": "beuler2009dataflow",
+  "doi": "10.3389/conf.neuro.11.2009.08.109",
+  "overrides": {},
+  "note": "verified: crossref; conference abstract"
+ },
+ {
+  "key": "zhang2009neuroprocessor",
+  "doi": "10.1109/fpl.2009.5272558",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "bonabi2012hodgkin",
+  "doi": "10.5220/0004152605220528",
+  "overrides": {
+   "author": "Bonabi, Safa Yaghini and Asgharian, Hassan and Bakhtiari, Reyhaneh and Safari, Saeed and Ahmadabadi, Majid Nili",
+   "publisher": "SciTePress"
+  },
+  "note": "verified: crossref (title, proceedings, pages, year); authors from OpenAlex (the Crossref record lists none)"
+ },
+ {
+  "key": "bonabi2012cortical",
+  "doi": "10.1007/978-3-642-34475-6_30",
+  "overrides": {
+   "_type": "incollection",
+   "booktitle": "Neural Information Processing ({ICONIP} 2012)",
+   "series": "Lecture Notes in Computer Science"
+  },
+  "note": "verified: crossref"
+ },
+ {
+  "key": "beuler2017huber",
+  "doi": "10.5220/0006499102470254",
+  "overrides": {
+   "publisher": "SciTePress"
+  },
+  "note": "verified: crossref"
+ },
+ {
+  "key": "elnabawy2018izhikevich",
+  "doi": "10.1109/newcas.2018.8585485",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "khoyratee2018realtime",
+  "doi": "10.5954/icarob.2018.os9-3",
+  "overrides": {
+   "_type": "inproceedings",
+   "booktitle": "Proceedings of International Conference on Artificial Life and Robotics"
+  },
+  "note": "verified: crossref"
+ },
+ {
+  "key": "heidarpur2020astrocyte",
+  "doi": "10.1109/tbcas.2019.2953631",
+  "overrides": {
+   "title": "{CORDIC}-Astrocyte: Tripartite Glutamate-{IP3}-{Ca$^{2+}$} Interaction Dynamics on {FPGA}"
+  },
+  "note": "verified: crossref"
+ },
+ {
+  "key": "heidarpur2020cordic",
+  "doi": "10.1109/iscas45731.2020.9180463",
+  "overrides": {},
+  "note": "verified: crossref; one-page conference presentation of the journal paper heidarpur2019cordic"
+ },
+ {
+  "key": "peng2021izhikevich",
+  "doi": "10.1109/newcas50681.2021.9462786",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "li2021adex",
+  "doi": "10.1109/icta53157.2021.9661975",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "seyedbarhagh2021calcium",
+  "doi": "10.1109/mwscas47672.2021.9531702",
+  "overrides": {
+   "title": "Digital Realization of {Ca$^{2+}$} Oscillation With Impact of Amyloid-$\\beta$"
+  },
+  "note": "verified: crossref"
+ },
+ {
+  "key": "leigh2022morris",
+  "doi": "10.1109/tcsii.2022.3187623",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "seyedbarhagh2022cadex",
+  "doi": "10.1109/icecs202256217.2022.9970933",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "vakil2022hyperbolic",
+  "doi": "10.1109/csci58124.2022.00080",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "leigh2023hodgkin",
+  "doi": "10.1109/tvlsi.2023.3296057",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "haghiri2024fitzhugh",
+  "doi": "10.1109/tetci.2023.3300176",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "guo2024dualmode",
+  "doi": "10.1109/tencon61640.2024.10902968",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "majidifar2025fitzhugh",
+  "doi": "10.1109/tcsi.2024.3503421",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "ghanbarpour2024wilson",
+  "doi": "10.1109/access.2024.3417613",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "leigh2025hindmarsh",
+  "doi": "10.1109/mwscas53549.2025.11244595",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "nadiri2025fitzhugh",
+  "doi": "10.1371/journal.pone.0327595",
+  "overrides": {},
+  "note": "verified: crossref (pages = article number)"
+ },
+ {
+  "key": "andabili2025izhikevich",
+  "doi": "10.1038/s41598-025-01876-5",
+  "overrides": {},
+  "note": "verified: crossref (pages = article number)"
+ },
+ {
+  "key": "wang2027anesthesia",
+  "doi": "10.1016/j.vlsi.2026.102921",
+  "overrides": {},
+  "note": "verified: crossref (pages = article number; issue dated January 2027, online in 2026)"
+ },
+ {
+  "key": "shen2026adex",
+  "doi": "10.1109/tcsi.2026.3736430",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "roy2026fitzhugh",
+  "doi": "10.1109/mpcon69668.2026.11509024",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "luyen2026izhikevich",
+  "doi": "10.1109/access.2026.3662681",
+  "overrides": {},
+  "note": "verified: crossref"
+ },
+ {
+  "key": "chen2026izhikevich",
+  "doi": "10.1016/j.ijepes.2026.112106",
+  "overrides": {},
+  "note": "verified: crossref (pages = article number)"
+ },
+ {
+  "key": "majidifar2026rulkov",
+  "doi": "10.1016/j.rineng.2026.111810",
+  "overrides": {},
+  "note": "verified: crossref (pages = article number)"
+ },
+ {
+  "key": "tiwari2015sigmoid",
+  "doi": "10.1016/j.micpro.2015.05.012",
+  "overrides": {},
+  "note": "verified: crossref; adjacent field (non-spiking neural network), not part of the surveyed set",
+  "group": "adjacent"
+ },
+ {
+  "key": "raut2021recon",
+  "doi": "10.1109/ojcas.2020.3042743",
+  "overrides": {},
+  "note": "verified: crossref; adjacent field (non-spiking neural network), not part of the surveyed set",
+  "group": "adjacent"
+ },
+ {
+  "key": "raut2020configurable",
+  "doi": "10.1109/isvlsi49217.2020.00024",
+  "overrides": {},
+  "note": "verified: crossref; adjacent field (non-spiking neural network), not part of the surveyed set",
+  "group": "adjacent"
+ },
+ {
+  "key": "chen2020sigmoid",
+  "doi": "10.1109/iscas45731.2020.9180864",
+  "overrides": {},
+  "note": "verified: crossref; adjacent field (non-spiking neural network), not part of the surveyed set",
+  "group": "adjacent"
+ },
+ {
+  "key": "kagalkar2020softmax",
+  "doi": "10.1109/vdat50263.2020.9190498",
+  "overrides": {},
+  "note": "verified: crossref; adjacent field (non-spiking neural network), not part of the surveyed set",
+  "group": "adjacent"
+ },
+ {
+  "key": "raut2023scalable",
+  "doi": "10.1145/3596220",
+  "overrides": {},
+  "note": "verified: crossref; adjacent field (non-spiking neural network), not part of the surveyed set",
+  "group": "adjacent"
+ },
+ {
+  "key": "mohamed2023lstm",
+  "doi": "10.1109/tc.2023.3268400",
+  "overrides": {},
+  "note": "verified: crossref; adjacent field (non-spiking neural network), not part of the surveyed set",
+  "group": "adjacent"
+ },
+ {
+  "key": "chang2023serial",
+  "doi": "10.23919/date56975.2023.10136960",
+  "overrides": {},
+  "note": "verified: crossref; adjacent field (non-spiking neural network), not part of the surveyed set",
+  "group": "adjacent"
+ },
+ {
+  "key": "shen2025rnn",
+  "doi": "10.1109/tai.2024.3474648",
+  "overrides": {},
+  "note": "verified: crossref; adjacent field (non-spiking neural network), not part of the surveyed set",
+  "group": "adjacent"
+ },
+ {
+  "key": "aggarwal2012exponent",
+  "doi": "10.1080/00207217.2012.669892",
+  "overrides": {},
+  "note": "verified: crossref; adjacent field (non-spiking neural network), not part of the surveyed set",
+  "group": "adjacent"
+ }
+]

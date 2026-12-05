@@ -5,7 +5,12 @@ results/rtl/verify.json. Exit status 1 on any mismatch, compile error, lint warn
 
 Called by tb/run_all.sh after rtl/gen_units.py. Light: about a minute on one core, one process at a time.
 Build products (compiled simulations, logs) go to $RTL_BUILD_DIR, or to a temporary directory that is removed.
+
+Options: --manifest FILE (default rtl/gen/manifest.json) and --out DIR (default results/rtl) select another unit
+set; tb/run_all2.sh uses them for the final set (rtl/gen2/manifest.json -> results/rtl2). --only NAME ... runs a
+subset (no report is written then).
 """
+import argparse
 import datetime
 import json
 import os
@@ -35,20 +40,32 @@ def tool_versions():
     return dict(icarus=iv, verilator=vl)
 
 
-def defines(ent, vec):
-    d = ["-DDUT=%s" % ent["name"], "-DFO=%d" % ent["fo"], '-DVEC="%s"' % vec]
+def tb_of(ent):
+    """The testbench of a module: by protocol, unless the manifest names one (tb_iterv: data-dependent latency)."""
+    return ent.get("tb") or TB[ent["protocol"]]
+
+
+def defines(ent, vec, stepvec=None):
+    d = ["-DDUT=%s" % ent["name"], '-DVEC="%s"' % vec]
     if ent["protocol"] == "trace":
-        d += ["-DW=%d" % ent["W"], "-DNV=%d" % ent["n_vec"]]
+        d += ["-DFO=%d" % ent["fo"], "-DW=%d" % ent["W"], "-DNV=%d" % ent["n_vec"]]
     else:
-        d += ["-DNB=%d" % ent["NB"], "-DLAT=%d" % ent["latency"], "-DNV=%d" % ent["n_vec"]]
+        # the testbenches' y bus is FO + 1 bits wide: the output bus width YB of the manifest when it has one
+        d += ["-DFO=%d" % (ent.get("YB", ent["fo"] + 1) - 1), "-DNB=%d" % ent["NB"], "-DNV=%d" % ent["n_vec"]]
+        if tb_of(ent) == "tb_iterv":
+            d += ['-DSTEPVEC="%s"' % (stepvec or os.path.join(ROOT, ent["vec_steps"])),
+                  "-DSB=%d" % max(1, int(ent["steps_max_all"]).bit_length() + 1),
+                  "-DLOVH=%d" % ent["latency_overhead"]]
+        else:
+            d += ["-DLAT=%d" % ent["latency"]]
     return d
 
 
-def simulate(ent, build, vec):
+def simulate(ent, build, vec, stepvec=None):
     """Compile and run one module; returns (passed, summary line, full log)."""
-    tb = TB[ent["protocol"]]
+    tb = tb_of(ent)
     out = os.path.join(build, ent["name"] + ".vvp")
-    comp = run([IVERILOG, "-g2005", "-Wall", "-Wno-timescale", "-s", tb, "-o", out] + defines(ent, vec)
+    comp = run([IVERILOG, "-g2005", "-Wall", "-Wno-timescale", "-s", tb, "-o", out] + defines(ent, vec, stepvec)
                + [os.path.join(ROOT, "tb", tb + ".v"), os.path.join(ROOT, ent["file"])])
     log = "$ iverilog ...\n" + comp.stdout + comp.stderr
     if comp.returncode != 0:
@@ -76,17 +93,21 @@ def lint(ent):
     return (r.returncode == 0 and not other), len(notes), other
 
 
-def mutate(ent, build):
-    """Flip the least significant bit of one expected value; the testbench must then fail."""
-    with open(os.path.join(ROOT, ent["vec"])) as fh:
+def mutate(ent, build, steps=False):
+    """Flip the least significant bit of one expected value; the testbench must then fail. steps=True: add one to
+    one expected step count (latency) instead, with the expected values untouched."""
+    with open(os.path.join(ROOT, ent["vec_steps" if steps else "vec"])) as fh:
         lines = fh.read().split()
     k = len(lines) // 3
     width = len(lines[k])
-    lines[k] = "%0*x" % (width, int(lines[k], 16) ^ 1)
-    path = os.path.join(build, ent["name"] + "_mutant.hex")
+    lines[k] = "%0*x" % (width, (int(lines[k], 16) + 1) if steps else (int(lines[k], 16) ^ 1))
+    path = os.path.join(build, ent["name"] + ("_mutant_steps.hex" if steps else "_mutant.hex"))
     with open(path, "w") as fh:
         fh.write("\n".join(lines) + "\n")
-    passed, summary, _ = simulate(ent, build, path)
+    if steps:
+        passed, summary, _ = simulate(ent, build, os.path.join(ROOT, ent["vec"]), path)
+    else:
+        passed, summary, _ = simulate(ent, build, path)
     return not passed, summary
 
 
@@ -100,11 +121,33 @@ def params_text(ent):
         return "F=%d, g=%d, W=%d" % (p["frac_bits"], p["guard"], p["W"])
     if ent["method"] == "B2":
         return "k=%d, g=%d, W=%d, %s" % (p["k"], p["guard"], p["W"], p["rounding"])
+    if ent["method"] == "C2":
+        return "g=%d, stop_bits=%d, W=%d" % (p["guard"], p["stop_bits"], p["W"])
+    if ent["method"] == "C3":
+        return "g=%d, W=%d, b=%d" % (p["guard"], p["W"], p["b"]) + (
+            ", csd_terms=%d" % p["csd_terms"] if p["csd_terms"] is not None else "") + (
+            ", tail_bits=%d" % p["tail_bits"] if p["tail_bits"] else "")
+    if ent["method"] == "MUL":
+        return "X %d bits, e %d bits" % (ent["fo"] + p["int_bits"], ent["fo"] + 1)
     return "-"
 
 
+def latency_text(ent):
+    if ent.get("variable_latency"):
+        return "steps + %d: %d .. %d, avg %.2f" % (ent["latency_overhead"], ent["latency_min"], ent["latency_max"],
+                                                  ent["latency_avg"])
+    return "%d" % ent["latency"]
+
+
 def main():
-    man = json.load(open(os.path.join(ROOT, "rtl", "gen", "manifest.json")))
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--manifest", default=os.path.join(ROOT, "rtl", "gen", "manifest.json"))
+    ap.add_argument("--out", default=os.path.join(ROOT, "results", "rtl"))
+    ap.add_argument("--only", nargs="*", help="simulate only these modules (substring match); no report is written")
+    args = ap.parse_args()
+    man = json.load(open(args.manifest))
+    if args.only:
+        man["modules"] = [e for e in man["modules"] if any(o in e["name"] for o in args.only)]
     versions = tool_versions()
     build = os.environ.get("RTL_BUILD_DIR")
     tmp = None
@@ -129,25 +172,46 @@ def main():
                              summary=summary, lint=("clean (%d)" % lnotes) if lok else "FAIL (%d)" % len(lmsgs),
                              n_vec=ent["n_vec"], n_domain=ent["n_domain"], latency=ent["latency"],
                              max_err=ent["max_err_domain"], protocol=ent["protocol"]))
+            if man.get("set") == "final":
+                rows[-1].update(latency_text=latency_text(ent), probe_only=ent["probe_only"], tb=tb_of(ent),
+                                notes=ent.get("notes", ""))
+                if ent.get("variable_latency"):       # the latencies the testbench saw: phases A and B together
+                    f = dict(kv.split("=") for kv in summary.split() if "=" in kv)
+                    if ok and (int(f["min"]) != ent["steps_min_all"] + ent["latency_overhead"]
+                               or int(f["max"]) != ent["latency"]
+                               or int(f["sum"]) != 2 * (ent["steps_sum_all"] + ent["n_vec"] * ent["latency_overhead"])):
+                        ok, status = False, "FAIL"
+                        rows[-1].update(sim="FAIL", summary=summary + " (latency totals differ from the manifest)")
+                        print("%-36s FAIL latency totals differ from the manifest: %s" % (ent["name"], summary))
+                        fails += 1
         # mutation self-test: one module per testbench must fail on a corrupted vector
         mut = []
-        for proto in ("pipe", "iter", "trace"):
-            ent = next(e for e in man["modules"] if e["protocol"] == proto)
-            caught, summary = mutate(ent, build)
-            mut.append(dict(tb=TB[proto], module=ent["name"], caught=caught, summary=summary))
-            print("self-test %-8s on %-32s %s (%s)" % (TB[proto], ent["name"], "caught" if caught else "MISSED",
-                                                       summary))
-            fails += not caught
+        for tbn in ("tb_pipe", "tb_iter", "tb_trace", "tb_iterv"):
+            ent = next((e for e in man["modules"] if tb_of(e) == tbn), None)
+            if ent is None:                          # batch 1 has no tb_iterv module; --only may leave none
+                continue
+            for steps in ((False, True) if tbn == "tb_iterv" else (False,)):
+                caught, summary = mutate(ent, build, steps)
+                what = tbn + (" (one step count + 1)" if steps else "")
+                mut.append(dict(tb=what, module=ent["name"], caught=caught, summary=summary))
+                print("self-test %-8s on %-32s %s (%s)" % (what, ent["name"], "caught" if caught else "MISSED",
+                                                           summary))
+                fails += not caught
     finally:
         if tmp:
             shutil.rmtree(tmp, ignore_errors=True)
-    write_report(man, rows, mut, versions, fails)
+    if args.only:
+        print("%d modules, %d failures (subset: no report written)" % (len(rows), fails))
+        sys.exit(1 if fails else 0)
+    if man.get("set") == "final":
+        write_report_final(man, rows, mut, versions, fails, args.out, os.path.relpath(args.manifest, ROOT))
+    else:
+        write_report(man, rows, mut, versions, fails, args.out)
     print("%d modules, %d failures" % (len(rows), fails))
     sys.exit(1 if fails else 0)
 
 
-def write_report(man, rows, mut, versions, fails):
-    out = os.path.join(ROOT, "results", "rtl")
+def write_report(man, rows, mut, versions, fails, out):
     os.makedirs(out, exist_ok=True)
     stamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
     with open(os.path.join(out, "verify.json"), "w") as fh:
@@ -204,6 +268,75 @@ def write_report(man, rows, mut, versions, fails):
     L.append("For `shiftdecay` the vectors are cycles of the trace (set/decay/hold), 'domain' is the number of "
              "steps t = 0 .. ceil((Fo+2) ln2 / c_eff) (the R1 domain with the unit's own c_eff), and the latency "
              "is that of one trace update.")
+    if man.get("warnings"):
+        L.append("")
+        L.append("Generator warnings: " + "; ".join(man["warnings"]))
+    with open(os.path.join(out, "VERIFY.md"), "w") as fh:
+        fh.write("\n".join(L) + "\n")
+
+
+def write_report_final(man, rows, mut, versions, fails, out, manifest):
+    """VERIFY.md and verify.json of the final unit set (rtl/gen2)."""
+    os.makedirs(out, exist_ok=True)
+    stamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
+    with open(os.path.join(out, "verify.json"), "w") as fh:
+        json.dump(dict(date=stamp, tools=versions, model_sha256=man["model_sha256"], manifest=manifest, modules=rows,
+                       self_test=mut, failures=fails), fh, indent=1)
+    gen = os.path.dirname(manifest)
+    L = ["# RTL verification of the final unit set (`%s`)" % gen, ""]
+    L.append("Generated by `tb/run_all2.sh` (`tb/run_sims.py --manifest %s`) on %s. Overall: **%s** (%d modules, "
+             "%d failures)." % (manifest, stamp, "PASS" if fails == 0 else "FAIL", len(rows), fails))
+    L.append("")
+    L.append("- RTL: `%s/*.v` from `rtl/gen_units.py --set final`; golden models `model/exp_units.py` (sha256 `%s`) "
+             "and `model/trace_mul.py` (sha256 `%s`); roles, input domains and unit settings from `model/sizing.py` "
+             "(sha256 `%s`)." % (gen, man["model_sha256"][:16], man["trace_mul_sha256"][:16],
+                                 man["sizing_sha256"][:16]))
+    L.append("- Tools: %s; %s (lint `--lint-only -Wall`)." % (versions["icarus"], versions["verilator"]))
+    L.append("- Lint: 'clean (n)' means no Verilator message except n notes 'Bits of signal are not used' "
+             "(product bits below the binary point and rounding LSBs, discarded on purpose); any other message "
+             "fails the run.")
+    L.append("- Every module is simulated through its real handshake against vectors computed by the golden model "
+             "(`tb/vec2/<module>.hex`), bit-exact (4-state compare) on every result, every cycle checked. Each "
+             "vector is applied twice (in order and back to back, then permuted with random idle cycles), so "
+             "'results' = 2 x vectors.")
+    L.append("  - `tb/tb_pipe.v` (single-cycle and unrolled units, `tracemul`): out_valid exactly `latency` cycles "
+             "after in_valid, y on every valid output, y held otherwise.")
+    L.append("  - `tb/tb_iter.v` (iterative units with a fixed latency): busy = 1 and done = 0 until the stated "
+             "latency, then done = 1 for one cycle with busy = 0 and the right y; y held; start pulses while busy "
+             "ignored.")
+    L.append("  - `tb/tb_iterv.v` (`recode_iter`, data-dependent latency): the same protocol, with the latency of "
+             "every operation required to be exactly (the model's step count of that input, "
+             "`tb/vec2/<module>.steps.hex` from `recode_exp(..., return_iters=True)`) + 1. The runner also "
+             "compares the smallest, largest and summed latency that the testbench saw with the manifest.")
+    L.append("  - `tb/tb_trace.v` (`shiftdecay`): the testbench holds the trace and writes y_new back every cycle: "
+             "set, decay along the whole trajectory down to 0 and beyond, then random set/decay/hold cycles.")
+    L.append("- Vectors and exactness domains: r1 and r3, every code of the input bus (for r1 the bus is wider "
+             "than the role's domain 0 .. ceil((Fo+2) ln2 / c), whose size is the column 'domain'; the model "
+             "defines every code). r2: the weight codes 0 .. 256 (257 .. 511 cannot occur; outputs unspecified). "
+             "`tracemul`: n = {X, e} with e = 0 .. 2^Fo (larger e are not exponential codes; outputs "
+             "unspecified): every pair at Fo = 4, corners and a random sample at Fo = 8.")
+    L.append("- Latency in clock cycles from the inputs (or start) to the result (out_valid, or done). "
+             "`recode_iter`: steps + 1, shown as minimum .. maximum and the average over the role's domain "
+             "(every code equally likely).")
+    L.append("- max |err|: the model's error against `ref_exp` over the role's domain (the RTL equals the model). "
+             "`tracemul` is an exactly rounded product (0).")
+    L.append("- Mutation self-test (a testbench must fail when one expected value is changed): " +
+             "; ".join("%s on `%s`: %s" % (m["tb"], m["module"], "caught" if m["caught"] else "**missed**")
+                       for m in mut) + ".")
+    L.append("")
+    L.append("| module | method, form | role | Fo | parameters | sim | vectors (domain) | results | latency "
+             "(cycles) | lint | max \\|err\\| |")
+    L.append("|---|---|---|---|---|---|---|---|---|---|---|")
+    for r in rows:
+        res = r["summary"].split("results_checked=")[1].split()[0] if "results_checked=" in r["summary"] else "-"
+        L.append("| `%s`%s | %s %s | %s | %d | %s | %s | %d (%d) | %s | %s | %s | %d |"
+                 % (r["name"], " (probe only)" if r["probe_only"] else "", r["method"], r["form"], r["role"].upper(),
+                    r["fo"], r["params"], r["sim"], r["n_vec"], r["n_domain"], res, r["latency_text"], r["lint"],
+                    r["max_err"]))
+    L.append("")
+    L.append("For `shiftdecay` the vectors are cycles of the trace (set/decay/hold), 'domain' is the number of "
+             "steps t = 0 .. ceil((Fo+2) ln2 / c_eff), and max |err| is against e^(-t c_eff), c_eff = -ln(1 - 2^-k). "
+             "'probe only': generated and verified, not meant for hardening.")
     if man.get("warnings"):
         L.append("")
         L.append("Generator warnings: " + "; ".join(man["warnings"]))

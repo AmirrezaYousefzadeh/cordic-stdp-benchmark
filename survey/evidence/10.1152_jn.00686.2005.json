@@ -1,0 +1,308 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     28
+    ]
+   ],
+   "date-time": "2026-11-28T02:27:40Z",
+   "timestamp": 1795832860668,
+   "version": "4.11.3"
+  },
+  "reference-count": 29,
+  "publisher": "American Physiological Society",
+  "issue": "5",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Neurophysiology"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2005,
+     11
+    ]
+   ]
+  },
+  "abstract": "<jats:p>We introduce a two-dimensional integrate-and-fire model that combines an exponential spike mechanism with an adaptation equation, based on recent theoretical findings. We describe a systematic method to estimate its parameters with simple electrophysiological protocols (current-clamp injection of pulses and ramps) and apply it to a detailed conductance-based model of a regular spiking neuron. Our simple model predicts correctly the timing of 96% of the spikes (±2 ms) of the detailed model in response to injection of noisy synaptic conductances. The model is especially reliable in high-conductance states, typical of cortical activity in vivo, in which intrinsic conductances were found to have a reduced role in shaping spike trains. These results are promising because this simple model has enough expressive power to reproduce qualitatively several electrophysiological classes described in vitro.</jats:p>",
+  "DOI": "10.1152/jn.00686.2005",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2005,
+     7,
+     13
+    ]
+   ],
+   "date-time": "2005-07-13T20:33:52Z",
+   "timestamp": 1121286832000
+  },
+  "page": "3637-3642",
+  "source": "Crossref",
+  "is-referenced-by-count": 1236,
+  "title": [
+   "Adaptive Exponential Integrate-and-Fire Model as an Effective Description of Neuronal Activity"
+  ],
+  "prefix": "10.1152",
+  "volume": "94",
+  "author": [
+   {
+    "given": "Romain",
+    "family": "Brette",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wulfram",
+    "family": "Gerstner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "24",
+  "reference": [
+   {
+    "key": "R1",
+    "unstructured": "Bower JM\n                      and Beeman D.\n                      The Book of GENESIS: Exploring Realistic Neural Models With the GEneral NEural SImulation System.\n                      New York: TELOS, Springer-Verlag, 1997."
+   },
+   {
+    "key": "R2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/089976603762552924"
+   },
+   {
+    "key": "R3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1152/jn.1998.79.2.999"
+   },
+   {
+    "key": "R4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0306-4522(01)00344-X"
+   },
+   {
+    "key": "R5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nrn1198"
+   },
+   {
+    "key": "R6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/neco.1996.8.5.979"
+   },
+   {
+    "key": "R7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1523/JNEUROSCI.23-37-11628.2003"
+   },
+   {
+    "key": "R8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1523/JNEUROSCI.21-14-05229.2001"
+   },
+   {
+    "key": "R9",
+    "unstructured": "Hille B\n                      .\n                      Ion Channels of Excitable Membranes.\n                      Sinauer Associates, Sunderland, MA, 2001."
+   },
+   {
+    "key": "R10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/neco.1997.9.6.1179"
+   },
+   {
+    "key": "R11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1113/jphysiol.1952.sp004764"
+   },
+   {
+    "key": "R12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNN.2003.820440"
+   },
+   {
+    "key": "R13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1152/jn.00190.2004"
+   },
+   {
+    "key": "R14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0896-6273(01)00322-1"
+   },
+   {
+    "key": "R15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/neco.1997.9.5.1015"
+   },
+   {
+    "key": "R16",
+    "unstructured": "Lapicque L\n                      .\n                      Recherches quantitatives sur l’excitation électrique des nerfs traitée comme une polarisation.\n                      J Physiol Pathol Gen\n                      9\n                      : 620–635, 1907."
+   },
+   {
+    "key": "R17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1152/jn.2000.83.2.808"
+   },
+   {
+    "key": "R18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.7770778"
+   },
+   {
+    "key": "R19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/cercor/3.5.387"
+   },
+   {
+    "key": "R20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/0899766042321797"
+   },
+   {
+    "key": "R21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1152/jn.1998.79.3.1450"
+   },
+   {
+    "key": "R22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1152/jn.00641.2003"
+   },
+   {
+    "key": "R23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1152/jn.00955.2002"
+   },
+   {
+    "key": "R24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1469-7793.2001.00445.x"
+   },
+   {
+    "key": "R25",
+    "unstructured": "Segev I\n                      , Fleshman JW, and Burke RE.\n                      Compartmental model of complex neurons. In:\n                      Methods in Neuronal Modeling,\n                      edited by Koch C and Segev I. Cambridge: MIT Press, 1989, p. 63–96."
+   },
+   {
+    "key": "R26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0166-2236(93)90004-6"
+   },
+   {
+    "key": "R27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0006-3495(67)86574-3"
+   },
+   {
+    "key": "R28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nrn1325"
+   },
+   {
+    "key": "R29",
+    "unstructured": "Tuckwell H\n                      .\n                      Introduction to Theoretical Neurobiology, Vol. 1: Linear Cable Theory and Dendritic Structure.\n                      Cambridge: Cambridge University Press, 1988."
+   }
+  ],
+  "container-title": [
+   "Journal of Neurophysiology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.physiology.org/doi/pdf/10.1152/jn.00686.2005",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     9,
+     9
+    ]
+   ],
+   "date-time": "2019-09-09T00:55:05Z",
+   "timestamp": 1567990505000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.physiology.org/doi/10.1152/jn.00686.2005"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2005,
+     11
+    ]
+   ]
+  },
+  "references-count": 29,
+  "journal-issue": {
+   "issue": "5",
+   "published-print": {
+    "date-parts": [
+     [
+      2005,
+      11
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1152/jn.00686.2005"
+  ],
+  "URL": "https://doi.org/10.1152/jn.00686.2005",
+  "relation": {},
+  "ISSN": [
+   "0022-3077",
+   "1522-1598"
+  ],
+  "issn-type": [
+   {
+    "value": "0022-3077",
+    "type": "print"
+   },
+   {
+    "value": "1522-1598",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2005,
+     11
+    ]
+   ]
+  }
+ }
+}

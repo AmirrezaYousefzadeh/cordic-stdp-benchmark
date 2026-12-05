@@ -1,0 +1,1613 @@
+{
+ "id": "https://openalex.org/W2798690537",
+ "doi": "https://doi.org/10.1109/tbcas.2018.2880425",
+ "title": "A 0.086-mm $^2$ 12.7-pJ/SOP 64k-Synapse 256-Neuron Online-Learning Digital Spiking Neuromorphic Processor in 28nm CMOS",
+ "display_name": "A 0.086-mm $^2$ 12.7-pJ/SOP 64k-Synapse 256-Neuron Online-Learning Digital Spiking Neuromorphic Processor in 28nm CMOS",
+ "alternate_titles": [],
+ "publication_year": 2018,
+ "publication_date": "2018-01-01",
+ "publication_date_precision": "year",
+ "ids": {
+  "openalex": "https://openalex.org/W2798690537",
+  "doi": "https://doi.org/10.1109/tbcas.2018.2880425",
+  "mag": "2798690537",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/30418919",
+  "arxiv": "https://arxiv.org/abs/1804.07858"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1109/tbcas.2018.2880425",
+  "doi": "https://doi.org/10.1109/tbcas.2018.2880425",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1109/tbcas.2018.2880425",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S80299757",
+   "display_name": "IEEE Transactions on Biomedical Circuits and Systems",
+   "issn_l": "1932-4545",
+   "issn": [
+    "1932-4545",
+    "1940-9990"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "medline",
+    "norway-2",
+    "poland-140",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310319808",
+   "host_organization_name": "Institute of Electrical and Electronics Engineers",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319808"
+   ],
+   "host_organization_lineage_names": [
+    "Institute of Electrical and Electronics Engineers"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "IEEE Transactions on Biomedical Circuits and Systems",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2798690537"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "arxiv",
+  "crossref",
+  "datacite",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "green",
+  "oa_url": "https://arxiv.org/pdf/1804.07858",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5053902946",
+    "display_name": "Charlotte Frenkel",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1879-0288",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1879-0288"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I95674353",
+     "display_name": "UCLouvain",
+     "ror": "https://ror.org/02495e989",
+     "country_code": "BE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I95674353"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I99464096",
+     "display_name": "KU Leuven",
+     "ror": "https://ror.org/05f950310",
+     "country_code": "BE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99464096"
+     ]
+    }
+   ],
+   "countries": [
+    "BE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Charlotte Frenkel",
+   "raw_affiliation_strings": [
+    "ICTEAM Institute, Université catholique de Louvain, Louvain-la-Neuve, Belgium"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "ICTEAM Institute, Université catholique de Louvain, Louvain-la-Neuve, Belgium",
+     "institution_ids": [
+      "https://openalex.org/I95674353",
+      "https://openalex.org/I99464096"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Martin Lefebvre",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I95674353",
+     "display_name": "UCLouvain",
+     "ror": "https://ror.org/02495e989",
+     "country_code": "BE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I95674353"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I99464096",
+     "display_name": "KU Leuven",
+     "ror": "https://ror.org/05f950310",
+     "country_code": "BE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99464096"
+     ]
+    }
+   ],
+   "countries": [
+    "BE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Martin Lefebvre",
+   "raw_affiliation_strings": [
+    "ICTEAM Institute, Université catholique de Louvain, Louvain-la-Neuve, Belgium"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "ICTEAM Institute, Université catholique de Louvain, Louvain-la-Neuve, Belgium",
+     "institution_ids": [
+      "https://openalex.org/I95674353",
+      "https://openalex.org/I99464096"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5070230046",
+    "display_name": "Jean-Didier Legat",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7147-5124",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7147-5124"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I95674353",
+     "display_name": "UCLouvain",
+     "ror": "https://ror.org/02495e989",
+     "country_code": "BE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I95674353"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I99464096",
+     "display_name": "KU Leuven",
+     "ror": "https://ror.org/05f950310",
+     "country_code": "BE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99464096"
+     ]
+    }
+   ],
+   "countries": [
+    "BE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jean-Didier Legat",
+   "raw_affiliation_strings": [
+    "ICTEAM Institute, Université catholique de Louvain, Louvain-la-Neuve, Belgium"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "ICTEAM Institute, Université catholique de Louvain, Louvain-la-Neuve, Belgium",
+     "institution_ids": [
+      "https://openalex.org/I95674353",
+      "https://openalex.org/I99464096"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5065138463",
+    "display_name": "David Bol",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2678-1613",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2678-1613"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I95674353",
+     "display_name": "UCLouvain",
+     "ror": "https://ror.org/02495e989",
+     "country_code": "BE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I95674353"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I99464096",
+     "display_name": "KU Leuven",
+     "ror": "https://ror.org/05f950310",
+     "country_code": "BE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99464096"
+     ]
+    }
+   ],
+   "countries": [
+    "BE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "David Bol",
+   "raw_affiliation_strings": [
+    "ICTEAM Institute, Université catholique de Louvain, Louvain-la-Neuve, Belgium"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "ICTEAM Institute, Université catholique de Louvain, Louvain-la-Neuve, Belgium",
+     "institution_ids": [
+      "https://openalex.org/I95674353",
+      "https://openalex.org/I99464096"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 2,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": {
+  "value": 2645,
+  "currency": "USD",
+  "value_usd": 2645
+ },
+ "apc_paid": null,
+ "fwci": 11.2842,
+ "has_fulltext": true,
+ "cited_by_count": 502,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.99180032,
+  "is_in_top_1_percent": true,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": "13",
+  "issue": "1",
+  "first_page": "1",
+  "last_page": "1"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10502",
+  "display_name": "Advanced Memory and Neural Computing",
+  "score": 0.9990000128746033,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10502",
+   "display_name": "Advanced Memory and Neural Computing",
+   "score": 0.9990000128746033,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10323",
+   "display_name": "Analog and Mixed-Signal Circuit Design",
+   "score": 0.0003000000142492354,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10363",
+   "display_name": "Low-power high-performance VLSI design",
+   "score": 0.0003000000142492354,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/e-learning",
+   "display_name": "online learning",
+   "score": 0.7620000243186951
+  },
+  {
+   "id": "https://openalex.org/keywords/spiking-neural-networks",
+   "display_name": "spiking neural networks",
+   "score": 0.8259999752044678
+  },
+  {
+   "id": "https://openalex.org/keywords/low-power-neuromorphic-computing",
+   "display_name": "low-power neuromorphic computing",
+   "score": 0.6620000004768372
+  },
+  {
+   "id": "https://openalex.org/keywords/fd-soi-cmos",
+   "display_name": "FD-SOI CMOS",
+   "score": 0.7900000214576721
+  },
+  {
+   "id": "https://openalex.org/keywords/izhikevich-neuron-model",
+   "display_name": "Izhikevich neuron model",
+   "score": 0.8519999980926514
+  },
+  {
+   "id": "https://openalex.org/keywords/leaky-integrate-and-fire-neurons",
+   "display_name": "leaky integrate-and-fire neurons",
+   "score": 0.828000009059906
+  },
+  {
+   "id": "https://openalex.org/keywords/mnist-classification",
+   "display_name": "MNIST classification",
+   "score": 0.7990000247955322
+  },
+  {
+   "id": "https://openalex.org/keywords/rank-order-coding",
+   "display_name": "rank order coding",
+   "score": 0.8230000138282776
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C151927369",
+   "wikidata": "https://www.wikidata.org/wiki/Q1981312",
+   "display_name": "Neuromorphic engineering",
+   "level": 3,
+   "score": 0.9506000280380249
+  },
+  {
+   "id": "https://openalex.org/C11731999",
+   "wikidata": "https://www.wikidata.org/wiki/Q9067355",
+   "display_name": "Spiking neural network",
+   "level": 3,
+   "score": 0.8723000288009644
+  },
+  {
+   "id": "https://openalex.org/C190502265",
+   "wikidata": "https://www.wikidata.org/wiki/Q17069496",
+   "display_name": "MNIST database",
+   "level": 3,
+   "score": 0.8445000052452087
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.7540000081062317
+  },
+  {
+   "id": "https://openalex.org/C80469333",
+   "wikidata": "https://www.wikidata.org/wiki/Q189088",
+   "display_name": "Von Neumann architecture",
+   "level": 2,
+   "score": 0.6510000228881836
+  },
+  {
+   "id": "https://openalex.org/C118524514",
+   "wikidata": "https://www.wikidata.org/wiki/Q173212",
+   "display_name": "Computer architecture",
+   "level": 1,
+   "score": 0.6407999992370605
+  },
+  {
+   "id": "https://openalex.org/C41608201",
+   "wikidata": "https://www.wikidata.org/wiki/Q980509",
+   "display_name": "Embedding",
+   "level": 2,
+   "score": 0.4528000056743622
+  },
+  {
+   "id": "https://openalex.org/C46362747",
+   "wikidata": "https://www.wikidata.org/wiki/Q173431",
+   "display_name": "CMOS",
+   "level": 2,
+   "score": 0.45089998841285706
+  },
+  {
+   "id": "https://openalex.org/C154945302",
+   "wikidata": "https://www.wikidata.org/wiki/Q11660",
+   "display_name": "Artificial intelligence",
+   "level": 1,
+   "score": 0.43939998745918274
+  },
+  {
+   "id": "https://openalex.org/C50644808",
+   "wikidata": "https://www.wikidata.org/wiki/Q192776",
+   "display_name": "Artificial neural network",
+   "level": 2,
+   "score": 0.4002000093460083
+  },
+  {
+   "id": "https://openalex.org/C26517878",
+   "wikidata": "https://www.wikidata.org/wiki/Q228039",
+   "display_name": "Key (lock)",
+   "level": 2,
+   "score": 0.3750999867916107
+  },
+  {
+   "id": "https://openalex.org/C182019814",
+   "wikidata": "https://www.wikidata.org/wiki/Q1143830",
+   "display_name": "Resistive random-access memory",
+   "level": 3,
+   "score": 0.37070000171661377
+  },
+  {
+   "id": "https://openalex.org/C2781390188",
+   "wikidata": "https://www.wikidata.org/wiki/Q25203449",
+   "display_name": "Spike (software development)",
+   "level": 2,
+   "score": 0.36059999465942383
+  },
+  {
+   "id": "https://openalex.org/C159919123",
+   "wikidata": "https://www.wikidata.org/wiki/Q7577157",
+   "display_name": "Spike-timing-dependent plasticity",
+   "level": 4,
+   "score": 0.357699990272522
+  },
+  {
+   "id": "https://openalex.org/C150594956",
+   "wikidata": "https://www.wikidata.org/wiki/Q1334829",
+   "display_name": "Wearable computer",
+   "level": 2,
+   "score": 0.3301999866962433
+  },
+  {
+   "id": "https://openalex.org/C150072547",
+   "wikidata": "https://www.wikidata.org/wiki/Q212923",
+   "display_name": "Memristor",
+   "level": 2,
+   "score": 0.32359999418258667
+  },
+  {
+   "id": "https://openalex.org/C125014702",
+   "wikidata": "https://www.wikidata.org/wiki/Q4680749",
+   "display_name": "Adaptive learning",
+   "level": 2,
+   "score": 0.32120001316070557
+  },
+  {
+   "id": "https://openalex.org/C2742236",
+   "wikidata": "https://www.wikidata.org/wiki/Q924713",
+   "display_name": "Efficient energy use",
+   "level": 2,
+   "score": 0.3122999966144562
+  },
+  {
+   "id": "https://openalex.org/C68043766",
+   "wikidata": "https://www.wikidata.org/wiki/Q267416",
+   "display_name": "Static random-access memory",
+   "level": 2,
+   "score": 0.31220000982284546
+  },
+  {
+   "id": "https://openalex.org/C186370098",
+   "wikidata": "https://www.wikidata.org/wiki/Q442787",
+   "display_name": "Energy (signal processing)",
+   "level": 2,
+   "score": 0.30219998955726624
+  },
+  {
+   "id": "https://openalex.org/C113775141",
+   "wikidata": "https://www.wikidata.org/wiki/Q428691",
+   "display_name": "Computer engineering",
+   "level": 1,
+   "score": 0.30079999566078186
+  },
+  {
+   "id": "https://openalex.org/C2779127903",
+   "wikidata": "https://www.wikidata.org/wiki/Q6510194",
+   "display_name": "Learning rule",
+   "level": 3,
+   "score": 0.29820001125335693
+  },
+  {
+   "id": "https://openalex.org/C108583219",
+   "wikidata": "https://www.wikidata.org/wiki/Q197536",
+   "display_name": "Deep learning",
+   "level": 2,
+   "score": 0.29809999465942383
+  },
+  {
+   "id": "https://openalex.org/C2777303404",
+   "wikidata": "https://www.wikidata.org/wiki/Q759757",
+   "display_name": "Convergence (economics)",
+   "level": 2,
+   "score": 0.2879999876022339
+  },
+  {
+   "id": "https://openalex.org/C123593499",
+   "wikidata": "https://www.wikidata.org/wiki/Q6008583",
+   "display_name": "In-Memory Processing",
+   "level": 5,
+   "score": 0.2775999903678894
+  },
+  {
+   "id": "https://openalex.org/C9390403",
+   "wikidata": "https://www.wikidata.org/wiki/Q3966",
+   "display_name": "Computer hardware",
+   "level": 1,
+   "score": 0.2750999927520752
+  },
+  {
+   "id": "https://openalex.org/C14580979",
+   "wikidata": "https://www.wikidata.org/wiki/Q876049",
+   "display_name": "Very-large-scale integration",
+   "level": 2,
+   "score": 0.26499998569488525
+  },
+  {
+   "id": "https://openalex.org/C131017901",
+   "wikidata": "https://www.wikidata.org/wiki/Q170451",
+   "display_name": "Logic gate",
+   "level": 2,
+   "score": 0.262800008058548
+  },
+  {
+   "id": "https://openalex.org/C149635348",
+   "wikidata": "https://www.wikidata.org/wiki/Q193040",
+   "display_name": "Embedded system",
+   "level": 1,
+   "score": 0.2574000060558319
+  }
+ ],
+ "mesh": [
+  {
+   "descriptor_ui": "D000200",
+   "descriptor_name": "Action Potentials",
+   "qualifier_ui": "Q000502",
+   "qualifier_name": "physiology",
+   "is_major_topic": true
+  },
+  {
+   "descriptor_ui": "D008670",
+   "descriptor_name": "Metals",
+   "qualifier_ui": "Q000737",
+   "qualifier_name": "chemistry",
+   "is_major_topic": true
+  },
+  {
+   "descriptor_ui": "D009473",
+   "descriptor_name": "Neuronal Plasticity",
+   "qualifier_ui": "Q000502",
+   "qualifier_name": "physiology",
+   "is_major_topic": false
+  },
+  {
+   "descriptor_ui": "D009474",
+   "descriptor_name": "Neurons",
+   "qualifier_ui": "Q000502",
+   "qualifier_name": "physiology",
+   "is_major_topic": true
+  },
+  {
+   "descriptor_ui": "D010087",
+   "descriptor_name": "Oxides",
+   "qualifier_ui": "Q000737",
+   "qualifier_name": "chemistry",
+   "is_major_topic": true
+  },
+  {
+   "descriptor_ui": "D011336",
+   "descriptor_name": "Probability",
+   "qualifier_ui": null,
+   "qualifier_name": null,
+   "is_major_topic": false
+  },
+  {
+   "descriptor_ui": "D012666",
+   "descriptor_name": "Semiconductors",
+   "qualifier_ui": null,
+   "qualifier_name": null,
+   "is_major_topic": true
+  },
+  {
+   "descriptor_ui": "D013569",
+   "descriptor_name": "Synapses",
+   "qualifier_ui": "Q000502",
+   "qualifier_name": "physiology",
+   "is_major_topic": true
+  },
+  {
+   "descriptor_ui": "D013997",
+   "descriptor_name": "Time Factors",
+   "qualifier_ui": null,
+   "qualifier_name": null,
+   "is_major_topic": false
+  },
+  {
+   "descriptor_ui": "D016571",
+   "descriptor_name": "Neural Networks, Computer",
+   "qualifier_ui": null,
+   "qualifier_name": null,
+   "is_major_topic": true
+  },
+  {
+   "descriptor_ui": "D020407",
+   "descriptor_name": "Internet",
+   "qualifier_ui": null,
+   "qualifier_name": null,
+   "is_major_topic": true
+  }
+ ],
+ "locations_count": 4,
+ "locations": [
+  {
+   "id": "doi:10.1109/tbcas.2018.2880425",
+   "doi": "https://doi.org/10.1109/tbcas.2018.2880425",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tbcas.2018.2880425",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S80299757",
+    "display_name": "IEEE Transactions on Biomedical Circuits and Systems",
+    "issn_l": "1932-4545",
+    "issn": [
+     "1932-4545",
+     "1940-9990"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Biomedical Circuits and Systems",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmid:30418919",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/30418919",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE transactions on biomedical circuits and systems",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:arXiv.org:1804.07858",
+   "doi": "https://doi.org/10.48550/arxiv.1804.07858",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/1804.07858",
+   "pdf_url": "https://arxiv.org/pdf/1804.07858",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  {
+   "id": "pmh:oai:dial.uclouvain.be:boreal:214668",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://hdl.handle.net/2078.1/214668",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401974",
+    "display_name": "DIAL (Catholic University of Leuven)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I99464096",
+    "host_organization_name": "KU Leuven",
+    "host_organization_lineage": [
+     "https://openalex.org/I99464096"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "IEEE Transactions on Biomedical Circuits and Systems, Vol. 13, no.1, p. 145-158 (2019)",
+   "raw_type": "info:eu-repo/semantics/article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "pmh:oai:arXiv.org:1804.07858",
+  "doi": "https://doi.org/10.48550/arxiv.1804.07858",
+  "is_oa": true,
+  "landing_page_url": "http://arxiv.org/abs/1804.07858",
+  "pdf_url": "https://arxiv.org/pdf/1804.07858",
+  "source": {
+   "id": "https://openalex.org/S4306400194",
+   "display_name": "arXiv",
+   "issn_l": "2331-8422",
+   "issn": [
+    "2331-8422"
+   ],
+   "is_oa": true,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I4402554005",
+   "host_organization_name": "arXiv",
+   "host_organization_lineage": [
+    "https://openalex.org/I4402554005"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": null,
+  "raw_type": "text"
+ },
+ "sustainable_development_goals": [],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G2457361481",
+   "display_name": null,
+   "funder_award_id": "1117116F-1117118F",
+   "funder_id": "https://openalex.org/F4320321390",
+   "funder_display_name": "Fonds De La Recherche Scientifique - FNRS"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320321390",
+   "display_name": "Fonds De La Recherche Scientifique - FNRS",
+   "ror": "https://ror.org/03q83t159"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W2798690537.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W2798690537.grobid-xml"
+ },
+ "referenced_works_count": 70,
+ "referenced_works": [
+  "https://openalex.org/W1486735428",
+  "https://openalex.org/W1491802337",
+  "https://openalex.org/W1567355266",
+  "https://openalex.org/W1594175465",
+  "https://openalex.org/W1604973310",
+  "https://openalex.org/W1645800954",
+  "https://openalex.org/W1666962919",
+  "https://openalex.org/W1695065985",
+  "https://openalex.org/W1857448332",
+  "https://openalex.org/W1911521355",
+  "https://openalex.org/W1975072631",
+  "https://openalex.org/W1975398991",
+  "https://openalex.org/W1977503502",
+  "https://openalex.org/W1982009673",
+  "https://openalex.org/W1985940938",
+  "https://openalex.org/W1989475960",
+  "https://openalex.org/W1990404808",
+  "https://openalex.org/W1999085092",
+  "https://openalex.org/W2018256572",
+  "https://openalex.org/W2018904782",
+  "https://openalex.org/W2019005300",
+  "https://openalex.org/W2045917633",
+  "https://openalex.org/W2051385641",
+  "https://openalex.org/W2057707608",
+  "https://openalex.org/W2058390599",
+  "https://openalex.org/W2060561757",
+  "https://openalex.org/W2069552454",
+  "https://openalex.org/W2073476690",
+  "https://openalex.org/W2079995124",
+  "https://openalex.org/W2086504641",
+  "https://openalex.org/W2088192327",
+  "https://openalex.org/W2093162776",
+  "https://openalex.org/W2102397476",
+  "https://openalex.org/W2105452346",
+  "https://openalex.org/W2109451123",
+  "https://openalex.org/W2112408199",
+  "https://openalex.org/W2115599792",
+  "https://openalex.org/W2117578469",
+  "https://openalex.org/W2128949090",
+  "https://openalex.org/W2130360162",
+  "https://openalex.org/W2131763976",
+  "https://openalex.org/W2138913040",
+  "https://openalex.org/W2157159651",
+  "https://openalex.org/W2157239334",
+  "https://openalex.org/W2160767469",
+  "https://openalex.org/W2163288878",
+  "https://openalex.org/W2164610565",
+  "https://openalex.org/W2164653071",
+  "https://openalex.org/W2169660606",
+  "https://openalex.org/W2170614461",
+  "https://openalex.org/W2176749394",
+  "https://openalex.org/W2292733612",
+  "https://openalex.org/W2316898842",
+  "https://openalex.org/W2319920447",
+  "https://openalex.org/W2501518233",
+  "https://openalex.org/W2560705663",
+  "https://openalex.org/W2592389822",
+  "https://openalex.org/W2735562682",
+  "https://openalex.org/W2749476078",
+  "https://openalex.org/W2757300554",
+  "https://openalex.org/W2757988828",
+  "https://openalex.org/W2760188877",
+  "https://openalex.org/W2760393804",
+  "https://openalex.org/W2766429716",
+  "https://openalex.org/W2767640945",
+  "https://openalex.org/W2775079417",
+  "https://openalex.org/W2783525259",
+  "https://openalex.org/W2794996965",
+  "https://openalex.org/W2799299820",
+  "https://openalex.org/W7055040554"
+ ],
+ "related_works": [
+  "https://openalex.org/W7030185628",
+  "https://openalex.org/W3159734256",
+  "https://openalex.org/W2760188877",
+  "https://openalex.org/W2963100025",
+  "https://openalex.org/W2947372880",
+  "https://openalex.org/W1975398991",
+  "https://openalex.org/W4403060881",
+  "https://openalex.org/W4312326960",
+  "https://openalex.org/W1950808204"
+ ],
+ "abstract_inverted_index": {
+  "Shifting": [
+   0
+  ],
+  "computing": [
+   1
+  ],
+  "architectures": [
+   2
+  ],
+  "from": [
+   3
+  ],
+  "von": [
+   4
+  ],
+  "Neumann": [
+   5
+  ],
+  "to": [
+   6,
+   53,
+   175
+  ],
+  "event-based": [
+   7
+  ],
+  "spiking": [
+   8,
+   91,
+   161
+  ],
+  "neural": [
+   9
+  ],
+  "networks": [
+   10
+  ],
+  "(SNNs)": [
+   11
+  ],
+  "uncovers": [
+   12
+  ],
+  "new": [
+   13,
+   57
+  ],
+  "opportunities": [
+   14
+  ],
+  "for": [
+   15,
+   122,
+   213
+  ],
+  "low-power": [
+   16,
+   39
+  ],
+  "processing": [
+   17
+  ],
+  "of": [
+   18,
+   37,
+   48,
+   106,
+   114,
+   167,
+   190
+  ],
+  "sensory": [
+   19
+  ],
+  "data": [
+   20
+  ],
+  "in": [
+   21,
+   51,
+   59,
+   66,
+   94,
+   159
+  ],
+  "applications": [
+   22
+  ],
+  "such": [
+   23
+  ],
+  "as": [
+   24,
+   140,
+   147
+  ],
+  "vision": [
+   25
+  ],
+  "or": [
+   26,
+   146
+  ],
+  "sensorimotor": [
+   27
+  ],
+  "control.": [
+   28
+  ],
+  "Exploring": [
+   29
+  ],
+  "roads": [
+   30
+  ],
+  "toward": [
+   31,
+   209
+  ],
+  "cognitive": [
+   32,
+   210
+  ],
+  "SNNs": [
+   33,
+   67
+  ],
+  "requires": [
+   34
+  ],
+  "the": [
+   35,
+   45,
+   115,
+   154
+  ],
+  "design": [
+   36
+  ],
+  "compact,": [
+   38
+  ],
+  "and": [
+   40,
+   55,
+   75,
+   216
+  ],
+  "versatile": [
+   41
+  ],
+  "experimentation": [
+   42
+  ],
+  "platforms": [
+   43
+  ],
+  "with": [
+   44,
+   127,
+   181
+  ],
+  "key": [
+   46
+  ],
+  "requirement": [
+   47
+  ],
+  "online": [
+   49,
+   64,
+   125
+  ],
+  "learning": [
+   50,
+   65,
+   120,
+   126
+  ],
+  "order": [
+   52,
+   202
+  ],
+  "adapt": [
+   54
+  ],
+  "learn": [
+   56
+  ],
+  "features": [
+   58
+  ],
+  "uncontrolled": [
+   60
+  ],
+  "environments.": [
+   61
+  ],
+  "However,": [
+   62
+  ],
+  "embedding": [
+   63
+  ],
+  "is": [
+   68
+  ],
+  "currently": [
+   69
+  ],
+  "hindered": [
+   70
+  ],
+  "by": [
+   71
+  ],
+  "high": [
+   72
+  ],
+  "incurred": [
+   73
+  ],
+  "complexity": [
+   74
+  ],
+  "area": [
+   76
+  ],
+  "overheads.": [
+   77
+  ],
+  "In": [
+   78
+  ],
+  "this": [
+   79
+  ],
+  "paper,": [
+   80
+  ],
+  "we": [
+   81
+  ],
+  "present": [
+   82
+  ],
+  "ODIN,": [
+   83
+  ],
+  "a": [
+   84,
+   99,
+   141,
+   148,
+   164,
+   176,
+   187
+  ],
+  "0.086-mm": [
+   85
+  ],
+  "2": [
+   86,
+   131
+  ],
+  "64k-synapse": [
+   87
+  ],
+  "256-neuron": [
+   88
+  ],
+  "online-learning": [
+   89
+  ],
+  "digital": [
+   90
+  ],
+  "neuromorphic": [
+   92,
+   211
+  ],
+  "processor": [
+   93
+  ],
+  "28-nm": [
+   95
+  ],
+  "FDSOI": [
+   96
+  ],
+  "CMOS": [
+   97
+  ],
+  "achieving": [
+   98
+  ],
+  "minimum": [
+   100
+  ],
+  "energy": [
+   101
+  ],
+  "per": [
+   102,
+   132
+  ],
+  "synaptic": [
+   103,
+   117
+  ],
+  "operation": [
+   104
+  ],
+  "(SOP)": [
+   105
+  ],
+  "12.7": [
+   107
+  ],
+  "pJ.": [
+   108
+  ],
+  "It": [
+   109
+  ],
+  "leverages": [
+   110
+  ],
+  "an": [
+   111
+  ],
+  "efficient": [
+   112
+  ],
+  "implementation": [
+   113
+  ],
+  "spike-driven": [
+   116
+  ],
+  "plasticity": [
+   118
+  ],
+  "(SDSP)": [
+   119
+  ],
+  "rule": [
+   121
+  ],
+  "high-density": [
+   123
+  ],
+  "embedded": [
+   124
+  ],
+  "only": [
+   128,
+   194
+  ],
+  "0.68": [
+   129
+  ],
+  "μm": [
+   130
+  ],
+  "4-bit": [
+   133
+  ],
+  "synapse.": [
+   134
+  ],
+  "Neurons": [
+   135
+  ],
+  "can": [
+   136
+  ],
+  "be": [
+   137
+  ],
+  "independently": [
+   138
+  ],
+  "configured": [
+   139
+  ],
+  "standard": [
+   142
+  ],
+  "leaky": [
+   143
+  ],
+  "integrate-and-fire": [
+   144
+  ],
+  "model": [
+   145,
+   151
+  ],
+  "custom": [
+   149
+  ],
+  "phenomenological": [
+   150
+  ],
+  "that": [
+   152
+  ],
+  "emulates": [
+   153
+  ],
+  "20": [
+   155
+  ],
+  "Izhikevich": [
+   156
+  ],
+  "behaviors": [
+   157
+  ],
+  "found": [
+   158
+  ],
+  "biological": [
+   160
+  ],
+  "neurons.": [
+   162
+  ],
+  "Using": [
+   163
+  ],
+  "single": [
+   165
+  ],
+  "presentation": [
+   166
+  ],
+  "6k": [
+   168
+  ],
+  "16": [
+   169,
+   171
+  ],
+  "×": [
+   170
+  ],
+  "MNIST": [
+   172
+  ],
+  "training": [
+   173
+  ],
+  "images": [
+   174
+  ],
+  "single-layer": [
+   177
+  ],
+  "fully-connected": [
+   178
+  ],
+  "10-neuron": [
+   179
+  ],
+  "network": [
+   180
+  ],
+  "on-chip": [
+   182
+  ],
+  "SDSP-based": [
+   183
+  ],
+  "learning,": [
+   184
+  ],
+  "ODIN": [
+   185,
+   204
+  ],
+  "achieves": [
+   186
+  ],
+  "classification": [
+   188
+  ],
+  "accuracy": [
+   189
+  ],
+  "84.5%,": [
+   191
+  ],
+  "while": [
+   192
+  ],
+  "consuming": [
+   193
+  ],
+  "15": [
+   195
+  ],
+  "nJ/inference": [
+   196
+  ],
+  "at": [
+   197
+  ],
+  "0.55": [
+   198
+  ],
+  "V": [
+   199
+  ],
+  "using": [
+   200
+  ],
+  "rank": [
+   201
+  ],
+  "coding.": [
+   203
+  ],
+  "thus": [
+   205
+  ],
+  "enables": [
+   206
+  ],
+  "further": [
+   207
+  ],
+  "developments": [
+   208
+  ],
+  "devices": [
+   212
+  ],
+  "low-power,": [
+   214
+  ],
+  "adaptive": [
+   215
+  ],
+  "low-cost": [
+   217
+  ],
+  "processing.": [
+   218
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2798690537",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 68
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 66
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 79
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 92
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 70
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 58
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 39
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 25
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2012,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-12-02T15:51:56.393564",
+ "created_date": "2018-05-07T00:00:00"
+}

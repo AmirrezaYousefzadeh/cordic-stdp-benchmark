@@ -1,0 +1,1346 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     29
+    ]
+   ],
+   "date-time": "2026-11-29T05:01:57Z",
+   "timestamp": 1795928517984,
+   "version": "4.11.3"
+  },
+  "reference-count": 108,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "6",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Biol Cybern"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2008,
+     6
+    ]
+   ]
+  },
+  "DOI": "10.1007/s00422-008-0233-1",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2008,
+     5,
+     19
+    ]
+   ],
+   "date-time": "2008-05-19T07:51:19Z",
+   "timestamp": 1211183479000
+  },
+  "page": "459-478",
+  "source": "Crossref",
+  "is-referenced-by-count": 531,
+  "title": [
+   "Phenomenological models of synaptic plasticity based on spike timing"
+  ],
+  "prefix": "10.1007",
+  "volume": "98",
+  "author": [
+   {
+    "given": "Abigail",
+    "family": "Morrison",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Markus",
+    "family": "Diesmann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wulfram",
+    "family": "Gerstner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2008,
+     5,
+     20
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "issue": "15",
+    "key": "233_CR1",
+    "doi-asserted-by": "crossref",
+    "first-page": "10132",
+    "DOI": "10.1073/pnas.132651299",
+    "volume": "99",
+    "author": "H Abarbanel",
+    "year": "2002",
+    "unstructured": "Abarbanel H, Huerta R, Rabinovich M (2002) Dynamical model of long-term synaptic plasticity. Proc Natl Acad Sci USA 99(15): 10132–0137",
+    "journal-title": "Proc Natl Acad Sci USA"
+   },
+   {
+    "issue": "Suppl",
+    "key": "233_CR2",
+    "doi-asserted-by": "crossref",
+    "first-page": "1178",
+    "DOI": "10.1038/81453",
+    "volume": "3",
+    "author": "LF Abbott",
+    "year": "2000",
+    "unstructured": "Abbott LF, Nelson SB (2000) Synaptic plasticity: taming the beast. Nat Neurosci 3(Suppl): 1178–183",
+    "journal-title": "Nat Neurosci"
+   },
+   {
+    "key": "233_CR3",
+    "doi-asserted-by": "crossref",
+    "first-page": "220",
+    "DOI": "10.1126/science.275.5297.221",
+    "volume": "275",
+    "author": "LF Abbott",
+    "year": "1997",
+    "unstructured": "Abbott LF, Varela JA, Sen K, Nelson SB (1997) Synaptic depression and cortical gain control. Science 275: 220–23",
+    "journal-title": "Science"
+   },
+   {
+    "issue": "11",
+    "key": "233_CR4",
+    "doi-asserted-by": "crossref",
+    "first-page": "2316",
+    "DOI": "10.1162/0899766054796879",
+    "volume": "17",
+    "author": "P Appleby",
+    "year": "2005",
+    "unstructured": "Appleby P, Elliott T (2005) Synaptic and temporal ensemble interpretation of spike-timing-dependent plasticity. Neural Comput 17(11): 2316–336",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "key": "233_CR5",
+    "doi-asserted-by": "crossref",
+    "first-page": "69",
+    "DOI": "10.1038/347069a0",
+    "volume": "347",
+    "author": "A Artola",
+    "year": "1990",
+    "unstructured": "Artola A, Bröcher S, Singer W (1990) Different voltage dependent thresholds for inducing long-term depression and long-term potentiation in slices of rat visual cortex. Nature 347: 69–2",
+    "journal-title": "Nature"
+   },
+   {
+    "issue": "11",
+    "key": "233_CR6",
+    "doi-asserted-by": "crossref",
+    "first-page": "480",
+    "DOI": "10.1016/0166-2236(93)90081-V",
+    "volume": "16",
+    "author": "A Artola",
+    "year": "1993",
+    "unstructured": "Artola A, Singer W (1993) Long-term depression of excitatory synaptic transmission and its relationship to long-term potentiation. Trends Neurosci 16(11): 480–87",
+    "journal-title": "Trends Neurosci"
+   },
+   {
+    "key": "233_CR7",
+    "doi-asserted-by": "crossref",
+    "first-page": "79",
+    "DOI": "10.1142/S0129065706000524",
+    "volume": "16",
+    "author": "M Badoual",
+    "year": "2006",
+    "unstructured": "Badoual M, Zou Q, Davison AP, Rudolph M, Bal T, Fregnac Y, Destexhe A (2006) Biophysical and phenomenological models of multiple spike interactions in spike-timing dependent plasticity. Int J Neural Systems 16: 79–7",
+    "journal-title": "Int J Neural Systems"
+   },
+   {
+    "key": "233_CR8",
+    "doi-asserted-by": "crossref",
+    "first-page": "278",
+    "DOI": "10.1038/387278a0",
+    "volume": "387",
+    "author": "C Bell",
+    "year": "1997",
+    "unstructured": "Bell C, Han V, Sugawara Y, Grant K (1997) Synaptic plasticity in a cerebellum-like structure depends on temporal order. Nature 387: 278–81",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "233_CR9",
+    "doi-asserted-by": "crossref",
+    "first-page": "139",
+    "DOI": "10.1146/annurev.neuro.24.1.139",
+    "volume": "24",
+    "author": "G-q Bi",
+    "year": "2001",
+    "unstructured": "Bi G-q, Poo M (2001) Synaptic modification by correlated activity: Hebb’s postulate revisited. Annu Rev Neurosci 24: 139–66",
+    "journal-title": "Annu Rev Neurosci"
+   },
+   {
+    "key": "233_CR10",
+    "doi-asserted-by": "crossref",
+    "first-page": "551",
+    "DOI": "10.1016/S0031-9384(02)00933-2",
+    "volume": "77",
+    "author": "G-q Bi",
+    "year": "2002",
+    "unstructured": "Bi G-q, Wang H (2002) Temporal asymmetry in spike timing-dependent synaptic plasticity. Physiol Behav 77: 551–55",
+    "journal-title": "Physiol Behav"
+   },
+   {
+    "key": "233_CR11",
+    "doi-asserted-by": "crossref",
+    "first-page": "10464",
+    "DOI": "10.1523/JNEUROSCI.18-24-10464.1998",
+    "volume": "18",
+    "author": "G-q Bi",
+    "year": "1998",
+    "unstructured": "Bi G-q, Poo M-m (1998) Synaptic modifications in cultured hippocampal neurons: Dependence on spike timing, synaptic strength, and postsynaptic cell type. J Neurosci 18: 10464–0472",
+    "journal-title": "J Neurosci"
+   },
+   {
+    "issue": "1",
+    "key": "233_CR12",
+    "doi-asserted-by": "crossref",
+    "first-page": "32",
+    "DOI": "10.1523/JNEUROSCI.02-01-00032.1982",
+    "volume": "2",
+    "author": "EL Bienenstock",
+    "year": "1982",
+    "unstructured": "Bienenstock EL, Cooper LN, Munro PW (1982) Theory for the development of neuron selectivity: orientation specificity and binocular interaction in visual cortex. J Neurosci 2(1): 32–8",
+    "journal-title": "J Neurosci"
+   },
+   {
+    "key": "233_CR13",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Billings G, van Rossum M (2008) Memory retention and spike timing dependent plasticity (preprint)",
+    "DOI": "10.1152/jn.91007.2008"
+   },
+   {
+    "key": "233_CR14",
+    "doi-asserted-by": "crossref",
+    "first-page": "31",
+    "DOI": "10.1038/361031a0",
+    "volume": "361",
+    "author": "TVP Bliss",
+    "year": "1993",
+    "unstructured": "Bliss TVP, Collingridge GL (1993) A synaptic model of memory: long-term potentiation in the hippocampus. Nature 361: 31–9",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "233_CR15",
+    "doi-asserted-by": "crossref",
+    "first-page": "331",
+    "DOI": "10.1113/jphysiol.1973.sp010273",
+    "volume": "232",
+    "author": "TVP Bliss",
+    "year": "1973",
+    "unstructured": "Bliss TVP, Lomo T (1973) Long-lasting potentation of synaptic transmission in the dendate area of anaesthetized rabbit following stimulation of the perforant path. J Physiol 232: 331–56",
+    "journal-title": "J Physiol"
+   },
+   {
+    "issue": "11",
+    "key": "233_CR16",
+    "doi-asserted-by": "crossref",
+    "first-page": "2881",
+    "DOI": "10.1162/neco.2007.19.11.2881",
+    "volume": "19",
+    "author": "JM Brader",
+    "year": "2007",
+    "unstructured": "Brader JM, Senn W, Fusi S (2007) Learning real world stimuli in a neural network with spike-driven synaptic dynamics. Neural Comput 19(11): 2881–912",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "issue": "5",
+    "key": "233_CR17",
+    "doi-asserted-by": "crossref",
+    "first-page": "533",
+    "DOI": "10.1007/s00422-007-0148-2",
+    "volume": "96",
+    "author": "AN Burkitt",
+    "year": "2007",
+    "unstructured": "Burkitt AN, Gilson M, van Hemmen JL (2007) Spike-timing-dependent plasticity for neurons with recurrent connections. Biol Cybern 96(5): 533–46",
+    "journal-title": "Biol Cybern"
+   },
+   {
+    "key": "233_CR18",
+    "doi-asserted-by": "crossref",
+    "first-page": "885",
+    "DOI": "10.1162/089976604773135041",
+    "volume": "16",
+    "author": "AN Burkitt",
+    "year": "2004",
+    "unstructured": "Burkitt AN, Meffin H, Grayden DB (2004) Spike-timing-dependent plasticity: the relationship to rate-based learning for models with weight dynamics determined by a stable fixed point. Neural Comput 16: 885–40",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "key": "233_CR19",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1142/5462",
+    "volume-title": "Theory of cortical plasticity",
+    "author": "L Cooper",
+    "year": "2004",
+    "unstructured": "Cooper L, Intrator N, Blais B, Shouval HZ (2004) Theory of cortical plasticity. World Scientific, Singapore"
+   },
+   {
+    "key": "233_CR20",
+    "volume-title": "Theoretical neuroscience",
+    "author": "P Dayan",
+    "year": "2001",
+    "unstructured": "Dayan P, Abbott LF (2001) Theoretical neuroscience. MIT Press, Cambridge"
+   },
+   {
+    "key": "233_CR21",
+    "doi-asserted-by": "crossref",
+    "first-page": "237",
+    "DOI": "10.1111/j.1469-7793.1998.237bu.x",
+    "volume": "507",
+    "author": "D Debanne",
+    "year": "1998",
+    "unstructured": "Debanne D, Gähwiler BH, Thompson SM (1998) Long-term synaptic plasticity between pairs of individual CA3 pyramidal cells in rat hippocampal slice cultures. J Physiol (Lond) 507: 237–47",
+    "journal-title": "J Physiol (Lond)"
+   },
+   {
+    "key": "233_CR22",
+    "doi-asserted-by": "crossref",
+    "first-page": "4363",
+    "DOI": "10.1073/pnas.89.10.4363",
+    "volume": "89",
+    "author": "SM Dudek",
+    "year": "1992",
+    "unstructured": "Dudek SM, Bear MF (1992) Homosynaptic long-term depression in area CA1 of hippocampus and effects of n-methyl-d-aspartate receptor blockade. Proc Natl Acad Sci USA 89: 4363–367",
+    "journal-title": "Proc Natl Acad Sci USA"
+   },
+   {
+    "key": "233_CR23",
+    "doi-asserted-by": "crossref",
+    "first-page": "1468",
+    "DOI": "10.1162/neco.2007.19.6.1468",
+    "volume": "19",
+    "author": "RV Florian",
+    "year": "2007",
+    "unstructured": "Florian RV (2007) Reinforcement learning through modulation of spike-timing-dependent synaptic plasticity. Neural Comput 19: 1468–502",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "key": "233_CR24",
+    "doi-asserted-by": "crossref",
+    "first-page": "69",
+    "DOI": "10.1002/(SICI)1097-4695(199910)41:1<69::AID-NEU10>3.0.CO;2-1",
+    "volume": "41",
+    "author": "Y Fregnac",
+    "year": "2006",
+    "unstructured": "Fregnac Y, Schulz DE (2006) Activity-dependent regulation of receptive field properties of cat area 17 by supervised Hebbian learning. J Neurobio 41: 69–2",
+    "journal-title": "J Neurobio"
+   },
+   {
+    "key": "233_CR25",
+    "doi-asserted-by": "crossref",
+    "first-page": "533",
+    "DOI": "10.1038/385533a0",
+    "volume": "385",
+    "author": "U Frey",
+    "year": "1997",
+    "unstructured": "Frey U, Morris R (1997) Synaptic tagging and long-term potentiation. Nature 385: 533–36",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "233_CR26",
+    "doi-asserted-by": "crossref",
+    "first-page": "1620",
+    "DOI": "10.1152/jn.00910.2005",
+    "volume": "95",
+    "author": "R Froemke",
+    "year": "2006",
+    "unstructured": "Froemke R, Tsay I, Raad M, Long J, Dan Y (2006) Contribution of individual spikes in burst-induced long-term synaptic modification. J Neurophysiol 95: 1620–629",
+    "journal-title": "J Neurophysiol"
+   },
+   {
+    "issue": "6879",
+    "key": "233_CR27",
+    "doi-asserted-by": "crossref",
+    "first-page": "433",
+    "DOI": "10.1038/416433a",
+    "volume": "416",
+    "author": "RC Froemke",
+    "year": "2002",
+    "unstructured": "Froemke RC, Dan Y (2002) Spike-timing-dependent synaptic modification induced by natural spike trains. Nature 416(6879): 433–38",
+    "journal-title": "Nature"
+   },
+   {
+    "issue": "10",
+    "key": "233_CR28",
+    "doi-asserted-by": "crossref",
+    "first-page": "2227",
+    "DOI": "10.1162/089976600300014917",
+    "volume": "12",
+    "author": "S Fusi",
+    "year": "2000",
+    "unstructured": "Fusi S, Annunziato M, Badoni D, Salamon A, Amit DJ (2000) Spike-driven synaptic plasticity: Theory, simulation, VLSI implementation. Neural Comput 12(10): 2227–258",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "issue": "4",
+    "key": "233_CR29",
+    "doi-asserted-by": "crossref",
+    "first-page": "599",
+    "DOI": "10.1016/j.neuron.2005.02.001",
+    "volume": "45",
+    "author": "S Fusi",
+    "year": "2005",
+    "unstructured": "Fusi S, Drew PJ, Abbott LF (2005) Cascade models of synaptically stored memories. Neuron 45(4): 599–11",
+    "journal-title": "Neuron"
+   },
+   {
+    "key": "233_CR30",
+    "doi-asserted-by": "crossref",
+    "first-page": "76",
+    "DOI": "10.1038/383076a0",
+    "volume": "383",
+    "author": "W Gerstner",
+    "year": "1996",
+    "unstructured": "Gerstner W, Kempter R, van Hemmen JL, Wagner H (1996) A neuronal learning rule for sub-millisecond temporal coding. Nature 383: 76–8",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "233_CR31",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1017/CBO9780511815706",
+    "volume-title": "Spiking neuron models: single neurons, populations, plasticity",
+    "author": "W Gerstner",
+    "year": "2002",
+    "unstructured": "Gerstner W, Kistler W (2002) Spiking neuron models: single neurons, populations, plasticity. Cambridge University Press, Cambridge"
+   },
+   {
+    "issue": "5–6",
+    "key": "233_CR32",
+    "doi-asserted-by": "crossref",
+    "first-page": "503",
+    "DOI": "10.1007/BF00199450",
+    "volume": "69",
+    "author": "W Gerstner",
+    "year": "1993",
+    "unstructured": "Gerstner W, Ritz R, van Hemmen JL (1993) Why spikes? Hebbian learning and retrieval of time-resolved excitation patterns. Biol Cybern 69(5–): 503–15",
+    "journal-title": "Biol Cybern"
+   },
+   {
+    "issue": "4",
+    "key": "233_CR33",
+    "doi-asserted-by": "crossref",
+    "first-page": "1430",
+    "DOI": "10.4249/scholarpedia.1430",
+    "volume": "2",
+    "author": "M-O Gewaltig",
+    "year": "2007",
+    "unstructured": "Gewaltig M-O, Diesmann M (2007) NEST (neural simulation tool). Scholarpedia 2(4): 1430",
+    "journal-title": "Scholarpedia"
+   },
+   {
+    "issue": "11",
+    "key": "233_CR34",
+    "first-page": "e221",
+    "volume": "3",
+    "author": "M Graupner",
+    "year": "2007",
+    "unstructured": "Graupner M, Brunel N (2007) STDP in a bistable synapse model based on CaMKII and associated signaling pathways. Public Library Sci Comput Biol 3(11): e221",
+    "journal-title": "Public Library Sci Comput Biol"
+   },
+   {
+    "key": "233_CR35",
+    "volume-title": "The adaptive brain I",
+    "author": "S Grossberg",
+    "year": "1987",
+    "unstructured": "Grossberg S (1987) The adaptive brain I. Elsevier, Amsterdam"
+   },
+   {
+    "key": "233_CR36",
+    "doi-asserted-by": "crossref",
+    "first-page": "273",
+    "DOI": "10.1126/science.287.5451.273",
+    "volume": "287",
+    "author": "A Gupta",
+    "year": "2000",
+    "unstructured": "Gupta A, Wang Y, Markram H (2000) Organizing principles for a diversity of GABAergic interneurons and synapses in the neocortex. Science 287: 273–78",
+    "journal-title": "Science"
+   },
+   {
+    "key": "233_CR37",
+    "doi-asserted-by": "crossref",
+    "first-page": "774",
+    "DOI": "10.1523/JNEUROSCI.07-03-00774.1987",
+    "volume": "7",
+    "author": "B Gustafsson",
+    "year": "1987",
+    "unstructured": "Gustafsson B, Wigstrom H, Abraham WC, Huang Y-Y (1987) Long-term potentiation in the hippocampus using depolarizing current pulses as the conditioning stimulus to single volley synaptic potentials. J Neurosci 7: 774–80",
+    "journal-title": "J Neurosci"
+   },
+   {
+    "issue": "9",
+    "key": "233_CR38",
+    "doi-asserted-by": "crossref",
+    "first-page": "3697",
+    "DOI": "10.1523/JNEUROSCI.23-09-03697.2003",
+    "volume": "23",
+    "author": "R Gütig",
+    "year": "2003",
+    "unstructured": "Gütig R, Aharonov R, Rotter S, Sompolinsky H (2003) Learning input correlations through nonlinear temporally asymmetric Hebbian plasticity. J Neurosci 23(9): 3697–714",
+    "journal-title": "J Neurosci"
+   },
+   {
+    "key": "233_CR39",
+    "volume-title": "The organization of behavior: a neuropsychological theory",
+    "author": "DO Hebb",
+    "year": "1949",
+    "unstructured": "Hebb DO (1949) The organization of behavior: a neuropsychological theory. Wiley, New York"
+   },
+   {
+    "key": "233_CR40",
+    "doi-asserted-by": "crossref",
+    "first-page": "11",
+    "DOI": "10.1016/j.biosystems.2004.09.016",
+    "volume": "79",
+    "author": "J Iglesias",
+    "year": "2005",
+    "unstructured": "Iglesias J, Eriksson J, Grize F, Tomassini M, Villa A (2005) Dynamics of pruning in simulated large-scale spiking neural networks. Biosystems 79: 11–0",
+    "journal-title": "Biosystems"
+   },
+   {
+    "issue": "10",
+    "key": "233_CR41",
+    "doi-asserted-by": "crossref",
+    "first-page": "2443",
+    "DOI": "10.1093/cercor/bhl152",
+    "volume": "17",
+    "author": "EM Izhikevich",
+    "year": "2007",
+    "unstructured": "Izhikevich EM (2007) Solving the distal reward problem through linkage of STDP and dopamine signaling. Cereb Cortex 17(10): 2443–452",
+    "journal-title": "Cereb Cortex"
+   },
+   {
+    "key": "233_CR42",
+    "doi-asserted-by": "crossref",
+    "first-page": "1511",
+    "DOI": "10.1162/089976603321891783",
+    "volume": "15",
+    "author": "EM Izhikevich",
+    "year": "2003",
+    "unstructured": "Izhikevich EM, Desai NS (2003) Relating STDP to BCM. Neural Comput 15: 1511–523",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "key": "233_CR43",
+    "doi-asserted-by": "crossref",
+    "first-page": "933",
+    "DOI": "10.1093/cercor/bhh053",
+    "volume": "14",
+    "author": "EM Izhikevich",
+    "year": "2004",
+    "unstructured": "Izhikevich EM, Gally JA, Edelman GM (2004) Spike-timing dynamics of neuronal groups. Cereb Cortex 14: 933–44",
+    "journal-title": "Cereb Cortex"
+   },
+   {
+    "key": "233_CR44",
+    "volume-title": "Psychology (briefer course)",
+    "author": "W James",
+    "year": "1890",
+    "unstructured": "James W (1890) Psychology (briefer course). Holt, New York"
+   },
+   {
+    "issue": "9",
+    "key": "233_CR45",
+    "doi-asserted-by": "crossref",
+    "first-page": "456",
+    "DOI": "10.1016/j.tins.2007.06.010",
+    "volume": "30",
+    "author": "BM Kampa",
+    "year": "2007",
+    "unstructured": "Kampa BM, Letzkus JJ, Stuart GJ (2007) Dendritic mechanisms controlling spike-timing-dependent synaptic plasticity. Trends Neurosci 30(9): 456–63",
+    "journal-title": "Trends Neurosci"
+   },
+   {
+    "key": "233_CR46",
+    "unstructured": "Kandel ER, Schwartz JH, Jessel TM (2000) Principles of neural science, 4th edn. McGraw-Hill, New York. ISBN 978-0838577011"
+   },
+   {
+    "key": "233_CR47",
+    "doi-asserted-by": "crossref",
+    "first-page": "5326",
+    "DOI": "10.1073/pnas.83.14.5326",
+    "volume": "83",
+    "author": "SR Kelso",
+    "year": "1986",
+    "unstructured": "Kelso SR, Ganong AH, Brown TH (1986) Hebbian synapses in hippocampus. Proc Natl Acad Sci USA 83: 5326–330",
+    "journal-title": "Proc Natl Acad Sci USA"
+   },
+   {
+    "key": "233_CR48",
+    "doi-asserted-by": "crossref",
+    "first-page": "4498",
+    "DOI": "10.1103/PhysRevE.59.4498",
+    "volume": "59",
+    "author": "R Kempter",
+    "year": "1999",
+    "unstructured": "Kempter R, Gerstner W, van Hemmen JL (1999) Hebbian learning and spiking neurons. Phys Rev E 59: 4498–514",
+    "journal-title": "Phys Rev E"
+   },
+   {
+    "key": "233_CR49",
+    "doi-asserted-by": "crossref",
+    "first-page": "2709",
+    "DOI": "10.1162/089976601317098501",
+    "volume": "12",
+    "author": "R Kempter",
+    "year": "2001",
+    "unstructured": "Kempter R, Gerstner W, van Hemmen JL (2001) Intrinsic stabilization of output rates by spike-based Hebbian learning. Neural Comput 12: 2709–742",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "key": "233_CR50",
+    "doi-asserted-by": "crossref",
+    "first-page": "385",
+    "DOI": "10.1162/089976600300015844",
+    "volume": "12",
+    "author": "WM Kistler",
+    "year": "2000",
+    "unstructured": "Kistler WM, van Hemmen JL (2000) Modeling synaptic plasticity in conjunction with the timing of pre- and postsynaptic action potentials. Neural Comput 12: 385–05",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "key": "233_CR51",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kriener B, Tetzlaff T, Aertsen A, Diesmann M, Rotter S (2008) Correlations and population dynamics in recurrent cortical networks. Neural Comput (in press)",
+    "DOI": "10.1162/neco.2008.02-07-474"
+   },
+   {
+    "key": "233_CR52",
+    "doi-asserted-by": "crossref",
+    "first-page": "985",
+    "DOI": "10.1126/science.3704635",
+    "volume": "232",
+    "author": "J Larson",
+    "year": "1986",
+    "unstructured": "Larson J, Lynch G (1986) Induction of synaptic potentiation in hippocampus by patterned stimulation involves two events. Science 232: 985–88",
+    "journal-title": "Science"
+   },
+   {
+    "issue": "11",
+    "key": "233_CR53",
+    "doi-asserted-by": "crossref",
+    "first-page": "2337",
+    "DOI": "10.1162/0899766054796888",
+    "volume": "17",
+    "author": "R Legenstein",
+    "year": "2005",
+    "unstructured": "Legenstein R, Naeger C, Maass W (2005) What can a neuron learn with spike-timing-dependent plasticity? Neural Comput 17(11): 2337–382",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "key": "233_CR54",
+    "doi-asserted-by": "crossref",
+    "first-page": "791",
+    "DOI": "10.1016/0306-4522(83)90010-6",
+    "volume": "8",
+    "author": "WB Levy",
+    "year": "1983",
+    "unstructured": "Levy WB, Steward D (1983) Temporal contiguity requirements for long-term associative potentiation/depression in the hippocampus. Neuroscience 8: 791–97",
+    "journal-title": "Neuroscience"
+   },
+   {
+    "key": "233_CR55",
+    "doi-asserted-by": "crossref",
+    "first-page": "9574",
+    "DOI": "10.1073/pnas.86.23.9574",
+    "volume": "86",
+    "author": "J Lisman",
+    "year": "1989",
+    "unstructured": "Lisman J (1989) A mechanism for Hebb and anti-Hebb processes underlying learning and memory. Proc Natl Acad Sci USA 86: 9574–578",
+    "journal-title": "Proc Natl Acad Sci USA"
+   },
+   {
+    "key": "233_CR56",
+    "doi-asserted-by": "crossref",
+    "first-page": "191",
+    "DOI": "10.1016/S0896-6273(01)00364-6",
+    "volume": "31",
+    "author": "JE Lisman",
+    "year": "2001",
+    "unstructured": "Lisman JE, Zhabotinsky AM (2001) A model of synaptic memory: A CaMKII/PP1 switch that potentiates transmission by organizing an AMPA receptor anchoring assembly. Neuron 31: 191–01",
+    "journal-title": "Neuron"
+   },
+   {
+    "key": "233_CR57",
+    "doi-asserted-by": "crossref",
+    "first-page": "9711",
+    "DOI": "10.1523/JNEUROSCI.2513-07.2007",
+    "volume": "27",
+    "author": "J Lu",
+    "year": "2007",
+    "unstructured": "Lu J, Li C, Zhao JP, Poo M-m, Zhang X (2007) Spike-timing-dependent plasticity of neocortical excitatory synapses on inhibitory interneurons depends on target cell type. J Neurosci 27: 9711–720",
+    "journal-title": "J Neurosci"
+   },
+   {
+    "key": "233_CR58",
+    "doi-asserted-by": "crossref",
+    "first-page": "81",
+    "DOI": "10.1126/science.2845577",
+    "volume": "242",
+    "author": "RC Malenka",
+    "year": "1988",
+    "unstructured": "Malenka RC, Kauer J, Zucker R, Nicoll RA (1988) Postsynaptic calcium is sufficient for potentiation of hippocampal synaptic transmission. Science 242: 81–4",
+    "journal-title": "Science"
+   },
+   {
+    "key": "233_CR59",
+    "doi-asserted-by": "crossref",
+    "first-page": "480",
+    "DOI": "10.1016/0166-2236(93)90197-T",
+    "volume": "16",
+    "author": "RC Malenka",
+    "year": "1993",
+    "unstructured": "Malenka RC, Nicoll RA (1993) NMDA-receptor-dependent plasticity: multiple forms and mechanisms. Trends Neurosci 16: 480–87",
+    "journal-title": "Trends Neurosci"
+   },
+   {
+    "key": "233_CR60",
+    "doi-asserted-by": "crossref",
+    "first-page": "213",
+    "DOI": "10.1126/science.275.5297.213",
+    "volume": "275",
+    "author": "H Markram",
+    "year": "1997",
+    "unstructured": "Markram H, Lübke J, Frotscher M, Sakmann B (1997) Regulation of synaptic efficacy by coincidence of postsynaptic APs and EPSPs. Science 275: 213–15",
+    "journal-title": "Science"
+   },
+   {
+    "issue": "3",
+    "key": "233_CR61",
+    "first-page": "2007",
+    "volume": "21",
+    "author": "H Markram",
+    "year": "1995",
+    "unstructured": "Markram H, Sakmann B (1995) Action potentials propagating back into dendrites trigger changes in efficacy of single-axon synapses between layer V pyramidal neurons. Soc Neurosci Abstr 21(3): 2007",
+    "journal-title": "Soc Neurosci Abstr"
+   },
+   {
+    "issue": "9",
+    "key": "233_CR62",
+    "doi-asserted-by": "crossref",
+    "first-page": "5323",
+    "DOI": "10.1073/pnas.95.9.5323",
+    "volume": "95",
+    "author": "H Markram",
+    "year": "1998",
+    "unstructured": "Markram H, Wang Y, Tsodyks M (1998) Differential signaling via the same axon of neocortical pyramidal neurons. Proc Natl Acad Sci USA 95(9): 5323–328",
+    "journal-title": "Proc Natl Acad Sci USA"
+   },
+   {
+    "key": "233_CR63",
+    "doi-asserted-by": "crossref",
+    "first-page": "605",
+    "DOI": "10.1126/science.2762813",
+    "volume": "245",
+    "author": "K Miller",
+    "year": "1989",
+    "unstructured": "Miller K, Keller JB, Stryker MP (1989) Ocular dominance column development: analysis and simulation. Science 245: 605–15",
+    "journal-title": "Science"
+   },
+   {
+    "key": "233_CR64",
+    "doi-asserted-by": "crossref",
+    "first-page": "1437",
+    "DOI": "10.1162/neco.2007.19.6.1437",
+    "volume": "19",
+    "author": "A Morrison",
+    "year": "2007",
+    "unstructured": "Morrison A, Aertsen A, Diesmann M (2007) Spike-timing dependent plasticity in balanced random networks. Neural Comput 19: 1437–467",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "issue": "1",
+    "key": "233_CR65",
+    "doi-asserted-by": "crossref",
+    "first-page": "47",
+    "DOI": "10.1162/neco.2007.19.1.47",
+    "volume": "19",
+    "author": "A Morrison",
+    "year": "2007",
+    "unstructured": "Morrison A, Straube S, Plesser HE, Diesmann M (2007) Exact subthreshold integration with continuous spike times in discrete time neural network simulations. Neural Comput 19(1): 47–9",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "issue": "7",
+    "key": "233_CR66",
+    "doi-asserted-by": "crossref",
+    "first-page": "2451",
+    "DOI": "10.1523/JNEUROSCI.20-07-02451.2000",
+    "volume": "20",
+    "author": "A Ngezahayo",
+    "year": "2000",
+    "unstructured": "Ngezahayo A, Schachner M, Artola A (2000) Synaptic activity modulates the induction of bidirectional synaptic changes in adult mouse hippocampus. J Neurosci 20(7): 2451–458",
+    "journal-title": "J Neurosci"
+   },
+   {
+    "issue": "6812",
+    "key": "233_CR67",
+    "doi-asserted-by": "crossref",
+    "first-page": "584",
+    "DOI": "10.1038/35046067",
+    "volume": "408",
+    "author": "M Nishiyama",
+    "year": "2000",
+    "unstructured": "Nishiyama M, Hong K, Mikoshiba K, Poo M, Kato K (2000) Calcium stores regulate the polarity and input specificity of synaptic modification. Nature 408(6812): 584–88",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "233_CR68",
+    "doi-asserted-by": "crossref",
+    "first-page": "9679",
+    "DOI": "10.1073/pnas.0502332102",
+    "volume": "102",
+    "author": "D O’Connor",
+    "year": "2005",
+    "unstructured": "O’Connor D, Wittenberg G, Wang S-H (2005) Graded bidirectional synaptic plasticity is composed of switch-like unitary events. Proc Natl Acad Sci USA 102: 9679–684",
+    "journal-title": "Proc Natl Acad Sci USA"
+   },
+   {
+    "key": "233_CR69",
+    "doi-asserted-by": "crossref",
+    "first-page": "267",
+    "DOI": "10.1007/BF00275687",
+    "volume": "15",
+    "author": "E Oja",
+    "year": "1982",
+    "unstructured": "Oja E (1982) A simplified neuron model as a principal component analyzer. J Math Biol 15: 267–73",
+    "journal-title": "J Math Biol"
+   },
+   {
+    "key": "233_CR70",
+    "doi-asserted-by": "crossref",
+    "first-page": "26",
+    "DOI": "10.1016/0006-8993(89)91273-0",
+    "volume": "486",
+    "author": "GJ Pacelli",
+    "year": "1989",
+    "unstructured": "Pacelli GJ, Sue W, Keslo SR (1989) Activity-induced depression of synaptic inhibition during LTP-inducing patterned stimulation. Brain Res 486: 26–2",
+    "journal-title": "Brain Res"
+   },
+   {
+    "key": "233_CR71",
+    "doi-asserted-by": "crossref",
+    "first-page": "4732",
+    "DOI": "10.1073/pnas.95.8.4732",
+    "volume": "95",
+    "author": "C Petersen",
+    "year": "1998",
+    "unstructured": "Petersen C, Malenka R, Nicoll R, Hopfield J (1998) All-or-none potentiation of CA3-CA1 synapses. Proc Natl Acad Sci USA 95: 4732–737",
+    "journal-title": "Proc Natl Acad Sci USA"
+   },
+   {
+    "key": "233_CR72",
+    "doi-asserted-by": "crossref",
+    "first-page": "9673",
+    "DOI": "10.1523/JNEUROSCI.1425-06.2006",
+    "volume": "26",
+    "author": "J-P Pfister",
+    "year": "2006",
+    "unstructured": "Pfister J-P, Gerstner W (2006) Triplets of spikes in a model of spike timing-dependent plasticity. J Neurosci 26: 9673–682",
+    "journal-title": "J Neurosci"
+   },
+   {
+    "key": "233_CR73",
+    "first-page": "1309",
+    "volume": "18",
+    "author": "J-P Pfister",
+    "year": "2006",
+    "unstructured": "Pfister J-P, Toyoizumi T, Barber D, Gerstner W (2006) Optimal spike-timing dependent plasticity for precise action potential firing in supervised learning. Neural Comput 18: 1309–339",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "key": "233_CR74",
+    "doi-asserted-by": "crossref",
+    "first-page": "602",
+    "DOI": "10.1111/j.1460-9568.1991.tb00846.x",
+    "volume": "3",
+    "author": "S Radpour",
+    "year": "1991",
+    "unstructured": "Radpour S, Thomson AM (1991) Coactivation of local circuit NMDA receptor mediated EPSPs induces lasting enhancement of minimal schaffer collateral epsps in slices of rat hippocampus. Eur J Neurosci 3: 602–13",
+    "journal-title": "Eur J Neurosci"
+   },
+   {
+    "key": "233_CR75",
+    "doi-asserted-by": "crossref",
+    "first-page": "235",
+    "DOI": "10.1023/A:1008910918445",
+    "volume": "7",
+    "author": "PD Roberts",
+    "year": "1999",
+    "unstructured": "Roberts PD (1999) Computational consequences of temporally asymmetric learning rules: I. Differential Hebbian learning. J Comput Neurosci 7: 235–46",
+    "journal-title": "J Comput Neurosci"
+   },
+   {
+    "issue": "5/6",
+    "key": "233_CR76",
+    "doi-asserted-by": "crossref",
+    "first-page": "381",
+    "DOI": "10.1007/s004220050570",
+    "volume": "81",
+    "author": "S Rotter",
+    "year": "1999",
+    "unstructured": "Rotter S, Diesmann M (1999) Exact digital simulation of time-invariant linear systems with applications to neuronal modeling. Biol Cybern 81(5/6): 381–02",
+    "journal-title": "Biol Cybern"
+   },
+   {
+    "key": "233_CR77",
+    "doi-asserted-by": "crossref",
+    "first-page": "364",
+    "DOI": "10.1103/PhysRevLett.86.364",
+    "volume": "86",
+    "author": "J Rubin",
+    "year": "2001",
+    "unstructured": "Rubin J, Lee D, Sompolinsky H (2001) Equilibrium properties of temporally asymmetric Hebbian plasticity. Phys Rev Lett 86: 364–67",
+    "journal-title": "Phys Rev Lett"
+   },
+   {
+    "key": "233_CR78",
+    "doi-asserted-by": "crossref",
+    "first-page": "2600",
+    "DOI": "10.1152/jn.00803.2004",
+    "volume": "93",
+    "author": "JE Rubin",
+    "year": "2005",
+    "unstructured": "Rubin JE, Gerkin RC, Bi G-q, Chow CC (2005) Calcium time course as a signal for spike-timing-dependent plasticity. J Neurophysiol 93: 2600–613",
+    "journal-title": "J Neurophysiol"
+   },
+   {
+    "key": "233_CR79",
+    "doi-asserted-by": "crossref",
+    "first-page": "595",
+    "DOI": "10.1162/089976604772744929",
+    "volume": "16",
+    "author": "A Saudargiene",
+    "year": "2003",
+    "unstructured": "Saudargiene A, Porr B, Wörgötter F (2003) How the shape of pre- and postsynaptic signals can influence STDP: a biophysical model. Neural Comput 16: 595–26",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "key": "233_CR80",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Schemmel J, Gruebl A, Meier K, Mueller E (2006) Implementing synaptic plasticity in a VLSI spiking neural network model. In: Proceedings of the 2006 international joint conference on neural networks. IEEE Press, pp 1–",
+    "DOI": "10.1109/IJCNN.2006.246651"
+   },
+   {
+    "key": "233_CR81",
+    "doi-asserted-by": "crossref",
+    "first-page": "1593",
+    "DOI": "10.1126/science.275.5306.1593",
+    "volume": "275",
+    "author": "W Schultz",
+    "year": "1997",
+    "unstructured": "Schultz W, Dayan P, Montague PR (1997) A neural substrate of prediction and reward. Science 275: 1593–599",
+    "journal-title": "Science"
+   },
+   {
+    "key": "233_CR82",
+    "doi-asserted-by": "crossref",
+    "first-page": "344",
+    "DOI": "10.1007/s00422-002-0350-1",
+    "volume": "87",
+    "author": "W Senn",
+    "year": "2002",
+    "unstructured": "Senn W (2002) Beyond spike timing: the role of nonlinear plasticity and unreliable synapses. Biol Cybern 87: 344–55",
+    "journal-title": "Biol Cybern"
+   },
+   {
+    "key": "233_CR83",
+    "doi-asserted-by": "crossref",
+    "first-page": "35",
+    "DOI": "10.1162/089976601300014628",
+    "volume": "13",
+    "author": "W Senn",
+    "year": "2000",
+    "unstructured": "Senn W, Markram H, Tsodyks M (2000) An algorithm for modifying neurotransmitter release probability based on pre- and postsynaptic spike timing. Neural Comput 13: 35–7",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "issue": "3",
+    "key": "233_CR84",
+    "doi-asserted-by": "crossref",
+    "first-page": "583",
+    "DOI": "10.1162/089976602317250915",
+    "volume": "14",
+    "author": "W Senn",
+    "year": "2002",
+    "unstructured": "Senn W, Schneider M, Ruf B (2002) Activity-dependent development of axonal and dendritic delays, or, why synaptic transmission should be unreliable. Neural Comput 14(3): 583–19",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "key": "233_CR85",
+    "doi-asserted-by": "crossref",
+    "first-page": "1063",
+    "DOI": "10.1016/S0896-6273(03)00761-X",
+    "volume": "40",
+    "author": "HS Seung",
+    "year": "2003",
+    "unstructured": "Seung HS (2003) Learning spiking neural networks by reinforcement of stochastic synaptic transmission. Neuron 40: 1063–073",
+    "journal-title": "Neuron"
+   },
+   {
+    "key": "233_CR86",
+    "doi-asserted-by": "crossref",
+    "first-page": "10831",
+    "DOI": "10.1073/pnas.152343099",
+    "volume": "99",
+    "author": "HZ Shouval",
+    "year": "2002",
+    "unstructured": "Shouval HZ, Bear MF, Cooper LN (2002) A unified model of NMDA receptor dependent bidirectional synaptic plasticity. Proc Natl Acad Sci USA 99: 10831–0836",
+    "journal-title": "Proc Natl Acad Sci USA"
+   },
+   {
+    "key": "233_CR87",
+    "doi-asserted-by": "crossref",
+    "first-page": "1149",
+    "DOI": "10.1016/S0896-6273(01)00542-6",
+    "volume": "32",
+    "author": "P Sjostrom",
+    "year": "2001",
+    "unstructured": "Sjostrom P, Turrigiano G, Nelson S (2001) Rate, timing, and cooperativity jointly determine cortical synaptic plasticity. Neuron 32: 1149–164",
+    "journal-title": "Neuron"
+   },
+   {
+    "issue": "6",
+    "key": "233_CR88",
+    "doi-asserted-by": "crossref",
+    "first-page": "3338",
+    "DOI": "10.1152/jn.00376.2004",
+    "volume": "92",
+    "author": "PJ Sjostrom",
+    "year": "2004",
+    "unstructured": "Sjostrom PJ, Turrigiano GG, Nelson SB (2004) Endocannabinoid-dependent neocortical layer-5 LTD in the absence of postsynaptic spiking. J Neurophysiol 92(6): 3338–343",
+    "journal-title": "J Neurophysiol"
+   },
+   {
+    "issue": "9",
+    "key": "233_CR89",
+    "doi-asserted-by": "crossref",
+    "first-page": "919",
+    "DOI": "10.1038/78829",
+    "volume": "3",
+    "author": "S Song",
+    "year": "2000",
+    "unstructured": "Song S, Miller KD, Abbott LF (2000) Competitive Hebbian learning through spike-timing-dependent synaptic plasticity. Nat Neurosci 3(9): 919–26",
+    "journal-title": "Nat Neurosci"
+   },
+   {
+    "issue": "3",
+    "key": "233_CR90",
+    "first-page": "0507",
+    "volume": "3",
+    "author": "S Song",
+    "year": "2005",
+    "unstructured": "Song S, Per S, Reigl M, Nelson S, Chklovskii D (2005) Highly nonrandom features of synaptic connectivity in local cortical circuits. Public Library Sci Biol 3(3): 0507–519",
+    "journal-title": "Public Library Sci Biol"
+   },
+   {
+    "issue": "6",
+    "key": "233_CR91",
+    "doi-asserted-by": "crossref",
+    "first-page": "615",
+    "DOI": "10.1007/s00422-007-0152-6",
+    "volume": "96",
+    "author": "D Standage",
+    "year": "2007",
+    "unstructured": "Standage D, Jalil S, Trappenberg T (2007) Computational consequences of experimentally derived spike-time and weight dependent plasticity rules. Biol Cybern 96(6): 615–23",
+    "journal-title": "Biol Cybern"
+   },
+   {
+    "key": "233_CR92",
+    "doi-asserted-by": "crossref",
+    "first-page": "1559",
+    "DOI": "10.1152/jn.1999.81.4.1559",
+    "volume": "81",
+    "author": "PM Steele",
+    "year": "1999",
+    "unstructured": "Steele PM, Mauk MD (1999) Inhibitory control of LTP and LTD: stability of synapse strength. J Neurophysiol 81: 1559–566",
+    "journal-title": "J Neurophysiol"
+   },
+   {
+    "key": "233_CR93",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sutton RS, Barto AG (1998) Reinforcement learning: an introduction. Adaptive Computation and Machine Learning. The MIT Press",
+    "DOI": "10.1109/TNN.1998.712192"
+   },
+   {
+    "issue": "6",
+    "key": "233_CR94",
+    "doi-asserted-by": "crossref",
+    "first-page": "2354",
+    "DOI": "10.1152/jn.1993.70.6.2354",
+    "volume": "70",
+    "author": "AM Thomson",
+    "year": "1993",
+    "unstructured": "Thomson AM, Deuchars J, West DC (1993) Large, deep layer pyramid-pyramid single axon EPSPs in slices of rat motor cortex display paired pulse and freuquency-dependent depression, mediated presynaptically and self-facilitation mediated postsynaptically. J Neurophysiol 70(6): 2354–369",
+    "journal-title": "J Neurophysiol"
+   },
+   {
+    "key": "233_CR95",
+    "doi-asserted-by": "crossref",
+    "first-page": "19",
+    "DOI": "10.3389/neuro.01.1.1.002.2007",
+    "volume": "1",
+    "author": "AM Thomson",
+    "year": "2007",
+    "unstructured": "Thomson AM, Lamy C (2007) Functional maps of neocortical local circuitry. Front Neurosci 1: 19–2",
+    "journal-title": "Front Neurosci"
+   },
+   {
+    "key": "233_CR96",
+    "unstructured": "Togashi K, Kitajima T, Aihara T, Hong K, Poo M, Nishiyama M (2003) Gating of activity-dependent long-term depression by GABAergic activity in the hippocampus. In: SocNeurosciAbstr, pp 123.4"
+   },
+   {
+    "issue": "3",
+    "key": "233_CR97",
+    "doi-asserted-by": "crossref",
+    "first-page": "639",
+    "DOI": "10.1162/neco.2007.19.3.639",
+    "volume": "19",
+    "author": "T Toyoizumi",
+    "year": "2007",
+    "unstructured": "Toyoizumi T, Pfister J, Aihara K, Gerstner W (2007) Optimality model of unsupervised spike-timing-dependent plasticity: synaptic memory and weight distribution. Neural Comput 19(3): 639–71",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "issue": "14",
+    "key": "233_CR98",
+    "doi-asserted-by": "crossref",
+    "first-page": "5239",
+    "DOI": "10.1073/pnas.0500495102",
+    "volume": "102",
+    "author": "T Toyoizumi",
+    "year": "2005",
+    "unstructured": "Toyoizumi T, Pfister JP, Aihara K, Gerstner W (2005) Generalized Bienenstock-Cooper-Munro rule for spiking neurons that maximizes information transmission. Proc Natl Acad Sci USA 102(14): 5239–244",
+    "journal-title": "Proc Natl Acad Sci USA"
+   },
+   {
+    "issue": "4",
+    "key": "233_CR99",
+    "doi-asserted-by": "crossref",
+    "first-page": "885",
+    "DOI": "10.1162/neco.2007.19.4.885",
+    "volume": "19",
+    "author": "J Triesch",
+    "year": "2007",
+    "unstructured": "Triesch J (2007) Synergies between intrinsic and synaptic plasticity mechanisms. Neural Comput 19(4): 885–09",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "key": "233_CR100",
+    "doi-asserted-by": "crossref",
+    "first-page": "821",
+    "DOI": "10.1162/089976698300017502",
+    "volume": "10",
+    "author": "M Tsodyks",
+    "year": "1998",
+    "unstructured": "Tsodyks M, Pawelzik K, Markram H (1998) Neural networks with dynamic synapses. Neural Comput 10: 821–35",
+    "journal-title": "Neural Comput"
+   },
+   {
+    "key": "233_CR101",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Tsodyks M, Uziel A, Markram H (2000) Synchrony generation in recurrent networks with frequency-dependent synapses. J Neurosci 20, RC1 (1–)",
+    "DOI": "10.1523/JNEUROSCI.20-01-j0003.2000"
+   },
+   {
+    "key": "233_CR102",
+    "doi-asserted-by": "crossref",
+    "first-page": "719",
+    "DOI": "10.1073/pnas.94.2.719",
+    "volume": "94",
+    "author": "MV Tsodyks",
+    "year": "1997",
+    "unstructured": "Tsodyks MV, Markram H (1997) The neural code between neocortical pyramidal neurons depends on neurotransmitter release probability. Proc Natl Acad Sci USA 94: 719–23",
+    "journal-title": "Proc Natl Acad Sci USA"
+   },
+   {
+    "key": "233_CR103",
+    "doi-asserted-by": "crossref",
+    "first-page": "974",
+    "DOI": "10.1126/science.8178157",
+    "volume": "264",
+    "author": "G Turrigiano",
+    "year": "1994",
+    "unstructured": "Turrigiano G, Abbott LF, Marder E (1994) Activity-dependent changes in the intrinsic properties of pyramidal neurons. Science 264: 974–77",
+    "journal-title": "Science"
+   },
+   {
+    "key": "233_CR104",
+    "doi-asserted-by": "crossref",
+    "first-page": "892",
+    "DOI": "10.1038/36103",
+    "volume": "391",
+    "author": "GG Turrigiano",
+    "year": "1998",
+    "unstructured": "Turrigiano GG, Leslie KR, Desai NS, Rutherford LC, Nelson SB (1998) Activity-dependent scaling of quantal amplitude in neocortical neurons. Nature 391: 892–96",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "233_CR105",
+    "doi-asserted-by": "crossref",
+    "first-page": "97",
+    "DOI": "10.1038/nrn1327",
+    "volume": "5",
+    "author": "GG Turrigiano",
+    "year": "2004",
+    "unstructured": "Turrigiano GG, Nelson SB (2004) Homeostatic plasticity in the developing nervous system. Nat Rev Neurosci 5: 97–07",
+    "journal-title": "Nat Rev Neurosci"
+   },
+   {
+    "issue": "23",
+    "key": "233_CR106",
+    "doi-asserted-by": "crossref",
+    "first-page": "8812",
+    "DOI": "10.1523/JNEUROSCI.20-23-08812.2000",
+    "volume": "20",
+    "author": "MCW Rossum van",
+    "year": "2000",
+    "unstructured": "van Rossum MCW, Bi G-q, Turrigiano GG (2000) Stable Hebbian learning from spike timing-dependent plasticity. J Neurosci 20(23): 8812–821",
+    "journal-title": "J Neurosci"
+   },
+   {
+    "issue": "2",
+    "key": "233_CR107",
+    "doi-asserted-by": "crossref",
+    "first-page": "187",
+    "DOI": "10.1038/nn1387",
+    "volume": "8",
+    "author": "H-X Wang",
+    "year": "2005",
+    "unstructured": "Wang H-X, Gerkin RC, Nauen DW, Bi G-q (2005) Coactivation and timing-dependent integration of synaptic potentiation and depression. Nat Neurosci 8(2): 187–93",
+    "journal-title": "Nat Neurosci"
+   },
+   {
+    "issue": "1",
+    "key": "233_CR108",
+    "doi-asserted-by": "crossref",
+    "first-page": "81",
+    "DOI": "10.1007/s00422-007-0155-3",
+    "volume": "97",
+    "author": "Q Zou",
+    "year": "2007",
+    "unstructured": "Zou Q, Destexhe A (2007) Kinetic models of spike-timing dependent plasticity and their functional consequences in detecting correlations. Biol Cybern 97(1): 81–7",
+    "journal-title": "Biol Cybern"
+   }
+  ],
+  "container-title": [
+   "Biological Cybernetics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://link.springer.com/content/pdf/10.1007/s00422-008-0233-1.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     5,
+     11
+    ]
+   ],
+   "date-time": "2019-05-11T09:36:48Z",
+   "timestamp": 1557567408000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://link.springer.com/10.1007/s00422-008-0233-1"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2008,
+     5,
+     20
+    ]
+   ]
+  },
+  "references-count": 108,
+  "journal-issue": {
+   "issue": "6",
+   "published-print": {
+    "date-parts": [
+     [
+      2008,
+      6
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "233"
+  ],
+  "URL": "https://doi.org/10.1007/s00422-008-0233-1",
+  "relation": {},
+  "ISSN": [
+   "0340-1200",
+   "1432-0770"
+  ],
+  "issn-type": [
+   {
+    "value": "0340-1200",
+    "type": "print"
+   },
+   {
+    "value": "1432-0770",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2008,
+     5,
+     20
+    ]
+   ]
+  }
+ }
+}

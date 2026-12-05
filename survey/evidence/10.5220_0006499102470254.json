@@ -1,0 +1,186 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     4
+    ]
+   ],
+   "date-time": "2024-09-04T06:48:59Z",
+   "timestamp": 1725432539551
+  },
+  "reference-count": 0,
+  "publisher": "SCITEPRESS - Science and Technology Publications",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "DOI": "10.5220/0006499102470254",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2017,
+     11,
+     14
+    ]
+   ],
+   "date-time": "2017-11-14T14:37:18Z",
+   "timestamp": 1510670238000
+  },
+  "page": "247-254",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "FPGA Implementation of the Huber-Braun Neuron Model"
+  ],
+  "prefix": "10.5220",
+  "author": [
+   {
+    "given": "Marcel",
+    "family": "Beuler",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "University of Kassel, Germany"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Alexander",
+    "family": "Krum",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "University of New South Wales, Australia"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Werner",
+    "family": "Bonath",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "University of Applied Sciences, Germany"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Hartmut",
+    "family": "Hillmer",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "University of Kassel, Germany"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "3171",
+  "event": {
+   "name": "9th International Joint Conference on Computational Intelligence",
+   "start": {
+    "date-parts": [
+     [
+      2017,
+      11,
+      1
+     ]
+    ]
+   },
+   "location": "Funchal, Madeira, Portugal",
+   "end": {
+    "date-parts": [
+     [
+      2017,
+      11,
+      3
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "Proceedings of the 9th International Joint Conference on Computational Intelligence"
+  ],
+  "original-title": [
+   "FPGA Implementation of the Huber-Braun Neuron Model"
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2017,
+     11,
+     14
+    ]
+   ],
+   "date-time": "2017-11-14T14:37:31Z",
+   "timestamp": 1510670251000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.scitepress.org/DigitalLibrary/Link.aspx?doi=10.5220/0006499102470254"
+   }
+  },
+  "subtitle": [
+   ""
+  ],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.5220/0006499102470254",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  }
+ }
+}

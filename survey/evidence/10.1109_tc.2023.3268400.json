@@ -1,0 +1,512 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     13
+    ]
+   ],
+   "date-time": "2026-11-13T03:17:29Z",
+   "timestamp": 1794539849182,
+   "version": "4.9.1"
+  },
+  "reference-count": 42,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "10",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       10,
+       1
+      ]
+     ],
+     "date-time": "2023-10-01T00:00:00Z",
+     "timestamp": 1696118400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       10,
+       1
+      ]
+     ],
+     "date-time": "2023-10-01T00:00:00Z",
+     "timestamp": 1696118400000
+    },
+    "content-version": "am",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       10,
+       1
+      ]
+     ],
+     "date-time": "2023-10-01T00:00:00Z",
+     "timestamp": 1696118400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       10,
+       1
+      ]
+     ],
+     "date-time": "2023-10-01T00:00:00Z",
+     "timestamp": 1696118400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100008982",
+    "name": "National Science Foundation",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "CNS-2016727"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "CNS-2016727"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100008982",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100008982",
+    "name": "National Science Foundation",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "CNS-1827940"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "CNS-1827940"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100008982",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Trans. Comput."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     10
+    ]
+   ]
+  },
+  "DOI": "10.1109/tc.2023.3268400",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     19
+    ]
+   ],
+   "date-time": "2023-04-19T17:24:49Z",
+   "timestamp": 1681925089000
+  },
+  "page": "2752-2766",
+  "source": "Crossref",
+  "is-referenced-by-count": 26,
+  "title": [
+   "A Unified Parallel CORDIC-Based Hardware Architecture for LSTM Network Acceleration"
+  ],
+  "prefix": "10.1109",
+  "volume": "72",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-9887-8345",
+    "authenticated-orcid": false,
+    "given": "Nadya A.",
+    "family": "Mohamed",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Electrical and Computer Engineering, Rice University, Houston, TX, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9841-1806",
+    "authenticated-orcid": false,
+    "given": "Joseph R.",
+    "family": "Cavallaro",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electrical and Computer Engineering, Rice University, Houston, TX, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TEC.1959.5222693"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2017.2682138"
+   },
+   {
+    "key": "ref34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/IEEECONF53345.2021.9723300"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2018.2857019"
+   },
+   {
+    "key": "ref37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/12.67316"
+   },
+   {
+    "key": "ref15",
+    "article-title": "A study of BFLOAT16 for deep learning training",
+    "author": "kalamkar",
+    "year": "2019"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/1478786.1478840"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/FPL.2016.7577314"
+   },
+   {
+    "key": "ref31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TEC.1962.5219391"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TC.2020.2992113"
+   },
+   {
+    "key": "ref33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCE-Asia53811.2021.9641971"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2017.2759803"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACCESS.2020.3003684"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2020.3030663"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACCESS.2018.2830661"
+   },
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MCI.2010.938364"
+   },
+   {
+    "key": "ref39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2018.2871198"
+   },
+   {
+    "key": "ref17",
+    "article-title": "Effective quantization methods for recurrent neural networks",
+    "author": "he",
+    "year": "2016"
+   },
+   {
+    "key": "ref38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/12.644295"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/HPEC.2017.8091072"
+   },
+   {
+    "key": "ref19",
+    "first-page": "7344",
+    "article-title": "Normalization helps training of quantized LSTM",
+    "author": "hou",
+    "year": "2019",
+    "journal-title": "Proc Adv Neural Inf Process Syst"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/IJCNN.2018.8489341"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3289602.3293898"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3020078.3021745"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MICRO.2016.7783722"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JSSC.2020.2992900"
+   },
+   {
+    "key": "ref42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/SiPS52927.2021.00032"
+   },
+   {
+    "key": "ref20",
+    "first-page": "1135",
+    "article-title": "Learning both weights and connections for efficient neural network",
+    "author": "han",
+    "year": "2015",
+    "journal-title": "Proc Adv Neural Inf Process Syst"
+   },
+   {
+    "key": "ref41",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCD50377.2020.00086"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3005348"
+   },
+   {
+    "key": "ref21",
+    "first-page": "1",
+    "article-title": "Deep compression: Compressing deep neural networks with pruning trained quantization and huffman coding",
+    "author": "han",
+    "year": "2016",
+    "journal-title": "Proc Int Conf Learn Representations"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JPROC.2020.3006451"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ISCAS.2019.8702332"
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TETC.2021.3050989"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3360307"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/neco.1997.9.8.1735"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2017.2767204"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/41.836364"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACCESS.2019.2951750"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MCI.2018.2840738"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACCESS.2019.2896880"
+   },
+   {
+    "key": "ref40",
+    "article-title": "Sensorscope data [data set]",
+    "author": "barrenetxea",
+    "year": "2019"
+   }
+  ],
+  "container-title": [
+   "IEEE Transactions on Computers"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://ieeexplore.ieee.org/ielam/12/10243393/10105468-aam.pdf",
+    "content-type": "application/pdf",
+    "content-version": "am",
+    "intended-application": "syndication"
+   },
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/12/10243393/10105468.pdf?arnumber=10105468",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     10,
+     2
+    ]
+   ],
+   "date-time": "2023-10-02T17:51:06Z",
+   "timestamp": 1696269066000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/10105468/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     10
+    ]
+   ]
+  },
+  "references-count": 42,
+  "journal-issue": {
+   "issue": "10"
+  },
+  "URL": "https://doi.org/10.1109/tc.2023.3268400",
+  "relation": {},
+  "ISSN": [
+   "0018-9340",
+   "1557-9956",
+   "2326-3814"
+  ],
+  "issn-type": [
+   {
+    "value": "0018-9340",
+    "type": "print"
+   },
+   {
+    "value": "1557-9956",
+    "type": "electronic"
+   },
+   {
+    "value": "2326-3814",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     10
+    ]
+   ]
+  }
+ }
+}

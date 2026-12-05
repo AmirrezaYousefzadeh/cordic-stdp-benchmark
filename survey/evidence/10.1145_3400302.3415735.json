@@ -1,0 +1,285 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     20
+    ]
+   ],
+   "date-time": "2026-11-20T01:22:12Z",
+   "timestamp": 1795137732623,
+   "version": "4.10.3"
+  },
+  "publisher-location": "New York, NY, USA",
+  "reference-count": 15,
+  "publisher": "ACM",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       11,
+       2
+      ]
+     ],
+     "date-time": "2020-11-02T00:00:00Z",
+     "timestamp": 1604275200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "dl.acm.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     2
+    ]
+   ]
+  },
+  "DOI": "10.1145/3400302.3415735",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     18
+    ]
+   ],
+   "date-time": "2020-12-18T01:16:38Z",
+   "timestamp": 1608254198000
+  },
+  "page": "1-6",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 41,
+  "title": [
+   "Building OpenLANE"
+  ],
+  "prefix": "10.1145",
+  "author": [
+   {
+    "given": "Mohamed",
+    "family": "Shalan",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "The American University in Cairo"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tim",
+    "family": "Edwards",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "eFabless Corporation"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "320",
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     17
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_3_2_1_1_1",
+    "volume-title": "Proceedings of the Workshop on OpenSource EDA Technology (WOSET19)",
+    "author": "Gaber Mohamed",
+    "year": "2019"
+   },
+   {
+    "key": "e_1_3_2_1_2_1",
+    "volume-title": "Proceedings of Austrochip",
+    "author": "Wolf Clifford",
+    "year": "2013"
+   },
+   {
+    "key": "e_1_3_2_1_3_1",
+    "volume-title": "Bin Wu and Mehedi Sarwar, \"OpenRAM: An Open-Source Memory Compiler,\" Proceedings of the 35th International Conference on Computer-Aided Design (ICCAD)",
+    "author": "Guthaus Matthew R.",
+    "year": "2016"
+   },
+   {
+    "key": "e_1_3_2_1_4_1",
+    "volume-title": "Mohamed Shalan and Sherief Reda, \"DRiLLS: Deep Reinforcement Learning for Logic Synthesis,\" Proceedings of the 25th Asia and South Pacific Design Automation Conference (ASP-DAC)",
+    "author": "Hosny Abdelrahman",
+    "year": "2020"
+   },
+   {
+    "key": "e_1_3_2_1_5_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2018.2859220"
+   },
+   {
+    "key": "e_1_3_2_1_6_1",
+    "volume-title": "Lutong Wang and Bangqi Xu, \"TritonRoute: The Open Source Detailed Router,\" IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+    "author": "Kahng Andrew B.",
+    "year": "2020"
+   },
+   {
+    "key": "e_1_3_2_1_7_1",
+    "first-page": "1",
+    "volume-title": "ACM/IEEE Design Automation Conf.",
+    "author": "Ajayi Tutu",
+    "year": "2019"
+   },
+   {
+    "key": "e_1_3_2_1_8_1",
+    "unstructured": "The OpenROAD Project. https://theopenroadproject.org/ https://github.com/The-OpenROAD-Project  The OpenROAD Project. https://theopenroadproject.org/ https://github.com/The-OpenROAD-Project"
+   },
+   {
+    "key": "e_1_3_2_1_9_1",
+    "unstructured": "Tim Edwards \"The Raven chip: First-time silicon success with qflow and efabless \" https://wiki.f-si.org/index.php/FSiC2019  Tim Edwards \"The Raven chip: First-time silicon success with qflow and efabless \" https://wiki.f-si.org/index.php/FSiC2019"
+   },
+   {
+    "key": "e_1_3_2_1_10_1",
+    "unstructured": "Open Circuit Design http://opencircuitdesign.com  Open Circuit Design http://opencircuitdesign.com"
+   },
+   {
+    "key": "e_1_3_2_1_11_1",
+    "unstructured": "OSU Standard Cells for Sky130 https://github.com/stineje/OSU_130_PDK  OSU Standard Cells for Sky130 https://github.com/stineje/OSU_130_PDK"
+   },
+   {
+    "key": "e_1_3_2_1_12_1",
+    "unstructured": "SKY130 PDK https://skywater-pdk.readthedocs.io/  SKY130 PDK https://skywater-pdk.readthedocs.io/"
+   },
+   {
+    "key": "e_1_3_2_1_13_1",
+    "unstructured": "OpenDB https://github.com/The-OpenROAD-Project/OpenDB  OpenDB https://github.com/The-OpenROAD-Project/OpenDB"
+   },
+   {
+    "key": "e_1_3_2_1_14_1",
+    "unstructured": "PicoRV32 CPU Core https://github.com/cliffordwolf/picorv32  PicoRV32 CPU Core https://github.com/cliffordwolf/picorv32"
+   },
+   {
+    "key": "e_1_3_2_1_15_1",
+    "unstructured": "PADRING - a padring generator for ASICs https://github.com/YosysHQ/padring  PADRING - a padring generator for ASICs https://github.com/YosysHQ/padring"
+   }
+  ],
+  "event": {
+   "name": "ICCAD '20: IEEE/ACM International Conference on Computer-Aided Design",
+   "location": "Virtual Event USA",
+   "acronym": "ICCAD '20",
+   "sponsor": [
+    "SIGDA ACM Special Interest Group on Design Automation",
+    "IEEE CAS",
+    "IEEE CEDA",
+    "IEEE CS"
+   ]
+  },
+  "container-title": [
+   "Proceedings of the 39th International Conference on Computer-Aided Design"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://dl.acm.org/doi/10.1145/3400302.3415735",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://dl.acm.org/doi/pdf/10.1145/3400302.3415735",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     17
+    ]
+   ],
+   "date-time": "2025-06-17T22:02:52Z",
+   "timestamp": 1750197772000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://dl.acm.org/doi/10.1145/3400302.3415735"
+   }
+  },
+  "subtitle": [
+   "a 130nm openroad-based tapeout-proven flow"
+  ],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     2
+    ]
+   ]
+  },
+  "references-count": 15,
+  "alternative-id": [
+   "10.1145/3400302.3415735",
+   "10.1145/3400302"
+  ],
+  "URL": "https://doi.org/10.1145/3400302.3415735",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     2
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2020-12-17",
+    "order": 2,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ }
+}

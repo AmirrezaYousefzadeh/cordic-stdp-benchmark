@@ -1,0 +1,71 @@
+704                                                               IEEE TRANSACTIONS ON MEDICAL ROBOTICS AND BIONICS, VOL. 5, NO. 3, AUGUST 2023
+
+
+
+
+      Deep Brain Stimulation on Ca2+ Signalling and
+      Neuro-Glial Network: A Digital Implementation
+      Mahsasadat Seyedbarhagh , Arash Ahmadi, Senior Member, IEEE, and Majid Ahmadi, Life Fellow, IEEE
+
+
+
+   Abstract—the anomalously accumulation of Amyloid beta (Aβ)                   (ICW) is known as the second massager in the central ner-
+peptides within neuroglial network can originate the dyshome-                   vous system, and the aggregation of Aβ may have an essential
+ostasis of intracellular calcium waves (ICWs) and result the                    impact on neuropathological alterations [5].
+evolution of neuropsychiatric disorders. The hardware imple-
+mentation of the biologically plausible neuron and glial cell                      Deep brain stimulation (DBS) is known as one of the
+models may assist to reveal accurately to the diagnostic and                    neuromodulation approaches to provide electrical stimula-
+treatment approaches of the neurological disorders. Thus, this                  tions to the brain region invasively through the neurosurgery
+paper presents a low-cost hardware approach according to coor-                  techniques [7], [8], [9]. This therapeutic approach can be con-
+dinate rotation digital computer (CORDIC) method for a deep                     sidered for different neuropathological conditions such as,
+brain stimulator to investigate the therapeutic conditions for neu-
+ropathological states of Alzheimer’s disease (AD). As a proof of                Parkinson disease (PD), Epilepsy, and Alzheimer’s Disease
+concept, a FPGA implementation is performed on the modified                     (AD). In [10], [11] a digital design has been proposed for
+biologically plausible components of the proposed stimulator. The               a bio-inspired stimulator to overcome the hypersynchrony
+results of physical implementation and the numerical analysis                   of neural activities which usually occurs during epileptic
+illustrate that, the proposed bio-inspired brain stimulator design              seizures. Recently, many hardware implementations are also
+can assist the transition of the aberrant ICW patterns into the
+normal biochemical circumstances. As a result, the proposed deep                presented for closed loop controller and DBS approaches
+brain stimulation strategy based on the modified models can be                  of various neuronal populations to investigate Parkinsonian’s
+a good candidate for the further development of bio-robotics                    stages [12], [13], [14]. The clinical applications of DBS mech-
+systems and rehabilitation therapy of AD at early stages.                       anism are accepted by U.S. Food and Drug Administration
+   Index Terms—Intracellular Ca2+ wave, Alzheimer’s disease,                    for some of the neurological disorders such as Parkinson’s,
+bio-inspired brain stimulator, digital implementation.                          refractory movement disorders, and essential tremor [15]; on
+                                                                                the other hand, the scientific discoveries of DBS therapeu-
+                                                                                tic pathways for AD is still challenging and in progress [16].
+                         I. I NTRODUCTION                                       Several clinical research studies exhibit that DBS can lower the
+       LZHEIMER’S Disease (AD) is a brain inflammatory and                      influence of the Aβ accumulation as a pathological hallmark
+A      neuropathological disorder which can result in degra-
+dation of neuroglial cells and gradually triggering cognitive
+                                                                                of AD [17], [18], and [19], by enhancing the performance
+                                                                                of synaptic transmission and modulating the astrocytic activi-
+deterioration and learning deficiency [1], [2]. Any patho-                      ties [17]. However, any hardware designs for DBS efficacy on
+physiological conditions in calcium homeostasis due to the                      the neuron-glial network and its corresponding components
+significant deposition of Amyloid β (Aβ) plaques can con-                       such as ICWs for AD conditions have not been discussed. In
+tribute to the focal neurotoxicity, aberrant neuronal synchrony,                this work, a biologically plausible model for ICW by con-
+irregular spiking activity, and memory loss [2], [3], [4], [5],                 sidering the toxic accumulation of Aβ plaques is employed
+[6]. These plaques are created due to amyloid precursor protein                 to design a brain-inspired stimulator in order to examine the
+which can result in the dysregulation of intracellular calcium                  impact of changes in Aβ peptides on the different ICW patterns
+waves (ICWs) [2].                                                               and the neuronal firing patterns [5].
+   Investigations are still in progress on the behavior of bio-                    One of the crucial challenges which has been associated
+chemical signalling pathways within neuro-glial network due                     with the design of neuro-inspired stimulators is the complexity
+to its importance and complicated mechanisms in the develop-                    of computational biologically plausible models. Therefore, an
+ment of neurological illnesses. The intracellular calcium wave                  efficient digital realization of such models cannot be achieved
+                                                                                without utilizing the approximation approaches. The nonlin-
+  Manuscript received 22 July 2022; revised 13 February 2023 and                ear components that exist in the original biological models
+4 April 2023; accepted 31 May 2023. Date of publication 4 July 2023;
+date of current version 9 August 2023. This article was recommended for         can be simplified by using various manners, even though
+publication by Associate Editor A. Forner-Cordero and Editor P. Dario           there are some advantages and disadvantages associated with
+upon evaluation of the reviewers’ comments. (Corresponding author:              each approach. For instance, piece-wise linear approximation
+Mahsasadat Seyedbarhagh.)
+  Mahsasadat Seyedbarhagh and Majid Ahmadi are with the Department              method uses several one-order line segments to obtain the
+of Electrical and Computer Engineering (ECE), University of Windsor,            multiplierless design [14], [20]. However, this method may
+ON N9B 3P4, Canada (e-mail: seyedba@uwindsor.ca; ahmadi@uwindsor.ca).           increase the error between the original and the modified mod-
+  Arash Ahmadi is with the Department of Electronics, Carleton University,
+Ottawa, ON K1S 5B6, Canada (e-mail: ArashAhmadi3@cunet.carleton.ca).            els and can decrease the accuracy of the design. The number
+  Digital Object Identifier 10.1109/TMRB.2023.3290979                           of line segments will increase for the biologically plausible
+                      2576-3202 
+                                c 2023 IEEE. Personal use is permitted, but republication/redistribution requires IEEE permission.
+                                    See https://www.ieee.org/publications/rights/index.html for more information.
+         Authorized licensed use limited to: TU Wien Bibliothek. Downloaded on October 04,2026 at 10:51:44 UTC from IEEE Xplore. Restrictions apply.
+

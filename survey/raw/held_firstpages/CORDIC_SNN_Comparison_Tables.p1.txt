@@ -1,0 +1,48 @@
+                        CORDIC-Based SNN Comparison Tables
+
+
+
+                                Table 1. SNN Models, architectures, and CORDIC usage
+Ref.           Neuron Model     Learning Type         Number of Neurons                SNN Architecture             CORDIC Location
+Fast CORDIC    LIF              Unsupervised          784 inputs + 100 excitatory      Fully connected input-       Learning. Two CORDIC
+(2021) [1]                      STDP variant; class   neurons in evaluation;           to-excitatory layer,         exponentiation units
+                                assignment for        original model also has 100      lateral inhibition and       compute STDP terms.
+                                classification        inhibitory neurons.              winner-take-all (WTA)        LIF decay coefficient is
+                                                      Optimized hardware removes       classification               stored as a constant
+                                                      inhibitory neurons. Physical
+                                                      array: 14 inputs × 10
+                                                      excitatory units, time-
+                                                      division multiplexing
+Addition-      Izhikevich       Supervised time-      784 input values; 784 inputs;    Multilayer feedforward       Neuron. Shift-and-add
+based                           based                 hidden-layer size not            SNN: input, hidden and       computation of the
+CORDIC-                         backpropagation       specified; A separate 500-       digit-output layers          quadratic term 0.04v².
+SNN (2022)                      with weight           neuron network used for                                       CORDIC-based learning
+[2]                             updates using         resource/power simulation                                     is not demonstrated
+                                fractional
+                                stochastic gradient
+                                descent (FSGD)
+Spatial-Pow-   LIF              Unsupervised          5,000 middle neurons: 4,000      Three-layer                  Learning. Exp, Ln, and
+STDP (2024)                     Spatial-Pow-STDP      excitatory + 1,000 inhibitory.   spatiotemporal SNN           Pow CORDIC
+[3]                                                   Input channels: 7×7 MNIST;       comprising a retinal         implement the Spatial-
+                                                      8×8 EMNIST; 8×8 CIFAR-           input layer, a sparsely      Pow-STDP weight-
+                                                      10.                              connected                    update calculations.
+                                                      Classifier: 10 for MNIST         excitatory/inhibitory        CORDIC is not used to
+                                                      /CIFAR-10;                       middle layer, and a          update the LIF neuron
+                                                      36 for EMNIST                    winner-take-all classifier
+
+Asynchronous   LIF              Unsupervised          784 input + 10 excitatory        Three-layer SNN with         Learning. Asynchronous
+CORDIC                          STDP-variant          (hidden layer) + 10 inhibitory   an input layer, an           CORDIC computes
+(2024) [4]                                            (output layer) neurons           excitatory layer, and        STDP exponentiation
+                                                                                       an inhibitory layer,         using dual-rail logic and
+                                                                                                                    handshake control
+                                                                                       using winner-take-all
+                                                                                       classification
+ReLANCE        Hodgkin-Huxley   STDP                  784 input neurons for            Modular cortical neural      Neuron: Exponential,
+(2026) [5]                                            MNIST; 64-neuron                 pool with parallel,          multiplication, and
+                                                      cortical pool; 256-1,024         pipelined neuron             division operations in
+                                                      hidden neurons in                processing; rate-coded       HH dynamics.
+                                                                                       inputs, and maximum          CORDIC-based STDP is
+                                                      scalability experiments
+                                                                                       output spike count           not established
+                                                                                       classification
+

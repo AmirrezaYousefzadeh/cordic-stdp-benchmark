@@ -1,0 +1,640 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ],
+   "date-time": "2026-12-01T17:11:20Z",
+   "timestamp": 1796145080133,
+   "version": "4.11.3"
+  },
+  "reference-count": 49,
+  "publisher": "Frontiers Media SA",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Front. Comput. Neurosci."
+  ],
+  "DOI": "10.3389/fncom.2015.00099",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     3
+    ]
+   ],
+   "date-time": "2015-08-03T08:22:48Z",
+   "timestamp": 1438590168000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 1355,
+  "title": [
+   "Unsupervised learning of digit recognition using spike-timing-dependent plasticity"
+  ],
+  "prefix": "10.3389",
+  "volume": "9",
+  "author": [
+   {
+    "given": "Peter U.",
+    "family": "Diehl",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Matthew",
+    "family": "Cook",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1965",
+  "published-online": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     3
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "B1",
+    "first-page": "69",
+    "article-title": "Temporally asymmetric hebbian learning, spike timing and neuronal response variability",
+    "volume": "11",
+    "author": "Abbott",
+    "year": "1999",
+    "journal-title": "Adv. Neural Inform. Process. Syst."
+   },
+   {
+    "key": "B2",
+    "doi-asserted-by": "publisher",
+    "first-page": "e88326",
+    "DOI": "10.1371/journal.pone.0088326",
+    "article-title": "Tunable low energy, compact and high performance neuromorphic circuit for spike-based synaptic plasticity",
+    "volume": "9",
+    "author": "Azghadi",
+    "year": "2014",
+    "journal-title": "PLoS ONE"
+   },
+   {
+    "key": "B3",
+    "doi-asserted-by": "publisher",
+    "first-page": "48",
+    "DOI": "10.1145/1095408.1095420",
+    "article-title": "The price of performance",
+    "volume": "3",
+    "author": "Barroso",
+    "year": "2005",
+    "journal-title": "Queue"
+   },
+   {
+    "key": "B4",
+    "doi-asserted-by": "publisher",
+    "first-page": "699",
+    "DOI": "10.1109/JPROC.2014.2313565",
+    "article-title": "Neurogrid: a mixed-analog-digital multichip system for large-scale neural simulations",
+    "volume": "102",
+    "author": "Benjamin",
+    "year": "2014",
+    "journal-title": "Proc. IEEE"
+   },
+   {
+    "key": "B5",
+    "doi-asserted-by": "publisher",
+    "first-page": "109",
+    "DOI": "10.1016/j.neunet.2013.07.012",
+    "article-title": "Categorization and decision-making in a neurobiologically plausible spiking network using a stdp-like learning rule",
+    "volume": "48",
+    "author": "Beyeler",
+    "year": "2013",
+    "journal-title": "Neural Netw."
+   },
+   {
+    "key": "B6",
+    "doi-asserted-by": "crossref",
+    "first-page": "10464",
+    "DOI": "10.1523/JNEUROSCI.18-24-10464.1998",
+    "article-title": "Synaptic modifications in cultured hippocampal neurons: dependence on spike timing, synaptic strength, and postsynaptic cell type",
+    "volume": "18",
+    "author": "Bi",
+    "year": "1998",
+    "journal-title": "J. Neurosci."
+   },
+   {
+    "key": "B7",
+    "doi-asserted-by": "publisher",
+    "first-page": "339",
+    "DOI": "10.1016/j.neunet.2012.02.022",
+    "article-title": "Extraction of temporally correlated features from dynamic vision sensors with spike-timing-dependent plasticity",
+    "volume": "32",
+    "author": "Bichler",
+    "year": "2012",
+    "journal-title": "Neural Netw."
+   },
+   {
+    "key": "B8",
+    "doi-asserted-by": "publisher",
+    "first-page": "2881",
+    "DOI": "10.1162/neco.2007.19.11.2881",
+    "article-title": "Learning real-world stimuli in a neural network with spike-driven synaptic dynamics",
+    "volume": "19",
+    "author": "Brader",
+    "year": "2007",
+    "journal-title": "Neural Comput."
+   },
+   {
+    "key": "B9",
+    "doi-asserted-by": "crossref",
+    "first-page": "561",
+    "DOI": "10.1007/978-3-642-35289-8_30",
+    "article-title": "Learning feature representations with k-means",
+    "volume-title": "Neural Networks: Tricks of the Trade",
+    "author": "Coates",
+    "year": "2012"
+   },
+   {
+    "key": "B10",
+    "doi-asserted-by": "crossref",
+    "first-page": "4288",
+    "DOI": "10.1109/IJCNN.2014.6889876",
+    "article-title": "Efficient implementation of stdp rules on spinnaker neuromorphic hardware",
+    "volume-title": "Neural Networks (IJCNN), 2014 International Joint Conference on",
+    "author": "Diehl",
+    "year": "2014"
+   },
+   {
+    "key": "B11",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/IJCNN.2015.7280696",
+    "article-title": "Fast-classifying, high-accuracy spiking deep networks through weight and threshold balancing",
+    "volume-title": "Neural Networks (IJCNN), 2015 International Joint Conference on",
+    "author": "Diehl",
+    "year": "2015"
+   },
+   {
+    "key": "B12",
+    "first-page": "625",
+    "article-title": "A growing neural gas network learns topologies",
+    "volume": "7",
+    "author": "Fritzke",
+    "year": "1995",
+    "journal-title": "Adv. Neural Inform. Process. Syst."
+   },
+   {
+    "issue": "429",
+    "key": "B13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2014.00429",
+    "article-title": "A framework for plasticity implementation on the spinnaker neural architecture",
+    "volume": "8",
+    "author": "Galluppi",
+    "year": "2014",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B14",
+    "doi-asserted-by": "publisher",
+    "first-page": "255",
+    "DOI": "10.1162/neco.1994.6.2.255",
+    "article-title": "The role of weight normalization in competitive learning",
+    "volume": "6",
+    "author": "Goodhill",
+    "year": "1994",
+    "journal-title": "Neural Comput."
+   },
+   {
+    "key": "B15",
+    "doi-asserted-by": "publisher",
+    "first-page": "5",
+    "DOI": "10.3389/neuro.11.005.2008",
+    "article-title": "Brian: a simulator for spiking neural networks in python",
+    "volume": "2",
+    "author": "Goodman",
+    "year": "2008",
+    "journal-title": "Front. Neuroinform."
+   },
+   {
+    "key": "B16",
+    "first-page": "773",
+    "article-title": "Homeostatic plasticity in bayesian spiking networks as expectation maximization with posterior constraints",
+    "volume-title": "Advances in Neural Information Processing Systems",
+    "author": "Habenschuss",
+    "year": "2012"
+   },
+   {
+    "key": "B17",
+    "doi-asserted-by": "publisher",
+    "first-page": "504",
+    "DOI": "10.1126/science.1127647",
+    "article-title": "Reducing the dimensionality of data with neural networks",
+    "volume": "313",
+    "author": "Hinton",
+    "year": "2006",
+    "journal-title": "Science"
+   },
+   {
+    "key": "B18",
+    "doi-asserted-by": "crossref",
+    "first-page": "2640",
+    "DOI": "10.1109/ISCAS.2014.6865715",
+    "article-title": "Improved margin multi-class classification using dendritic neurons with morphological learning",
+    "volume-title": "Circuits and Systems (ISCAS), 2014 IEEE International Symposium on",
+    "author": "Hussain",
+    "year": "2014"
+   },
+   {
+    "key": "B19",
+    "doi-asserted-by": "publisher",
+    "first-page": "211",
+    "DOI": "10.1109/TNN.2005.860850",
+    "article-title": "A vlsi array of low-power spiking neurons and bistable synapses with spike-timing dependent plasticity",
+    "volume": "17",
+    "author": "Indiveri",
+    "year": "2006",
+    "journal-title": "Neural Netw. IEEE Trans."
+   },
+   {
+    "key": "B20",
+    "doi-asserted-by": "publisher",
+    "first-page": "907",
+    "DOI": "10.3945/ajcn.2009.28512",
+    "article-title": "Brain and high metabolic rate organ mass: contributions to resting energy expenditure beyond fat-free mass",
+    "volume": "91",
+    "author": "Javed",
+    "year": "2010",
+    "journal-title": "Am. J. Clin. Nutr."
+   },
+   {
+    "key": "B21",
+    "volume-title": "On Competition and Learning in Cortical Structures",
+    "author": "Jug",
+    "year": "2012"
+   },
+   {
+    "key": "B22",
+    "doi-asserted-by": "crossref",
+    "first-page": "2849",
+    "DOI": "10.1109/IJCNN.2008.4634199",
+    "article-title": "Spinnaker: mapping neural networks onto a massively-parallel chip multiprocessor",
+    "volume-title": "Neural Networks, 2008. IJCNN 2008. (IEEE World Congress on Computational Intelligence). IEEE International Joint Conference on",
+    "author": "Khan",
+    "year": "2008"
+   },
+   {
+    "key": "B23",
+    "first-page": "1",
+    "article-title": "Bio-inspired unsupervised learning of visual features leads to robust invariant object recognition",
+    "volume": "1504.03871",
+    "author": "Kheradpisheh",
+    "year": "2015",
+    "journal-title": "arXiv"
+   },
+   {
+    "key": "B24",
+    "doi-asserted-by": "crossref",
+    "first-page": "1464",
+    "DOI": "10.1109/5.58325",
+    "article-title": "The self-organizing map",
+    "volume": "78",
+    "author": "Kohonen",
+    "year": "1990",
+    "journal-title": "Proc. IEEE"
+   },
+   {
+    "key": "B25",
+    "first-page": "1",
+    "article-title": "Exploring strategies for training deep neural networks",
+    "volume": "10",
+    "author": "Larochelle",
+    "year": "2009",
+    "journal-title": "J. Mach. Learn. Res."
+   },
+   {
+    "key": "B26",
+    "doi-asserted-by": "publisher",
+    "first-page": "2278",
+    "DOI": "10.1109/5.726791",
+    "article-title": "Gradient-based learning applied to document recognition",
+    "volume": "86",
+    "author": "LeCun",
+    "year": "1998",
+    "journal-title": "Proc. IEEE"
+   },
+   {
+    "key": "B27",
+    "doi-asserted-by": "crossref",
+    "first-page": "2438",
+    "DOI": "10.1109/ISCAS.2010.5537152",
+    "article-title": "A signed spatial contrast event spike retina chip",
+    "volume-title": "Circuits and Systems (ISCAS), Proceedings of 2010 IEEE International Symposium on",
+    "author": "Leñero-Bardallo",
+    "year": "2010"
+   },
+   {
+    "key": "B28",
+    "doi-asserted-by": "publisher",
+    "first-page": "566",
+    "DOI": "10.1109/JSSC.2007.914337",
+    "article-title": "A 128 × 128 120 db 15 μs latency asynchronous temporal contrast vision sensor",
+    "volume": "43",
+    "author": "Lichtsteiner",
+    "year": "2008",
+    "journal-title": "Solid State Circ. IEEE J."
+   },
+   {
+    "key": "B29",
+    "doi-asserted-by": "publisher",
+    "first-page": "e31",
+    "DOI": "10.1371/journal.pcbi.0030031",
+    "article-title": "Unsupervised learning of visual features through spike timing dependent plasticity",
+    "volume": "3",
+    "author": "Masquelier",
+    "year": "2007",
+    "journal-title": "PLoS Comput. Biol."
+   },
+   {
+    "key": "B30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2014.2379294",
+    "article-title": "A biological-realtime neuromorphic system in 28 nm CMOS using low-leakage switched capacitor circuits",
+    "author": "Mayr",
+    "year": "2015",
+    "journal-title": "IEEE Trans. Biomed. Circuits Syst."
+   },
+   {
+    "key": "B31",
+    "first-page": "1",
+    "article-title": "Parallel distributed processing",
+    "volume": "2",
+    "author": "McClelland",
+    "year": "1986",
+    "journal-title": "Explor. Microstruct. Cogn."
+   },
+   {
+    "key": "B32",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1109/CICC.2011.6055294",
+    "article-title": "A digital neurosynaptic core using embedded crossbar memory with 45pj per spike in 45nm",
+    "volume-title": "Custom Integrated Circuits Conference (CICC), 2011 IEEE",
+    "author": "Merolla",
+    "year": "2011"
+   },
+   {
+    "key": "B33",
+    "doi-asserted-by": "publisher",
+    "first-page": "668",
+    "DOI": "10.1126/science.1254642",
+    "article-title": "A million spiking-neuron integrated circuit with a scalable communication network and interface",
+    "volume": "345",
+    "author": "Merolla",
+    "year": "2014",
+    "journal-title": "Science"
+   },
+   {
+    "key": "B34",
+    "doi-asserted-by": "publisher",
+    "first-page": "1437",
+    "DOI": "10.1162/neco.2007.19.6.1437",
+    "article-title": "Spike-timing-dependent plasticity in balanced random networks",
+    "volume": "19",
+    "author": "Morrison",
+    "year": "2007",
+    "journal-title": "Neural Comput."
+   },
+   {
+    "issue": "272",
+    "key": "B35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2013.00272",
+    "article-title": "Event-driven contrastive divergence for spiking neuromorphic systems",
+    "volume": "7",
+    "author": "Neftci",
+    "year": "2013",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B36",
+    "doi-asserted-by": "publisher",
+    "first-page": "2621",
+    "DOI": "10.1109/TVLSI.2013.2294916",
+    "article-title": "Minitaur, an event-driven fpga-based spiking network accelerator",
+    "volume": "22",
+    "author": "Neil",
+    "year": "2014",
+    "journal-title": "Very Large Scale Int. Syst. IEEE Trans."
+   },
+   {
+    "key": "B37",
+    "doi-asserted-by": "publisher",
+    "first-page": "e1003037",
+    "DOI": "10.1371/journal.pcbi.1003037",
+    "article-title": "Bayesian computation emerges in generic cortical microcircuits through spike-timing-dependent plasticity",
+    "volume": "9",
+    "author": "Nessler",
+    "year": "2013",
+    "journal-title": "PLoS Comput. Biol."
+   },
+   {
+    "issue": "178",
+    "key": "B38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2013.00178",
+    "article-title": "Real-time classification and sensor fusion with a spiking deep belief network",
+    "volume": "7",
+    "author": "O'Connor",
+    "year": "2013",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B39",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.7551/mitpress/2014.001.0001",
+    "volume-title": "Computational Explorations in Cognitive Neuroscience: Understanding the Mind by Simulating the Brain",
+    "author": "O'Reilly",
+    "year": "2000"
+   },
+   {
+    "key": "B40",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1109/BioCAS.2014.6981816",
+    "article-title": "A 65k-neuron 73-mevents/s 22-pj/event asynchronous micro-pipelined integrate-and-fire array transceiver",
+    "volume-title": "Biomedical Circuits and Systems Conference (BioCAS)",
+    "author": "Park",
+    "year": "2014"
+   },
+   {
+    "key": "B41",
+    "doi-asserted-by": "publisher",
+    "first-page": "9673",
+    "DOI": "10.1523/JNEUROSCI.1425-06.2006",
+    "article-title": "Triplets of spikes in a model of spike timing-dependent plasticity",
+    "volume": "26",
+    "author": "Pfister",
+    "year": "2006",
+    "journal-title": "J. Neurosci."
+   },
+   {
+    "key": "B42",
+    "doi-asserted-by": "crossref",
+    "first-page": "2430",
+    "DOI": "10.1109/ISCAS.2010.5537150",
+    "article-title": "High-dr frame-free pwm imaging with asynchronous aer intensity encoding and focal-plane temporal redundancy suppression",
+    "volume-title": "Circuits and Systems (ISCAS), Proceedings of 2010 IEEE International Symposium on",
+    "author": "Posch",
+    "year": "2010"
+   },
+   {
+    "key": "B43",
+    "doi-asserted-by": "publisher",
+    "first-page": "288",
+    "DOI": "10.1109/TNANO.2013.2250995",
+    "article-title": "Immunity to device variations in a spiking neural network with memristive nanodevices",
+    "volume": "12",
+    "author": "Querlioz",
+    "year": "2013",
+    "journal-title": "Nanotechnol. IEEE Trans."
+   },
+   {
+    "key": "B44",
+    "doi-asserted-by": "crossref",
+    "first-page": "1775",
+    "DOI": "10.1109/IJCNN.2011.6033439",
+    "article-title": "Simulation of a memristor-based spiking neural network immune to device variations",
+    "volume-title": "Neural Networks (IJCNN), The 2011 International Joint Conference on",
+    "author": "Querlioz",
+    "year": "2011a"
+   },
+   {
+    "key": "B45",
+    "doi-asserted-by": "crossref",
+    "first-page": "150",
+    "DOI": "10.1109/NANOARCH.2011.5941497",
+    "article-title": "Learning with memristive devices: How should we model their behavior?",
+    "volume-title": "Nanoscale Architectures (NANOARCH), 2011 IEEE/ACM International Symposium on",
+    "author": "Querlioz",
+    "year": "2011b"
+   },
+   {
+    "key": "B46",
+    "doi-asserted-by": "publisher",
+    "first-page": "717",
+    "DOI": "10.1109/JPROC.2014.2314454",
+    "article-title": "Spike-based synaptic plasticity in silicon: Design, implementation, application, and challenges",
+    "volume": "102",
+    "author": "Rahimi Azghadi",
+    "year": "2014",
+    "journal-title": "Proc. IEEE"
+   },
+   {
+    "key": "B47",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.21236/ADA164453",
+    "article-title": "Learning internal representations by error propagation",
+    "author": "Rumelhart",
+    "year": "1985"
+   },
+   {
+    "key": "B48",
+    "doi-asserted-by": "publisher",
+    "first-page": "97",
+    "DOI": "10.1038/nrn1327",
+    "article-title": "Homeostatic plasticity in the developing nervous system",
+    "volume": "5",
+    "author": "Turrigiano",
+    "year": "2004",
+    "journal-title": "Nat. Rev. Neurosci."
+   },
+   {
+    "key": "B49",
+    "doi-asserted-by": "publisher",
+    "first-page": "981",
+    "DOI": "10.1109/TNNLS.2014.2362542",
+    "article-title": "Feedforward categorization on AER motion events using cortex-like features in a spiking neural network",
+    "volume": "54",
+    "author": "Zhao",
+    "year": "2014",
+    "journal-title": "IEEE Trans. Neural Netw. Learn. Sys."
+   }
+  ],
+  "container-title": [
+   "Frontiers in Computational Neuroscience"
+  ],
+  "original-title": [],
+  "deposited": {
+   "date-parts": [
+    [
+     2020,
+     9,
+     6
+    ]
+   ],
+   "date-time": "2020-09-06T20:03:16Z",
+   "timestamp": 1599422596000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://journal.frontiersin.org/Article/10.3389/fncom.2015.00099/abstract"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     3
+    ]
+   ]
+  },
+  "references-count": 49,
+  "URL": "https://doi.org/10.3389/fncom.2015.00099",
+  "relation": {},
+  "ISSN": [
+   "1662-5188"
+  ],
+  "issn-type": [
+   {
+    "value": "1662-5188",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     3
+    ]
+   ]
+  }
+ }
+}

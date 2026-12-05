@@ -1,0 +1,69 @@
+                                                                                                                                                 ORIGINAL RESEARCH
+                                                                                                                                              published: 15 October 2019
+                                                                                                                                           doi: 10.3389/fnins.2019.01078
+
+
+
+
+                                            Efficient Implementation of
+                                            Cerebellar Purkinje Cell With the
+                                            CORDIC Algorithm on LaCSNN
+                                            Xinyu Hao, Shuangming Yang, Jiang Wang, Bin Deng, Xile Wei and Guosheng Yi*
+
+                                            School of Electrical and Information Engineering, Tianjin University, Tianjin, China
+
+
+
+                                            Purkinje cell is an important neuron for the cerebellar information processing. In this
+                                            work, we present an efficient implementation of a cerebellar Purkinje model using
+                                            the Coordinate Rotation Digital Computer (CORDIC) algorithm and implement it on
+                                            a Large-Scale Conductance-Based Spiking Neural Networks (LaCSNN) system with
+                                            cost-efficient multiplier-less methods, which are more suitable for large-scale neural
+                                            networks. The CORDIC-based Purkinje model has been compared with the original
+                                            model in terms of the voltage activities, dynamic mechanisms, precision, and hardware
+                                            resource utilization. The results show that the CORDIC-based Purkinje model can
+                                            reproduce the same biological activities and dynamical mechanisms as the original model
+                                            with slight deviation. In the aspect of the hardware implementation, it can use only logic
+                             Edited by:
+                          Stefano Brivio,   resources, so it provides an efficient way for maximizing the FPGA resource utilization,
+      Institute for Microelectronics and    thereby expanding the scale of neural networks that can be implemented on FPGAs.
+              Microsystems (CNR), Italy
+                                            Keywords: Purkinje, multiplier-less, coordinate rotation digital computer (CORDIC), field-programmable gate
+                          Reviewed by:
+                                            array (FPGA), digital implementation
+                           Saeed Safari,
+               University of Tehran, Iran
+                            Chao Wang,
+ University of Science and Technology       INTRODUCTION
+                         of China, China
+
+                  *Correspondence:
+                                            The cerebellum is a very important part of the human brain and associated with many
+                        Guosheng Yi         important functions with a large number of incoming and outgoing connections between the brain,
+                guoshengyi@tju.edu.cn       brainstem, and spinal cord. These functions are not only relevant to motor control including error
+                                            correction (Doya, 2000; Llinas, 2009), tracking movements (Paulin, 1993; Miall et al., 2000), and
+                    Specialty section:      coordinated movements (Thach et al., 1992; Heck et al., 2007) but also relevant to many non-motor
+          This article was submitted to     functions such as linguistic prediction, word generation, emotional control, and so on (Leiner et al.,
+           Neuromorphic Engineering,        1993; Schmahmann and Caplan, 2006; Pleger and Timmann, 2018). Purkinje cells (PCs) make up
+                a section of the journal
+                                            the middle layer of the cerebellum, Purkinje layer, which is responsible for receiving information
+             Frontiers in Neuroscience
+                                            from the cerebellar granule cell (GC) synapses through parallel fibers (PF) and climbing fibers (CF)
+            Received: 30 May 2019           in brainstem. In addition to being all the constituent cells of the cerebellar Purkinje layer, PCs also
+      Accepted: 24 September 2019
+                                            directly connect to deep cerebellar nuclei cells, which are the main output cells of cerebellum. So, it
+        Published: 15 October 2019
+                                            is obvious that PCs play the most important role in the information processing of the cerebellum.
+                             Citation:      Besides, PCs are responsible for cerebellar motor learning (Gilbert and Thach, 1977) with the
+     Hao X, Yang S, Wang J, Deng B,
+                                            information stored in the synapses with granule cells. The information is presented as the variation
+         Wei X and Yi G (2019) Efficient
+ Implementation of Cerebellar Purkinje
+                                            of synaptic strength according to the error signals carried by CFs through spike timing-dependent
+   Cell With the CORDIC Algorithm on        plasticity (STDP), which consists of long-term potential (LTP) and long-term depression (LTD)
+  LaCSNN. Front. Neurosci. 13:1078.         (Ito and Kano, 1982; Han et al., 2000; Medina et al., 2000). This learning mechanism can be
+        doi: 10.3389/fnins.2019.01078       obviously observed in classical eyeblink conditioning experiments (Bao et al., 2002) and cerebellar
+
+
+Frontiers in Neuroscience | www.frontiersin.org                                      1                                             October 2019 | Volume 13 | Article 1078
+

@@ -1,0 +1,777 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     28
+    ]
+   ],
+   "date-time": "2026-11-28T20:16:19Z",
+   "timestamp": 1795896979365,
+   "version": "4.11.3"
+  },
+  "reference-count": 60,
+  "publisher": "Frontiers Media SA",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2018,
+       12,
+       12
+      ]
+     ],
+     "date-time": "2018-12-12T00:00:00Z",
+     "timestamp": 1544572800000
+    },
+    "content-version": "unspecified",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "frontiersin.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Front. Neuroinform."
+  ],
+  "DOI": "10.3389/fninf.2018.00089",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2018,
+     12,
+     12
+    ]
+   ],
+   "date-time": "2018-12-12T00:59:37Z",
+   "timestamp": 1544576377000
+  },
+  "update-policy": "https://doi.org/10.3389/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 268,
+  "title": [
+   "BindsNET: A Machine Learning-Oriented Spiking Neural Networks Library in Python"
+  ],
+  "prefix": "10.3389",
+  "volume": "12",
+  "author": [
+   {
+    "given": "Hananel",
+    "family": "Hazan",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Daniel J.",
+    "family": "Saunders",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hassaan",
+    "family": "Khan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Devdhar",
+    "family": "Patel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Darpan T.",
+    "family": "Sanghavi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hava T.",
+    "family": "Siegelmann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Robert",
+    "family": "Kozma",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1965",
+  "published-online": {
+   "date-parts": [
+    [
+     2018,
+     12,
+     12
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "B1",
+    "unstructured": "AbadiM.\n            AgarwalA.\n            BarhamP.\n            BrevdoE.\n            ChenZ.\n            CitroC.\n          TensorFlow: Large-Scale Machine Learning on Heterogeneous Systems2015"
+   },
+   {
+    "key": "B2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1537",
+    "DOI": "10.1109/TCAD.2015.2474396",
+    "article-title": "Truenorth: Design and tool flow of a 65 mw 1 million neuron programmable neurosynaptic chip",
+    "volume": "34",
+    "author": "Akopyan",
+    "year": "2015",
+    "journal-title": "IEEE Trans. Comput. Aid. Design Integr. Circ. Syst."
+   },
+   {
+    "key": "B3",
+    "article-title": "Theano: a Python framework for fast computation of mathematical expressions",
+    "author": "Al-Rfou",
+    "year": "2016",
+    "journal-title": "arXiv e-prints:abs/1605.02688"
+   },
+   {
+    "key": "B4",
+    "doi-asserted-by": "publisher",
+    "first-page": "48",
+    "DOI": "10.3389/fninf.2013.00048",
+    "article-title": "Nengo: a python tool for building large-scale functional brain models",
+    "volume": "7",
+    "author": "Bekolay",
+    "year": "2014",
+    "journal-title": "Front. Neuroinformat."
+   },
+   {
+    "key": "B5",
+    "article-title": "Towards biologically plausible deep learning",
+    "author": "Bengio",
+    "year": "2015",
+    "journal-title": "CoRR:abs/1502.04156"
+   },
+   {
+    "key": "B6",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1109/IJCNN.2015.7280424",
+    "article-title": "Carlsim 3: a user-friendly and highly optimized library for the creation of neurobiologically detailed spiking neural networks",
+    "volume-title": "2015 International Joint Conference on Neural Networks (IJCNN)",
+    "author": "Beyeler",
+    "year": "2015"
+   },
+   {
+    "key": "B7",
+    "article-title": "Openai gym",
+    "author": "Brockman",
+    "year": "2016",
+    "journal-title": "CoRR"
+   },
+   {
+    "key": "B8",
+    "article-title": "Spectral networks and locally connected networks on graphs",
+    "author": "Bruna",
+    "year": "2013",
+    "journal-title": "CoRR:abs/1312.6203"
+   },
+   {
+    "key": "B9",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1017/CBO9780511541612",
+    "volume-title": "The NEURON Book",
+    "author": "Carnevale",
+    "year": "2006"
+   },
+   {
+    "key": "B10",
+    "article-title": "Mxnet: A flexible and efficient machine learning library for heterogeneous distributed systems",
+    "author": "Chen",
+    "year": "2015",
+    "journal-title": "CoRR:abs/1512.01274"
+   },
+   {
+    "key": "B11",
+    "article-title": "cudnn: Efficient primitives for deep learning",
+    "author": "Chetlur",
+    "year": "2014",
+    "journal-title": "CoRR:abs/1410.0759"
+   },
+   {
+    "key": "B12",
+    "doi-asserted-by": "publisher",
+    "first-page": "e29018",
+    "DOI": "10.1371/journal.pone.0029018",
+    "article-title": "Python as a federation tool for genesis 3.0",
+    "volume": "7",
+    "author": "Cornelis",
+    "year": "2012",
+    "journal-title": "PLoS ONE"
+   },
+   {
+    "key": "B13",
+    "doi-asserted-by": "publisher",
+    "first-page": "82",
+    "DOI": "10.1109/MM.2018.112130359",
+    "article-title": "Loihi: a neuromorphic manycore processor with on-chip learning",
+    "volume": "38",
+    "author": "Davies",
+    "year": "2018",
+    "journal-title": "IEEE Micro"
+   },
+   {
+    "key": "B14",
+    "doi-asserted-by": "publisher",
+    "first-page": "11",
+    "DOI": "10.3389/neuro.11.011.2008",
+    "article-title": "Pynn: a common interface for neuronal network simulators",
+    "volume": "2",
+    "author": "Davison",
+    "year": "2008",
+    "journal-title": "Front. Neuroinformat."
+   },
+   {
+    "key": "B15",
+    "doi-asserted-by": "publisher",
+    "first-page": "99",
+    "DOI": "10.3389/fncom.2015.00099",
+    "article-title": "Unsupervised learning of digit recognition using spike-timing-dependent plasticity",
+    "volume": "9",
+    "author": "Diehl",
+    "year": "2015",
+    "journal-title": "Front. Comput. Neurosci."
+   },
+   {
+    "key": "B16",
+    "first-page": "1",
+    "article-title": "Fast-classifying, high-accuracy spiking deep networks through weight and threshold balancing",
+    "author": "Diehl",
+    "year": "2015",
+    "journal-title": "2015 International Joint Conference on Neural Networks (IJCNN)"
+   },
+   {
+    "key": "B17",
+    "doi-asserted-by": "publisher",
+    "first-page": "24",
+    "DOI": "10.3389/fncom.2018.00024",
+    "article-title": "Unsupervised feature learning with winner-takes-all based stdp",
+    "volume": "12",
+    "author": "Ferr",
+    "year": "2018",
+    "journal-title": "Front. Comput. Neurosci."
+   },
+   {
+    "key": "B18",
+    "doi-asserted-by": "crossref",
+    "first-page": "137",
+    "DOI": "10.1109/ASAP.2009.24",
+    "article-title": "Nemo: a platform for neural modelling of spiking neurons using gpus",
+    "author": "Fidjeland",
+    "year": "2009",
+    "journal-title": "2009 20th IEEE International Conference on Application-specific Systems, Architectures and Processors"
+   },
+   {
+    "key": "B19",
+    "doi-asserted-by": "publisher",
+    "first-page": "1468",
+    "DOI": "10.1162/neco.2007.19.6.1468",
+    "article-title": "Reinforcement learning through modulation of spike-timing-dependent synaptic plasticity",
+    "volume": "19",
+    "author": "Florian",
+    "year": "2007",
+    "journal-title": "Neural Comput."
+   },
+   {
+    "key": "B20",
+    "doi-asserted-by": "publisher",
+    "first-page": "1430",
+    "DOI": "10.4249/scholarpedia.1430",
+    "article-title": "Nest (neural simulation tool)",
+    "volume": "2",
+    "author": "Gewaltig",
+    "year": "2007",
+    "journal-title": "Scholarpedia"
+   },
+   {
+    "key": "B21",
+    "doi-asserted-by": "publisher",
+    "first-page": "192",
+    "DOI": "10.3389/neuro.01.026.2009",
+    "article-title": "The Brian simulator",
+    "volume": "3",
+    "author": "Goodman",
+    "year": "2009",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B22",
+    "first-page": "493",
+    "article-title": "Unsupervised learning with self-organizing spiking neural networks",
+    "volume-title": "IEEE/INNS International Joint Conference on Neural Networks (IJCNN2018)",
+    "author": "Hazan",
+    "year": "2018"
+   },
+   {
+    "key": "B23",
+    "volume-title": "The Organization of Behavior: A Neuropsychological Theory",
+    "author": "Hebb",
+    "year": "1949"
+   },
+   {
+    "key": "B24",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.3389/neuro.11.001.2009",
+    "article-title": "Neuron and python",
+    "volume": "3",
+    "author": "Hines",
+    "year": "2009",
+    "journal-title": "Front. Neuroinformat."
+   },
+   {
+    "key": "B25",
+    "article-title": "Gradient Descent for Spiking Neural Networks",
+    "author": "Huh",
+    "year": "2017",
+    "journal-title": "ArXiv e-prints"
+   },
+   {
+    "key": "B26",
+    "article-title": "Spiking deep networks with lif neurons",
+    "author": "Hunsberger",
+    "year": "2015",
+    "journal-title": "CoRR:abs/1510.08829"
+   },
+   {
+    "key": "B27",
+    "doi-asserted-by": "publisher",
+    "first-page": "1569",
+    "DOI": "10.1109/TNN.2003.820440",
+    "article-title": "Simple model of spiking neurons",
+    "volume": "14",
+    "author": "Izhikevich",
+    "year": "2003",
+    "journal-title": "IEEE Trans. Neural Netw."
+   },
+   {
+    "key": "B28",
+    "article-title": "Caffe: Convolutional architecture for fast feature embedding",
+    "author": "Jia",
+    "year": "2014",
+    "journal-title": "arXiv [Preprint] arXiv:1408.5093"
+   },
+   {
+    "key": "B29",
+    "doi-asserted-by": "publisher",
+    "first-page": "62",
+    "DOI": "10.1016/j.neunet.2014.01.006",
+    "article-title": "Neucube: a spiking neural network architecture for mapping, learning and understanding of spatio-temporal brain data",
+    "volume": "52",
+    "author": "Kasabov",
+    "year": "2014",
+    "journal-title": "Neural Netw."
+   },
+   {
+    "key": "B30",
+    "article-title": "Stdp-based spiking deep neural networks for object recognition",
+    "author": "Kheradpisheh",
+    "year": "2016",
+    "journal-title": "CoRR:abs/1611.01421"
+   },
+   {
+    "key": "B31",
+    "volume-title": "Spiking Neuron Models. Single Neurons, Populations, Plasticity",
+    "author": "Kistler",
+    "year": "2002"
+   },
+   {
+    "key": "B32",
+    "unstructured": "KrizhevskyA.\n            HintonG.\n          Department of Computer Science, University of TorontoLearning Multiple Layers of Features from Tiny Images.2009"
+   },
+   {
+    "key": "B33",
+    "doi-asserted-by": "publisher",
+    "first-page": "436",
+    "DOI": "10.1038/nature14539",
+    "article-title": "Deep learning",
+    "volume": "521",
+    "author": "LeCun",
+    "year": "2015",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "B34",
+    "doi-asserted-by": "publisher",
+    "first-page": "508",
+    "DOI": "10.3389/fnins.2016.00508",
+    "article-title": "Training deep spiking neural networks using backpropagation",
+    "volume": "10",
+    "author": "Lee",
+    "year": "2016",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B35",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1162/neco.1996.8.1.1",
+    "article-title": "Lower bounds for the computational power of networks of spiking neurons",
+    "volume": "8",
+    "author": "Maass",
+    "year": "1996",
+    "journal-title": "Neural Comput."
+   },
+   {
+    "key": "B36",
+    "doi-asserted-by": "publisher",
+    "first-page": "1659",
+    "DOI": "10.1016/S0893-6080(97)00011-7",
+    "article-title": "Networks of spiking neurons: the third generation of neural network models",
+    "volume": "10",
+    "author": "Maass",
+    "year": "1997",
+    "journal-title": "Neural Netw."
+   },
+   {
+    "key": "B37",
+    "doi-asserted-by": "publisher",
+    "first-page": "94",
+    "DOI": "10.3389/fncom.2016.00094",
+    "article-title": "Toward an integration of deep learning and neuroscience",
+    "volume": "10",
+    "author": "Marblestone",
+    "year": "2016",
+    "journal-title": "Front. Comput. Neurosci."
+   },
+   {
+    "key": "B38",
+    "doi-asserted-by": "publisher",
+    "first-page": "213",
+    "DOI": "10.1126/science.275.5297.213",
+    "article-title": "Regulation of synaptic efficacy by coincidence of postsynaptic aps and epsps",
+    "volume": "275",
+    "author": "Markram",
+    "year": "1997",
+    "journal-title": "Science"
+   },
+   {
+    "key": "B39",
+    "doi-asserted-by": "publisher",
+    "first-page": "3227",
+    "DOI": "10.1109/TNNLS.2017.2726060",
+    "article-title": "Supervised learning based on temporal coding in spiking neural networks",
+    "volume": "29",
+    "author": "Mostafa",
+    "year": "2018",
+    "journal-title": "IEEE Trans. Neural Netw. Learn. Syst."
+   },
+   {
+    "key": "B40",
+    "doi-asserted-by": "publisher",
+    "first-page": "6178",
+    "DOI": "10.1109/TNNLS.2018.2826721",
+    "article-title": "First-spike based visual categorization using reward-modulated stdp",
+    "volume": "29",
+    "author": "Mozafari",
+    "year": "2018",
+    "journal-title": "IEEE Trans. Neural Netw. Learn. Syst."
+   },
+   {
+    "key": "B41",
+    "article-title": "Deep spiking networks",
+    "author": "O'Connor",
+    "year": "2016",
+    "journal-title": "CoRR:abs/1602.08323"
+   },
+   {
+    "key": "B42",
+    "article-title": "Automatic differentiation in pytorch",
+    "author": "Paszke",
+    "year": "2017",
+    "journal-title": "NIPS-W"
+   },
+   {
+    "key": "B43",
+    "first-page": "2825",
+    "article-title": "Scikit-learn: machine learning in Python",
+    "volume": "12",
+    "author": "Pedregosa",
+    "year": "2011",
+    "journal-title": "J. Mach. Learn. Res."
+   },
+   {
+    "key": "B44",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1145/2043643.2043647",
+    "article-title": "SpiNNaker: design and implementation of a gals multicore system-on-chip",
+    "author": "Plana",
+    "year": "2011",
+    "journal-title": "J. Emerg. Technol. Comput. Syst"
+   },
+   {
+    "key": "B45",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1109/ISCAS.2018.8351295",
+    "article-title": "Conversion of analog to spiking neural networks using sparse temporal coding",
+    "volume-title": "2018 IEEE International Symposium on Circuits and Systems (ISCAS)",
+    "author": "Rueckauer",
+    "year": "2018"
+   },
+   {
+    "key": "B46",
+    "doi-asserted-by": "publisher",
+    "first-page": "682",
+    "DOI": "10.3389/fnins.2017.00682",
+    "article-title": "Conversion of continuous-valued deep networks to efficient event-driven networks for image classification",
+    "volume": "11",
+    "author": "Rueckauer",
+    "year": "2017",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B47",
+    "first-page": "4906",
+    "article-title": "Stdp learning of image features with spiking neural networks",
+    "volume-title": "IEEE/INNS International Joint Conference on Neural Networks (IJCNN2018)",
+    "author": "Saunders",
+    "year": "2018"
+   },
+   {
+    "key": "B48",
+    "volume-title": "A Technical Overview of the Neural Engineering Framework",
+    "author": "Stewart",
+    "year": "2012"
+   },
+   {
+    "key": "B49",
+    "doi-asserted-by": "publisher",
+    "first-page": "6",
+    "DOI": "10.3389/fninf.2014.00006",
+    "article-title": "Equation-oriented specification of neural models for simulations",
+    "volume": "8",
+    "author": "Stimberg",
+    "year": "2014",
+    "journal-title": "Front. Neuroinformat."
+   },
+   {
+    "key": "B50",
+    "article-title": "Brian2genn: a system for accelerating a large variety of spiking neural networks with graphics hardware",
+    "author": "Stimberg",
+    "year": "2018",
+    "journal-title": "bioRxiv"
+   },
+   {
+    "key": "B51",
+    "first-page": "241",
+    "article-title": "Is backpropagation biologically plausible?",
+    "author": "Stork",
+    "year": "1989",
+    "journal-title": "International 1989 Joint Conference on Neural Networks"
+   },
+   {
+    "key": "B52",
+    "first-page": "113",
+    "article-title": "Rank order coding",
+    "volume-title": "Proceedings of the Sixth Annual Conference on Computational Neuroscience : Trends in Research, 1998: Trends in Research, 1998",
+    "author": "Thorpe",
+    "year": "1998"
+   },
+   {
+    "key": "B53",
+    "doi-asserted-by": "publisher",
+    "first-page": "46",
+    "DOI": "10.3389/fninf.2017.00046",
+    "article-title": "Software for brain network simulations: a comparative study",
+    "volume": "11",
+    "author": "Tikidji-Hamburyan",
+    "year": "2017",
+    "journal-title": "Front. Neuroinformat."
+   },
+   {
+    "key": "B54",
+    "unstructured": "Chainer: a next-generation open source framework for deep learning\n            TokuiS.\n            OonoK.\n            HidoS.\n            ClaytonJ.\n          Proceedings of Workshop on Machine Learning Systems (LearningSys) in The Twenty-ninth Annual Conference on Neural Information Processing Systems (NIPS)2015"
+   },
+   {
+    "key": "B55",
+    "doi-asserted-by": "publisher",
+    "first-page": "19",
+    "DOI": "10.3389/fninf.2015.00019",
+    "article-title": "Annarchy: a code generation approach to neural simulations on parallel hardware",
+    "volume": "9",
+    "author": "Vitay",
+    "year": "2015",
+    "journal-title": "Front. Neuroinformat."
+   },
+   {
+    "key": "B56",
+    "doi-asserted-by": "publisher",
+    "first-page": "182",
+    "DOI": "10.3389/fncom.2013.00182",
+    "article-title": "Spiking neural network connectivity and its potential for temporal sensory processing and variable binding",
+    "volume": "7",
+    "author": "Wall",
+    "year": "2013",
+    "journal-title": "Front. Comput. Neurosci."
+   },
+   {
+    "key": "B57",
+    "doi-asserted-by": "publisher",
+    "first-page": "860",
+    "DOI": "10.1038/s41593-018-0147-8",
+    "article-title": "Prefrontal cortex as a meta-reinforcement learning system",
+    "volume": "22",
+    "author": "Wang",
+    "year": "2018",
+    "journal-title": "Nat. Neurosci"
+   },
+   {
+    "key": "B58",
+    "doi-asserted-by": "publisher",
+    "first-page": "331",
+    "DOI": "10.3389/fnins.2018.00331",
+    "article-title": "Spatio-temporal backpropagation for training high-performance spiking neural networks",
+    "volume": "12",
+    "author": "Wu",
+    "year": "2018",
+    "journal-title": "Front. Neurosci."
+   },
+   {
+    "key": "B59",
+    "article-title": "Fashion-mnist: a novel image dataset for benchmarking machine learning algorithms",
+    "author": "Xiao",
+    "year": "2017",
+    "journal-title": "CoRR:abs/1708.07747"
+   },
+   {
+    "key": "B60",
+    "doi-asserted-by": "publisher",
+    "first-page": "18854",
+    "DOI": "10.1038/srep18854",
+    "article-title": "Genn: a code generation framework for accelerated brain simulations",
+    "volume": "6",
+    "author": "Yavuz",
+    "year": "2016",
+    "journal-title": "Sci. Reports"
+   }
+  ],
+  "container-title": [
+   "Frontiers in Neuroinformatics"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://www.frontiersin.org/article/10.3389/fninf.2018.00089/full",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2018,
+     12,
+     12
+    ]
+   ],
+   "date-time": "2018-12-12T00:59:54Z",
+   "timestamp": 1544576394000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.frontiersin.org/article/10.3389/fninf.2018.00089/full"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     12,
+     12
+    ]
+   ]
+  },
+  "references-count": 60,
+  "alternative-id": [
+   "10.3389/fninf.2018.00089"
+  ],
+  "URL": "https://doi.org/10.3389/fninf.2018.00089",
+  "relation": {},
+  "ISSN": [
+   "1662-5196"
+  ],
+  "issn-type": [
+   {
+    "value": "1662-5196",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     12,
+     12
+    ]
+   ]
+  },
+  "article-number": "89"
+ }
+}

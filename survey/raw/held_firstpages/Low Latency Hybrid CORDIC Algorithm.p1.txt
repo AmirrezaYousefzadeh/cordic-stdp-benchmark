@@ -1,0 +1,74 @@
+3066                                                                                        IEEE TRANSACTIONS ON COMPUTERS, VOL. 63, NO. 12, DECEMBER 2014
+
+
+
+
+               Low Latency Hybrid CORDIC Algorithm
+                                      Rohit Shukla and Kailash Chandra Ray, Member, IEEE
+
+       Abstract—CORDIC (COordinate Rotational DIgital Computer) has gained momentum for decades because of its less hardware
+       complexity in real time applications such as communication systems, signal and image processing. The main drawbacks of
+       CORDIC algorithm are increased number of iterations, scale factor calculation and compensation. Researchers have worked to
+       reduce the latency in terms of number of iterations and minimize the critical path with redundant arithmetic and fast adders. Some
+       researchers have proposed algorithms to reduce the number of iterations to         plus additional iterations including rotation
+       and scale factor calculation and compensation for bit precision. However, to the knowledge of the authors, no further reduction
+       of number of iterations has been addressed. In this context, the authors have proposed a new hybrid CORDIC algorithm which
+       reduces the iteration to             for bit precision including the scale factor calculation and compensation. The proposed
+       algorithm and its ﬁrst order architecture have been compared with the existing low latency CORDIC algorithms in terms of iterations,
+       hardware complexity and critical delay. The scope of this work is to present a novel hybrid CORDIC algorithm along with ﬁrst order
+       hardware architecture.
+
+       Index Terms—CORDIC algorithm, radix-4, double step branching, low latency, hybrid CORDIC algorithm
+
+
+
+
+1      INTRODUCTION
+
+C      ORDIC  is an abbreviation for COordinate Rotational
+       DIgital Computer, which incorporates the basic concept
+of rotational geometry in two-dimensional plane described by
+                                                                                           method to reduce the computational delay of CORDIC
+                                                                                           algorithm is by reducing the number of iterations required
+                                                                                           for computation. CORDIC algorithms in [19] and [20] reduce
+J.E. Volder [1], [2]. This rotational algorithm, i.e., CORDIC, is                          the number of iterations for rotation to 50%. However, the
+capable of computing complex functions such as trigonomet-                                 bottleneck in both [19] and [20] is the scale factor calculation
+ric, transcendental and linear functions [3], [4] which are being                          and compensation which demands additional iterations/
+used for various real time applications in the domain of                                   stages and decreases the performance of these algorithms.
+signal processing [5]-[9], image processing [10], communica-                               Similarly branching CORDIC algorithm [21] and its extended
+tion systems [11], [12], and biomedical image and signal                                   algorithm known to be double step branching CORDIC [22]
+processing [13]. It is needless to highlight all of the applica-                           have focused on reducing the latency (number of iterations)
+tions [11] of CORDIC, which has gained a great momentum                                    by introducing branching (parallel) computations of zeroing
+in real time hardware implementation because of its less                                   module (i.e. residual angle computation) without reporting
+hardware complexity. However, the main drawback of                                         the number of iterations required for scale factor compensa-
+CORDIC is its increased latency, i.e., it requires more number                             tion which is obviously needed for most of the applications.
+of iterations for computations depending on bit-precisions.                                Later a radix-4 CORDIC with high performance compensa-
+Since decades, research has been going on in the ﬁeld of                                   tion technique is presented in [23] with reduced number of
+CORDIC to reduce its computational latency by minimizing                                   iterations equal to             including scale factor calcula-
+the critical timing [14]-[18] and reducing number of iterations                            tions and compensations. In this paper [23], it has been
+[19]-[22].                                                                                 reported that the critical timing is with the multiplier which
+    At the beginning, the problem with conventional                                        takes two adder delays in scale factor calculation and
+CORDIC algorithm [1] was more latency because of the                                       compensation module. There is a technique reported in
+iteration delay, i.e. it takes iterations for -bit precision                               low latency word serial CORDIC [24] which merges two
+without scale factor compensation and some additional itera-                               iterations of conventional CORDIC to reduce the overall
+tion for scale factor compensation which is essential in most of                           iterations to           without scale factor compensation and
+the applications. Since then exhaustive research has been done                             to             , plus few additional iterations for correction
+in the area of reducing the computational delay. The primary                               which saves 40% iterations mentioned in the same paper.
+                                                                                           Similar to [22], another low latency pipelined architecture
+                                                                                           known to be double step CORDIC with decision postponing is
+• R. Shukla is with the Electrical and Computer Engineering Department,                    reported recently (during the writing of this paper) in [25]
+  University of Wisconsin-Madison, Madison, WI 53706.                                      where it takes the number of stages equal to               with
+  E-mail: rshukla3@wisc.edu.
+• K.C. Ray is with the Department of Electrical Engineering, Indian Institute              critical timing of two adder delay. To the knowledge of the
+  of Technology, Patna, Bihar 800013, India. E-mail: kcr@iitp.ac.in.                       authors, scale factor compensation stages have not been
+Manuscript received 14 July 2012; revised 31 July 2013; accepted 13 Aug. 2013.             reported in [25]. The scale factor compensation stages are
+Date of publication 25 Aug. 2013; date of current version 12 Nov. 2014.                    important for most of the CORDIC based applications. A new
+Recommended for acceptance by J. Bruguera.                                                 hybrid CORDIC algorithm and its ﬁrst order architecture
+For information on obtaining reprints of this article, please send e-mail to:
+reprints@ieee.org, and reference the Digital Object Identiﬁer below.
+                                                                                           (direct hardware mapping of algorithm) has been proposed
+Digital Object Identiﬁer no. 10.1109/TC.2013.173                                           in this paper which further reduces the latency of the CORDIC
+                                   0018-9340 © 2013 IEEE. Personal use is permitted, but republication/redistribution requires IEEE permission.
+          Authorized licensed use limited to: TU Wien Bibliothek. Downloaded on August 19,2026 at 22:46:50 UTC from IEEE Xplore. Restrictions apply.
+                                        See http://www.ieee.org/publications_standards/publications/rights/index.html for more information.
+

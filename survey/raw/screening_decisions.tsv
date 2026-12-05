@@ -1,0 +1,85 @@
+id_or_doi	year	decision	reason_or_note	title
+10.1109/mue.2008.40	2008	excluded	CORDIC arithmetic or software only	A New CORDIC Algorithm and Software Implementation Based on Synchronized Data Triggering Architecture
+10.3923/itj.2008.1156.1162	2008	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	Direct Exponential Function Computer in Neural Network Application Based on Evolvable Hardware
+10.3389/conf.neuro.11.2009.08.109	2009	kept (new)	conference abstract (not a full paper)	A Data-Flow Architecture for fast computation of Hodgkin-Huxley Neuron Equations
+10.1109/fpl.2009.5272558	2009	kept (new)		A biophysically accurate floating point somatic neuroprocessor
+10.1109/esscirc.2012.6341340	2012	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	64-Channel UWB wireless neural vector analyzer and phase synchrony-triggered stimulator SoC
+10.5220/0004152605220528	2012	kept (new)	earlier conference paper of the group of bonabi2014fpga (held)	FPGA Implementation of Hodgkin-Huxley Neuron Model
+10.1007/978-3-642-34475-6_30	2012	kept (new)	earlier conference paper of the group of bonabi2014fpga (held)	FPGA Implementation of a Cortical Network Based on the Hodgkin-Huxley Neuron Model
+openalex:W2350940649	2012	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	FPGA-based dual-signal processing system of polarization-sensitive OCT
+10.1109/jssc.2013.2272952	2013	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	64-Channel UWB Wireless Neural Vector Analyzer SOC With a Closed-Loop Phase Synchrony-Triggered Neurostimulator
+openalex:W2594815353	2013	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	Wireless Neural Recording and Stimulation SoCs for Monitoring and Treatment of Intractable Epilepsy
+10.1109/icsict.2014.7021463	2014	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	A configurable SVM hardware accelerator for embedded systems
+10.3389/fnins.2014.00379	2014	kept (held)		FPGA implementation of a biological neural network based on the Hodgkin-Huxley neuron model
+10.1109/tcsii.2015.2468927	2015	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	An Ultralow-Voltage Sensor Node Processor With Diverse Hardware Acceleration and Cognitive Sampling for Intelligent Sensing
+10.1109/tcsi.2016.2598161	2016	kept (new)	also in the background list	A CORDIC Based Digital Hardware For Adaptive Exponential Integrate and Fire Neuron
+10.11999/jeit151233	2016	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	Stochastic Logics with Two-dimensional State Transfer Structure and Its Application in the Artificial Neural Network
+10.1007/s00542-017-3359-z	2017	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	Development of a multi frequency impedance measurement system for use in MEMS flow cytometers
+10.32657/10356/69608	2017	excluded	thesis (the derived journal papers are covered)	Evolving spiking neural networks for pattern classification problems
+10.5220/0006499102470254	2017	kept (new)		FPGA Implementation of the Huber-Braun Neuron Model
+10.1109/edssc.2017.8126431	2017	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	FPGA implementation of neuron block for artificial neural network
+10.1587/transinf.2017pal0003	2017	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	Low Cost and Fault Tolerant Parallel Computing Using Stochastic Two-Dimensional Finite State Machine
+10.1109/newcas.2018.8585485	2018	kept (new)		A Low Power CORDIC-Based Hardware Implementation of Izhikevich Neuron Model
+10.1109/isiss.2018.8358129	2018	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	A biologically-inspired hair accelerometer based on resonant sensing
+10.1109/biocas.2018.8584787	2018	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	Direct Digital Wavelet Synthesis for Embedded Biomedical Microsystems
+10.5954/icarob.2018.os9-3	2018	kept (new)	earlier conference paper of khoyratee2019optimized (held)	Real-time Digital Implementation of HH neural network on FPGA: cortical neuron simulation
+10.1109/tbcas.2019.2953631	2019	kept (new)		CORDIC-Astrocyte: Tripartite Glutamate-IP3-Ca$^{2+}$ Interaction Dynamics on FPGA
+10.1109/tcsi.2019.2899356	2019	kept (held)		CORDIC-SNN: On-FPGA STDP Learning With Izhikevich Neurons
+10.3389/fnins.2019.01078	2019	kept (held)		Efficient Implementation of Cerebellar Purkinje Cell With the CORDIC Algorithm on LaCSNN
+10.26634/jdp.7.2.16828	2019	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	Fpga Implementation Of Radix-2 Fft Processor Based On Cordic Algorithm For Electromyography
+10.1016/j.neucom.2020.10.101	2020	kept (held)		A CORDIC based real-time implementation and analysis of a respiratory central pattern generator
+10.1109/vdat50263.2020.9190498	2020	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	CORDIC Based Implementation of the Softmax Activation Function
+10.1109/iscas45731.2020.9180463	2020	kept (new)	conference presentation (1 page) of heidarpur2019cordic (held); same title and abstract	CORDIC-SNN: On-FPGA STDP Learning with Izhikevich Neurons
+10.1109/icta50426.2020.9331970	2020	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	Design of basic block of neural signal detection chip
+openalex:W3040889531	2020	excluded	thesis (the derived journal papers are covered)	Spiking Neural Networks: Modification and Digital Implementation
+10.1109/newcas50681.2021.9462786	2021	kept (new)	conference version of wang2022izhikevich	A High-Accuracy and Energy-Efficient CORDIC based Izhikevich Neuron
+10.1109/icta53157.2021.9661975	2021	kept (new)	conference version (2 pages) of shen2026adex	A Novel Area-Efficient Fast CORDIC for Energy-efficient Adaptive Exponential Integrate and Fire Neuron Design
+10.1109/ojcas.2021.3056731	2021	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	Correction to “RECON: Resource-Efficient CORDIC-Based Neuron Architecture”
+10.1109/mwscas47672.2021.9531702	2021	kept (new)	borderline: cell-level Ca2+ model, glia not named in the abstract; earlier conference paper of seyedbarhagh2023deep (held)	Digital Realization of Ca2+ Oscillation With Impact of Amyloid-β
+10.1109/tcsi.2021.3061766	2021	kept (held)		Efficient Design of Spiking Neural Network With STDP Learning Based on Fast CORDIC
+10.1109/mwscas47672.2021.9531761	2021	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	Hardware implementation of Multi-Rate input SoftMax activation function
+10.1109/ojcas.2020.3042743	2021	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	RECON: Resource-Efficient CORDIC-Based Neuron Architecture
+10.1109/cicc53496.2022.9772806	2022	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	A 16-Channel 60µW Neural Synchrony Processor for Multi-Mode Phase-Locked Neurostimulation
+10.1109/tcsii.2022.3187623	2022	kept (new)		A High-Accuracy Digital Implementation of the Morris–Lecar Neuron With Variable Physiological Parameters
+10.1109/tbcas.2022.3191004	2022	kept (new)	also in the background list; journal version of peng2021izhikevich	A High-Accuracy and Energy-Efficient CORDIC Based Izhikevich Neuron With Error Suppression and Compensation
+10.1007/978-3-030-94141-3_2	2022	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	Calculation of Activation Functions in FPGA-Based Neuroprocessors Using the Cordic Algorithm
+10.1109/icecs202256217.2022.9970933	2022	kept (new)		Digital Realization of Conductance-Based Adaptive Exponential Integrate-and-Fire Neuron Model
+10.1109/socc56010.2022.9908081	2022	kept (held)		FPGA Implementation of Addition-based CORDIC-SNN With Izhikevich Neurons
+10.1109/csci58124.2022.00080	2022	kept (new)	borderline: work in progress, CORDIC unit only	Toward CORDIC-based Hyperbolic Function Implementation for Neural Engineering Hardware
+10.1109/tvlsi.2023.3296057	2023	kept (new)		A Resource-Efficient and High-Accuracy CORDIC-Based Digital Implementation of the Hodgkin–Huxley Neuron
+10.1109/tc.2023.3268400	2023	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	A Unified Parallel CORDIC-Based Hardware Architecture for LSTM Network Acceleration
+10.1145/3596220	2023	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	An Empirical Approach to Enhance Performance for Scalable CORDIC-Based Deep Neural Networks
+10.1109/tmrb.2023.3290979	2023	kept (held)		Deep Brain Stimulation on Ca2+ Signalling and Neuro-Glial Network: A Digital Implementation
+10.1016/j.prime.2023.100157	2023	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	Low power resource efficient CORDIC enabled neuron architecture using 45 nm CMOS technology
+10.1109/tetci.2023.3300176	2023	kept (new)		Multiplierless Implementation of Fitz-Hugh Nagumo (FHN) Modeling Using CORDIC Approach
+10.1109/tencon61640.2024.10902968	2024	kept (new)		A Low-Latency and High-Accuracy Dual-Mode Neuron Design for Accelerating Neurological Diseases Simulation and Analysis
+10.1109/apccas62602.2024.10808853	2024	kept (held)		An Energy-Efficient and High-Accuracy Spiking Neural Network Utilizing Asynchronous CORDIC for On-FPGA STDP Learning
+10.1016/j.aeue.2024.155561	2024	excluded	other biological model, not a neuron, synapse or glia model (cardiac pacemaker cell, cochlea)	Creative and accurate method for optimal hardware implementation of neurons and biological cells: Application in FPGA-based implementation of cardiac pacemaker cell
+10.1038/s41598-024-54043-7	2024	kept (held)		Digital design of a spatial-pow-STDP learning block with high accuracy utilizing pow CORDIC for large-scale image classifier spatiotemporal SNN
+10.1109/access.2024.3450194	2024	kept (held)		Efficient FPGA Realization of the Memristive Wilson Neuron Model in the Face of Electromagnetic Interference
+10.1038/s41598-024-54525-8	2024	kept (held)		Efficient digital design of the nonlinear behavior of Hindmarsh–Rose neuron model in large-scale neural population
+10.1109/isqed60706.2024.10528686	2024	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	Exploring Hardware Activation Function Design: CORDIC Architecture in Diverse Floating Formats
+10.1109/tcsi.2024.3503421	2024	kept (new)		Exploring Hybrid FitzHugh-Rinzel (FHR) Neuron Model Behavior: Cost-Effective FPGA Implementation for High-Frequency and High-Precision Matching by Electromagnetic Flux Ef
+10.1109/access.2024.3417613	2024	kept (new)		New Model For Wilson and Morris–Lecar Neuron Models: Validation and Digital Implementation on FPGA
+10.1109/aicas59952.2024.10595924	2024	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	OTFC-LSTM: An Efficient Design of LSTM Accelerator based on On-The-Fly CORDIC
+10.1109/mwscas53549.2025.11244595	2025	kept (new)		A Lightweight and Accurate Cordic-Based Digital Implementation of the Hindmarsh-Rose Neuron
+10.1371/journal.pone.0327595	2025	kept (new)		A dynamic examination of the digital circuit implementing the Fitzhugh-Nagumo neuron model with emphasis on low power consumption and high precision
+10.1002/cta.70230	2025	kept (held)		An Adaptive Pipelined CORDIC Approach for Izhikevich Neurons and STDP Learning
+10.1016/j.aej.2025.01.054	2025	excluded	other biological model, not a neuron, synapse or glia model (cardiac pacemaker cell, cochlea)	An investigation on inner ear operation in sense of hearing: High-speed FPGA-based circuits for digital realization of 2D cochlea modeling
+10.1038/s41598-025-01876-5	2025	kept (new)		Chaotic dynamics analysis and digital hardware design of the Izhikevich neuron model
+10.36227/techrxiv.173603147.75828009/v1	2025	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	DA-VINCI: Dynamically-configurable Activation function for Versatile Neuron via CORDIC Implementation
+10.1109/tcsii.2025.3648509	2025	kept (held)		Efficient Multiplierless FPGA Architecture for Brain-Inspired Rulkov Neuron Mapping
+openalex:W7112503677	2025	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	Modulation Predistortion Technique for Polar Transmitter
+10.3934/dcdss.2025097	2025	excluded	non-spiking neural network (activation function, MAC, softmax, LSTM/DNN; includes one erratum and two works that only compare against CORDIC)	Nonlinear dynamics and experimental realization of a piecewise linear multi-scroll Hopfield neural network with a memristive synapse
+10.1016/j.vlsi.2026.102921	2026	kept (new)	to confirm: abstract not available to us; CORDIC, spiking neural network and adaptive exponential integrate-and-fire match in the OpenAlex title/abstract index	A resource-efficient time-multiplexed neuromorphic architecture for closed-loop anesthesia regulation
+10.1109/tcsi.2026.3736430	2026	kept (new)	journal version of li2021adex	An Energy-and Area-Efficient AdEx Neuron Design Based on a Novel Area-Efficient Fast-Convergence CORDIC
+10.5281/zenodo.20541177	2026	excluded	CORDIC arithmetic or software only	Davis Logic V2: Freestanding High-Assurance Computational Core for Bare-Metal Embedded Systems (Modules 045-080 Suite)
+10.1109/mpcon69668.2026.11509024	2026	kept (new)		Digital Implementation of Cordic-Based Fitzhugh Nagumo Neuron Models on FPGAs
+10.1109/access.2026.3662681	2026	kept (new)		Energy-Efficient Izhikevich Neuron Design Using Approximate CORDIC-Based Multipliers for Low-Power Neuromorphic Hardware
+10.1016/j.ijepes.2026.112106	2026	kept (new)		Energy-efficient neuromorphic computing: A multiplier-free CORDIC Engine for high-speed Izhikevich realization on FPGAs
+10.1109/access.2026.3695128	2026	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	FPGA Implementation of the Frequency Scaling Algorithm for Real-Time SAR Imaging
+10.1109/les.2026.3710888	2026	kept (held)		Low-Power Hyperbolic CORDIC Design of the Fitzhugh-Nagumo Neuron for Neuromorphic Systems
+10.1109/tvlsi.2026.3718298	2026	excluded	signal processing, instrumentation or classifier use of CORDIC (neural recording/stimulation SoCs, FFT, sensors, SVM, radar, SLAM)	MT-REN: An Energy-Efficient Metric–Topology-Fusion Reconfigurable End-to-End GVD-NeuroSLAM Accelerator for Autonomous Microrobots
+10.1016/j.rineng.2026.111810	2026	kept (new)	CORDIC only as a comparison baseline of the proposed power-of-2 model	Neuroelectromagnetic research with compact Rulkov-Based platforms
+10.1109/tvlsi.2026.3680055	2026	kept (held)		ReLANCE: A Resource-Efficient Low-Latency Cortical Neural Acceleration Engine
+10.1109/tim.2026.3664556	2026	kept (held)		Real-Time Monitoring and Detection of Neural Excitability on a Neuromorphic Hardware Prototype

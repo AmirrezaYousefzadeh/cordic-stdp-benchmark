@@ -1,0 +1,391 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     14
+    ]
+   ],
+   "date-time": "2026-11-14T03:11:34Z",
+   "timestamp": 1794625894233,
+   "version": "4.9.1"
+  },
+  "reference-count": 16,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       6,
+       13
+      ]
+     ],
+     "date-time": "2021-06-13T00:00:00Z",
+     "timestamp": 1623542400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       6,
+       13
+      ]
+     ],
+     "date-time": "2021-06-13T00:00:00Z",
+     "timestamp": 1623542400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       6,
+       13
+      ]
+     ],
+     "date-time": "2021-06-13T00:00:00Z",
+     "timestamp": 1623542400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     6,
+     13
+    ]
+   ]
+  },
+  "DOI": "10.1109/newcas50681.2021.9462786",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2021,
+     6,
+     28
+    ]
+   ],
+   "date-time": "2021-06-28T22:09:34Z",
+   "timestamp": 1624918174000
+  },
+  "page": "1-4",
+  "source": "Crossref",
+  "is-referenced-by-count": 7,
+  "title": [
+   "A High-Accuracy and Energy-Efficient CORDIC based Izhikevich Neuron"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Zixuan",
+    "family": "Peng",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jipeng",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yi",
+    "family": "Zhan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Run",
+    "family": "Min",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Guoyi",
+    "family": "Yu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jianwen",
+    "family": "Luo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kwen-Siong",
+    "family": "Chong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chao",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNN.2004.832719"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/NEWCAS.2018.8585485"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2019.2899356"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TEC.1959.5222693"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACSSC.2006.354760"
+   },
+   {
+    "key": "ref15",
+    "first-page": "908",
+    "article-title": "The critically damped CORDIC algorithm for QR decomposition",
+    "volume": "2",
+    "author": "wang",
+    "year": "1996",
+    "journal-title": "Conference Record of the Thirtieth Asilomar Conference on Signals Systems and Computers"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.mejo.2018.04.013"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "crossref",
+    "first-page": "65",
+    "DOI": "10.1038/s41591-018-0268-3",
+    "article-title": "Cardiologist-level arrhythmia detection and classification in ambulatory electrocardiograms using a deep neural network",
+    "volume": "25",
+    "author": "hannun",
+    "year": "2019",
+    "journal-title": "Nat Med"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2017.351"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNNLS.2017.2761335"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1609/aaai.v34i07.6787"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1007/s00422-006-0068-6",
+    "article-title": "A Review of the Integrate-and-fire Neuron Model: I. Homogeneous Synaptic Input",
+    "volume": "95",
+    "author": "burkitt",
+    "year": "2006",
+    "journal-title": "Biol Cybern"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/81426"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MCSE.2017.33"
+   },
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nn.3304"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNN.2003.820440"
+   }
+  ],
+  "event": {
+   "name": "2021 19th IEEE International New Circuits and Systems Conference (NEWCAS)",
+   "location": "Toulon, France",
+   "start": {
+    "date-parts": [
+     [
+      2021,
+      6,
+      13
+     ]
+    ]
+   },
+   "end": {
+    "date-parts": [
+     [
+      2021,
+      6,
+      16
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2021 19th IEEE International New Circuits and Systems Conference (NEWCAS)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/9462728/9462729/09462786.pdf?arnumber=9462786",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2022,
+     5,
+     10
+    ]
+   ],
+   "date-time": "2022-05-10T15:42:59Z",
+   "timestamp": 1652197379000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/9462786/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     6,
+     13
+    ]
+   ]
+  },
+  "references-count": 16,
+  "URL": "https://doi.org/10.1109/newcas50681.2021.9462786",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     6,
+     13
+    ]
+   ]
+  }
+ }
+}

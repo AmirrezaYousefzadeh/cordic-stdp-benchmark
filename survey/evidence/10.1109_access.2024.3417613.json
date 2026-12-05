@@ -1,0 +1,335 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     9
+    ]
+   ],
+   "date-time": "2026-10-09T12:39:21Z",
+   "timestamp": 1791549561347,
+   "version": "4.3.4"
+  },
+  "reference-count": 27,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2024-01-01T00:00:00Z",
+     "timestamp": 1704067200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "name": "Universiti Kebangsaan Malaysia Research Grant"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Access"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1109/access.2024.3417613",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     26
+    ]
+   ],
+   "date-time": "2024-06-26T14:20:22Z",
+   "timestamp": 1719411622000
+  },
+  "page": "154751-154759",
+  "source": "Crossref",
+  "is-referenced-by-count": 23,
+  "title": [
+   "New Model For Wilson and Morris–Lecar Neuron Models: Validation and Digital Implementation on FPGA"
+  ],
+  "prefix": "10.1109",
+  "volume": "12",
+  "author": [
+   {
+    "given": "Gilda",
+    "family": "Ghanbarpour",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Computer Engineering, Razi University, Kermanshah, Iran"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1584-8747",
+    "authenticated-orcid": false,
+    "given": "Maher",
+    "family": "Assaad",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electrical and Computer Engineering, College of Engineering and Information Technology, Ajman University, Ajman, United Arab Emirates"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0006-8377-6905",
+    "authenticated-orcid": false,
+    "given": "Milad",
+    "family": "Ghanbarpour",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electrical Engineering, Energy Faculty, Kermanshah University of Technology, Kermanshah, Iran"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2024.3353333"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2018.2852598"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACCESS.2023.3343156"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNNLS.2014.2311839"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neucom.2015.03.084"
+   },
+   {
+    "key": "ref6",
+    "volume-title": "Methods in Neuronal Modeling",
+    "author": "Koch",
+    "year": "1998"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1113/jphysiol.1952.sp004764"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNN.2005.860850"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2023.3303941"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2020.3026076"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tcsi.2019.2899356"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2023.3233985"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2023.3323324"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2021.3111202"
+   },
+   {
+    "issue": "12",
+    "key": "ref15",
+    "first-page": "7809",
+    "article-title": "Implementation of heart rate variability analysis algorithm on FPGA platform",
+    "volume": "11",
+    "author": "Risman",
+    "year": "2016",
+    "journal-title": "Int. J. Appl. Eng. Res."
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/IECBES.2014.7047566"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.5120/13158-0881"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CSNDSP16145.2010.5580442"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICONSPACE.2009.5352671"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1006/jtbi.1999.1002"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TETCI.2023.3300176"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2022.3213600"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2018.2869319"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TETCI.2018.2849095"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2022.3187623"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.compeleceng.2022.107771"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2015.2423794"
+   }
+  ],
+  "container-title": [
+   "IEEE Access"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/6287639/10380310/10571819.pdf?arnumber=10571819",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     11,
+     26
+    ]
+   ],
+   "date-time": "2024-11-26T22:12:37Z",
+   "timestamp": 1732659157000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/10571819/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "references-count": 27,
+  "URL": "https://doi.org/10.1109/access.2024.3417613",
+  "relation": {},
+  "ISSN": [
+   "2169-3536"
+  ],
+  "issn-type": [
+   {
+    "value": "2169-3536",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  }
+ }
+}

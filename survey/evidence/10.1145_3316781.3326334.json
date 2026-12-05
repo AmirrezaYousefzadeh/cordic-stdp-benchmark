@@ -1,0 +1,662 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     19
+    ]
+   ],
+   "date-time": "2026-11-19T23:01:21Z",
+   "timestamp": 1795129281126,
+   "version": "4.10.3"
+  },
+  "publisher-location": "New York, NY, USA",
+  "reference-count": 24,
+  "publisher": "ACM",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2019,
+       6,
+       2
+      ]
+     ],
+     "date-time": "2019-06-02T00:00:00Z",
+     "timestamp": 1559433600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+   }
+  ],
+  "funder": [
+   {
+    "name": "DARPA",
+    "award": [
+     "HR0011-18-2-0032"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "HR0011-18-2-0032"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "dl.acm.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2019,
+     6,
+     2
+    ]
+   ]
+  },
+  "DOI": "10.1145/3316781.3326334",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2019,
+     5,
+     23
+    ]
+   ],
+   "date-time": "2019-05-23T14:07:13Z",
+   "timestamp": 1558620433000
+  },
+  "page": "1-4",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 190,
+  "title": [
+   "Toward an Open-Source Digital Flow"
+  ],
+  "prefix": "10.1145",
+  "author": [
+   {
+    "given": "Tutu",
+    "family": "Ajayi",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "U. Michigan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Vidya A.",
+    "family": "Chhabria",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "U. Minnesota"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mateus",
+    "family": "Fogaça",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "PGMicro/UFRGS"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Soheil",
+    "family": "Hashemi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Brown U."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Abdelrahman",
+    "family": "Hosny",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Brown U."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrew B.",
+    "family": "Kahng",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "UC San Diego"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Minsoo",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "UC San Diego"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jeongsup",
+    "family": "Lee",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "U. Michigan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Uday",
+    "family": "Mallappa",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "UC San Diego"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marina",
+    "family": "Neseem",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Brown U."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Geraldo",
+    "family": "Pradipta",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "U. Minnesota"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sherief",
+    "family": "Reda",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Brown U."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mehdi",
+    "family": "Saligane",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "U. Michigan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sachin S.",
+    "family": "Sapatnekar",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "U. Minnesota"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Carl",
+    "family": "Sechen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "U. Texas-Dallas"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mohamed",
+    "family": "Shalan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "American U. in Cairo"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "William",
+    "family": "Swartz",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "U. Texas-Dallas"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lutong",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "UC San Diego"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhehong",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "U. Michigan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mingyu",
+    "family": "Woo",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "UC San Diego"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bangqi",
+    "family": "Xu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "UC San Diego"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "320",
+  "published-online": {
+   "date-parts": [
+    [
+     2019,
+     6,
+     2
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_3_2_1_1_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TVLSI.2003.817546"
+   },
+   {
+    "key": "e_1_3_2_1_2_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3177540.3178239"
+   },
+   {
+    "key": "e_1_3_2_1_3_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MDT.2002.1003801"
+   },
+   {
+    "key": "e_1_3_2_1_4_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCD.2014.6974675"
+   },
+   {
+    "key": "e_1_3_2_1_5_1",
+    "volume-title": "RePlAce: Advancing Solution Quality and Routability Validation in Global Placement",
+    "author": "Cheng C.-K.",
+    "year": "2018",
+    "unstructured": "C.-K. Cheng , A. B. Kahng , I. Kang and L. Wang , \" RePlAce: Advancing Solution Quality and Routability Validation in Global Placement \", IEEE Trans. on CAD ( 2018 ), to appear. C.-K. Cheng, A. B. Kahng, I. Kang and L. Wang, \"RePlAce: Advancing Solution Quality and Routability Validation in Global Placement\", IEEE Trans. on CAD (2018), to appear."
+   },
+   {
+    "key": "e_1_3_2_1_6_1",
+    "first-page": "503",
+    "volume-title": "Proc. ICCAD",
+    "author": "Cho M.",
+    "year": "2007",
+    "unstructured": "M. Cho , K. Lu , K. Yuan and D. Z. Pan , \" BoxRouter 2.0: Architecture and Implementation of a Hybrid and Robust Global Router \", Proc. ICCAD , 2007 , pp. 503 -- 508 . M. Cho, K. Lu, K. Yuan and D. Z. Pan, \"BoxRouter 2.0: Architecture and Implementation of a Hybrid and Robust Global Router\", Proc. ICCAD, 2007, pp. 503--508."
+   },
+   {
+    "key": "e_1_3_2_1_7_1",
+    "volume-title": "MongoDB: The Definitive Guide: Powerful and Scalable Data Storage",
+    "author": "Chodorow K.",
+    "year": "2013",
+    "unstructured": "K. Chodorow , MongoDB: The Definitive Guide: Powerful and Scalable Data Storage , O'Reilly Media, Inc. , 2013 . K. Chodorow, MongoDB: The Definitive Guide: Powerful and Scalable Data Storage, O'Reilly Media, Inc., 2013."
+   },
+   {
+    "key": "e_1_3_2_1_8_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2007.907068"
+   },
+   {
+    "key": "e_1_3_2_1_9_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICECS.2016.7841278"
+   },
+   {
+    "key": "e_1_3_2_1_10_1",
+    "volume-title": "Optimal Generalized H-Tree Topology and Buffering for High-Performance and Low-Power Clock Distribution",
+    "author": "Han K.",
+    "year": "2018",
+    "unstructured": "K. Han , A. B. Kahng and J. Li , \" Optimal Generalized H-Tree Topology and Buffering for High-Performance and Low-Power Clock Distribution \", IEEE Trans. on CAD ( 2018 ), to appear. K. Han, A. B. Kahng and J. Li, \"Optimal Generalized H-Tree Topology and Buffering for High-Performance and Low-Power Clock Distribution\", IEEE Trans. on CAD (2018), to appear."
+   },
+   {
+    "key": "e_1_3_2_1_11_1",
+    "first-page": "1",
+    "volume-title": "Workshop on Open-Source EDA Technology",
+    "author": "Hashemi S.",
+    "year": "2018",
+    "unstructured": "S. Hashemi , C.-T. Ho , A. B. Kahng , H.-Y. Liu and S. Reda , \" METRICS 2.0: A Machine-Learning Based Optimization System for IC Design \", Workshop on Open-Source EDA Technology , 2018 , pp. 21: 1 -- 21 :4. S. Hashemi, C.-T. Ho, A. B. Kahng, H.-Y. Liu and S. Reda, \"METRICS 2.0: A Machine-Learning Based Optimization System for IC Design\", Workshop on Open-Source EDA Technology, 2018, pp. 21:1--21:4."
+   },
+   {
+    "key": "e_1_3_2_1_12_1",
+    "volume-title": "Hsinchu",
+    "author": "Kahng A. B.",
+    "year": "2019",
+    "unstructured": "A. B. Kahng , \"OpenROAD : Toward a Self-Driving, Open-Source Digital Layout Implementation Tool ChainâĂ&Zacute;âĂ&Zacute;, invited talk at the Emerging Technologies for EDA Workshop , Hsinchu , March 2019 . https://vlsicad.ucsd.edu/NEWS19/OpenROAD-final-abk.pptx A. B. Kahng, \"OpenROAD: Toward a Self-Driving, Open-Source Digital Layout Implementation Tool ChainâĂ&Zacute;âĂ&Zacute;, invited talk at the Emerging Technologies for EDA Workshop, Hsinchu, March 2019. https://vlsicad.ucsd.edu/NEWS19/OpenROAD-final-abk.pptx"
+   },
+   {
+    "key": "e_1_3_2_1_13_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/2966986.2967047"
+   },
+   {
+    "key": "e_1_3_2_1_14_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3240765.3240766"
+   },
+   {
+    "key": "e_1_3_2_1_15_1",
+    "volume-title": "Proc. Austrian Workshop on Microelectronics",
+    "author": "Wolf C.",
+    "year": "2013",
+    "unstructured": "C. Wolf , J. Glaser and J. Kepler , \" Yosys -- A Free Verilog Synthesis Suite \", Proc. Austrian Workshop on Microelectronics , 2013 . C. Wolf, J. Glaser and J. Kepler, \"Yosys -- A Free Verilog Synthesis Suite\", Proc. Austrian Workshop on Microelectronics, 2013."
+   },
+   {
+    "key": "e_1_3_2_1_16_1",
+    "unstructured": "ICCAD-2019 Global Routing Contest http://iccad-contest.org/2019/  ICCAD-2019 Global Routing Contest http://iccad-contest.org/2019/"
+   },
+   {
+    "key": "e_1_3_2_1_17_1",
+    "unstructured": "ISPD-2018 Initial Detailed Routing Contest http://www.ispd.cc/contests/18/  ISPD-2018 Initial Detailed Routing Contest http://www.ispd.cc/contests/18/"
+   },
+   {
+    "key": "e_1_3_2_1_18_1",
+    "unstructured": "The METRICS Initiative MARCO/DARPA Gigascale Silicon Research Center https://vlsicad.ucsd.edu/GSRC/metrics/  The METRICS Initiative MARCO/DARPA Gigascale Silicon Research Center https://vlsicad.ucsd.edu/GSRC/metrics/"
+   },
+   {
+    "key": "e_1_3_2_1_19_1",
+    "unstructured": "The OpenROAD Project https://theopenroadproject.org  The OpenROAD Project https://theopenroadproject.org"
+   },
+   {
+    "key": "e_1_3_2_1_20_1",
+    "unstructured": "OpenSTA https://github.com/abk-openroad/OpenSTA  OpenSTA https://github.com/abk-openroad/OpenSTA"
+   },
+   {
+    "key": "e_1_3_2_1_21_1",
+    "unstructured": "Parquet http://vlsicad.eecs.umich.edu/BK/parquet/#DOWN  Parquet http://vlsicad.eecs.umich.edu/BK/parquet/#DOWN"
+   },
+   {
+    "key": "e_1_3_2_1_22_1",
+    "unstructured": "TritonCTS https://github.com/abk-openroad/TritonCTS  TritonCTS https://github.com/abk-openroad/TritonCTS"
+   },
+   {
+    "key": "e_1_3_2_1_23_1",
+    "unstructured": "VLSI CAD Bookshelf 2 MARCO/DARPA Gigascale Silicon Research Center http://vlsicad.eecs.umich.edu/BK/  VLSI CAD Bookshelf 2 MARCO/DARPA Gigascale Silicon Research Center http://vlsicad.eecs.umich.edu/BK/"
+   },
+   {
+    "key": "e_1_3_2_1_24_1",
+    "unstructured": "Workshop on Open-Source EDA Technology http://woset.org  Workshop on Open-Source EDA Technology http://woset.org"
+   }
+  ],
+  "event": {
+   "name": "DAC '19: The 56th Annual Design Automation Conference 2019",
+   "location": "Las Vegas NV USA",
+   "acronym": "DAC '19",
+   "sponsor": [
+    "SIGDA ACM Special Interest Group on Design Automation",
+    "IEEE-CEDA",
+    "SIGBED ACM Special Interest Group on Embedded Systems"
+   ]
+  },
+  "container-title": [
+   "Proceedings of the 56th Annual Design Automation Conference 2019"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://dl.acm.org/doi/10.1145/3316781.3326334",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://dl.acm.org/doi/pdf/10.1145/3316781.3326334",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "syndication"
+   },
+   {
+    "URL": "https://dl.acm.org/doi/pdf/10.1145/3316781.3326334",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     17
+    ]
+   ],
+   "date-time": "2025-06-17T19:53:37Z",
+   "timestamp": 1750190017000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://dl.acm.org/doi/10.1145/3316781.3326334"
+   }
+  },
+  "subtitle": [
+   "First Learnings from the OpenROAD Project"
+  ],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     6,
+     2
+    ]
+   ]
+  },
+  "references-count": 24,
+  "alternative-id": [
+   "10.1145/3316781.3326334",
+   "10.1145/3316781"
+  ],
+  "URL": "https://doi.org/10.1145/3316781.3326334",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     6,
+     2
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2019-06-02",
+    "order": 2,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ }
+}

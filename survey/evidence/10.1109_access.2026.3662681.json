@@ -1,0 +1,620 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ],
+   "date-time": "2026-12-01T17:07:36Z",
+   "timestamp": 1796144856361,
+   "version": "4.11.3"
+  },
+  "reference-count": 66,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2026-01-01T00:00:00Z",
+     "timestamp": 1767225600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   }
+  ],
+  "funder": [
+   {
+    "name": "UoA Competitive Research Fund P-21"
+   },
+   {
+    "name": "Minister of Education and Training",
+    "award": [
+     "B2025-GHA-02"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "B2025-GHA-02"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Access"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1109/access.2026.3662681",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     9
+    ]
+   ],
+   "date-time": "2026-02-09T21:07:42Z",
+   "timestamp": 1770671262000
+  },
+  "page": "22146-22161",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "Energy-Efficient Izhikevich Neuron Design Using Approximate CORDIC-Based Multipliers for Low-Power Neuromorphic Hardware"
+  ],
+  "prefix": "10.1109",
+  "volume": "14",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0000-5412-5480",
+    "authenticated-orcid": false,
+    "given": "van-Vu",
+    "family": "Luyen",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Electronic Engineering, University of Transport and Communications, Hanoi, Vietnam"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0002-1932-5860",
+    "authenticated-orcid": false,
+    "given": "Thanh-Dat",
+    "family": "Nguyen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electronic Engineering, University of Transport and Communications, Hanoi, Vietnam"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0004-4329-1124",
+    "authenticated-orcid": false,
+    "given": "Quang-Thai",
+    "family": "Pham",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electronic Engineering, University of Transport and Communications, Hanoi, Vietnam"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0008-5520-4234",
+    "authenticated-orcid": false,
+    "given": "Duy-Anh",
+    "family": "Nguyen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electronic Engineering, University of Transport and Communications, Hanoi, Vietnam"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6702-3870",
+    "authenticated-orcid": false,
+    "given": "Khanh N.",
+    "family": "Dang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Computer Science and Engineering, University of Aizu, Aizuwakamatsu, Japan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0007-5577-0263",
+    "authenticated-orcid": false,
+    "given": "van-Hai",
+    "family": "Pham",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electronic Engineering, University of Transport and Communications, Hanoi, Vietnam"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-5689-1496",
+    "authenticated-orcid": false,
+    "given": "Thanh-Toan",
+    "family": "Dao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electronic Engineering, University of Transport and Communications, Hanoi, Vietnam"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0893-6080(97)00011-7"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-031-83089-1"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.micpro.2022.104458"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/brainsci12070863"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MCSE.2017.33"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41586-019-1677-2"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JPROC.2014.2304638"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MM.2018.112130359"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MCSoC64144.2024.00075"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.1254642"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s43588-021-00184-y"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tvlsi.2023.3318231"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tcad.2025.3597251"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ACCESS.2023.3301560"
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tcpmt.2024.3488113"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TETC.2021.3136028"
+   },
+   {
+    "key": "ref17",
+    "volume-title": "Theoretical Neuroscience: Computational and Mathematical Modeling of Neural Systems",
+    "author": "Dayan",
+    "year": "2005"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/BF02459568"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNN.2003.820440"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNN.2004.832719"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1152/jn.00686.2005"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2011.00073"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2015.00516"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-025-01876-5"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCAD.2015.2474396"
+   },
+   {
+    "key": "ref26",
+    "first-page": "145",
+    "article-title": "Multiplier-less artificial neurons exploiting error resiliency for energy-efficient neural computing",
+    "volume-title": "Proc. Design, Autom. Test Eur. Conf. Exhib. (DATE)",
+    "author": "Sarwar"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2019.2899356"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICDV61346.2024.10616602"
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TEC.1959.5222693"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/1478786.1478840"
+   },
+   {
+    "key": "ref31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.22266/ijies2019.0430.30"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2022.3191004"
+   },
+   {
+    "key": "ref33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.14257/ijhit.2015.8.6.21"
+   },
+   {
+    "key": "ref34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ETS.2013.6569370"
+   },
+   {
+    "key": "ref35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JPROC.2015.2444094"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICECS46596.2019.8964758"
+   },
+   {
+    "key": "ref37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.47869/tcsj.77.1.3"
+   },
+   {
+    "key": "ref38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2020.2984932"
+   },
+   {
+    "key": "ref39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/NECO_a_00772"
+   },
+   {
+    "key": "ref40",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2017.00090"
+   },
+   {
+    "key": "ref41",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MCSoC60832.2023.00065"
+   },
+   {
+    "key": "ref42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.micpro.2024.105040"
+   },
+   {
+    "key": "ref43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s11071-021-06647-1"
+   },
+   {
+    "key": "ref44",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-319-90023-0_17"
+   },
+   {
+    "key": "ref45",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-031-15934-3_42"
+   },
+   {
+    "key": "ref46",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.mejo.2019.05.003"
+   },
+   {
+    "key": "ref47",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/electronics12122628"
+   },
+   {
+    "key": "ref48",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/275107.275139"
+   },
+   {
+    "key": "ref49",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CNT.2014.7062760"
+   },
+   {
+    "key": "ref50",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-981-15-0035-0_27"
+   },
+   {
+    "key": "ref51",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CADSM.2019.8779253"
+   },
+   {
+    "key": "ref52",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.vlsi.2024.102338"
+   },
+   {
+    "key": "ref53",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TVLSI.2014.2365458"
+   },
+   {
+    "key": "ref54",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/2744769.2744904"
+   },
+   {
+    "key": "ref55",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/2893356"
+   },
+   {
+    "key": "ref56",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCAD51958.2021.9643491"
+   },
+   {
+    "key": "ref57",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/3527156"
+   },
+   {
+    "key": "ref58",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jpdc.2021.08.003"
+   },
+   {
+    "key": "ref59",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/2966986.2967005"
+   },
+   {
+    "key": "ref60",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7873/DATE.2015.0404"
+   },
+   {
+    "key": "ref61",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.23919/DATE.2017.7926981"
+   },
+   {
+    "key": "ref62",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.23919/DATE.2017.7926993"
+   },
+   {
+    "key": "ref63",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.asej.2025.103523"
+   },
+   {
+    "key": "ref64",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s12046-019-1180-3"
+   },
+   {
+    "key": "ref65",
+    "doi-asserted-by": "crossref",
+    "first-page": "74",
+    "DOI": "10.1016/j.vlsi.2017.02.002",
+    "article-title": "Scaling equations for the accurate prediction of CMOS device performance from 180 nm to 7 nm",
+    "volume": "58",
+    "author": "Stillmaker",
+    "year": "2017",
+    "journal-title": "Integration"
+   },
+   {
+    "key": "ref66",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/NEWCAS.2018.8585485"
+   }
+  ],
+  "container-title": [
+   "IEEE Access"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/6287639/11323511/11381583.pdf?arnumber=11381583",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     14
+    ]
+   ],
+   "date-time": "2026-02-14T05:52:07Z",
+   "timestamp": 1771048327000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/11381583/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "references-count": 66,
+  "URL": "https://doi.org/10.1109/access.2026.3662681",
+  "relation": {},
+  "ISSN": [
+   "2169-3536"
+  ],
+  "issn-type": [
+   {
+    "value": "2169-3536",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  }
+ }
+}

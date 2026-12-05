@@ -179,9 +179,10 @@ def recode_exp(n, c, fo, guard=3, stop_bits=None, max_iters=None, const_frac=16,
     Y = np.full(n.shape, 1 << W, dtype=np.int64)
     z = -r
     iters = np.zeros(n.shape, dtype=np.int64)
+    under = q > fo + 1                           # the output is 0: no step is made
     for _ in range(M):
         a = np.abs(z)
-        act = a >= thr
+        act = (a >= thr) & ~under
         if not act.any():
             break
         p = np.frexp(np.maximum(a, 1).astype(np.float64))[1].astype(np.int64)     # bit length of a
@@ -192,7 +193,6 @@ def recode_exp(n, c, fo, guard=3, stop_bits=None, max_iters=None, const_frac=16,
         Y = np.where(act, np.right_shift(Y * E, W), Y)
         z = np.where(act, z - np.where(pos, A[i], -A[i]), z)
         iters = iters + act
-    under = q > fo + 1
     sh = np.where(under, 0, q + guard)
     y = _round_shift(Y, sh)
     y = np.where(under, 0, y)

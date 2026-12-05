@@ -1,0 +1,551 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ],
+   "date-time": "2026-12-01T21:15:11Z",
+   "timestamp": 1796159711424,
+   "version": "4.11.3"
+  },
+  "reference-count": 31,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "12",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2026-12-01T00:00:00Z",
+     "timestamp": 1796083200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2026-12-01T00:00:00Z",
+     "timestamp": 1796083200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2026-12-01T00:00:00Z",
+     "timestamp": 1796083200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2026-12-01T00:00:00Z",
+     "timestamp": 1796083200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/tdmrep.html"
+   }
+  ],
+  "funder": [
+   {
+    "name": "National Natural Science Foundation of China",
+    "award": [
+     "61974053"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "61974053"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "https://ror.org/01h0zpd94",
+      "id-type": "ROR",
+      "asserted-by": "crossref"
+     }
+    ]
+   },
+   {
+    "name": "National Research Foundation, Singapore, and Cyber Security Agency of Singapore through the National Cybersecurity Research and Development Program",
+    "award": [
+     "NRF-NCR25-DeSNTU-0001"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "NRF-NCR25-DeSNTU-0001"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Trans. Circuits Syst. I"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "DOI": "10.1109/tcsi.2026.3736430",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     8
+    ]
+   ],
+   "date-time": "2026-10-08T19:14:58Z",
+   "timestamp": 1791486898000
+  },
+  "page": "8574-8585",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "An Energy-and Area-Efficient AdEx Neuron Design Based on a Novel Area-Efficient Fast-Convergence CORDIC"
+  ],
+  "prefix": "10.1109",
+  "volume": "73",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0007-1567-2132",
+    "authenticated-orcid": false,
+    "given": "Zixuan",
+    "family": "Shen",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Huazhong University of Science and Technology",
+      "place": [
+       "Wuhan, China"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yujie",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Huazhong University of Science and Technology",
+      "place": [
+       "Wuhan, China"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6962-0238",
+    "authenticated-orcid": false,
+    "given": "Jipeng",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Huazhong University of Science and Technology",
+      "place": [
+       "Wuhan, China"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Guangyou",
+    "family": "Hong",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Huazhong University of Science and Technology",
+      "place": [
+       "Wuhan, China"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1512-2003",
+    "authenticated-orcid": false,
+    "given": "Kwen-Siong",
+    "family": "Chong",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Nanyang Technological University (NTU)",
+      "place": [
+       "Jurong West, Singapore"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1159-3115",
+    "authenticated-orcid": false,
+    "given": "Yongkui",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences",
+      "place": [
+       "Shenzhen, China"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3222-2885",
+    "authenticated-orcid": false,
+    "given": "Bah Hwee",
+    "family": "Gwee",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "NTU",
+      "place": [
+       "Jurong West, Singapore"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7460-7628",
+    "authenticated-orcid": false,
+    "given": "Chao",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Huazhong University of Science and Technology",
+      "place": [
+       "Wuhan, China"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JPROC.2019.2915199"
+   },
+   {
+    "key": "ref2",
+    "volume-title": "Blue Brain Project",
+    "year": "2013"
+   },
+   {
+    "key": "ref3",
+    "volume-title": "Neurogrid Project",
+    "year": "2013"
+   },
+   {
+    "key": "ref4",
+    "volume-title": "Neurolink Project",
+    "year": "2016"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.1099745"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TETCI.2025.3551934"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s00422-006-0068-6"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1113/jphysiol.1952.sp004764"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNN.2003.820440"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.4249/scholarpedia.8427"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/VLSITechnologyandCir46783.2024.10631414"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s43588-025-00796-8"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s42003-023-04580-0"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-025-60697-2"
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/s23094451"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2018.2848203"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fnins.2022.795876"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JSSC.2024.3402208"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2022.3191004"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2013.2286030"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2019.2938180"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2024.3353333"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TBCAS.2020.2995869"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/biology11081125"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2016.2598161"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICTA53157.2021.9661975"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSII.2008.2010169"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1152/jn.00176.2007"
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neucom.2018.11.017"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1515/bmte.1995.40.s1.317"
+   },
+   {
+    "key": "ref31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/tbcas.2018.2880425"
+   }
+  ],
+  "container-title": [
+   "IEEE Transactions on Circuits and Systems I: Regular Papers"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/8919/11817447/11727054.pdf?arnumber=11727054",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ],
+   "date-time": "2026-12-01T20:25:25Z",
+   "timestamp": 1796156725000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/11727054/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "references-count": 31,
+  "journal-issue": {
+   "issue": "12"
+  },
+  "URL": "https://doi.org/10.1109/tcsi.2026.3736430",
+  "relation": {},
+  "ISSN": [
+   "1549-8328",
+   "1558-0806"
+  ],
+  "issn-type": [
+   {
+    "value": "1549-8328",
+    "type": "print"
+   },
+   {
+    "value": "1558-0806",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  }
+ }
+}

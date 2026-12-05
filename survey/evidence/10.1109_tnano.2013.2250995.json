@@ -1,0 +1,467 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     29
+    ]
+   ],
+   "date-time": "2026-10-29T08:18:38Z",
+   "timestamp": 1793261918514,
+   "version": "4.5.0"
+  },
+  "reference-count": 49,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2013,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2013-05-01T00:00:00Z",
+     "timestamp": 1367366400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IEEE Trans. Nanotechnology"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2013,
+     5
+    ]
+   ]
+  },
+  "DOI": "10.1109/tnano.2013.2250995",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2013,
+     4,
+     25
+    ]
+   ],
+   "date-time": "2013-04-25T18:02:08Z",
+   "timestamp": 1366912928000
+  },
+  "page": "288-295",
+  "source": "Crossref",
+  "is-referenced-by-count": 402,
+  "title": [
+   "Immunity to Device Variations in a Spiking Neural Network With Memristive Nanodevices"
+  ],
+  "prefix": "10.1109",
+  "volume": "12",
+  "author": [
+   {
+    "given": "Damien",
+    "family": "Querlioz",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Olivier",
+    "family": "Bichler",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Philippe",
+    "family": "Dollfus",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Christian",
+    "family": "Gamrat",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nmat2748"
+   },
+   {
+    "key": "ref38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TED.2010.2062187"
+   },
+   {
+    "key": "ref33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/neco.2007.19.11.2881"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/0899766053429390"
+   },
+   {
+    "key": "ref31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/NANOARCH.2011.5941495"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/cta.410"
+   },
+   {
+    "key": "ref37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1088/0957-4484/22/1/015201"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1088/0957-4484/18/36/365202"
+   },
+   {
+    "key": "ref35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/IEDM.2012.6479018"
+   },
+   {
+    "key": "ref34",
+    "first-page": "1357",
+    "article-title": "STDP enables spiking neurons to detect hidden causes of their inputs",
+    "author": "nessler",
+    "year": "2009",
+    "journal-title": "Proc Adv Neural Inf Process Syst"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/5.726791"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/IEDM.2011.6131572"
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "crossref",
+    "first-page": "1716",
+    "DOI": "10.1126/science.280.5370.1716",
+    "article-title": "A defect-tolerant computer architecture: Opportunities for nanotechnology",
+    "volume": "280",
+    "author": "heath",
+    "year": "1998",
+    "journal-title": "Science"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1088/0957-4484/23/7/075201"
+   },
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nature06932"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1146/annurev.neuro.24.1.139"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/MC.2011.48"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neuron.2004.09.007"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JPROC.2011.2166369"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/1978542.1978559"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nature08940"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNANO.2011.2105887"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/NANOARCH.2008.4585796"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ECCTD.2009.5275035"
+   },
+   {
+    "key": "ref40",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1063/1.3693392"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/IJCNN.2011.6033439"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1021/nl904092h"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/IEDM.2011.6131488"
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1088/0957-4484/22/25/254023"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TED.2011.2147791"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "crossref",
+    "first-page": "2179",
+    "DOI": "10.1021/nl201040y",
+    "article-title": "Nanoelectronic programmable synapses based on phase change materials for brain-inspired computing",
+    "volume": "12",
+    "author": "kuzum",
+    "year": "2012",
+    "journal-title": "Nano Lett"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TED.2012.2197951"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "crossref",
+    "first-page": "2206",
+    "DOI": "10.1126/science.275.5297.213",
+    "article-title": "Regulation of synaptic efficacy by coincidence of postsynaptic APs and EPSPs",
+    "volume": "275",
+    "author": "markram",
+    "year": "1997",
+    "journal-title": "Science"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1021/nl203687n"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/adma.200902170"
+   },
+   {
+    "key": "ref6",
+    "first-page": "281",
+    "article-title": "Learning in silicon: Timing is everything",
+    "volume": "18",
+    "author": "arthur",
+    "year": "2006",
+    "journal-title": "Adv Neural Inf Process Syst"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nrn1949"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/adfm.200901335"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TNN.2005.860850"
+   },
+   {
+    "key": "ref49",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/NECO_a_00052"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ISCAS.2010.5537484"
+   },
+   {
+    "key": "ref46",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICECS.2008.4674945"
+   },
+   {
+    "key": "ref45",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CICC.2011.6055294"
+   },
+   {
+    "key": "ref48",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1145/2765491.2765528"
+   },
+   {
+    "key": "ref47",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neunet.2012.02.022"
+   },
+   {
+    "key": "ref42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/JSSC.2007.914337"
+   },
+   {
+    "key": "ref41",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1063/1.4749411"
+   },
+   {
+    "key": "ref44",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/NANOARCH.2011.5941497"
+   },
+   {
+    "key": "ref43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TCSI.2006.887979"
+   }
+  ],
+  "container-title": [
+   "IEEE Transactions on Nanotechnology"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/7729/6514078/06508962.pdf?arnumber=6508962",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2021,
+     11,
+     29
+    ]
+   ],
+   "date-time": "2021-11-29T20:50:58Z",
+   "timestamp": 1638219058000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/6508962/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     5
+    ]
+   ]
+  },
+  "references-count": 49,
+  "journal-issue": {
+   "issue": "3"
+  },
+  "URL": "https://doi.org/10.1109/tnano.2013.2250995",
+  "relation": {},
+  "ISSN": [
+   "1536-125X",
+   "1941-0085"
+  ],
+  "issn-type": [
+   {
+    "value": "1536-125X",
+    "type": "print"
+   },
+   {
+    "value": "1941-0085",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2013,
+     5
+    ]
+   ]
+  }
+ }
+}

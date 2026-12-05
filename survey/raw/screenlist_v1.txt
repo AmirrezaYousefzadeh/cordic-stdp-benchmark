@@ -1,0 +1,433 @@
+432 candidates to screen; 16 of them held
+[000] 1959 | The CORDIC Trigonometric Computing Technique | IRE Transactions on Electronic Computers | 10.1109/tec.1959.5222693 | TA | OAref
+[001] 1959 | The CORDIC computing technique | Western Joint IRE-AIEE-ACM Computer Conference (WJ | 10.1145/1457838.1457886 | TA | OAref
+[002] 1993 | An angle recoding method for CORDIC algorithm implementation | IEEE Transactions on Computers | 10.1109/12.192217 | TA | OAref
+[003] 1998 | A survey of CORDIC algorithms for FPGA based computers | ACM/SIGDA International Symposium on Field-Program | 10.1145/275107.275139 | TA | OAref
+[004] 2000 | The Story of Unified Cordic | The Journal of VLSI Signal Processing Systems for  | 10.1023/a:1008162721424 | T- NOABS | OAref
+[005] 2002 | Evaluation of CORDIC Algorithms for FPGA Design | The Journal of VLSI Signal Processing Systems for  | 10.1023/a:1020205217934 | T- NOABS | OAref
+[006] 2007 | Low-power and high-quality Cordic-based Loeffler DCT for signal processing | IET Circuits Devices & Systems | 10.1049/iet-cds:20060289 | TA | OAref
+[007] 2008 | A New CORDIC Algorithm and Software Implementation Based on Synchronized Data Triggering Architecture | International Conference on Multimedia and Ubiquit | 10.1109/mue.2008.40 | TA | Q32,Q33
+[008] 2008 | Architecture implementation of an improved decimal CORDIC method | 2008 IEEE International Conference on Computer Des | 10.1109/iccd.2008.4751846 | T- NOABS | CR-C23
+[009] 2008 | CORDIC Architectures for FPGA Computing | Reconfigurable Computing | 10.1016/b978-012370522-8.50033-9 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C14,CR-C16,CR-C18,CR-C19,CR-C20,CR-C21
+[010] 2008 | CORDIC Implementation of Space Vector Modulation | 2008 IEEE Industry Applications Society Annual Mee | 10.1109/08ias.2008.179 | T- NOABS | CR-C18,CR-C23
+[011] 2008 | Direct Exponential Function Computer in Neural Network Application Based on Evolvable Hardware | Information Technology Journal | 10.3923/itj.2008.1156.1162 | -A | Q32,Q33,Q34
+[012] 2008 | Dynamic Configurable Floating-Point FFT Pipelines and Hybrid-Mode CORDIC on FPGA | 2008 International Conference on Embedded Software | 10.1109/icess.2008.95 | T- NOABS | CR-C14,CR-C19
+[013] 2008 | Efficient Realization of CORDIC based LDPC Decoder for WiMax System | International Conference on Signal Processing, Com | 10.1109/icscn.2008.4447158 | TA | Q24
+[014] 2008 | FPGA Implementation of Gauss function for RBF Neural Network | Hedianzixue yu tance jishu |  | -A | Q34
+[015] 2008 | FPGA implementation for an optimized CORDIC module for OFDM system | 2008 International Conference on Computer Engineer | 10.1109/icces.2008.4772959 | T- NOABS | CR-C14,CR-C19
+[016] 2008 | High speed architectural implementation of CORDIC algorithm | TENCON 2008 - 2008 IEEE Region 10 Conference | 10.1109/tencon.2008.4766767 | T- NOABS | CR-C23
+[017] 2008 | Implementação de um Equalizador Adaptativo em FPGA Utilizando o Algoritmo CORDIC | Anais do XXVI Simpósio Brasileiro de Telecomunicaç | 10.14209/sbrt.2008.42769 | T- NOABS | CR-C14,CR-C19
+[018] 2009 | 50 Years of CORDIC: Algorithms, Architectures, and Applications | IEEE Transactions on Circuits and Systems I Regula | 10.1109/tcsi.2009.2025803 | TA | OAref
+[019] 2009 | A Data-Flow Architecture for fast computation of Hodgkin-Huxley Neuron Equations | Frontiers in Neuroinformatics | 10.3389/conf.neuro.11.2009.08.109 | -A | Q07,Q14,Q32,Q33
+[020] 2009 | A biophysically accurate floating point somatic neuroprocessor | International Conference on Field Programmable Log | 10.1109/fpl.2009.5272558 | -A | OAref,Q02,Q14,Q29,Q32,Q33,S2-SB1
+[021] 2009 | Combining CORDIC algorithm and FPGA to design dual core FFT processor | 2009 International Conference on Industrial Mechat | 10.1109/icima.2009.5156562 | T- NOABS | CR-C19
+[022] 2009 | Complexity reductions in unrolled CORDIC architectures | 2009 16th IEEE International Conference on Electro | 10.1109/icecs.2009.5410765 | T- NOABS | CR-C18
+[023] 2009 | Design and FPGA implementation of digital pulse compression for chirp radar based on CORDIC | IEICE Electronics Express | 10.1587/elex.6.780 | T- NOABS | CR-C23
+[024] 2009 | Efficient FPGA Realization of CORDIC With Application to Robotic Exploration | IEEE Transactions on Industrial Electronics | 10.1109/tie.2009.2026225 | T- NOABS | CR-C14,CR-C19
+[025] 2009 | FPGA implementation of a high speed VLSI architecture for CORDIC | TENCON 2009 - 2009 IEEE Region 10 Conference | 10.1109/tencon.2009.5396201 | T- NOABS | CR-C14,CR-C19,CR-C23
+[026] 2009 | Fixed-point calculation and error analysis of MLP neutral network |  |  | -A | Q34
+[027] 2009 | Scalable pipelined CORDIC architecture design and implementation in FPGA | 2009 International Conference on Electrical Engine | 10.1109/iceei.2009.5254736 | T- NOABS | CR-C14,CR-C18,CR-C19,CR-C23
+[028] 2010 | A comparison of pipelined parallel and iterative CORDIC design on FPGA | 2010 5th International Conference on Industrial an | 10.1109/iciinfs.2010.5578702 | T- NOABS | CR-C14,CR-C19
+[029] 2010 | A phase synchronization and magnitude processor VLSI architecture for adaptive neural stimulation | IEEE Biomedical Circuits and Systems Conference (B | 10.1109/biocas.2010.5709557 | -A | Q34
+[030] 2010 | Adaptive CORDIC: Using Parallel Angle Recoding to Accelerate Rotations | IEEE Transactions on Computers | 10.1109/tc.2009.190 | TA | OAref
+[031] 2010 | Bit-serial CORDIC: Architecture and implementation improvements | 2010 53rd IEEE International Midwest Symposium on  | 10.1109/mwscas.2010.5548562 | T- NOABS | CR-C23
+[032] 2010 | CORDIC Architectures: A Survey | VLSI design | 10.1155/2010/794891 | TA | CR-C18,Q34
+[033] 2010 | CORDIC Coprocessor | A Practical Introduction to Hardware/Software Code | 10.1007/978-1-4419-6000-9_12 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20,CR-C24
+[034] 2010 | CORDIC algorithms for SVM FPGA implementation | Proceedings of SPIE, the International Society for | 10.1117/12.850781 | TA | CR-C19,Q34
+[035] 2010 | CORDIC based algorithm for frequency offset estimation | 2010 IEEE 12th International Conference on Communi | 10.1109/icct.2010.5688688 | T- NOABS | CR-C06,CR-C18,CR-C20
+[036] 2010 | CORDIC implementation with parameterizable ASIC/SoC flow | Proceedings of the IEEE SoutheastCon 2010 (Southea | 10.1109/secon.2010.5453930 | T- NOABS | CR-C23
+[037] 2010 | CORDIC using Heterogeneous Adders for Better Delay, Area and Power Trade-offs | Journal of the Korea Society of Computer and Infor | 10.9708/jksci.2010.15.2.009 | T- NOABS | CR-C18
+[038] 2010 | Calculating Transcendental Function with Piecewise Algorithm and Its FPGA Implementation | Hedianzixue yu tance jishu |  | -A | Q34
+[039] 2010 | FPGA Implementation of CORDIC-Based Square Root Operation for Parameter Extraction of Digital Pre-Distortion for Power Amplifiers | 2010 International Conference on Computational Int | 10.1109/wicom.2010.5600929 | T- NOABS | CR-C23
+[040] 2010 | FPGA Implementation of Synchronization Algorithm in Burst OFDM System | 通信技术 |  | -A | Q24
+[041] 2010 | FPGA based floating-point library for CORDIC algorithms | 2010 VI Southern Programmable Logic Conference (SP | 10.1109/spl.2010.5483002 | T- NOABS | CR-C14,CR-C19
+[042] 2010 | FPGA implementation of area time efficient CORDIC processor dedicated to compute exponentials in neural networks | International Journal of Signal and Imaging System | 10.1504/ijsise.2010.038021 | TA | CR-C19,Q34
+[043] 2010 | FPGA implementation of sine and cosine value generators using Cordic Algorithm for Satellite Attitude Determination and calculators | 2010 International Conference on Power, Control an | 10.1109/icpces.2010.5698645 | T- NOABS | CR-C19
+[044] 2010 | Hardware implementation of triangulation method based on CORDIC algorithm | 2010 International Symposium on Next Generation El | 10.1109/isne.2010.5669183 | T- NOABS | CR-C24
+[045] 2010 | High speed vlsi cordic architectures |  |  | TA | Q34
+[046] 2010 | Implementation of Katsevich algorithm for helical cone-beam computed tomography using CORDIC | 2010 International Conference on Systems in Medici | 10.1109/icsmb.2010.5735394 | T- NOABS | CR-C23
+[047] 2010 | Modified CORDIC Algorithm and Its Implementation Based on FPGA | 2010 Third International Conference on Intelligent | 10.1109/icinis.2010.30 | T- NOABS | CR-C14,CR-C19,CR-C23
+[048] 2011 | A Two-Step CORDIC Rotation Algorithm with Pre-Coded Scale Factors | Chinese Journal of Computers | 10.3724/sp.j.1016.2011.00729 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20,CR-C21
+[049] 2011 | Architecture and FPGA implementation of the CORDIC algorithm for fingerprints recognition systems | Eighth International Multi-Conference on Systems,  | 10.1109/ssd.2011.5767426 | T- NOABS | CR-C14,CR-C19
+[050] 2011 | CORDIC algorithm based on FPGA | Journal of Shanghai University (English Edition) | 10.1007/s11741-011-0741-3 | T- NOABS | CR-C14,CR-C19
+[051] 2011 | CORDIC based implementation of Fast Fourier Transform | 2011 2nd International Conference on Computer and  | 10.1109/iccct.2011.6075128 | T- NOABS | CR-C18,CR-C23
+[052] 2011 | CORDIC‐Based DDFS Architectures | Digital Design of Signal Processing Systems | 10.1002/9780470974681.ch12 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C18,CR-C20,CR-C23
+[053] 2011 | Comparison of reconfigurable FFT processor implementation using CORDIC and multipliers | 2011 IEEE Recent Advances in Intelligent Computati | 10.1109/raics.2011.6069331 | T- NOABS | CR-C23
+[054] 2011 | Datapath Design and Full Custom Implementation of Radix-2 CORDIC Processor | Procedia Engineering | 10.1016/j.proeng.2011.08.720 | T- NOABS | CR-C23
+[055] 2011 | Design and Implementation of Low Power and High Speed Autocorrelator and CORDIC Architectures for OFDM | International Journal of Engineering and Technolog | 10.7763/ijet.2011.v3.244 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C18,CR-C20,CR-C23
+[056] 2011 | Design of CORDIC IP Compiler | 2011 International Conference on Electric Informat | 10.1109/iceice.2011.5778159 | T- NOABS | CR-C18
+[057] 2011 | FPGA Implementation Of Elementary Function Evaluation Unit Using CORDIC and Lookup tables | Al-Rafidain Engineering Journal (AREJ) | 10.33899/rengj.2011.27044 | T- NOABS | CR-C19
+[058] 2011 | FPGA implementation of floatingpoint rotation mode CORDIC algorithm | 2011 International Conference on Signal Processing | 10.1109/icsccn.2011.6024604 | T- NOABS | CR-C14,CR-C19,CR-C23
+[059] 2011 | Fixed-Point CORDIC-Based QR Decomposition by Givens Rotations on FPGA | International Conference on ReConFigurable Computi | 10.1109/reconfig.2011.38 | TA | CR-C14,CR-C19,OAref
+[060] 2011 | Floating-point adaptive CORDIC (FPA-CORDIC) algorithm for elementary function calculation | Proceedings of the 2011 IEEE National Aerospace an | 10.1109/naecon.2011.6183075 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C08,CR-C12,CR-C13,CR-C16,CR-C18,CR-C20,CR-C21
+[061] 2011 | Implementation of general CORDIC IP core based on FPGA | 2011 IEEE International Conference on Computer Sci | 10.1109/csae.2011.5952751 | T- NOABS | CR-C14,CR-C19,CR-C23
+[062] 2011 | Parallel CORDIC-like architecture: For fast rotation implementation | TENCON 2011 - 2011 IEEE Region 10 Conference | 10.1109/tencon.2011.6129199 | T- NOABS | CR-C18,CR-C23
+[063] 2011 | Phase-Synchronization Early Epileptic Seizure Detector VLSI Architecture | IEEE Transactions on Biomedical Circuits and Syste | 10.1109/tbcas.2011.2170686 | -A | Q34
+[064] 2011 | Power reductions in unrolled CORDIC architectures | 2011 20th European Conference on Circuit Theory an | 10.1109/ecctd.2011.6043641 | T- NOABS | CR-C18
+[065] 2011 | Sine/Cosine Generator Using Pipelined CORDIC Processor | International Journal of Engineering and Technolog | 10.7763/ijet.2011.v3.265 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C16,CR-C17,CR-C18,CR-C20,CR-C21
+[066] 2011 | The design of NCO based on CORDIC algorithm and implementation in FPGA(&amp;#x2217;) | 2011 International Conference on Electronics, Comm | 10.1109/icecc.2011.6066683 | T- NOABS | CR-C14,CR-C19
+[067] 2012 | 64-Channel UWB wireless neural vector analyzer and phase synchrony-triggered stimulator SoC | European Solid-State Circuits Conference (ESSCIRC) | 10.1109/esscirc.2012.6341340 | -A | Q34
+[068] 2012 | A Novel Method for Computing Exponential Function Using CORDIC Algorithm | Procedia Engineering | 10.1016/j.proeng.2012.01.893 | T- NOABS | CR-C08
+[069] 2012 | A new solution to the hyperbolic tangent implementation in hardware: polynomial modeling of the fractional exponential part | Neural Computing and Applications | 10.1007/s00521-012-0919-0 | -- NOABS | Q34
+[070] 2012 | A novel CORDIC based unified architecture for DCT and IDCT | 2012 International Conference on Optoelectronics a | 10.1109/icoom.2012.6316324 | T- NOABS | CR-C18
+[071] 2012 | APPLICATION OF NEURAL NETWORK ALGORITHMS FOR BPM LINEARIZATION | University of North Texas Digital Library (Univers |  | -A | Q34
+[072] 2012 | Architecture Design and FPGA Implementation of CORDIC Algorithm for Fingerprint Recognition Applications | Procedia Technology | 10.1016/j.protcy.2012.10.044 | T- NOABS | CR-C14,CR-C19
+[073] 2012 | CORDIC Designs for Fixed Angle of Rotation | IEEE Transactions on Very Large Scale Integration  | 10.1109/tvlsi.2012.2187080 | TA | OAref
+[074] 2012 | CORDIC, Divider, Square Root | DSP Architecture Design Essentials | 10.1007/978-1-4419-9660-2_6 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C18,CR-C20
+[075] 2012 | Cordic Design For Circular and Linear Coordinate System | International Journal of Scientific Research | 10.15373/22778179/may2014/67 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20
+[076] 2012 | Desempenho do Algoritmo Paralelo CORDIC em Implementac¸ao em FPGA | Anais de XXX Simpósio Brasileiro de Telecomunicaçõ | 10.14209/sbrt.2012.20 | T- NOABS | CR-C14,CR-C19
+[077] 2012 | FPGA Implementation of Hodgkin-Huxley Neuron Model | International Joint Conference on Computational In | 10.5220/0004152605220528 | -A | CR-C07,CR-C14,OAref,Q07,Q14,Q32,Q33,Q34,S2-SB1
+[078] 2012 | FPGA Implementation of Pipelined CORDIC Sine Cosine Digital Wave Generator | Computer Science &amp; Information Technology (CS  | 10.5121/csit.2012.2243 | T- NOABS | CR-C14,CR-C17,CR-C18,CR-C19,CR-C23
+[079] 2012 | FPGA Implementation of a Cortical Network Based on the Hodgkin-Huxley Neuron Model | Lecture notes in computer science | 10.1007/978-3-642-34475-6_30 | -- NOABS | OAref,Q07,Q14,Q30,Q31,Q32,Q33,Q34,S2-SB1
+[080] 2012 | FPGA implementation of Radix-2 FFT processor based on Radix-4 CORDIC | 2012 Nirma University International Conference on  | 10.1109/nuicone.2012.6493231 | T- NOABS | CR-C14,CR-C19
+[081] 2012 | FPGA implementation of elementary generalized unitary rotation with CORDIC based architecture | NORCHIP 2012 | 10.1109/norchp.2012.6403102 | T- NOABS | CR-C14,CR-C18,CR-C19,CR-C23
+[082] 2012 | FPGA-based dual-signal processing system of polarization-sensitive OCT | Gongcheng sheji |  | -A | Q30
+[083] 2012 | Hardware performance analysis of a parametric CORDIC IP | 2012 International Conference on Signals and Elect | 10.1109/icses.2012.6382249 | T- NOABS | CR-C24
+[084] 2012 | Implementation of Cordic Algorithm on FPGA Altera Cyclone | 2012 20th Telecommunications Forum (TELFOR) | 10.1109/telfor.2012.6419347 | T- NOABS | CR-C14,CR-C19,CR-C23
+[085] 2012 | Implementation of High Speed Fixed Point CORDIC Techniques | International Journal of Computer Applications | 10.5120/8874-2854 | T- NOABS | CR-C23
+[086] 2012 | Low complexity VLSI implementation of CORDIC-based exponent calculation for neural networks | International Journal of Electronics | 10.1080/00207217.2012.669892 | TA | Q34
+[087] 2012 | MODEM CORDIC 16qAM en FPGA para satélites Cognitivos | ITECKNE | 10.15332/iteckne.v9i1.63 | T- NOABS | CR-C14,CR-C18,CR-C19
+[088] 2012 | The CORDIC-inside-lifting architecture for constant-coefficient hardware quaternion multipliers | 2012 International Conference on Signals and Elect | 10.1109/icses.2012.6382236 | T- NOABS | CR-C24
+[089] 2013 | 64-Channel UWB Wireless Neural Vector Analyzer SOC With a Closed-Loop Phase Synchrony-Triggered Neurostimulator | IEEE Journal of Solid-State Circuits | 10.1109/jssc.2013.2272952 | -A | Q34
+[090] 2013 | A Novel Scaling Free Vectoring CORDIC and its FPGA Implementation | International Journal of Computer Applications | 10.5120/10531-5521 | T- NOABS | CR-C14,CR-C19
+[091] 2013 | An FPGA Implementation of the Natural Logarithm Based on CORDIC Algorithm | Research Journal of Applied Sciences Engineering a | 10.19026/rjaset.6.4045 | TA | OAref
+[092] 2013 | An area efficient multiplexer based CORDIC | 2013 International Conference on Computer Communic | 10.1109/iccci.2013.6466264 | T- NOABS | CR-C18
+[093] 2013 | An efficient implementation of rotational radix-4 CORDIC based FFT processor | 2013 IEEE Recent Advances in Intelligent Computati | 10.1109/raics.2013.6745443 | T- NOABS | CR-C23
+[094] 2013 | CORDIC Co-processor | A Practical Introduction to Hardware/Software Code | 10.1007/978-1-4614-3737-6_15 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20,CR-C24
+[095] 2013 | CORDIC‐based window implementation to minimise area and pipeline depth | IET Signal Processing | 10.1049/iet-spr.2012.0021 | TA | CR-C23
+[096] 2013 | FPGA IMPLEMENTATION OF CORDIC ALGORITHM FOR FINGER PRINT RECOGNITION APPLICATIONS | International Journal of Electronics Signals and S | 10.47893/ijess.2013.1135 | TA | CR-C19
+[097] 2013 | FPGA Implementation of RA-CORDIC Processor | Indian Journal of Science and Technology | 10.17485/ijst/2013/v6i5.6 | T- NOABS | CR-C14,CR-C19,CR-C23
+[098] 2013 | FPGA Implementation of the CORDIC Algorithm for Fingerprints Recognition Systems | International Journal of Computer Applications | 10.5120/10473-5204 | T- NOABS | CR-C14,CR-C19
+[099] 2013 | FPGA based implementation of CORDIC using different number format | 2013 The International Conference on Technological | 10.1109/taeece.2013.6557315 | T- NOABS | CR-C14,CR-C19
+[100] 2013 | FPGA implementation of QR decomposition for MIMO-OFDM using four CORDIC cores | 2013 IEEE International Conference on Communicatio | 10.1109/icc.2013.6655287 | T- NOABS | CR-C14,CR-C19
+[101] 2013 | FPGA implementation of digital down converter using CORDIC algorithm | SPIE Proceedings International Conference on Commu | 10.1117/12.2012307 | T- NOABS | CR-C23
+[102] 2013 | FPGA implementation of pipelined CORDIC based quadrature direct digital synthesizer with improved SFDR | 2013 International Conference on Circuits, Power a | 10.1109/iccpct.2013.6529048 | T- NOABS | CR-C23
+[103] 2013 | FPGA realisation of inverse kinematics for biped robot based on CORDIC | Electronics Letters | 10.1049/el.2012.4280 | TA | CR-C14,CR-C19
+[104] 2013 | Hardware of the Elementary Function by CORDIC | The Proceedings of the 1st International Conferenc | 10.12792/iciae2013.036 | T- NOABS | CR-C24
+[105] 2013 | Implementation of QR-decomposition based on CORDIC for unitary MUSIC algorithm | SPIE Proceedings Fifth International Conference on | 10.1117/12.2031772 | T- NOABS | CR-C23
+[106] 2013 | Improved Scaling-Free CORDIC algorithm | East-West Design &amp; Test Symposium (EWDTS 2013) | 10.1109/ewdts.2013.6673174 | T- NOABS | CR-C18
+[107] 2013 | Low Latency Hybrid CORDIC Algorithm | IEEE Transactions on Computers | 10.1109/tc.2013.173 | TA | OAref
+[108] 2013 | Rapid Calculation of LED Display Color Gamut Boundary Based on CORDIC Iteration Method | Chinese Journal of Luminescence | 10.3788/fgxb20133404.0529 | T- NOABS | CR-C18,CR-C20
+[109] 2013 | Scale-Free Hyperbolic CORDIC Processor and Its Application to Waveform Generation | IEEE Transactions on Circuits and Systems I Regula | 10.1109/tcsi.2012.2215778 | TA | OAref
+[110] 2013 | Selective Rotation-Based CORDIC Architecture for High-Speed Applications | Lecture notes in electrical engineering | 10.1007/978-81-322-1524-0_39 | T- NOABS | Q34
+[111] 2013 | The modulation recognition based on decision-making mechanism and neural network integrated classifier | 高技术通讯：英文版 |  | -A | Q34
+[112] 2013 | Wireless Neural Recording and Stimulation SoCs for Monitoring and Treatment of Intractable Epilepsy | Library and Archives Canada (Government of Canada) |  | -A | Q34
+[113] 2014 | A Low Latency High-Throughput Elementary Function Generator Based on Enhanced Double Rotation CORDIC | 2014 IEEE Symposium on Computer Applications and C | 10.1109/scac.2014.33 | T- NOABS | CR-C17
+[114] 2014 | A Modified CORDIC FPGA Implementation for Wave Generation | Circuits, Systems, and Signal Processing | 10.1007/s00034-013-9638-8 | T- NOABS | CR-C14,CR-C19
+[115] 2014 | A configurable SVM hardware accelerator for embedded systems | IEEE International Conference on Solid-State and I | 10.1109/icsict.2014.7021463 | -A | Q30
+[116] 2014 | A modified scale free CORDIC architecture to improve the speed | Contemporary Engineering Sciences | 10.12988/ces.2014.4327 | T- NOABS | CR-C18
+[117] 2014 | Accelerating hardware Gaussian random number generation using Ziggurat and CORDIC algorithms | IEEE SENSORS 2014 Proceedings | 10.1109/icsens.2014.6985457 | T- NOABS | CR-C18,CR-C24
+[118] 2014 | An OFDM Transmitter Implementation Using Cordic Based Partially Reconfigurable IFFT Module | 2014 3rd International Conference on Eco-friendly  | 10.1109/eco-friendly.2014.61 | T- NOABS | CR-C23
+[119] 2014 | CORDIC based BPSK modulator | 2014 International Conference on Computer and Comm | 10.1109/iccct.2014.7001515 | T- NOABS | CR-C06,CR-C18,CR-C20
+[120] 2014 | CORDIC based Universal Modulator | 2014 Recent Advances in Engineering and Computatio | 10.1109/raecs.2014.6799562 | T- NOABS | CR-C18
+[121] 2014 | CORDIC based high speed DCT algorithm | 2014 International Conference on Communication and | 10.1109/iccsp.2014.6950128 | T- NOABS | CR-C06,CR-C18,CR-C20
+[122] 2014 | Design and Implementation of DDFS Based on CORDIC in FPGA | Applied Mechanics and Materials | 10.4028/www.scientific.net/amm.539.65 | TA | CR-C14,CR-C18,CR-C19,CR-C23
+[123] 2014 | Differential CORDIC-based High-speed Phase Calculator for 3D Depth Image Extraction from TOF Sensor | Journal of the Korea Institute of Information and  | 10.6109/jkiice.2014.18.3.643 | T- NOABS | CR-C18
+[124] 2014 | FPGA Implementation of CORDIC Based DHT for Image Processing Applications | International Journal of Innovative Research in Sc | 10.15680/ijirset.2014.0308050 | T- NOABS | CR-C14,CR-C19
+[125] 2014 | FPGA implementation of a biological neural network based on the Hodgkin-Huxley neuron model | Frontiers in Neuroscience | 10.3389/fnins.2014.00379 | -A | HELD OAref,Q07,Q14,Q28,Q30,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[126] 2014 | FPGA implementation of fast and area efficient CORDIC algorithm | 2014 International Conference on Communication and | 10.1109/cnt.2014.7062760 | T- NOABS | CR-C14,CR-C18,CR-C19,CR-C23
+[127] 2014 | FPGA prototyping for CORDIC-based OFDM baseband receiver | 2014 IEEE International Conference on Electron Dev | 10.1109/edssc.2014.7061161 | T- NOABS | CR-C14,CR-C19
+[128] 2014 | Hardware for Calculation of SIN and COSINE Angle using CORDIC Algorithm | International Journal of Computer Applications | 10.5120/15216-3720 | T- NOABS | CR-C24
+[129] 2014 | Hardware realization of discrete convolution using CORDIC and Vedic multiplier | 2014 Science and Information Conference | 10.1109/sai.2014.6918284 | T- NOABS | CR-C24
+[130] 2014 | High performance analysis of a CORDIC architectures based on FPGA: A comparative approach | 2014 IEEE International Conference on Advanced Com | 10.1109/icaccct.2014.7019151 | T- NOABS | CR-C14,CR-C19
+[131] 2014 | IS-CORDIC: a fixed-point inverse recoded single iteration CORDIC architecture | International Journal of Electronics | 10.1080/00207217.2013.803432 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20,CR-C21
+[132] 2014 | Implementation of Adaptive Digital Beamforming using Cordic | International Journal of Computer Applications Tec | 10.7753/ijcatr0312.1013 | T- NOABS | CR-C23
+[133] 2014 | Implementation of DCT using variable iterations CORDIC algorithm on FPGA | 2014 First International Conference on Computation | 10.1109/compsc.2014.7032682 | T- NOABS | CR-C14,CR-C19
+[134] 2014 | Implementation scheme for activated function of neutral networks in intelligent sensors | Transducer and Microsystem Technologies |  | -A | Q34
+[135] 2014 | MODEM CORDIC 16qAM en FPGA para satélites cognitivos | ITECKNE | 10.15332/iteckne.v9i1.2749 | T- | CR-C14,CR-C19
+[136] 2014 | Singular value decomposition using an array of CORDIC processors | Signal Processing | 10.1016/j.sigpro.2014.03.022 | T- NOABS | CR-C18
+[137] 2015 | A Digital Implementation of Delay Relevant Frequency Measurement Technology Based on CORDIC Algorithm | Advances in Economics, Business and Management Res | 10.2991/emim-15.2015.207 | T- NOABS | CR-C23
+[138] 2015 | A pipelined CORDIC architecture and its implementation in all-digital FM modulator-demodulator | 2015 6th Asia Symposium on Quality Electronic Desi | 10.1109/acqed.2015.7274004 | T- NOABS | CR-C23
+[139] 2015 | An Optimization of CORDIC Algorithm and FPGA Implementation | International Journal of Hybrid Information Techno | 10.14257/ijhit.2015.8.6.21 | T- NOABS | CR-C14,CR-C19
+[140] 2015 | An Ultralow-Voltage Sensor Node Processor With Diverse Hardware Acceleration and Cognitive Sampling for Intelligent Sensing | IEEE Transactions on Circuits & Systems II Express | 10.1109/tcsii.2015.2468927 | -A | Q35,S2-SB2
+[141] 2015 | CORDIC | Computer-Hardware Evaluation of Mathematical Funct | 10.1142/9781783268610_0003 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20,CR-C21,CR-C24
+[142] 2015 | CORDIC and Taylor based FPGA music synthesizer | TENCON 2015 - 2015 IEEE Region 10 Conference | 10.1109/tencon.2015.7372964 | T- NOABS | CR-C14,CR-C19
+[143] 2015 | CORDIC-based digital sound synthesizer | TENCON 2015 - 2015 IEEE Region 10 Conference | 10.1109/tencon.2015.7373158 | T- NOABS | CR-C18,CR-C23
+[144] 2015 | CORDIC: Rethinking sines and cosines | Notas técnicas | 10.7437/nt2236-7640/2015.03.006 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C16,CR-C18,CR-C20,CR-C21
+[145] 2015 | Efficient VLSI Implementation of CORDIC-Based Direct Digital Synthesizer | Advances in Intelligent Systems and Computing Inte | 10.1007/978-81-322-2012-1_64 | T- NOABS | CR-C23
+[146] 2015 | FPGA Implementation of Ultrasonic S-Scan Coordinate Conversion Based on Radix-4 CORDIC Algorithm | International Journal of Engineering and Technolog | 10.7763/ijet.2015.v7.800 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C14,CR-C18,CR-C19,CR-C20,CR-C23
+[147] 2015 | FPGA implementation of CORDIC algorithms for sine and cosine generator | 2015 International Conference on Electrical Engine | 10.1109/iceei.2015.7352460 | T- NOABS | CR-C19
+[148] 2015 | FPGA implementation of fixed point CORDIC-SVD for E-skin systems | 2015 11th Conference on Ph.D. Research in Microele | 10.1109/prime.2015.7251399 | T- NOABS | CR-C19
+[149] 2015 | FPGA implementation of low-power and high-PSNR DCT/IDCT architecture based on adaptive recoding CORDIC | 2015 International Conference on Field Programmabl | 10.1109/fpt.2015.7393139 | T- NOABS | CR-C19
+[150] 2015 | Fully pipelined CORDIC‐based inverse kinematic FPGA design for biped robots | Electronics Letters | 10.1049/el.2015.1604 | TA | CR-C14,CR-C19
+[151] 2015 | Hardware implementation of neural network with Sigmoidal activation functions using CORDIC | Microprocessors and Microsystems | 10.1016/j.micpro.2015.05.012 | T- NOABS | Q34
+[152] 2015 | High efficient carrier phase synchronization for SDR using CORDIC implemented on an FPGA | 2015 23rd Telecommunications Forum Telfor (TELFOR) | 10.1109/telfor.2015.7377519 | T- NOABS | CR-C14,CR-C19
+[153] 2015 | High-Performance CORDIC | Computer-Hardware Evaluation of Mathematical Funct | 10.1142/9781783268610_0004 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20,CR-C21,CR-C24
+[154] 2015 | Mixed-radix and CORDIC algorithm for implementation of FFT | 2015 International Conference on Communications an | 10.1109/iccsp.2015.7322794 | T- NOABS | CR-C23
+[155] 2015 | New recoding methods for fully pipelined parallel CORDIC rotations | 2015 International SoC Design Conference (ISOCC) | 10.1109/isocc.2015.7401702 | T- NOABS | CR-C18
+[156] 2015 | Pipelined Implementation of CORDIC and 64-Point FFT with Memory Interfacing Module | International Journal of Scientific Engineering an | 10.70729/ijser1569 | T- NOABS | CR-C04,CR-C06,CR-C18,CR-C20,CR-C23
+[157] 2015 | Power efficient implementation of bit-parallel unrolled CORDIC structures for FPGA platforms | 2015 International Conference on VLSI Systems, Arc | 10.1109/vlsi-sata.2015.7050466 | T- NOABS | CR-C19
+[158] 2015 | Twiddle factor generation using CORDIC processor for fingerprint application | 2015 International Conference on Computer, Communi | 10.1109/ic4.2015.7375673 | T- NOABS | CR-C18
+[159] 2015 | VHDL Implementation of CORDIC Algorithm for Wireless LAN | International Journal of Engineering Research and | 10.17577/ijertv4is050977 | T- NOABS | CR-C23
+[160] 2016 | A CORDIC Based Digital Hardware For Adaptive Exponential Integrate and Fire Neuron | IEEE Transactions on Circuits and Systems I Regula | 10.1109/tcsi.2016.2598161 | TA | CR-C08,CR-C12,CR-C20,CR-C21,CR-C23,OAref,Q08,Q14,Q27,Q30,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[161] 2016 | A Review Paper on CORDIC Algorithm and Its Applications for Current Technology | International Journal of Science and Research (IJS | 10.21275/v5i6.nov164208 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20,CR-C21
+[162] 2016 | Area Efficient CORDIC based SVM for Speaker Verification System | International Journal of Scientific Engineering an | 10.70729/ijser151011 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20,CR-C21
+[163] 2016 | CORDIC II: A New Improved CORDIC Algorithm | IEEE Transactions on Circuits and Systems II: Expr | 10.1109/tcsii.2015.2483422 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C16,CR-C18,CR-C20,CR-C21
+[164] 2016 | CORDIC rotator for frequency translation | 2016 IEEE East-West Design &amp; Test Symposium (E | 10.1109/ewdts.2016.7807701 | T- NOABS | CR-C18
+[165] 2016 | CORDIC-based FFT real-time processing design and FPGA implementation | 2016 IEEE 12th International Colloquium on Signal  | 10.1109/cspa.2016.7515837 | T- NOABS | CR-C19
+[166] 2016 | CORDIC-based VLSI architecture for implementing CI-OFDM and its FPGA prototype | 2016 International Conference on VLSI Systems, Arc | 10.1109/vlsi-sata.2016.7593037 | T- NOABS | CR-C19
+[167] 2016 | CSD-based CORDIC algorithm and its VLSI implementation | IEICE Electronics Express | 10.1587/elex.13.20160393 | T- NOABS | CR-C23
+[168] 2016 | Development of Voltage Controller and Fault Analysis of Self Excited Induction Generator System |  |  | -A | Q34
+[169] 2016 | Dual fixed-point CORDIC processor: Architecture and FPGA implementation | 2016 International Conference on ReConFigurable Co | 10.1109/reconfig.2016.7857166 | T- NOABS | CR-C14,CR-C19,CR-C23
+[170] 2016 | Hardware design and implementation of a novel ANN-based chaotic generator in FPGA | Optik | 10.1016/j.ijleo.2016.03.042 | -- NOABS | Q34
+[171] 2016 | Implementation of a Fast Hybrid CORDIC Architecture | 2016 Second International Conference on Computatio | 10.1109/cict.2016.145 | T- NOABS | CR-C23
+[172] 2016 | JENERİK CORDIC ALGORİTMASININ FPGA’DA DONANIMSAL GERÇEKLENMESİ | SAÜ Fen Bilimleri Enstitüsü Dergisi | 10.16984/saufenbilder.14583 | T- NOABS | CR-C18
+[173] 2016 | Stochastic Logics with Two-dimensional State Transfer Structure and Its Application in the Artificial Neural Network |  | 10.11999/jeit151233 | -A | Q14,Q32,Q33,Q34,S2-SB1
+[174] 2016 | Study of CORDIC algorithm based on FPGA | 2016 Chinese Control and Decision Conference (CCDC | 10.1109/ccdc.2016.7531747 | T- NOABS | CR-C14,CR-C19
+[175] 2016 | Super-CORDIC: An approximation based parallel and redundant CORDIC algorithm | 2016 International Symposium on Intelligent Signal | 10.1109/ispacs.2016.7824681 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C16,CR-C18,CR-C20,CR-C21
+[176] 2016 | The CORDIC Algorithm | Elementary Functions | 10.1007/978-1-4899-7983-4_9 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20,CR-C21
+[177] 2016 | The Design of Direct Digital Synthesizer Based On Cordic Algorithm and FPGA Implementation | Proceedings of the 2016 International Conference o | 10.2991/iccia-16.2016.35 | T- NOABS | CR-C23
+[178] 2016 | VLSI-design and FPGA-implementation of GMSK-demodulator architecture using CORDIC engine for low-power application | 2016 IEEE Annual India Conference (INDICON) | 10.1109/indicon.2016.7838954 | T- NOABS | CR-C14,CR-C19
+[179] 2017 | Algorithm and Design of a Fully Parallel Approximate Coordinate Rotation Digital Computer (CORDIC) | IEEE Transactions on Multi-Scale Computing Systems | 10.1109/tmscs.2017.2696003 | TA | OAref
+[180] 2017 | Approximate FPGA Implementation of CORDIC for Tactile Data Processing Using Speculative Adders | 2017 New Generation of CAS (NGCAS) | 10.1109/ngcas.2017.40 | T- NOABS | CR-C14,CR-C19
+[181] 2017 | Development of a multi frequency impedance measurement system for use in MEMS flow cytometers | Microsystem Technologies | 10.1007/s00542-017-3359-z | -A | Q30
+[182] 2017 | Dynamic Dual Fixed-Point CORDIC Implementation | 2017 IEEE International Parallel and Distributed P | 10.1109/ipdpsw.2017.49 | T- NOABS | CR-C18,CR-C23
+[183] 2017 | E. The CORDIC algorithm | Interval Analysis | 10.1515/9783110499469-016 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20,CR-C21
+[184] 2017 | Evolving spiking neural networks for pattern classification problems | DR-NTU (Nanyang Technological University) | 10.32657/10356/69608 | -A | Q01,Q02,Q03,Q04,Q05,Q13,Q14,Q16,Q28,Q29,Q30,Q32,Q33,Q34,Q35
+[185] 2017 | FPGA Implementation of Discrete Fourier Transform Using CORDIC Algorithm | Advances in Modelling and Analysis B | 10.18280/ama_b.600205 | T- NOABS | CR-C14,CR-C19
+[186] 2017 | FPGA Implementation of the Huber-Braun Neuron Model | International Joint Conference on Computational In | 10.5220/0006499102470254 | -A | CR-C14,Q02,Q07,Q14,Q29,Q30,Q32,Q33,S2-SB1
+[187] 2017 | FPGA implementation of neuron block for artificial neural network | IEEE International Conference on Electron Devices  | 10.1109/edssc.2017.8126431 | -A | Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[188] 2017 | Field Programmable Gate Array (FPGA) Respiratory Monitoring System Using a Flow Microsensor and an Accelerometer | Measurement Science Review | 10.1515/msr-2017-0008 | -A | Q34
+[189] 2017 | Implementation of GFSK Digital Receiver Based on CORDIC Algorithm | DEStech Transactions on Engineering and Technology | 10.12783/dtetr/sste2016/6490 | T- NOABS | CR-C23
+[190] 2017 | Implementation of cordic algorithm and design of high speed cordic algorithm | 2017 International Conference on Energy, Communica | 10.1109/icecds.2017.8389648 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C16,CR-C18,CR-C20,CR-C21,CR-C23
+[191] 2017 | Low Cost and Fault Tolerant Parallel Computing Using Stochastic Two-Dimensional Finite State Machine | IEICE Transactions on Information and Systems | 10.1587/transinf.2017pal0003 | -A | Q32,Q33,Q34,S2-SB1
+[192] 2017 | Optimised CORDIC‐based atan2 computation for FPGA implementations | Electronics Letters | 10.1049/el.2017.2090 | TA | CR-C14,CR-C19
+[193] 2017 | Research on Uncertainty of CORDIC Algorithm | 2017 4th International Conference on Information S | 10.1109/icisce.2017.141 | T- NOABS | CR-C18
+[194] 2017 | Sine and Cosine Generator and FIR Filter Designing based on CORDIC Algorithm | International Journal of Computer Applications | 10.5120/ijca2017915602 | T- NOABS | CR-C17
+[195] 2018 | A 1-V to 0.29-V sub-100-pJ/operation ultra-low power fast-convergence CORDIC processor in 0.18-μm CMOS | Microelectronics Journal | 10.1016/j.mejo.2018.04.013 | T- NOABS | OAref
+[196] 2018 | A High Speed SoftMax VLSI Architecture Based on Basic-Split | IEEE International Conference on Solid-State and I | 10.1109/icsict.2018.8565706 | -A | Q34
+[197] 2018 | A Low Power CORDIC-Based Hardware Implementation of Izhikevich Neuron Model | IEEE International New Circuits and Systems Confer | 10.1109/newcas.2018.8585485 | TA | CR-C06,CR-C12,CR-C14,CR-C20,CR-C21,CR-C22,CR-C23,OAref,Q06,Q32,Q33,Q35,S2-SB1,S2-SB2
+[198] 2018 | A Unified Reconfigurable CORDIC Processor for Floating-Point Arithmetic |  | 10.20944/preprints201806.0393.v1 | TA | CR-C04,CR-C06,CR-C18,CR-C20
+[199] 2018 | A biologically-inspired hair accelerometer based on resonant sensing | IEEE International Symposium on Inertial Sensors a | 10.1109/isiss.2018.8358129 | -A | Q30
+[200] 2018 | CORDIC: funções hiperbólicas | Revista Professor de Matemática On line | 10.21711/2319023x2018/pmo64 | T- NOABS | CR-C06,CR-C18,CR-C20
+[201] 2018 | Design and Implementation of CORDIC Algorithm Based on FPGA | 2018 International Conference on Robots &amp; Inte | 10.1109/icris.2018.00026 | T- NOABS | CR-C14,CR-C18,CR-C19,CR-C23
+[202] 2018 | Development of a hybrid autonomous underwater vehicle for benthic monitoring | International Conference on Control, Automation an | 10.1109/iccar.2018.8384715 | -A | Q34
+[203] 2018 | Direct Digital Wavelet Synthesis for Embedded Biomedical Microsystems | IEEE Biomedical Circuits and Systems Conference (B | 10.1109/biocas.2018.8584787 | -A | Q31
+[204] 2018 | FPGA Implementation of Asynchronous Mousetrap Pipelined Radix-2 CORDIC Algorithm | 2018 International Conference on Current Trends to | 10.1109/icctct.2018.8551112 | T- NOABS | CR-C14,CR-C19
+[205] 2018 | FPGA implementation of CORDIC algorithm in digital modulation | Journal of Fundamental and Applied Sciences | 10.4314/jfas.v9i3s.23 | T- NOABS | CR-C23
+[206] 2018 | Hardware Implementation of CORDIC Algorithm | 2018 International Conference on Applied Electroma | 10.1109/aespc44649.2018.9033343 | T- NOABS | CR-C18,CR-C23,CR-C24
+[207] 2018 | Implementation Of Exponential Functions On Fpga Device Using Hyperbolic Cordic Processor | i-manager s Journal on Digital Signal Processing | 10.26634/jdp.6.1.15153 | TA | CR-C08,CR-C14,CR-C18,CR-C19,CR-C23,Q34
+[208] 2018 | Implementation of High Speed Tangent Sigmoid Transfer Function Approximations for Artificial Neural Network Applications on FPGA | Advances in Electrical and Computer Engineering | 10.4316/aece.2018.03011 | -A | Q34
+[209] 2018 | Implementation of Rotation and Vectoring-Mode Reconfigurable CORDIC | International Journal of Trend in Scientific Resea | 10.31142/ijtsrd14396 | T- NOABS | CR-C18,CR-C23
+[210] 2018 | Implementation of trigonometric function using CORDIC algorithms | AIP Conference Proceedings | 10.1063/1.5022934 | T- NOABS | CR-C23
+[211] 2018 | Real-time Digital Implementation of HH neural network on FPGA: cortical neuron simulation | Proceedings of International Conference on Artific | 10.5954/icarob.2018.os9-3 | -A | Q01,Q02,Q07,Q14,Q29,Q30,Q31,Q32,Q33,Q34
+[212] 2018 | The CORDIC method of calculating the exponential function | Czasopismo Techniczne | 10.4467/2353737xct.18.059.8371 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C08,CR-C12,CR-C13,CR-C18,CR-C20
+[213] 2019 | A 2.17mW Acoustic DSP Processor with CNN-FFT Accelerators for Intelligent Hearing Aided Devices | IEEE International Conference on Artificial Intell | 10.1109/aicas.2019.8771631 | -A | Q34
+[214] 2019 | A Digital Pseudo Random Number Generator Based on a Chaotic Dynamic System | IEEE International Conference on Electronics, Circ | 10.1109/icecs46596.2019.8964861 | -A | OAcit
+[215] 2019 | A Resource-Efficient Multiplierless Systolic Array Architecture for Convolutions in Deep Networks | IEEE Transactions on Circuits & Systems II Express | 10.1109/tcsii.2019.2907974 | -A | Q34
+[216] 2019 | CORDIC-Astrocyte: Tripartite Glutamate-IP3-Ca$^{2+}$ Interaction Dynamics on FPGA | IEEE Transactions on Biomedical Circuits and Syste | 10.1109/tbcas.2019.2953631 | T- | CR-C13,OAcit,OAref,Q13,Q30,S2-SB1
+[217] 2019 | CORDIC-SNN: On-FPGA STDP Learning With Izhikevich Neurons | IEEE Transactions on Circuits and Systems I Regula | 10.1109/tcsi.2019.2899356 | TA | HELD CR-C04,CR-C06,OAref,Q02,Q03,Q04,Q06,Q14,Q28,Q29,Q32,Q33,Q35,S2-SB1,S2-SB2
+[218] 2019 | Configurable Rotation Matrix of Hyperbolic CORDIC for Any Logarithm and Its Inverse computation | Circuits Systems and Signal Processing | 10.1007/s00034-019-01277-w | T- NOABS | OAref
+[219] 2019 | Design and Implementation of an Efficient Modified CORDIC Algorithm | 2019 IEEE 4th International Conference on Signal a | 10.1109/siprocess.2019.8868732 | T- NOABS | CR-C23
+[220] 2019 | Efficient Implementation of Cerebellar Purkinje Cell With the CORDIC Algorithm on LaCSNN | Frontiers in Neuroscience | 10.3389/fnins.2019.01078 | TA | HELD CR-C18,Q01,Q02,Q14,Q18,Q29,Q30,Q31,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[221] 2019 | Efficient Low-Precision CORDIC Algorithm for Hardware Implementation of Artificial Neural Network | Communications in computer and information science | 10.1007/978-981-32-9767-8_28 | T- NOABS | Q14,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[222] 2019 | Efficient MUX Based CORDIC on FPGA for Signal Processing Application | 2019 IEEE International Conference on Electrical,  | 10.1109/icecct.2019.8869306 | T- NOABS | CR-C14,CR-C19
+[223] 2019 | FPGA Implementation of Approximate CORDIC Circuits for Energy Efficient Applications | 2019 26th IEEE International Conference on Electro | 10.1109/icecs46596.2019.8964758 | T- NOABS | CR-C14,CR-C19
+[224] 2019 | FPGA Implementation of the Trigonometric Functions Using the CORDIC Algorithm | 2019 5th International Conference on Advanced Comp | 10.1109/icaccs.2019.8728315 | T- NOABS | CR-C14,CR-C19,CR-C23
+[225] 2019 | FPGA based Implementation of Low power CORDIC architecture | 2019 International Conference on Intelligent Susta | 10.1109/iss1.2019.8907946 | T- NOABS | CR-C14,CR-C19,CR-C23
+[226] 2019 | Fpga Implementation Of Radix-2 Fft Processor Based On Cordic Algorithm For Electromyography | i-manager s Journal on Digital Signal Processing | 10.26634/jdp.7.2.16828 | TA | CR-C14,CR-C19,CR-C23,Q32,Q33,Q35
+[227] 2019 | Generalized Hyperbolic CORDIC and Its Logarithmic and Exponential Computation With Arbitrary Fixed Base | IEEE Transactions on Very Large Scale Integration  | 10.1109/tvlsi.2019.2919557 | TA | OAref
+[228] 2019 | Improved CORDIC Angle Computation for RF Applications Using an Autorange Circuit | 2019 Argentine Conference on Electronics (CAE) | 10.1109/cae.2019.8709293 | T- NOABS | CR-C18
+[229] 2019 | LH-CORDIC: Low Power FPGA Based Implementation of CORDIC Architecture | International Journal of Intelligent Engineering a | 10.22266/ijies2019.0430.30 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C14,CR-C18,CR-C19,CR-C20,CR-C21,CR-C23
+[230] 2019 | Low-Cost and Fast Design of Precise Activation Functions in Neural Network | IEEE International Conference on Consumer Electron | 10.1109/icce-tw46550.2019.8991997 | -A | Q34
+[231] 2019 | No-overflowing Magnification Scheme in Redundant CORDIC algorithm and its implementation in FPGA | Journal of Physics: Conference Series | 10.1088/1742-6596/1345/4/042050 | TA | CR-C19
+[232] 2019 | Pseudorandom Sequence Generator Using CORDIC Processor | 2019 Ural Symposium on Biomedical Engineering, Rad | 10.1109/usbereit.2019.8736647 | T- NOABS | CR-C17
+[233] 2019 | Self-Checking Residue Number System for Low-Power Reliable Neural Network | Proceedings - Asian Test Symposium/Proceedings | 10.1109/ats47505.2019.000-3 | -A | Q34
+[234] 2020 | A CORDIC Based Configurable Activation Function for ANN Applications | IEEE Computer Society Annual Symposium on VLSI | 10.1109/isvlsi49217.2020.00024 | TA | Q34
+[235] 2020 | A CORDIC based real-time implementation and analysis of a respiratory central pattern generator | Neurocomputing | 10.1016/j.neucom.2020.10.101 | TA | HELD CR-C17,OAcit,OAref,Q01,Q02,Q14,Q17,Q29,Q30,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[236] 2020 | A CORDIC-Based Architecture with Adjustable Precision and Flexible Scalability to Implement Sigmoid and Tanh Functions | IEEE International Symposium on Circuits and Syste | 10.1109/iscas45731.2020.9180864 | TA | Q34
+[237] 2020 | A Low Latency NN-Based Cyclic Jacobi EVD Processor for DOA Estimation in Radar System | IEEE International Symposium on Circuits and Syste | 10.1109/iscas45731.2020.9180881 | -A | Q34
+[238] 2020 | A Remembrance of Dianne Cordic | Psychological Perspectives | 10.1080/00332925.2020.1770538 | T- NOABS | CR-C06,CR-C18,CR-C20
+[239] 2020 | A Remembrance of Dianne Cordic | Psychological Perspectives | 10.1080/00332925.2020.1770535 | T- NOABS | CR-C06,CR-C18,CR-C20
+[240] 2020 | A VLSI Implementation of Independent Component Analysis for Biomedical Signal Separation Using CORDIC Engine | IEEE Transactions on Biomedical Circuits and Syste | 10.1109/tbcas.2020.2974049 | TA | OAref
+[241] 2020 | A novel secure chaos-based pseudo random number generator based on ANN-based chaotic and ring oscillator: design and its FPGA implementation | Analog Integrated Circuits and Signal Processing | 10.1007/s10470-020-01703-z | -- NOABS | Q34
+[242] 2020 | An Efficient Hardware Architecture with Adjustable Precision and Extensible Range to Implement Sigmoid and Tanh Functions | Electronics | 10.3390/electronics9101739 | -A | Q34
+[243] 2020 | CORDIC Based Implementation of the Softmax Activation Function | International Symposium on VLSI Design and Test (V | 10.1109/vdat50263.2020.9190498 | TA | CR-C23,Q03,Q34,S2-SB1
+[244] 2020 | CORDIC-SNN: On-FPGA STDP Learning with Izhikevich Neurons | International Symposium on Circuits and Systems | 10.1109/iscas45731.2020.9180463 | TA | CR-C04,CR-C06,CR-C14,CR-C19,S2-SB1,S2-SB2
+[245] 2020 | Cordic-based Softmax Acceleration Method of Convolution Neural Network on FPGA | International Conference on Artificial Intelligenc | 10.1109/icaiis49377.2020.9194894 | TA | CR-C19,Q34
+[246] 2020 | Design and analysis of optimized CORDIC based GMSK system on FPGA platform | International Journal of Power Electronics and Dri | 10.11591/ijece.v10i5.pp4679-4686 | TA | OAcit
+[247] 2020 | Design of basic block of neural signal detection chip | IEEE International Conference on Integrated Circui | 10.1109/icta50426.2020.9331970 | -A | Q34
+[248] 2020 | Efficient CORDIC-Based Sine and Cosine Implementation for a Dataflow Architecture | Lecture notes in computer science | 10.1007/978-3-030-49785-9_9 | T- NOABS | OAcit
+[249] 2020 | Efficient FPGA Implementation of softmax Layer in Deep Neural Network | IEEE International Conference on Signal and Image  | 10.1109/icsip49896.2020.9339290 | -A | Q34
+[250] 2020 | Enabling Resistive-RAM-based Activation Functions for Deep Neural Network Acceleration | ACM Great Lakes Symposium on VLSI (GLSVLSI) | 10.1145/3386263.3406915 | -A | Q34
+[251] 2020 | FPGA implementation of high-performance, resource-efficient Radix-16 CORDIC rotator based FFT algorithm | Integration | 10.1016/j.vlsi.2020.03.008 | T- NOABS | CR-C14,CR-C19,CR-C23
+[252] 2020 | Hardware Design of Image Encryption and Decryption Using CORDIC Based Chaotic Generator | IEEE International Conference on Recent Advances a | 10.1109/icraie51050.2020.9358354 | TA | Q34
+[253] 2020 | Neural network-based hardware classifier using CORDIC algorithm | Modern Physics Letters B | 10.1142/s0217984920501614 | TA | Q34
+[254] 2020 | Performance Realization of CORDIC based GMSK System with FPGA Prototyping | International Journal of Advanced Computer Science | 10.14569/ijacsa.2020.0110172 | T- NOABS | CR-C14,CR-C19
+[255] 2020 | Spiking Neural Networks: Modification and Digital Implementation | Scholarship at UWindsor (University of Windsor) |  | -A | OAcit,OAref,Q01,Q02,Q03,Q04,Q06,Q13,Q14,Q28,Q29,Q30,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[256] 2021 | A High-Accuracy and Energy-Efficient CORDIC based Izhikevich Neuron | IEEE International New Circuits and Systems Confer | 10.1109/newcas50681.2021.9462786 | TA | CR-C06,CR-C12,CR-C20,CR-C21,OAcit,OAref,Q03,Q06,Q14,Q30,Q32,Q33,Q35,S2-SB1,S2-SB2
+[257] 2021 | A Novel Area-Efficient Fast CORDIC for Energy-efficient Adaptive Exponential Integrate and Fire Neuron Design | IEEE International Conference on Integrated Circui | 10.1109/icta53157.2021.9661975 | TA | CR-C08,CR-C12,CR-C20,CR-C21,Q08,Q14,Q27,Q30,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[258] 2021 | A Universal RRAM-Based DNN Accelerator With Programmable Crossbars Beyond MVM Operator | IEEE Transactions on Computer-Aided Design of Inte | 10.1109/tcad.2021.3107252 | -A | Q34
+[259] 2021 | CORDIC Accelerator for RISC-V | 2021 29th Telecommunications Forum (TELFOR) | 10.1109/telfor52709.2021.9653439 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C18,CR-C20
+[260] 2021 | Correction to “RECON: Resource-Efficient CORDIC-Based Neuron Architecture” | IEEE Open Journal of Circuits and Systems | 10.1109/ojcas.2021.3056731 | T- | CR-C12,CR-C20,CR-C21,CR-C22,CR-C23,Q32,Q33
+[261] 2021 | Design of Digital Architecture for Custom Implementation of Cordic Algorithm | 2021 International Conference on System, Computati | 10.1109/icscan53069.2021.9526417 | T- NOABS | CR-C23
+[262] 2021 | Digital Realization of Ca2+ Oscillation With Impact of Amyloid-β | IEEE International Midwest Symposium on Circuits a | 10.1109/mwscas47672.2021.9531702 | -A | OAcit,OAref,Q30
+[263] 2021 | Efficient Design of Spiking Neural Network With STDP Learning Based on Fast CORDIC | IEEE Transactions on Circuits and Systems I Regula | 10.1109/tcsi.2021.3061766 | TA | HELD CR-C01,CR-C04,OAcit,OAref,Q01,Q03,Q04,Q05,Q28,Q29,Q30,Q34,Q35,S2-SB1,S2-SB2
+[264] 2021 | Hardware Chip Performance of CORDIC Based OFDM Transceiver for Wireless Communication | Computer Systems Science and Engineering | 10.32604/csse.2022.019449 | TA | OAcit
+[265] 2021 | Hardware implementation of Multi-Rate input SoftMax activation function | IEEE International Midwest Symposium on Circuits a | 10.1109/mwscas47672.2021.9531761 | -A | Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[266] 2021 | High-Speed ASIC Implementation of Tanh Activation Function Based on the CORDIC Algorithm | International Technical Conference on Circuits/Sys | 10.1109/itc-cscc52171.2021.9501440 | TA | Q34
+[267] 2021 | Implementation in Direct Digital Synthesizers (DDS) Based on CORDIC Algorithm | Turkish Journal of Computer and Mathematics Educat | 10.17762/turcomat.v12i2.2363 | TA | CR-C23
+[268] 2021 | Implementation of Floating Point Cordic Coprocessor | Proceedings of the First International Conference  | 10.4108/eai.7-12-2021.2314974 | T- NOABS | CR-C23
+[269] 2021 | Intel/Altera FPGA Implementation of CORDIC Square Root Algorithm | Journal of Computer Science &amp; Computational Ma | 10.20967/jcscm.2021.03.004 | T- NOABS | CR-C14,CR-C19
+[270] 2021 | Low-Complexity High-Precision Method and Architecture for Computing the Logarithm of Complex Numbers | IEEE Transactions on Circuits and Systems I Regula | 10.1109/tcsi.2021.3081517 | -A | OAref
+[271] 2021 | Performance Analysis of Clock Gated Coordinate Rotation Digital Computer Based Least Mean Square Filter Design for Video Processing Applications | Journal of Nanoelectronics and Optoelectronics | 10.1166/jno.2021.3102 | TA | OAcit
+[272] 2021 | RECON: Resource-Efficient CORDIC-Based Neuron Architecture | IEEE Open Journal of Circuits and Systems | 10.1109/ojcas.2020.3042743 | TA | CR-C12,CR-C20,CR-C21,CR-C22,CR-C23,Q32,Q33,Q34,S2-SB1
+[273] 2021 | Speed Up Functional Coverage Closure of CORDIC Designs Using Machine Learning Models |  | 10.1109/icm52667.2021.9664930 | TA | Q34
+[274] 2022 |  | International Journal of Recent Technology and Eng | 10.35940/ijrte.10.5 | -A | Q34
+[275] 2022 | A 16-Channel 60µW Neural Synchrony Processor for Multi-Mode Phase-Locked Neurostimulation | Custom Integrated Circuits Conference | 10.1109/cicc53496.2022.9772806 | -A | Q33,Q34
+[276] 2022 | A High-Accuracy Digital Implementation of the Morris–Lecar Neuron With Variable Physiological Parameters | IEEE Transactions on Circuits & Systems II Express | 10.1109/tcsii.2022.3187623 | -A | Q11,Q14,Q32,Q33,Q35,S2-SB1,S2-SB2
+[277] 2022 | A High-Accuracy and Energy-Efficient CORDIC Based Izhikevich Neuron With Error Suppression and Compensation | IEEE Transactions on Biomedical Circuits and Syste | 10.1109/tbcas.2022.3191004 | TA | CR-C06,CR-C12,CR-C20,CR-C21,OAcit,OAref,Q03,Q06,Q14,Q30,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[278] 2022 | A Unified Approach to the Synthesis of Hypercomplex-Valued CORDIC-Like Algorithms | Lecture notes in electrical engineering | 10.1007/978-3-031-20631-3_1 | T- NOABS | OAcit
+[279] 2022 | CORDIC Hardware Acceleration Using DMA-Based ISA Extension | Journal of Low Power Electronics and Applications | 10.3390/jlpea12010004 | TA | OAcit,Q34
+[280] 2022 | Calculation of Activation Functions in FPGA-Based Neuroprocessors Using the Cordic Algorithm | Communications in computer and information science | 10.1007/978-3-030-94141-3_2 | T- NOABS | Q32,Q33,Q34
+[281] 2022 | Cordic-Based General Multiple Fading Generator for Wireless Channel Digital Twin |  | 10.2139/ssrn.4244573 | TA | CR-C17
+[282] 2022 | Design and Implementation of a Low Power Area Efficient Bfloat16 based CORDIC Processor | International Conference Radioelektronika | 10.1109/radioelektronika54537.2022.9764911 | TA | OAcit
+[283] 2022 | Digital Implementation of the Softmax Activation Function and the Inverse Softmax Function | International Conference on Circuits, Control, Com | 10.1109/i4c57141.2022.10057747 | -A | Q34
+[284] 2022 | Digital Realization of Conductance-Based Adaptive Exponential Integrate-and-Fire Neuron Model | IEEE International Conference on Electronics, Circ | 10.1109/icecs202256217.2022.9970933 | -A | CR-C08,Q02,Q03,Q08,Q27,Q29,Q30,Q32,Q33,S2-SB1
+[285] 2022 | FPGA Implementation of Addition-based CORDIC-SNN With Izhikevich Neurons | IEEE International System-on-Chip Conference (SOCC | 10.1109/socc56010.2022.9908081 | TA | HELD CR-C06,CR-C14,CR-C19,OAcit,Q01,Q02,Q06,Q07,Q14,Q27,Q29,Q30,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[286] 2022 | FPGA Implementation of Area and Speed Efficient CORDIC Algorithm | 2022 6th International Conference on Computing Met | 10.1109/iccmc53470.2022.9753730 | T- NOABS | CR-C14,CR-C19,CR-C23
+[287] 2022 | FPGA Implementation of Reconfigurable CORDIC Algorithm and a Memristive Chaotic System With Transcendental Nonlinearities | IEEE Transactions on Circuits and Systems I Regula | 10.1109/tcsi.2022.3165469 | TA | CR-C22,OAcit,Q22
+[288] 2022 | FPGA Implementation of Trigonometric Function Using Loop-Optimized Radix-4 CORDIC | 2022 9th NAFOSTED Conference on Information and Co | 10.1109/nics56915.2022.10013467 | T- NOABS | CR-C19
+[289] 2022 | Generalized methodology for constructing hardware-oriented algorithms for digital signal and image processing using hypercomplex numbers of various dimensions | МОРСКИЕ ИНТЕЛЛЕКТУАЛЬНЫЕ ТЕХНОЛОГИИ | 10.37220/mit.2022.58.4.055 | -A | OAcit
+[290] 2022 | Hardware Implementation of Low Complexity High-speed Perceptron Block | IEEE International Symposium on Circuits and Syste | 10.1109/iscas48785.2022.9937758 | -A | Q34
+[291] 2022 | Implementation of SVM-Based Low Power EEG Signal Classification Chip | IEEE Transactions on Circuits & Systems II Express | 10.1109/tcsii.2022.3185309 | -A | Q34
+[292] 2022 | Jung’s Quiet Man: A Conversation with Dianne Cordic | Psychological Perspectives | 10.1080/00332925.2022.2119772 | T- NOABS | CR-C18
+[293] 2022 | Onboard Computer Function Implementation Based on Cordic Algorithm | 2022 International Conference on Industrial Engine | 10.1109/icieam54945.2022.9787152 | T- NOABS | CR-C23
+[294] 2022 | Pipeline Implementation of the Unified CORDIC Algorithm in FPGA | Revista Facultad de Ingeniería Universidad de Anti | 10.17533/udea.redin.20220474 | TA | CR-C14,CR-C19,OAcit
+[295] 2022 | Real-Time Data Reduction Scheme for Efficient WSN Systems | Rice Research Repository (Rice University) |  | -A | Q34
+[296] 2022 | SCAN: Streamlined Composite Activation Function Unit for Deep Neural Accelerators | Circuits Systems and Signal Processing | 10.1007/s00034-021-01947-8 | -- NOABS | Q32,Q33,Q34
+[297] 2022 | Toward CORDIC-based Hyperbolic Function Implementation for Neural Engineering Hardware | International Conference on Computational Science  | 10.1109/csci58124.2022.00080 | TA | CR-C23,CR-C24,Q29,Q30,Q33,Q34,S2-SB1
+[298] 2023 | 22.8 A0.81 mm2 740μW Real-Time Speech Enhancement Processor Using Multiplier-Less PE Arrays for Hearing Aids in 28nm CMOS | Digest of technical papers/Digest of technical pap | 10.1109/isscc42615.2023.10067646 | -A | Q34
+[299] 2023 | A Configurable Activation Function for Variable Bit-Precision DNN Hardware Accelerators | IFIP advances in information and communication tec | 10.1007/978-3-031-45878-1_31 | -- NOABS | Q34
+[300] 2023 | A Reconfigurable High-Precision and Energy-Efficient Circuit Design of Sigmoid, Tanh and Softmax Activation Functions | IEEE International Conference on Integrated Circui | 10.1109/icta60488.2023.10364285 | -A | Q34
+[301] 2023 | A Resource-Efficient and High-Accuracy CORDIC-Based Digital Implementation of the Hodgkin–Huxley Neuron | IEEE Transactions on Very Large Scale Integration  | 10.1109/tvlsi.2023.3296057 | TA | CR-C07,CR-C12,CR-C20,CR-C21,CR-C23,OAcit,OAref,Q07,Q14,Q32,Q33,Q35,S2-SB1,S2-SB2
+[302] 2023 | A Unified Parallel CORDIC-Based Hardware Architecture for LSTM Network Acceleration | IEEE Transactions on Computers | 10.1109/tc.2023.3268400 | TA | Q32,Q33,Q34,Q35,S2-SB2
+[303] 2023 | Accelerating FPGA Implementation of Neural Network Controllers via 32-bit Fixed-Point Design for Real-Time Control | IEEE Annual Ubiquitous Computing, Electronics & Mo | 10.1109/uemcon59035.2023.10316098 | -A | Q34
+[304] 2023 | An Efficient Scaling-Free Folded Hyperbolic CORDIC Design Using a Novel Low-Complexity Power-of-2 Taylor Series Approximation | IEEE Transactions on Very Large Scale Integration  | 10.1109/tvlsi.2023.3281078 | TA | OAcit
+[305] 2023 | An Empirical Approach to Enhance Performance for Scalable CORDIC-Based Deep Neural Networks | ACM Transactions on Reconfigurable Technology and  | 10.1145/3596220 | TA | OAref,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[306] 2023 | An Empirical Evaluation of Enhanced Performance Softmax Function in Deep Learning | IEEE Access | 10.1109/access.2023.3265327 | -A | Q34
+[307] 2023 | An Encryption Application and FPGA Realization of a Fractional Memristive Chaotic System | Electronics | 10.3390/electronics12051219 | -A | Q22
+[308] 2023 | An Ultra-Low-Power Serial Implementation for Sigmoid and Tanh Using CORDIC Algorithm | Design, Automation, and Test in Europe | 10.23919/date56975.2023.10136960 | TA | Q34
+[309] 2023 | Artificial Intelligence Advances |  | 10.5121/csit.2023.1307 | -A | Q34
+[310] 2023 | CORDIC-based GMSK systems: a review of modulation architecture, digital implementation, and hardware optimization | IAES Journal of Electrical and Electronics Enginee | 10.11591/jeee.v10i2.pp36-40 | TA | CR-C23
+[311] 2023 | Deep Brain Stimulation on Ca2+ Signalling and Neuro-Glial Network: A Digital Implementation | IEEE Transactions on Medical Robotics and Bionics | 10.1109/tmrb.2023.3290979 | -A | HELD OAcit,Q14,Q23,Q30,Q32,Q33,Q35,S2-SB1,S2-SB2
+[312] 2023 | Design and FPGA Implementation of Pre-computation Based Radix-4 Hyperbolic CORDIC for Direct Digital Synthesis | Journal of Signal Processing Systems | 10.1007/s11265-023-01879-3 | T- NOABS | CR-C23
+[313] 2023 | Design and FPGA Implementation of pre-computation based radix-4 hyperbolic CORDIC for Direct Digital Synthesis |  | 10.22541/au.167810660.04920963/v1 | TA | CR-C14,CR-C18,CR-C19,CR-C23
+[314] 2023 | Design and Implementation of Cordic based Digital Modulation Techniques using DPLL | 2023 IEEE 3rd International Conference on Technolo | 10.1109/temsmet56707.2023.10150192 | T- NOABS | CR-C23
+[315] 2023 | Designing a Performance-Centric MAC Unit with Pipelined Architecture for DNN Accelerators | Circuits Systems and Signal Processing | 10.1007/s00034-023-02387-2 | -- NOABS | Q34
+[316] 2023 | Efficient Implementation of Tanh: A Comparative Study of New Results | Artificial Intelligence Advances | 10.5121/csit.2023.130701 | -A | Q34
+[317] 2023 | Fault Classification and Diagnosis Approach Using FFT-CNN for FPGA-Based CORDIC Processor | Electronics | 10.3390/electronics13010072 | TA | CR-C14,CR-C19,OAcit,Q34
+[318] 2023 | Fpga-Based Hardware Realization of Coordinate Rotational Digital Computer (Cordic) | SSRN Electronic Journal | 10.2139/ssrn.4548895 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C14,CR-C16,CR-C18,CR-C19,CR-C20,CR-C21,CR-C23,CR-C24,Q30
+[319] 2023 | High-Precision Method and Architecture for Base-2 Softmax Function in DNN Training | IEEE Transactions on Circuits and Systems I Regula | 10.1109/tcsi.2023.3277247 | -A | Q34
+[320] 2023 | Implementation of Hyperbolic Sine and Cosine Functions Based on FPGA using different Approaches | Engineering and Technology Journal | 10.30684/etj.2023.139756.1440 | -A | OAcit
+[321] 2023 | Low Area FPGA Implementation of Hyperbolic Tangent Function | International Conference on Engineering Technology | 10.1109/iiceta57613.2023.10351345 | -A | Q34
+[322] 2023 | Low power resource efficient CORDIC enabled neuron architecture using 45 nm CMOS technology | e-Prime - Advances in Electrical Engineering Elect | 10.1016/j.prime.2023.100157 | TA | CR-C12,CR-C20,CR-C21,Q32,Q33
+[323] 2023 | Multiplierless Implementation of Fitz-Hugh Nagumo (FHN) Modeling Using CORDIC Approach | IEEE Transactions on Emerging Topics in Computatio | 10.1109/tetci.2023.3300176 | TA | CR-C20,OAcit,OAref,Q03,Q14,Q20,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[324] 2023 | Pipelined CORDIC Architecture Based DDFS Design and Implementation | 2023 IEEE 20th India Council International Confere | 10.1109/indicon59947.2023.10440811 | T- NOABS | CR-C23
+[325] 2023 | S-QRD-ELM: Scalable QR-Decomposition-Based Extreme Learning Machine Engine Supporting Online Class-Incremental Learning for ECG-Based User Identification | IEEE Transactions on Circuits and Systems I Regula | 10.1109/tcsi.2023.3253705 | -A | Q34
+[326] 2024 | A Low-Latency CORDIC Algorithm Based on Pre-Rotation and Its Application on Computation of Arctangent Function | Electronics | 10.3390/electronics13122338 | TA | OAcit
+[327] 2024 | A Low-Latency and High-Accuracy Dual-Mode Neuron Design for Accelerating Neurological Diseases Simulation and Analysis | IEEE Region 10 Conference (TENCON) | 10.1109/tencon61640.2024.10902968 | -A | Q01,Q02,Q07,Q14,Q29,Q30,Q32,Q33,Q34,S2-SB1
+[328] 2024 | A Novel Instruction Driven 1-D CNN Processor for ECG Classification | Sensors | 10.3390/s24134376 | -A | Q34
+[329] 2024 | A SIMD Dynamic Fixed Point Processing Engine for DNN Accelerators | International Symposium on Quality Electronic Desi | 10.1109/isqed60706.2024.10528758 | -A | Q34
+[330] 2024 | AFX-PE: Adaptive Fixed-Point Processing Engine for Neural Network Accelerators | Lecture notes in electrical engineering | 10.1007/978-981-97-3756-7_8 | -- NOABS | Q34
+[331] 2024 | An Efficient FP16-Based Hardware Architecture with Enhanced CORDIC to Implement Sigmoid and Tanh Functions | IEEE Information Technology, Networking, Electroni | 10.1109/itnec60942.2024.10733095 | TA | Q34
+[332] 2024 | An Energy-Efficient and High-Accuracy Spiking Neural Network Utilizing Asynchronous CORDIC for On-FPGA STDP Learning | IEEE Asia Pacific Conference on Circuits and Syste | 10.1109/apccas62602.2024.10808853 | TA | HELD CR-C01,CR-C04,CR-C19,OAcit,Q01,Q02,Q03,Q04,Q05,Q14,Q15,Q27,Q28,Q29,Q30,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[333] 2024 | CORDIC Algorithm | Advanced Digital System Design | 10.1007/978-3-031-41085-7_11 | T- NOABS | CR-C14,CR-C18,CR-C19,CR-C23
+[334] 2024 | CORDIC Based Implementation of QPSK Modulator Using FPGA | 2024 15th International Conference on Computing Co | 10.1109/icccnt61001.2024.10724933 | T- NOABS | CR-C14,CR-C18,CR-C19,CR-C23
+[335] 2024 | Clustering-Based-Approach for Hardware Implementation of Activation Functions | IEEE International System-on-Chip Conference (SOCC | 10.1109/socc62300.2024.10737745 | -A | Q34
+[336] 2024 | Creative and accurate method for optimal hardware implementation of neurons and biological cells: Application in FPGA-based implementation of cardiac pacemaker  | AEU - International Journal of Electronics and Com | 10.1016/j.aeue.2024.155561 | -- NOABS | OAcit,Q14,Q30,Q32,Q33,Q35
+[337] 2024 | Digital design of a spatial-pow-STDP learning block with high accuracy utilizing pow CORDIC for large-scale image classifier spatiotemporal SNN | Scientific Reports | 10.1038/s41598-024-54043-7 | TA | HELD CR-C04,OAcit,Q01,Q04,Q05,Q16,Q28,Q29,Q30,Q34,Q35,S2-SB1,S2-SB2
+[338] 2024 | EBACA: Efficient Bfloat16-based Activation Function Implementation Using Enhanced CORDIC Architecture | International Conference on VLSI Design | 10.1109/vlsid60093.2024.00107 | TA | Q34
+[339] 2024 | Efficient CORDIC-Based Activation Functions for RNN Acceleration on FPGAs | IEEE Transactions on Artificial Intelligence | 10.1109/tai.2024.3474648 | TA | Q34
+[340] 2024 | Efficient FPGA Realization of the Memristive Wilson Neuron Model in the Face of Electromagnetic Interference | IEEE Access | 10.1109/access.2024.3450194 | -A | HELD Q03,Q12,Q14,Q20,Q22,Q32,Q33,S2-SB1
+[341] 2024 | Efficient digital design of the nonlinear behavior of Hindmarsh–Rose neuron model in large-scale neural population | Scientific Reports | 10.1038/s41598-024-54525-8 | -A | HELD OAref,Q01,Q02,Q03,Q10,Q29,Q32,Q33,Q34,S2-SB1
+[342] 2024 | Enhanced Signal Processing Through FPGA-Based Digital Downconversion via the CORDIC Algorithm | Journal of Industrial Intelligence | 10.56578/jii020102 | T- NOABS | CR-C14,CR-C19
+[343] 2024 | Exploring Hardware Activation Function Design: CORDIC Architecture in Diverse Floating Formats | International Symposium on Quality Electronic Desi | 10.1109/isqed60706.2024.10528686 | TA | Q34
+[344] 2024 | Exploring Hybrid FitzHugh-Rinzel (FHR) Neuron Model Behavior: Cost-Effective FPGA Implementation for High-Frequency and High-Precision Matching by Electromagnet | IEEE Transactions on Circuits and Systems I Regula | 10.1109/tcsi.2024.3503421 | -A | OAcit,OAref,Q02,Q14,Q20,Q29,Q32,Q33,S2-SB1
+[345] 2024 | FPGA-Based SoC Design with CORDIC-POSIT Arithmetic for Efficient IoT Data Processing | 2024 International Conference on IoT, Communicatio | 10.1109/icicat62666.2024.10923249 | T- NOABS | CR-C14,CR-C19
+[346] 2024 | HGH-CORDIC: A High-Radix Generalized Hyperbolic COordinate Rotation Digital Computer | IEEE Symposium on Computer Arithmetic (ARITH) | 10.1109/arith61463.2024.00024 | TA | OAcit
+[347] 2024 | High-Radix Generalized Hyperbolic CORDIC and Its Hardware Implementation | IEEE Transactions on Computers | 10.1109/tc.2024.3512183 | TA | OAcit
+[348] 2024 | High-performance power spectral/bispectral estimator for biomedical signal processing applications using novel memory-based FFT processor | Integration | 10.1016/j.vlsi.2024.102241 | -- NOABS | Q30
+[349] 2024 | Implementation of Activation Functions using various approximation methods | International SoC Design Conference | 10.1109/isocc62682.2024.10762658 | -A | OAcit,Q34
+[350] 2024 | Investigation into designing VLSI of a flexible architecture for a deep neural network accelerator | Journal of Electrical Systems | 10.52783/jes.2834 | -A | Q34
+[351] 2024 | Low complex CNN for semiconductor wafer defect detection | Journal of Intelligent & Fuzzy Systems | 10.3233/jifs-219430 | -A | Q34
+[352] 2024 | Low-iteration hybrid computing CORDIC architecture | Microelectronics Journal | 10.1016/j.mejo.2024.106481 | T- NOABS | OAcit
+[353] 2024 | New Model For Wilson and Morris–Lecar Neuron Models: Validation and Digital Implementation on FPGA | IEEE Access | 10.1109/access.2024.3417613 | -A | CR-C11,CR-C12,CR-C14,CR-C23,OAcit,Q11,Q12,Q14,Q32,Q33,Q35,S2-SB1,S2-SB2
+[354] 2024 | OTFC-LSTM: An Efficient Design of LSTM Accelerator based on On-The-Fly CORDIC | IEEE International Conference on Artificial Intell | 10.1109/aicas59952.2024.10595924 | TA | OAref,Q32,Q33,Q35,S2-SB1,S2-SB2
+[355] 2024 | Orthogonal CORDIC-based Rotation Phase Interrogation for EFPI Fabry-Perot Sensor |  | 10.1364/opticaopen.27098836 | TA | CR-C18
+[356] 2024 | Orthogonal CORDIC-based Rotation Phase Interrogation for EFPI Fabry-Perot Sensor |  | 10.1364/opticaopen.27098836.v3 | TA | CR-C18
+[357] 2024 | POCO: Hardware Characterization of Activation Functions using POSIT-CORDIC Architecture | IEEE International Symposium on Circuits and Syste | 10.1109/iscas58744.2024.10558487 | TA | CR-C24,Q34
+[358] 2024 | Review on FPGA Implementation of CORDIC Algorithm | Recent Trends in Semiconductor and Sensor Technolo | 10.46610/rtsst.2024.v01i02.001 | TA | CR-C19
+[359] 2025 | A Lightweight and Accurate Cordic-Based Digital Implementation of the Hindmarsh-Rose Neuron | IEEE International Midwest Symposium on Circuits a | 10.1109/mwscas53549.2025.11244595 | T- | CR-C02,CR-C10,CR-C12,CR-C20,CR-C21,CR-C22,CR-C23,Q10,Q32,Q33,S2-SB1
+[360] 2025 | A Low-Power and Area-Efficient Architecture for Hyperbolic CORDIC with Enhanced Accuracy | Symposium on Integrated Circuits and Systems Desig | 10.1109/sbcci66862.2025.11218666 | TA | OAcit
+[361] 2025 | A Pipelined Cycle-Variable RBFNN Using Low-Latency Two-Step Bypass Scale-Free CORDIC for TMR Temperature Compensation | IEEE Sensors Journal | 10.1109/jsen.2025.3634129 | TA | Q34
+[362] 2025 | A dynamic examination of the digital circuit implementing the Fitzhugh-Nagumo neuron model with emphasis on low power consumption and high precision | PLoS ONE | 10.1371/journal.pone.0327595 | -A | Q01,Q02,Q03,Q09,Q29,Q30,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[363] 2025 | Achieving energy efficiency in FPGA-based neural network inference accelerators through approximate computing | Elsevier eBooks | 10.1016/b978-0-443-29981-0.00011-2 | -- NOABS | Q14,Q32,Q33,Q34
+[364] 2025 | An Adaptive Pipelined CORDIC Approach for Izhikevich Neurons and STDP Learning | International Journal of Circuit Theory and Applic | 10.1002/cta.70230 | TA | HELD CR-C04,CR-C06,OAcit,Q01,Q02,Q03,Q04,Q05,Q06,Q14,Q28,Q29,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[365] 2025 | An investigation on inner ear operation in sense of hearing: High-speed FPGA-based circuits for digital realization of 2D cochlea modeling | Alexandria Engineering Journal | 10.1016/j.aej.2025.01.054 | -A | OAcit,OAref,Q30
+[366] 2025 | Bit-Parallel Implementations of Neural Network Activation Functions in Onboard Computing Systems | Electronics | 10.3390/electronics14122348 | -A | Q34
+[367] 2025 | Chaotic dynamics analysis and digital hardware design of the Izhikevich neuron model | Scientific Reports | 10.1038/s41598-025-01876-5 | -A | OAcit,Q03,Q06,Q30,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[368] 2025 | DA-VINCI: Dynamically-configurable Activation function for Versatile Neuron via CORDIC Implementation | TechRxiv | 10.36227/techrxiv.173603147.75828009/v1 | TA | CR-C02,CR-C12,CR-C14,CR-C20,CR-C21,CR-C22,CR-C23,Q32,Q33
+[369] 2025 | Design of lightweight on-chip one-dimensional convolutional neural network accelerators for edge-end chips | Microelectronics Journal | 10.1016/j.mejo.2025.106570 | -- NOABS | Q34
+[370] 2025 | Edge CORDIC: A Fast and Efficient CORDIC Hardware Accelerator | IEEE International Conference on Integrated Circui | 10.1109/icta68203.2025.11330073 | TA | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C16,CR-C18,CR-C20,CR-C21,CR-C24,Q34
+[371] 2025 | Editor's Column | Electronics ETF | 10.53314/els2529041k | -A | Q34
+[372] 2025 | Efficient FPGA Implementation of the CORDIC Algorithm Using Approximate Adders | 2025 5th International Conference on Electrical, C | 10.1109/icecet63943.2025.11472505 | T- NOABS | CR-C14,CR-C19
+[373] 2025 | Efficient Implementation of the Sigmoid Function on FPGA Using Cordic | 2025 International Conference on Frontiers Technol | 10.1109/ftcs68006.2025.11405792 | T- NOABS | CR-C14,CR-C19
+[374] 2025 | Efficient Multiplierless FPGA Architecture for Brain-Inspired Rulkov Neuron Mapping | IEEE Transactions on Circuits & Systems II Express | 10.1109/tcsii.2025.3648509 | -A | HELD CR-C20,CR-C21,OAcit,Q02,Q03,Q20,Q21,Q24,Q29,Q30,Q32,Q33,Q35,S2-SB1,S2-SB2
+[375] 2025 | FPGA Implementation of a Fixed-Point Arctangent Function Using Harmonized Parabolic Synthesis | IEEE Computer Society Annual Symposium on VLSI | 10.1109/isvlsi65124.2025.11130198 | -A | Q34
+[376] 2025 | FPGA Implementation of a Multi-PRNG Based on a Multiscroll Chaotic Hopfield Neural Network | IEEE Transactions on Industrial Informatics | 10.1109/tii.2024.3523548 | -A | Q22,Q34
+[377] 2025 | FPGA Implementation of the CORDIC Algorithm for Sinusoidal Waveform Generation | 2025 3rd International Conference on Inventive Com | 10.1109/icici65870.2025.11069963 | T- NOABS | CR-C19
+[378] 2025 | FPGA-based Low Latency Square Root CORDIC Algorithm | Journal of Telecommunications and Information Tech | 10.26636/jtit.2025.1.1950 | TA | CR-C14,CR-C19,Q34
+[379] 2025 | Hardware-Efficient Activation Approximation based on Error-Sensitivity Analysis for Deep Neural Networks | Asia Conference on Machine Learning and Computing  | 10.1145/3772673.3772698 | -A | Q34
+[380] 2025 | Hardware-Efficient VLSI Implementation of Self-Attention Transformers for Natural Language Processing | Devices for Integrated Circuit (DevIC) | 10.1109/devic63749.2025.11012407 | -A | Q34
+[381] 2025 | High Throughput Instruction-Data Level Parallelism Based Arithmetic Hardware Accelerator | International Journal of Parallel Programming | 10.1007/s10766-025-00782-7 | -- NOABS | Q34
+[382] 2025 | High-performance CORDIC-based approximate MAC architectures for FPGA platforms | Integration | 10.1016/j.vlsi.2024.102338 | T- NOABS | CR-C06,CR-C14,CR-C18,CR-C19,CR-C20
+[383] 2025 | Modulation Predistortion Technique for Polar Transmitter | AMS Laurea Institutional Research Repository (Univ |  | -A | Q29
+[384] 2025 | Nonlinear dynamics and experimental realization of a piecewise linear multi-scroll Hopfield neural network with a memristive synapse | Discrete and Continuous Dynamical Systems - S | 10.3934/dcdss.2025097 | -A | Q16,Q22,Q32,Q33,Q34
+[385] 2025 | Open-Source Hyperdimensional RISC-V Vector Processor with Radix-8 CORDIC-Based Nonlinear Encoding for Memory-Efficient Edge-AI |  | 10.1109/icm66518.2025.11321324 | TA | Q34
+[386] 2025 | Optimized FPGA Implementation of the CORDIC Algorithm for a Frequency Multiplexed Readout | 2025 14th Mediterranean Conference on Embedded Com | 10.1109/meco66322.2025.11049302 | T- NOABS | CR-C19
+[387] 2025 | Retrospective: A CORDIC Based Configurable Activation Function for NN Applications | IEEE Computer Society Annual Symposium on VLSI | 10.1109/isvlsi65124.2025.11130218 | TA | OAref,Q34
+[388] 2025 | Simulation Of Fir Filter Based On Cordic Algorithm |  | 10.2139/ssrn.5201871 | TA | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C16,CR-C18,CR-C20,CR-C21
+[389] 2025 | Symbolic Expression Processing over Factor-Dense Radix Lattices: Theory, Implementation, and Validation | Zenodo (CERN European Organization for Nuclear Res | 10.5281/zenodo.18100879 | -A | Q34
+[390] 2026 | A Bare-Metal Cognitive Architecture Implementing Free Energy Minimization via Banach Contraction on Commodity x86 Hardware | Zenodo (CERN European Organization for Nuclear Res | 10.5281/zenodo.20151853 | -A | Q34
+[391] 2026 | A Comparative Analysis of CORDIC-Based versus LUT+Multiplier-Based Schemes for Parallel Computation of Radix-4 FFT Dragonfly | Engineering: Open Access | 10.33140/eoa.04.07.02 | TA | CR-C03,CR-C04,CR-C06,CR-C12,CR-C18,CR-C20
+[392] 2026 | A Floating-Point Vector ANN Architecture on SoC-FPGA for Real-Time Estimation of GMAW Bead Geometry | National Conference on Electrical and Electronics  | 10.1109/iceee69936.2026.11598052 | -A | Q34
+[393] 2026 | A Hardware Resource Constrained Circular R2R CORDIC Architecture |  | 10.2139/ssrn.7484908 | TA | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20,CR-C24
+[394] 2026 | A High-Precision CORDIC Architecture with Reduced-Convergence Preprocessing and Dynamic Logarithmic Bit-Width Scaling | IEEE International Symposium on Circuits and Syste | 10.1109/iscas66217.2026.11562023 | TA | OAcit
+[395] 2026 | A Resource-Efficient Iterative CORDIC-based Direct Digital Synthesizer for FPGA Signal Generation | Journal of Intelligent Decision Making and Informa | 10.17762/jidmis.v3.2478 | TA | CR-C14,CR-C19,OAcit
+[396] 2026 | A Survey on Different Strategies for Hardware Implementation of Activation Functions | Zenodo (CERN European Organization for Nuclear Res | 10.5281/zenodo.18397421 | -A | Q34
+[397] 2026 | A Systolic Array Architecture for Nonlinear Activation Functions and Softmax Computation using Chebyshev Polynomials | IEEE International Conference on Omni-layer Intell | 10.1109/coins69995.2026.11715580 | -A | Q34
+[398] 2026 | A resource-efficient time-multiplexed neuromorphic architecture for closed-loop anesthesia regulation | Integration | 10.1016/j.vlsi.2026.102921 | -- NOABS | OAcit,Q01,Q02,Q03,Q08,Q14,Q27,Q29,Q30,Q32,Q33,Q34
+[399] 2026 | An Energy-and Area-Efficient AdEx Neuron Design Based on a Novel Area-Efficient Fast-Convergence CORDIC | IEEE Transactions on Circuits and Systems I Regula | 10.1109/tcsi.2026.3736430 | TA | CR-C12,CR-C20,CR-C21,Q03,Q30,Q32,Q33,Q34,Q35,S2-SB1,S2-SB2
+[400] 2026 | Artificial Neural Network Modeling and LO-CORDIC Multi-Fading Generation for UAV Channel Simulator | Computers, materials & continua/Computers, materia | 10.32604/cmc.2026.085073 | TA | Q34
+[401] 2026 | CORDIC‐Based Approximate Signed Multiplier With FPGA‐Aware Optimization | International Journal of Circuit Theory and Applic | 10.1002/cta.70434 | TA | CR-C14,CR-C19
+[402] 2026 | Comparative performance analysis of CORDIC algorithm-based architectures on various FPGA platforms | Next Research | 10.1016/j.nexres.2026.102261 | T- NOABS | CR-C14,CR-C19
+[403] 2026 | DSRVC-DP: A High-Performance Domain-Specific Controller With Memoized CORDIC Extension of RISC-V for Digital Power Applications | IEEE Transactions on Very Large Scale Integration  | 10.1109/tvlsi.2026.3729639 | T- NOABS | OAcit
+[404] 2026 | Davis Logic V2: Freestanding High-Assurance Computational Core for Bare-Metal Embedded Systems (Modules 045-080 Suite) | Zenodo (CERN European Organization for Nuclear Res | 10.5281/zenodo.20541177 | -A | Q29
+[405] 2026 | Design and FPGA Implementation of GELU Activation Function Using Verilog HDL | International Journal Of Scientific Research In En | 10.59256/ijsreat.20260604001 | -A | Q34
+[406] 2026 | Design and Implementation of an Adaptive-Precision High-Throughput CORDIC-Based Nth-Root Architecture |  | 10.2139/ssrn.6434702 | TA | CR-C06,CR-C08,CR-C18,CR-C20,CR-C23
+[407] 2026 | Digital Implementation of Cordic-Based Fitzhugh Nagumo Neuron Models on FPGAs | IEEE Madhya Pradesh Section Conference (MPCON) | 10.1109/mpcon69668.2026.11509024 | TA | CR-C02,CR-C09,CR-C12,CR-C14,CR-C20,CR-C21,CR-C22,CR-C23,Q03,Q09,Q14,Q20,Q32,Q33,S2-SB1
+[408] 2026 | Efficient Integer-Only Implementation of Tanh and Sigmoid for Embedded AI on RISC-V | Lecture notes in computer science | 10.1007/978-3-032-29915-4_47 | -- NOABS | Q34
+[409] 2026 | Energy-Efficient Izhikevich Neuron Design Using Approximate CORDIC-Based Multipliers for Low-Power Neuromorphic Hardware | IEEE Access | 10.1109/access.2026.3662681 | TA | CR-C03,CR-C06,CR-C12,CR-C20,CR-C21,OAcit,Q02,Q03,Q06,Q29,Q30,Q32,Q33,S2-SB1
+[410] 2026 | Energy-efficient neuromorphic computing: A multiplier-free CORDIC Engine for high-speed Izhikevich realization on FPGAs | International Journal of Electrical Power & Energy | 10.1016/j.ijepes.2026.112106 | TA | CR-C03,CR-C06,OAcit,Q01,Q03,Q06,Q28,Q29,Q30,Q34,S2-SB1
+[411] 2026 | FPGA Implementation of CORDIC Rotator Based FFT for EEG Signal Processing Application | 2026 3rd International Conference on Trends in Eng | 10.1109/ictest69239.2026.11722936 | T- NOABS | CR-C14,CR-C19
+[412] 2026 | FPGA Implementation of the Frequency Scaling Algorithm for Real-Time SAR Imaging | IEEE Access | 10.1109/access.2026.3695128 | -A | Q24
+[413] 2026 | FPGA implementation of a pipelined CORDIC-based direct digital synthesizer | Journal of Integrated Science and Technology | 10.62110/sciencein.jist.2026.v14.1604 | TA | CR-C23
+[414] 2026 | Hardware-Algorithm Co-Design of a CORDIC-based Nonlinear Unit for low-power edge RNN inference | IEEE International Symposium on Circuits and Syste | 10.1109/iscas66217.2026.11562655 | TA | Q34
+[415] 2026 | Hardware-Efficient FPGA Implementation of Sigmoid Function Using Mixed-Radix Hyperbolic Rotation CORDIC | arXiv | 10.48550/arxiv.2604.23547 | TA | Q34
+[416] 2026 | Hardware-Efficient VLSI Implementation of Self-attention Transformers for Natural Language Processing | Lecture notes in electrical engineering | 10.1007/978-981-95-4415-8_12 | -- NOABS | Q34
+[417] 2026 | High-Precision Low-Complexity Method and Architecture for Computing Sigmoid and Tanh Functions | IEEE Transactions on Circuits and Systems I Regula | 10.1109/tcsi.2026.3720200 | -A | Q34
+[418] 2026 | High-speed FPGA implementation of the CORDIC algorithm using carry lookahead adders | Scientific Reports | 10.1038/s41598-026-74995-2 | T- NOABS | CR-C14,CR-C19
+[419] 2026 | HybriCore: Hybrid-Symmetric Reconfigurable Accelerator for Neural Activation Functions | International Conference on Emerging Trends and In | 10.1109/icei65890.2026.11447925 | -A | Q34
+[420] 2026 | Low-Latency Scaling-Free Hyperbolic CORDIC Algorithm Based on Linear Rotation Angles and Leading-One Bit Detection | IEEE International Symposium on Circuits and Syste | 10.1109/iscas66217.2026.11562100 | TA | OAcit
+[421] 2026 | Low-Power Hyperbolic CORDIC Design of the Fitzhugh-Nagumo Neuron for Neuromorphic Systems | IEEE Embedded Systems Letters | 10.1109/les.2026.3710888 | TA | HELD CR-C03,CR-C09,CR-C12,CR-C20,CR-C21,CR-C22,Q03,Q09,Q14,Q30,Q32,Q33
+[422] 2026 | MT-REN: An Energy-Efficient Metric–Topology-Fusion Reconfigurable End-to-End GVD-NeuroSLAM Accelerator for Autonomous Microrobots | IEEE Transactions on Very Large Scale Integration  | 10.1109/tvlsi.2026.3718298 | -A | Q30,Q34
+[423] 2026 | Neural Network-Based Digital Predistortion for Wideband Power Amplifiers: A Comparative Study of Architectures and Performance–Complexity Tradeoffs | IEEE Microwave Magazine | 10.1109/mmm.2026.3725608 | -A | Q34
+[424] 2026 | Neuroelectromagnetic research with compact Rulkov-Based platforms | Results in Engineering | 10.1016/j.rineng.2026.111810 | -A | OAcit,Q02,Q03,Q14,Q21,Q22,Q24,Q29,Q32,Q33
+[425] 2026 | Non-linear functions approximation using neural network with CORDIC-based implementation | CRC Press eBooks | 10.1201/9781003753391-55 | TA | Q34
+[426] 2026 | NormMax: A Robust L2-Normalization Activation Function With Precision-Scalable Hardware Architectures for Noisy-Label Learning | IEEE Transactions on Circuits and Systems for Vide | 10.1109/tcsvt.2026.3689876 | -A | Q34
+[427] 2026 | OctaPE: A Flexible PE Architecture for Multi-Dataflow Edge AI Acceleration | International Symposium on VLSI Design and Test (V | 10.1109/vdat72243.2026.11704640 | -A | Q34
+[428] 2026 | ReLANCE: A Resource-Efficient Low-Latency Cortical Neural Acceleration Engine | IEEE Transactions on Very Large Scale Integration  | 10.1109/tvlsi.2026.3680055 | -A | HELD OAcit,Q01,Q02,Q07,Q14,Q29,Q30,Q31,Q32,Q33,Q34,S2-SB1
+[429] 2026 | Real-Time Monitoring and Detection of Neural Excitability on a Neuromorphic Hardware Prototype | IEEE Transactions on Instrumentation and Measureme | 10.1109/tim.2026.3664556 | -A | HELD OAcit,Q35,S2-SB1,S2-SB2
+[430] 2026 | SAM-CORDIC: A Scaling Free Accurate Memoryless CORDIC for Logarithm Computation | IEEE Transactions on Circuits and Systems I: Regul | 10.1109/tcsi.2026.3699980 | T- NOABS | CR-C03,CR-C04,CR-C06,CR-C12,CR-C13,CR-C18,CR-C20
+[431] 2027 | A high-precision reconfigurable hardware implementation of the GELU activation function based on CORDIC | Integration | 10.1016/j.vlsi.2026.102923 | T- NOABS | CR-C23,CR-C24

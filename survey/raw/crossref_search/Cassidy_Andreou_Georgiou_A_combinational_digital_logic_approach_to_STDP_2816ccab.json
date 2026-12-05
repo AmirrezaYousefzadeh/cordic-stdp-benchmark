@@ -1,0 +1,2626 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 3647663,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       16
+      ]
+     ],
+     "date-time": "2026-06-16T14:46:34Z",
+     "timestamp": 1781621194816,
+     "version": "3.54.5"
+    },
+    "reference-count": 10,
+    "publisher": "IEEE",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2011,
+       5
+      ]
+     ]
+    },
+    "DOI": "10.1109/iscas.2011.5937655",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2011,
+       7,
+       7
+      ]
+     ],
+     "date-time": "2011-07-07T13:30:57Z",
+     "timestamp": 1310045457000
+    },
+    "page": "673-676",
+    "source": "Crossref",
+    "is-referenced-by-count": 35,
+    "title": [
+     "A combinational digital logic approach to STDP"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Andrew",
+      "family": "Cassidy",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Andreas G.",
+      "family": "Andreou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Julius",
+      "family": "Georgiou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TNN.2005.860850"
+     },
+     {
+      "key": "ref3",
+      "article-title": "Synchrony detection by analogue VLSI neurons with bimodal STDP synapses",
+      "volume": "16",
+      "author": "bofill-i petit",
+      "year": "2003",
+      "journal-title": "Advances in neural information processing systems"
+     },
+     {
+      "key": "ref10",
+      "article-title": "Digital Mapping of a Realistic Spike Timing Plasticity Model for Real-time Neural Simulations",
+      "author": "belhadj",
+      "year": "0",
+      "journal-title": "Proc XXIV Conference on Design of Circuits and Integrated Systems (DCIS)"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.neucom.2008.12.036"
+     },
+     {
+      "key": "ref5",
+      "first-page": "1",
+      "article-title": "Implementing synaptic plasticity in a VLSI spiking neural network model",
+      "author": "schemmel",
+      "year": "0",
+      "journal-title": "International Joint Conference on Neural Networks 2006 IJCNN '06"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/BIOCAS.2007.4463312"
+     },
+     {
+      "key": "ref7",
+      "first-page": "2154",
+      "article-title": "Temporally learning floating-gate VLSI synapses",
+      "author": "liu",
+      "year": "2008",
+      "journal-title": "IEEE International Symposium on Circuits and Systems"
+     },
+     {
+      "key": "ref2",
+      "doi-asserted-by": "crossref",
+      "first-page": "919",
+      "DOI": "10.1038/78829",
+      "article-title": "Competitive Hebbian learning through spike-timing-dependent synaptic plasticity",
+      "volume": "3",
+      "author": "song",
+      "year": "2000",
+      "journal-title": "Nature Neuro-science"
+     },
+     {
+      "key": "ref9",
+      "year": "0",
+      "journal-title": "Xilinx homepage"
+     },
+     {
+      "key": "ref1",
+      "doi-asserted-by": "crossref",
+      "first-page": "10464",
+      "DOI": "10.1523/JNEUROSCI.18-24-10464.1998",
+      "article-title": "Synaptic modifications in cultured hippocampal neurons: dependence on spike timing, synaptic strength, and postsynaptic cell type",
+      "volume": "18",
+      "author": "bi",
+      "year": "1998",
+      "journal-title": "Journal of Neuroscience"
+     }
+    ],
+    "event": {
+     "name": "2011 IEEE International Symposium on Circuits and Systems (ISCAS)",
+     "location": "Rio de Janeiro, Brazil",
+     "start": {
+      "date-parts": [
+       [
+        2011,
+        5,
+        15
+       ]
+      ]
+     },
+     "end": {
+      "date-parts": [
+       [
+        2011,
+        5,
+        18
+       ]
+      ]
+     }
+    },
+    "container-title": [
+     "2011 IEEE International Symposium of Circuits and Systems (ISCAS)"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx5/5910713/5937406/05937655.pdf?arnumber=5937655",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       6,
+       12
+      ]
+     ],
+     "date-time": "2019-06-12T16:40:44Z",
+     "timestamp": 1560357644000
+    },
+    "score": 73.72029,
+    "resource": {
+     "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/5937655/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2011,
+       5
+      ]
+     ]
+    },
+    "references-count": 10,
+    "URL": "https://doi.org/10.1109/iscas.2011.5937655",
+    "published": {
+     "date-parts": [
+      [
+       2011,
+       5
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       13
+      ]
+     ],
+     "date-time": "2026-11-13T16:58:37Z",
+     "timestamp": 1794589117919,
+     "version": "4.9.1"
+    },
+    "edition-number": "1",
+    "reference-count": 115,
+    "publisher": "Cambridge University Press",
+    "isbn-type": [
+     {
+      "value": "9781316162651",
+      "type": "electronic"
+     }
+    ],
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         2,
+         1
+        ]
+       ],
+       "date-time": "2019-02-01T00:00:00Z",
+       "timestamp": 1548979200000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 1142,
+      "URL": "https://www.cambridge.org/core/terms"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       12,
+       17
+      ]
+     ]
+    },
+    "DOI": "10.1017/cbo9781316162651.007",
+    "type": "book-chapter",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       2,
+       8
+      ]
+     ],
+     "date-time": "2019-02-08T04:11:01Z",
+     "timestamp": 1549599061000
+    },
+    "page": "105-128",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Combinational logic design"
+    ],
+    "prefix": "10.1017",
+    "member": "56",
+    "reference": [
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib115",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/T-C.1971.223123"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib114",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[114] Wittenbrink, C. , Kilgariff, E. , and Prabhu, A. , Fermi GF100, a graphics processing unit (GPU) architecture for compute, tessellation, physics, and computational graphics. In Proceedings of Hot Chips 22, August 22–24, 2010 (http://hotchips.org/archives/hot-chips-22).",
+      "DOI": "10.1109/HOTCHIPS.2010.7480066"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib113",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1017/S0305004100028322"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib112",
+      "volume-title": "CMOS VLSI Design: A Circuits and Systems Perspective",
+      "author": "Weste",
+      "year": "2010"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib110",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/PGEC.1964.263830"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib109",
+      "first-page": "127–133",
+      "volume-title": "Proceedings of the 1952 ACM National Meeting",
+      "author": "Veitch",
+      "year": "1952"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib108",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/9780470546574"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib107",
+      "volume-title": "Microprocessor Logic Design: The Flowchart Method",
+      "author": "Tredennick",
+      "year": "1987"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib105",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MAHC.2005.45"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib104",
+      "first-page": "1–16",
+      "volume-title": "Proceedings of the 1991 University of California/Santa Cruz Conference on Advanced Research in VLSI",
+      "author": "Sutherland",
+      "year": "1991"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib103",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/63526.63532"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib102",
+      "volume-title": "Logical Effort: Designing Fast CMOS Circuits",
+      "author": "Sutherland",
+      "year": "1999"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib100",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/T-AIEE.1938.5057767"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib099",
+      "volume-title": "BDSYN: Logic Description Translator BDSIM; Switch-level Simulator",
+      "author": "Segal",
+      "year": "1987"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib097",
+      "first-page": "128–138",
+      "article-title": "Memory access scheduling",
+      "author": "Rixner",
+      "year": "2000",
+      "journal-title": "Proceedings of the 27th International Symposium on Computer Architecture, 2000"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib042",
+      "volume-title": "Digital Arithmetic",
+      "author": "Ercegovac",
+      "year": "2003"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib010",
+      "first-page": "493–498",
+      "article-title": "Validating the Intel® Pentium® 4 microprocessor",
+      "author": "Bentley",
+      "year": "2001",
+      "journal-title": "International Conference on Dependable Systems and Networks, 2001. DSN 2001"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib044",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/4.799851"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib043",
+      "volume-title": "Advanced Computer Arithmetic Design",
+      "author": "Flynn",
+      "year": "2001"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib041",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1063/1.1697872"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib066",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MM.2006.49"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib039",
+      "unstructured": "[39] Earle, J. G. , Latched carry save adder circuit for multipliers, US Patent 3 340 388 1967."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib031",
+      "first-page": "75–84",
+      "volume-title": "2010 IEEE Symposium on Asynchronous Circuits and Systems (ASYNC)",
+      "author": "Dally",
+      "year": "2010"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib034",
+      "volume-title": "Principles and Practices of Interconnection Networks",
+      "author": "Dally",
+      "year": "2004"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib038",
+      "article-title": "Latched carry-save adder",
+      "volume": "7",
+      "author": "Earle",
+      "year": "1985",
+      "journal-title": "IBM Technical Disclosure Bulletin"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib082",
+      "first-page": "303–312",
+      "article-title": "Sketch for an algebra of relay and contactor circuits",
+      "volume": "95",
+      "author": "Montgomerie",
+      "year": "1948",
+      "journal-title": "Journal of the Institution of Electrical Engineers – Part III: Radio and Communication Engineering"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib090",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-1-4419-0877-3"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib094",
+      "volume-title": "Digital Integrated Circuits – A Design Perspective",
+      "author": "Rabaey",
+      "year": "2004"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib003",
+      "volume-title": "The Designer's Guide to VHDL",
+      "author": "Ashenden",
+      "year": "2008"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib085",
+      "volume-title": "Device Electronics for Integrated Circuits",
+      "author": "Muller",
+      "year": "2003"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib058",
+      "unstructured": "[58] IEEE Standard for Floating-point Arithmetic, IEEE Standard 754-2008 (2008), 1–58."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib032",
+      "first-page": "18–22",
+      "volume-title": "Proceedings of the 38th Design Automation Conference, DAC 2001",
+      "author": "Dally",
+      "year": "2001"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib089",
+      "unstructured": "[89] Noyce, R. N. , Semiconductor device-and-lead structure, US Patent 2981877, 1961."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib045",
+      "volume-title": "An Introduction to the Theory of Numbers",
+      "author": "Hardy",
+      "year": "1979"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib030",
+      "volume-title": "Parallel Computer Architecture: A Hardware/Software Approach",
+      "author": "Culler",
+      "year": "1999"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib024",
+      "volume-title": "The Life and Times of the Shmoo",
+      "author": "Capp",
+      "year": "1948"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib055",
+      "unstructured": "[55] IEEE Standard VHDL Language Reference Manual, IEEE Standard 1076-2008 (2008)."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib060",
+      "volume-title": "Memory Systems: Cache, DRAM, Disk",
+      "author": "Jacob",
+      "year": "1998"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib087",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TEI.1971.299172"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib023",
+      "volume-title": "Planning a Computer System – Project Stretch",
+      "author": "Buchholz",
+      "year": "1962"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib008",
+      "first-page": "903–909",
+      "article-title": "Optimal interconnection circuits for VLSI",
+      "volume": "32",
+      "author": "Bakoglu",
+      "journal-title": "IEEE Transactions on Electron Devices"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib101",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.2200/S00346ED1V01Y201104CAC016"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib046",
+      "first-page": "2213–2217",
+      "volume-title": "Conference Record of the Thirty-Seventh Asilomar Conference on Signals, Systems and Computers, 2003",
+      "volume": "2",
+      "author": "Harris",
+      "year": "2003"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib025",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1201/b12751"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib040",
+      "first-page": "462–468",
+      "volume-title": "Proceedings of the 14th Design Automation Conference, DAC ’77",
+      "author": "Eichelberger",
+      "year": "1977"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib028",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JSSC.1989.572637"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib079",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/j.1538-7305.1955.tb03788.x"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib018",
+      "first-page": "196–217",
+      "article-title": "Charles Babbage's analytical engine, 1838",
+      "volume": "4",
+      "author": "Bromley",
+      "year": "1982",
+      "journal-title": "Annals of the History of Computing"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib070",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1147/rd.252.0156"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib086",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/0471224146"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib098",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/PROC.1978.10863"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib006",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TC.1987.1676901"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib005",
+      "volume-title": "Babbage's Calculating Engines: A Collection of Papers",
+      "author": "Babbage"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib002",
+      "volume-title": "Ford Methods and the Ford Shops",
+      "author": "Arnold",
+      "year": "1915"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib009",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1147/rd.342.0339"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib029",
+      "first-page": "28–41",
+      "article-title": "Timing modeling and optimization under the transmission line model",
+      "volume": "VLSI-12",
+      "author": "Chen",
+      "year": "2004",
+      "journal-title": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib011",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/acprof:oso/9780195163438.001.0001"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib026",
+      "volume-title": "Design of High-PerformanceMicroprocessor Circuits",
+      "author": "Chandrakasan",
+      "year": "2001"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib075",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JRPROC.1961.287779"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib012",
+      "first-page": "27–30",
+      "volume-title": "Proceedings of International Test Conference",
+      "author": "Bhavsar",
+      "year": "1999"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib015",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/qjmam/4.2.236"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib035",
+      "article-title": "Federal Information Processing Standards Publication",
+      "volume": "46",
+      "year": "1999",
+      "journal-title": "Data Encryption Standard (DES)"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib016",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/PGEC.1965.264146"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib068",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1017/CBO9780511816239"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib004",
+      "first-page": "229–282",
+      "article-title": "Advent of electronic digital computing",
+      "volume": "6",
+      "author": "Atanasoff",
+      "year": "1984",
+      "journal-title": "Annals of the History of Computing"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib050",
+      "volume-title": "Timing Models for MOS Circuits",
+      "author": "Horowitz",
+      "year": "1984"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib014",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.5962/bhl.title.29413",
+      "volume-title": "An Investigation of the Laws of Thought on which Are Founded the Mathematical Theories of Logic and Probabilities",
+      "author": "Boole",
+      "year": "1854"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib017",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCE.1977.266872"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib052",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0016-0032(54)90574-8"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib069",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TC.1982.1676014"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib036",
+      "volume-title": "Syllabus of a Proposed System of Logic",
+      "author": "DeMorgan",
+      "year": "1860"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib021",
+      "volume-title": "Digital VLSI Chip Design with Cadence and Synopsys CAD Tools",
+      "author": "Brunvand",
+      "year": "2010"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib048",
+      "volume-title": "Computer Architecture: A Quantitative Approach",
+      "author": "Hennessy",
+      "year": "2011"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib022",
+      "first-page": "786–790",
+      "volume-title": "DAC ’81, Proceedings of the 18th Design Automation Conference",
+      "author": "Bryant",
+      "year": "1981"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib001",
+      "volume-title": "The LPM Quick Reference Guide",
+      "year": "1996"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib047",
+      "first-page": "17–22",
+      "volume-title": "Proceedings of the 15th Annual Workshop on Microprogramming, MICRO 15",
+      "author": "Hennessy",
+      "year": "1982"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib049",
+      "volume-title": "Analysis and Design of Digital Integrated Circuits",
+      "author": "Hodges",
+      "year": "2004"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib051",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JRPROC.1952.273898"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib053",
+      "volume-title": "Computer Arithmetic: Principles, Architecture and Design",
+      "author": "Hwang",
+      "year": "1979"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib054",
+      "unstructured": "[54] IEEE Standard for Radix-Independent Floating-point Arithmetic, ANSI/IEEE Standard 854-1987 (1987)."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib037",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JSSC.1974.1050511"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib033",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1017/CBO9781139166980"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib056",
+      "unstructured": "[56] IEEE Standard for VHDL Register Transfer Level (RTL) Synthesis, IEEE Standard 1076.6-2004 (2004)."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib093",
+      "volume-title": "Computer Organization and Design: The Hardware/Software Interface",
+      "author": "Patterson",
+      "year": "2008"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib111",
+      "first-page": "65–73",
+      "article-title": "A one-microsecond adder using one-megacycle circuitry",
+      "volume": "EC-5",
+      "author": "Weinberger",
+      "year": "1956",
+      "journal-title": "IRE Transactions on Electronic Computers"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib057",
+      "unstructured": "[57] IEEE Standard Test Access Port and Boundary-scan Architecture, IEEE Std 1149.1-2001 (2001), i–200."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib059",
+      "unstructured": "[59] ITU-T Recommendation G.711., Telecommunication Standardization Sector of ITU (1993)."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib106",
+      "volume-title": "The TTL Data Book for Design Engineers",
+      "year": "1973"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib061",
+      "first-page": "64–70",
+      "volume-title": "Proceedings of the 20th Design Automation Conference, DAS ’83",
+      "author": "Jain",
+      "year": "1983"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib007",
+      "article-title": "Shmoo plotting: the black art of IC testing",
+      "volume": "14",
+      "author": "Baker",
+      "year": "1997",
+      "journal-title": "IEEE Design and Test of Computers"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib019",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/800027.808439"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib062",
+      "unstructured": "[62] JEDEC, 2.5 V ± 0.2 V (normal range) and 1.8 V–2.7 V (wide range) power supply voltage and interface standard for nonterminated digital integrated circuits. JESD8-5A.01 (June, 2006)."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib078",
+      "first-page": "37–43",
+      "volume-title": "AIEE–IRE ’51, Papers and Discussions Presented at the Joint AIEE–IRE Computer Conference: Review of Electronic Digital Computers",
+      "author": "Meagher",
+      "year": "1951"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib063",
+      "first-page": "593–599",
+      "article-title": "The map method for synthesis of combinational logic circuits",
+      "volume": "72",
+      "author": "Karnaugh",
+      "year": "1953",
+      "journal-title": "Transactions of the American Institute of Electrical Engineers"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib064",
+      "volume-title": "The Soul of a New Machine",
+      "author": "Kidder",
+      "year": "1981"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib065",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TC.1986.1676677"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib013",
+      "volume-title": "The Mathematical Analysis of Logic",
+      "author": "Boole",
+      "year": "1847"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib067",
+      "first-page": "94–98",
+      "article-title": "High-performance energy-efficient D-flip-flop circuits",
+      "volume": "VLSI-8",
+      "author": "Ko",
+      "year": "2000",
+      "journal-title": "IEEE Transactions on Very Large Scale Integration Systems"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib027",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/T-C.1973.223730"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib071",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/000271622713300114"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib072",
+      "first-page": "21–28",
+      "article-title": "Built-in self-test techniques",
+      "volume": "2",
+      "author": "McCluskey",
+      "year": "1985",
+      "journal-title": "IEEE Transaction on Design and Test of Computers"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib084",
+      "first-page": "114–117",
+      "article-title": "Cramming more components onto integrated circuits",
+      "volume": "38",
+      "author": "Moore",
+      "year": "1965",
+      "journal-title": "Electronics"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib073",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/T-C.1971.223129"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib074",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/j.1538-7305.1956.tb03835.x"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib076",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/000271622713300112"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib077",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JSSC.1982.1051810"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib080",
+      "volume-title": "Synthesis and Optimization of Digital Circuits",
+      "author": "Micheli",
+      "year": "1994"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib081",
+      "volume-title": "Bit-Slice Microprocessor Design",
+      "author": "Mick",
+      "year": "1980"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib083",
+      "first-page": "129–153",
+      "volume-title": "Gedanken Experiments on Sequential Machines",
+      "author": "Moore",
+      "year": "1956"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib088",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MM.2010.41"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib091",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1121/1.1907975"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib092",
+      "volume-title": "Verilog HDL",
+      "author": "Palnitkar",
+      "year": "2003"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib020",
+      "volume-title": "Fundamentals of Digital Logic with VHDL Design",
+      "author": "Brown",
+      "year": "2008"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib095",
+      "first-page": "74–83",
+      "volume-title": "Proceedings of the 18th Annual International Symposium on Computer Architecture",
+      "author": "Rau",
+      "year": "1991"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib096",
+      "first-page": "111–119",
+      "volume-title": "Proceedings of 2005 IEEE International Test Conference, ITC 2005",
+      "author": "Riley",
+      "year": "2005"
+     }
+    ],
+    "container-title": [
+     "Digital Design Using VHDL"
+    ],
+    "link": [
+     {
+      "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9ECBCF6F07274E8D7B1756F1C81C7FA8",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       6
+      ]
+     ],
+     "date-time": "2026-07-06T07:59:55Z",
+     "timestamp": 1783324795000
+    },
+    "score": 34.35113,
+    "resource": {
+     "primary": {
+      "URL": "https://www.cambridge.org/core/product/identifier/CBO9781316162651A057/type/book_part"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       12,
+       17
+      ]
+     ]
+    },
+    "ISBN": [
+     "9781316162651"
+    ],
+    "references-count": 115,
+    "URL": "https://doi.org/10.1017/cbo9781316162651.007",
+    "relation": {
+     "is-part-of": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1017/cbo9781316162651",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       12,
+       17
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       11
+      ]
+     ],
+     "date-time": "2026-11-11T21:52:49Z",
+     "timestamp": 1794433969215,
+     "version": "4.9.1"
+    },
+    "edition-number": "1",
+    "reference-count": 0,
+    "publisher": "Cambridge University Press",
+    "isbn-type": [
+     {
+      "value": "9781107027534",
+      "type": "print"
+     },
+     {
+      "value": "9781139226455",
+      "type": "electronic"
+     }
+    ],
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2012,
+         11,
+         5
+        ]
+       ],
+       "date-time": "2012-11-05T00:00:00Z",
+       "timestamp": 1352073600000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 28,
+      "URL": "https://www.cambridge.org/core/terms"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2012,
+       10,
+       8
+      ]
+     ]
+    },
+    "DOI": "10.1017/cbo9781139226455.012",
+    "type": "book-chapter",
+    "created": {
+     "date-parts": [
+      [
+       2012,
+       11,
+       23
+      ]
+     ],
+     "date-time": "2012-11-23T00:11:38Z",
+     "timestamp": 1353629498000
+    },
+    "page": "145-167",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Foundations of Combinational Circuits"
+    ],
+    "prefix": "10.1017",
+    "member": "56",
+    "container-title": [
+     "Digital Logic Design"
+    ],
+    "link": [
+     {
+      "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/76FA88157A1B90C97B2C459A0E8F2E35",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2022,
+       6,
+       10
+      ]
+     ],
+     "date-time": "2022-06-10T18:38:51Z",
+     "timestamp": 1654886331000
+    },
+    "score": 33.898552,
+    "resource": {
+     "primary": {
+      "URL": "https://www.cambridge.org/core/product/identifier/CBO9781139226455A063/type/book_part"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2012,
+       10,
+       8
+      ]
+     ]
+    },
+    "ISBN": [
+     "9781107027534",
+     "9781139226455"
+    ],
+    "references-count": 0,
+    "URL": "https://doi.org/10.1017/cbo9781139226455.012",
+    "relation": {
+     "is-part-of": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1017/cbo9781139226455",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "published": {
+     "date-parts": [
+      [
+       2012,
+       10,
+       8
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       13
+      ]
+     ],
+     "date-time": "2026-11-13T16:58:53Z",
+     "timestamp": 1794589133376,
+     "version": "4.9.1"
+    },
+    "edition-number": "1",
+    "reference-count": 115,
+    "publisher": "Cambridge University Press",
+    "isbn-type": [
+     {
+      "value": "9781316162651",
+      "type": "electronic"
+     }
+    ],
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         2,
+         1
+        ]
+       ],
+       "date-time": "2019-02-01T00:00:00Z",
+       "timestamp": 1548979200000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 1142,
+      "URL": "https://www.cambridge.org/core/terms"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       12,
+       17
+      ]
+     ]
+    },
+    "DOI": "10.1017/cbo9781316162651.008",
+    "type": "book-chapter",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       2,
+       8
+      ]
+     ],
+     "date-time": "2019-02-08T04:11:01Z",
+     "timestamp": 1549599061000
+    },
+    "page": "129-156",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "VHDL descriptions of combinational logic"
+    ],
+    "prefix": "10.1017",
+    "member": "56",
+    "reference": [
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib115",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/T-C.1971.223123"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib114",
+      "doi-asserted-by": "crossref",
+      "unstructured": "[114] Wittenbrink, C. , Kilgariff, E. , and Prabhu, A. , Fermi GF100, a graphics processing unit (GPU) architecture for compute, tessellation, physics, and computational graphics. In Proceedings of Hot Chips 22, August 22–24, 2010 (http://hotchips.org/archives/hot-chips-22).",
+      "DOI": "10.1109/HOTCHIPS.2010.7480066"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib113",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1017/S0305004100028322"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib112",
+      "volume-title": "CMOS VLSI Design: A Circuits and Systems Perspective",
+      "author": "Weste",
+      "year": "2010"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib110",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/PGEC.1964.263830"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib109",
+      "first-page": "127–133",
+      "volume-title": "Proceedings of the 1952 ACM National Meeting",
+      "author": "Veitch",
+      "year": "1952"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib108",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/9780470546574"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib107",
+      "volume-title": "Microprocessor Logic Design: The Flowchart Method",
+      "author": "Tredennick",
+      "year": "1987"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib105",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MAHC.2005.45"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib104",
+      "first-page": "1–16",
+      "volume-title": "Proceedings of the 1991 University of California/Santa Cruz Conference on Advanced Research in VLSI",
+      "author": "Sutherland",
+      "year": "1991"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib103",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/63526.63532"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib102",
+      "volume-title": "Logical Effort: Designing Fast CMOS Circuits",
+      "author": "Sutherland",
+      "year": "1999"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib100",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/T-AIEE.1938.5057767"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib099",
+      "volume-title": "BDSYN: Logic Description Translator BDSIM; Switch-level Simulator",
+      "author": "Segal",
+      "year": "1987"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib097",
+      "first-page": "128–138",
+      "article-title": "Memory access scheduling",
+      "author": "Rixner",
+      "year": "2000",
+      "journal-title": "Proceedings of the 27th International Symposium on Computer Architecture, 2000"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib042",
+      "volume-title": "Digital Arithmetic",
+      "author": "Ercegovac",
+      "year": "2003"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib010",
+      "first-page": "493–498",
+      "article-title": "Validating the Intel® Pentium® 4 microprocessor",
+      "author": "Bentley",
+      "year": "2001",
+      "journal-title": "International Conference on Dependable Systems and Networks, 2001. DSN 2001"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib044",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/4.799851"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib043",
+      "volume-title": "Advanced Computer Arithmetic Design",
+      "author": "Flynn",
+      "year": "2001"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib041",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1063/1.1697872"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib066",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MM.2006.49"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib039",
+      "unstructured": "[39] Earle, J. G. , Latched carry save adder circuit for multipliers, US Patent 3 340 388 1967."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib031",
+      "first-page": "75–84",
+      "volume-title": "2010 IEEE Symposium on Asynchronous Circuits and Systems (ASYNC)",
+      "author": "Dally",
+      "year": "2010"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib034",
+      "volume-title": "Principles and Practices of Interconnection Networks",
+      "author": "Dally",
+      "year": "2004"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib038",
+      "article-title": "Latched carry-save adder",
+      "volume": "7",
+      "author": "Earle",
+      "year": "1985",
+      "journal-title": "IBM Technical Disclosure Bulletin"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib082",
+      "first-page": "303–312",
+      "article-title": "Sketch for an algebra of relay and contactor circuits",
+      "volume": "95",
+      "author": "Montgomerie",
+      "year": "1948",
+      "journal-title": "Journal of the Institution of Electrical Engineers – Part III: Radio and Communication Engineering"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib090",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-1-4419-0877-3"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib094",
+      "volume-title": "Digital Integrated Circuits – A Design Perspective",
+      "author": "Rabaey",
+      "year": "2004"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib003",
+      "volume-title": "The Designer's Guide to VHDL",
+      "author": "Ashenden",
+      "year": "2008"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib085",
+      "volume-title": "Device Electronics for Integrated Circuits",
+      "author": "Muller",
+      "year": "2003"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib058",
+      "unstructured": "[58] IEEE Standard for Floating-point Arithmetic, IEEE Standard 754-2008 (2008), 1–58."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib032",
+      "first-page": "18–22",
+      "volume-title": "Proceedings of the 38th Design Automation Conference, DAC 2001",
+      "author": "Dally",
+      "year": "2001"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib089",
+      "unstructured": "[89] Noyce, R. N. , Semiconductor device-and-lead structure, US Patent 2981877, 1961."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib045",
+      "volume-title": "An Introduction to the Theory of Numbers",
+      "author": "Hardy",
+      "year": "1979"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib030",
+      "volume-title": "Parallel Computer Architecture: A Hardware/Software Approach",
+      "author": "Culler",
+      "year": "1999"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib024",
+      "volume-title": "The Life and Times of the Shmoo",
+      "author": "Capp",
+      "year": "1948"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib055",
+      "unstructured": "[55] IEEE Standard VHDL Language Reference Manual, IEEE Standard 1076-2008 (2008)."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib060",
+      "volume-title": "Memory Systems: Cache, DRAM, Disk",
+      "author": "Jacob",
+      "year": "1998"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib087",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TEI.1971.299172"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib023",
+      "volume-title": "Planning a Computer System – Project Stretch",
+      "author": "Buchholz",
+      "year": "1962"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib008",
+      "first-page": "903–909",
+      "article-title": "Optimal interconnection circuits for VLSI",
+      "volume": "32",
+      "author": "Bakoglu",
+      "journal-title": "IEEE Transactions on Electron Devices"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib101",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.2200/S00346ED1V01Y201104CAC016"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib046",
+      "first-page": "2213–2217",
+      "volume-title": "Conference Record of the Thirty-Seventh Asilomar Conference on Signals, Systems and Computers, 2003",
+      "volume": "2",
+      "author": "Harris",
+      "year": "2003"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib025",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1201/b12751"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib040",
+      "first-page": "462–468",
+      "volume-title": "Proceedings of the 14th Design Automation Conference, DAC ’77",
+      "author": "Eichelberger",
+      "year": "1977"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib028",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JSSC.1989.572637"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib079",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/j.1538-7305.1955.tb03788.x"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib018",
+      "first-page": "196–217",
+      "article-title": "Charles Babbage's analytical engine, 1838",
+      "volume": "4",
+      "author": "Bromley",
+      "year": "1982",
+      "journal-title": "Annals of the History of Computing"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib070",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1147/rd.252.0156"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib086",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/0471224146"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib098",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/PROC.1978.10863"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib006",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TC.1987.1676901"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib005",
+      "volume-title": "Babbage's Calculating Engines: A Collection of Papers",
+      "author": "Babbage"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib002",
+      "volume-title": "Ford Methods and the Ford Shops",
+      "author": "Arnold",
+      "year": "1915"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib009",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1147/rd.342.0339"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib029",
+      "first-page": "28–41",
+      "article-title": "Timing modeling and optimization under the transmission line model",
+      "volume": "VLSI-12",
+      "author": "Chen",
+      "year": "2004",
+      "journal-title": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib011",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/acprof:oso/9780195163438.001.0001"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib026",
+      "volume-title": "Design of High-PerformanceMicroprocessor Circuits",
+      "author": "Chandrakasan",
+      "year": "2001"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib075",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JRPROC.1961.287779"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib012",
+      "first-page": "27–30",
+      "volume-title": "Proceedings of International Test Conference",
+      "author": "Bhavsar",
+      "year": "1999"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib015",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/qjmam/4.2.236"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib035",
+      "article-title": "Federal Information Processing Standards Publication",
+      "volume": "46",
+      "year": "1999",
+      "journal-title": "Data Encryption Standard (DES)"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib016",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/PGEC.1965.264146"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib068",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1017/CBO9780511816239"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib004",
+      "first-page": "229–282",
+      "article-title": "Advent of electronic digital computing",
+      "volume": "6",
+      "author": "Atanasoff",
+      "year": "1984",
+      "journal-title": "Annals of the History of Computing"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib050",
+      "volume-title": "Timing Models for MOS Circuits",
+      "author": "Horowitz",
+      "year": "1984"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib014",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.5962/bhl.title.29413",
+      "volume-title": "An Investigation of the Laws of Thought on which Are Founded the Mathematical Theories of Logic and Probabilities",
+      "author": "Boole",
+      "year": "1854"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib017",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCE.1977.266872"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib052",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0016-0032(54)90574-8"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib069",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TC.1982.1676014"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib036",
+      "volume-title": "Syllabus of a Proposed System of Logic",
+      "author": "DeMorgan",
+      "year": "1860"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib021",
+      "volume-title": "Digital VLSI Chip Design with Cadence and Synopsys CAD Tools",
+      "author": "Brunvand",
+      "year": "2010"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib048",
+      "volume-title": "Computer Architecture: A Quantitative Approach",
+      "author": "Hennessy",
+      "year": "2011"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib022",
+      "first-page": "786–790",
+      "volume-title": "DAC ’81, Proceedings of the 18th Design Automation Conference",
+      "author": "Bryant",
+      "year": "1981"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib001",
+      "volume-title": "The LPM Quick Reference Guide",
+      "year": "1996"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib047",
+      "first-page": "17–22",
+      "volume-title": "Proceedings of the 15th Annual Workshop on Microprogramming, MICRO 15",
+      "author": "Hennessy",
+      "year": "1982"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib049",
+      "volume-title": "Analysis and Design of Digital Integrated Circuits",
+      "author": "Hodges",
+      "year": "2004"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib051",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JRPROC.1952.273898"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib053",
+      "volume-title": "Computer Arithmetic: Principles, Architecture and Design",
+      "author": "Hwang",
+      "year": "1979"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib054",
+      "unstructured": "[54] IEEE Standard for Radix-Independent Floating-point Arithmetic, ANSI/IEEE Standard 854-1987 (1987)."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib037",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JSSC.1974.1050511"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib033",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1017/CBO9781139166980"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib056",
+      "unstructured": "[56] IEEE Standard for VHDL Register Transfer Level (RTL) Synthesis, IEEE Standard 1076.6-2004 (2004)."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib093",
+      "volume-title": "Computer Organization and Design: The Hardware/Software Interface",
+      "author": "Patterson",
+      "year": "2008"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib111",
+      "first-page": "65–73",
+      "article-title": "A one-microsecond adder using one-megacycle circuitry",
+      "volume": "EC-5",
+      "author": "Weinberger",
+      "year": "1956",
+      "journal-title": "IRE Transactions on Electronic Computers"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib057",
+      "unstructured": "[57] IEEE Standard Test Access Port and Boundary-scan Architecture, IEEE Std 1149.1-2001 (2001), i–200."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib059",
+      "unstructured": "[59] ITU-T Recommendation G.711., Telecommunication Standardization Sector of ITU (1993)."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib106",
+      "volume-title": "The TTL Data Book for Design Engineers",
+      "year": "1973"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib061",
+      "first-page": "64–70",
+      "volume-title": "Proceedings of the 20th Design Automation Conference, DAS ’83",
+      "author": "Jain",
+      "year": "1983"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib007",
+      "article-title": "Shmoo plotting: the black art of IC testing",
+      "volume": "14",
+      "author": "Baker",
+      "year": "1997",
+      "journal-title": "IEEE Design and Test of Computers"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib019",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/800027.808439"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib062",
+      "unstructured": "[62] JEDEC, 2.5 V ± 0.2 V (normal range) and 1.8 V–2.7 V (wide range) power supply voltage and interface standard for nonterminated digital integrated circuits. JESD8-5A.01 (June, 2006)."
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib078",
+      "first-page": "37–43",
+      "volume-title": "AIEE–IRE ’51, Papers and Discussions Presented at the Joint AIEE–IRE Computer Conference: Review of Electronic Digital Computers",
+      "author": "Meagher",
+      "year": "1951"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib063",
+      "first-page": "593–599",
+      "article-title": "The map method for synthesis of combinational logic circuits",
+      "volume": "72",
+      "author": "Karnaugh",
+      "year": "1953",
+      "journal-title": "Transactions of the American Institute of Electrical Engineers"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib064",
+      "volume-title": "The Soul of a New Machine",
+      "author": "Kidder",
+      "year": "1981"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib065",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TC.1986.1676677"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib013",
+      "volume-title": "The Mathematical Analysis of Logic",
+      "author": "Boole",
+      "year": "1847"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib067",
+      "first-page": "94–98",
+      "article-title": "High-performance energy-efficient D-flip-flop circuits",
+      "volume": "VLSI-8",
+      "author": "Ko",
+      "year": "2000",
+      "journal-title": "IEEE Transactions on Very Large Scale Integration Systems"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib027",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/T-C.1973.223730"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib071",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/000271622713300114"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib072",
+      "first-page": "21–28",
+      "article-title": "Built-in self-test techniques",
+      "volume": "2",
+      "author": "McCluskey",
+      "year": "1985",
+      "journal-title": "IEEE Transaction on Design and Test of Computers"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib084",
+      "first-page": "114–117",
+      "article-title": "Cramming more components onto integrated circuits",
+      "volume": "38",
+      "author": "Moore",
+      "year": "1965",
+      "journal-title": "Electronics"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib073",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/T-C.1971.223129"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib074",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/j.1538-7305.1956.tb03835.x"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib076",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/000271622713300112"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib077",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JSSC.1982.1051810"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib080",
+      "volume-title": "Synthesis and Optimization of Digital Circuits",
+      "author": "Micheli",
+      "year": "1994"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib081",
+      "volume-title": "Bit-Slice Microprocessor Design",
+      "author": "Mick",
+      "year": "1980"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib083",
+      "first-page": "129–153",
+      "volume-title": "Gedanken Experiments on Sequential Machines",
+      "author": "Moore",
+      "year": "1956"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib088",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MM.2010.41"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib091",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1121/1.1907975"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib092",
+      "volume-title": "Verilog HDL",
+      "author": "Palnitkar",
+      "year": "2003"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib020",
+      "volume-title": "Fundamentals of Digital Logic with VHDL Design",
+      "author": "Brown",
+      "year": "2008"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib095",
+      "first-page": "74–83",
+      "volume-title": "Proceedings of the 18th Annual International Symposium on Computer Architecture",
+      "author": "Rau",
+      "year": "1991"
+     },
+     {
+      "key": "9781316162651.CBO9781316162651A292_CBO9781316162651bib096",
+      "first-page": "111–119",
+      "volume-title": "Proceedings of 2005 IEEE International Test Conference, ITC 2005",
+      "author": "Riley",
+      "year": "2005"
+     }
+    ],
+    "container-title": [
+     "Digital Design Using VHDL"
+    ],
+    "link": [
+     {
+      "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BB340494F59F2C1BE46A7A73317EFA05",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       7,
+       6
+      ]
+     ],
+     "date-time": "2026-07-06T07:59:55Z",
+     "timestamp": 1783324795000
+    },
+    "score": 33.357838,
+    "resource": {
+     "primary": {
+      "URL": "https://www.cambridge.org/core/product/identifier/CBO9781316162651A071/type/book_part"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       12,
+       17
+      ]
+     ]
+    },
+    "ISBN": [
+     "9781316162651"
+    ],
+    "references-count": 115,
+    "URL": "https://doi.org/10.1017/cbo9781316162651.008",
+    "relation": {
+     "is-part-of": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1017/cbo9781316162651",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       12,
+       17
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       16
+      ]
+     ],
+     "date-time": "2026-11-16T22:16:53Z",
+     "timestamp": 1794867413454,
+     "version": "4.9.1"
+    },
+    "edition-number": "1",
+    "reference-count": 0,
+    "publisher": "Wiley",
+    "isbn-type": [
+     {
+      "value": "9781848219847",
+      "type": "print"
+     },
+     {
+      "value": "9781119318620",
+      "type": "electronic"
+     }
+    ],
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         6,
+         24
+        ]
+       ],
+       "date-time": "2016-06-24T00:00:00Z",
+       "timestamp": 1466726400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       6,
+       30
+      ]
+     ]
+    },
+    "DOI": "10.1002/9781119318620.ch3",
+    "type": "other",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       6,
+       24
+      ]
+     ],
+     "date-time": "2016-06-24T22:00:48Z",
+     "timestamp": 1466805648000
+    },
+    "page": "115-201",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Function Blocks of Combinational Logic"
+    ],
+    "prefix": "10.1002",
+    "member": "311",
+    "published-online": {
+     "date-parts": [
+      [
+       2016,
+       6,
+       24
+      ]
+     ]
+    },
+    "container-title": [
+     "Digital Electronics 1"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2F9781119318620.ch3",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119318620.ch3",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119318620.ch3",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       16
+      ]
+     ],
+     "date-time": "2026-11-16T21:22:13Z",
+     "timestamp": 1794864133000
+    },
+    "score": 33.0328,
+    "resource": {
+     "primary": {
+      "URL": "https://onlinelibrary.wiley.com/doi/10.1002/9781119318620.ch3"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       6,
+       24
+      ]
+     ]
+    },
+    "ISBN": [
+     "9781848219847",
+     "9781119318620"
+    ],
+    "references-count": 0,
+    "alternative-id": [
+     "10.1002/9781119318620.ch3",
+     "10.1002/9781119318620"
+    ],
+    "URL": "https://doi.org/10.1002/9781119318620.ch3",
+    "archive": [
+     "Portico"
+    ],
+    "relation": {
+     "is-part-of": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1002/9781119318620",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       6,
+       24
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       12
+      ]
+     ],
+     "date-time": "2026-11-12T10:42:09Z",
+     "timestamp": 1794480129076,
+     "version": "4.9.1"
+    },
+    "reference-count": 0,
+    "publisher": "Elsevier",
+    "isbn-type": [
+     {
+      "value": "9781483142227",
+      "type": "print"
+     }
+    ],
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         1987,
+         1,
+         1
+        ]
+       ],
+       "date-time": "1987-01-01T00:00:00Z",
+       "timestamp": 536457600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       1987
+      ]
+     ]
+    },
+    "DOI": "10.1016/b978-1-4831-4222-7.50009-9",
+    "type": "book-chapter",
+    "created": {
+     "date-parts": [
+      [
+       2014,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2014-07-01T01:54:40Z",
+     "timestamp": 1404179680000
+    },
+    "page": "70-90",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Combinational logic design"
+    ],
+    "prefix": "10.1016",
+    "author": [
+     {
+      "given": "B.",
+      "family": "Holdsworth",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Digital Logic Design"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:B9781483142227500099?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:B9781483142227500099?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2018,
+       10,
+       2
+      ]
+     ],
+     "date-time": "2018-10-02T02:27:12Z",
+     "timestamp": 1538447232000
+    },
+    "score": 31.052338,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9781483142227500099"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       1987
+      ]
+     ]
+    },
+    "ISBN": [
+     "9781483142227"
+    ],
+    "references-count": 0,
+    "URL": "https://doi.org/10.1016/b978-1-4831-4222-7.50009-9",
+    "published": {
+     "date-parts": [
+      [
+       1987
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       16
+      ]
+     ],
+     "date-time": "2026-11-16T22:16:52Z",
+     "timestamp": 1794867412627,
+     "version": "4.9.1"
+    },
+    "edition-number": "1",
+    "reference-count": 0,
+    "publisher": "Wiley",
+    "isbn-type": [
+     {
+      "value": "9781848219847",
+      "type": "print"
+     },
+     {
+      "value": "9781119318620",
+      "type": "electronic"
+     }
+    ],
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2016,
+         6,
+         24
+        ]
+       ],
+       "date-time": "2016-06-24T00:00:00Z",
+       "timestamp": 1466726400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2016,
+       6,
+       30
+      ]
+     ]
+    },
+    "DOI": "10.1002/9781119318620.ch2",
+    "type": "other",
+    "created": {
+     "date-parts": [
+      [
+       2016,
+       6,
+       24
+      ]
+     ],
+     "date-time": "2016-06-24T22:00:48Z",
+     "timestamp": 1466805648000
+    },
+    "page": "49-114",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Logic Gates"
+    ],
+    "prefix": "10.1002",
+    "member": "311",
+    "published-online": {
+     "date-parts": [
+      [
+       2016,
+       6,
+       24
+      ]
+     ]
+    },
+    "container-title": [
+     "Digital Electronics 1"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "http://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2F9781119318620.ch2",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119318620.ch2",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119318620.ch2",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       16
+      ]
+     ],
+     "date-time": "2026-11-16T21:22:13Z",
+     "timestamp": 1794864133000
+    },
+    "score": 30.769505,
+    "resource": {
+     "primary": {
+      "URL": "https://onlinelibrary.wiley.com/doi/10.1002/9781119318620.ch2"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2016,
+       6,
+       24
+      ]
+     ]
+    },
+    "ISBN": [
+     "9781848219847",
+     "9781119318620"
+    ],
+    "references-count": 0,
+    "alternative-id": [
+     "10.1002/9781119318620.ch2",
+     "10.1002/9781119318620"
+    ],
+    "URL": "https://doi.org/10.1002/9781119318620.ch2",
+    "archive": [
+     "Portico"
+    ],
+    "relation": {
+     "is-part-of": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1002/9781119318620",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "published": {
+     "date-parts": [
+      [
+       2016,
+       6,
+       24
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       12
+      ]
+     ],
+     "date-time": "2026-11-12T05:32:06Z",
+     "timestamp": 1794461526819,
+     "version": "4.9.1"
+    },
+    "reference-count": 0,
+    "publisher": "WORLD SCIENTIFIC",
+    "isbn-type": [
+     {
+      "value": "9789810231101",
+      "type": "print"
+     },
+     {
+      "value": "9789812817044",
+      "type": "electronic"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       1998,
+       8
+      ]
+     ]
+    },
+    "DOI": "10.1142/9789812817044_0004",
+    "type": "book-chapter",
+    "created": {
+     "date-parts": [
+      [
+       2013,
+       10,
+       30
+      ]
+     ],
+     "date-time": "2013-10-30T03:08:36Z",
+     "timestamp": 1383102516000
+    },
+    "page": "147-241",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Combinational Logic Circuits"
+    ],
+    "prefix": "10.1142",
+    "member": "219",
+    "published-online": {
+     "date-parts": [
+      [
+       2013,
+       10,
+       30
+      ]
+     ]
+    },
+    "container-title": [
+     "Foundations of Digital Logic Design"
+    ],
+    "language": "en",
+    "deposited": {
+     "date-parts": [
+      [
+       2016,
+       11,
+       30
+      ]
+     ],
+     "date-time": "2016-11-30T16:35:31Z",
+     "timestamp": 1480523731000
+    },
+    "score": 30.69217,
+    "resource": {
+     "primary": {
+      "URL": "http://www.worldscientific.com/doi/abs/10.1142/9789812817044_0004"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       1998,
+       8
+      ]
+     ]
+    },
+    "ISBN": [
+     "9789810231101",
+     "9789812817044"
+    ],
+    "references-count": 0,
+    "alternative-id": [
+     "10.1142/9789812817044_0004",
+     "10.1142/3453"
+    ],
+    "URL": "https://doi.org/10.1142/9789812817044_0004",
+    "relation": {
+     "is-part-of": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1142/3453",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "published": {
+     "date-parts": [
+      [
+       1998,
+       8
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 8,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}
