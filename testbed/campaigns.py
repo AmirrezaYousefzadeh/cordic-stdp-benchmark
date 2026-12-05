@@ -249,3 +249,13 @@ e8 = {}
 for eta in ("0.01", "0.02", "0.04", "0.08"):
     e8[f"W_count_eta{eta}"] = WU + ["--set", f"eta_post={eta}"]
 CAMPAIGNS["e8_wu"] = e8
+
+# E9 (2026-12-05): the time constant of the trace in floating point, both rules. Tests the explanation of the bias
+# effect (a unit that reads too high acts like a longer time constant) directly.
+e9 = {}
+for tau in ("8", "12", "14", "16", "18", "20", "24", "32"):
+    b = ["--n", "100", "--train", "40000", "--label", "10000", "--test", "10000", "--implicit", "1",
+         "--set", f"tau_pre={tau}"]
+    e9[f"E_tau{tau}"] = b + E6
+    e9[f"P_tau{tau}"] = b + P6
+CAMPAIGNS["e9_tau"] = e9
