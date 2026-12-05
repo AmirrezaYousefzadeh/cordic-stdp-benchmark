@@ -170,6 +170,27 @@ def table_units():
         f.write("\\bottomrule\n\\end{tabular}\n")
 
 
+def table_neuron():
+    """Izhikevich neuron, 24-bit word: shift of the last spike after 1 s, per firing pattern."""
+    p = os.path.join(ROOT, "results", "neuron", "results.json")
+    if not os.path.exists(p):
+        return
+    m = json.load(open(p))["metrics"]
+    pats = ["RS", "IB", "CH", "FS", "LTS"]
+
+    def ms(v):
+        return "0" if abs(v) < 1e-9 else (("$+$" if v > 0 else "$-$") + f"{abs(v):.2f}".rstrip("0").rstrip("."))
+
+    with open(os.path.join(TAB, "neuron.tex"), "w") as f:
+        f.write("\\begin{tabular}{@{}l rrrrr@{}}\n\\toprule\nSquare & RS & IB & CH & FS & LTS\\\\\n\\midrule\n")
+        f.write("Exact, against floating point & " + " & ".join(
+            ms(m[q]["fx16_exact"]["vs_float"]["last_shift_ms"]) for q in pats) + "\\\\\n\\midrule\n")
+        for n in (6, 8, 10, 12):
+            f.write(f"CORDIC, $n={n}$ & " + " & ".join(
+                ms(m[q][f"fx16_cordic_n{n}"]["vs_fixed_exact"]["last_shift_ms"]) for q in pats) + "\\\\\n")
+        f.write("\\bottomrule\n\\end{tabular}\n")
+
+
 def numbers_events(pj):
     e = pj.get("E_float")
     if e:
@@ -199,6 +220,11 @@ def write_numbers():
 def main():
     pj = paired("e6_paper")
     pw = paired("e8_wu")
+    pt = paired("e9_tau")
+    if pt:
+        for rule in ("E", "P"):
+            for tau in (18, 20):
+                NUM[f"tau{rule}{'a' if tau == 18 else 'b'}"] = f"{-pt[f'{rule}_tau{tau}']['diff']:.1f}"
     p4 = paired("e7_n400")
     if p4:
         NUM["refEbig"] = f"{p4['E_float']['mean']:.1f}"
@@ -210,6 +236,7 @@ def main():
         table_ablation(pj, pw)
         numbers_events(pj)
     table_units()
+    table_neuron()
     write_numbers()
 
 

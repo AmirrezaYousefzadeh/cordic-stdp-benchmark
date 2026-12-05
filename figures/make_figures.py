@@ -100,7 +100,7 @@ def fig_bias(pj):
                 va="bottom", ha="left")
     axes[0].set_ylabel("accuracy difference to\nfloating point (points)")
     h, lab = axes[0].get_legend_handles_labels()
-    fig.legend(h, lab, frameon=False, loc="lower center", bbox_to_anchor=(0.5, 0.98), ncol=3, handletextpad=0.2,
+    fig.legend(h, lab, frameon=False, loc="lower center", bbox_to_anchor=(0.5, 0.9), ncol=3, handletextpad=0.2,
                columnspacing=1.0)
     save(fig, "accuracy_vs_bias")
 
@@ -129,6 +129,27 @@ def fig_shift(pj):
 
 
 # ------------------------------------------------------------------------------------------------------------------
+# Fig. accuracy of the floating-point reference against the time constant of the trace (campaign e9_tau)
+# ------------------------------------------------------------------------------------------------------------------
+def fig_tau(pt):
+    fig, ax = plt.subplots(figsize=(W1, 1.9))
+    for rule, lab, mk, col in (("E", "rule (7)", "o", "#000000"), ("P", "rule (6)", "s", "#7f7f7f")):
+        xs, ys, sd = [], [], []
+        for tau in (8, 12, 14, 16, 18, 20, 24, 32):
+            e = pt.get(f"{rule}_tau{tau}")
+            if e:
+                xs.append(tau); ys.append(e["mean"]); sd.append(e["sd"])
+        ax.errorbar(xs, ys, yerr=sd, marker=mk, color=col, label=lab, capsize=1.5, elinewidth=0.7)
+    ax.axvline(16, color="#d62728", lw=0.8, ls=":")
+    ax.text(16.3, 53, "this work", color="#d62728", fontsize=7)
+    ax.set_xlabel("time constant of the trace (ms)")
+    ax.set_ylabel("test accuracy (%)")
+    ax.set_xticks([8, 12, 16, 20, 24, 32])
+    ax.legend(frameon=False, loc="lower left")
+    save(fig, "accuracy_vs_tau")
+
+
+# ------------------------------------------------------------------------------------------------------------------
 # Hardware figures (results/hw/summary.csv)
 # ------------------------------------------------------------------------------------------------------------------
 def load_hw():
@@ -146,6 +167,9 @@ def main():
         fig_shift(pj)
     else:
         print("no e6_paper/paired.json")
+    pt = load_paired("e9_tau")
+    if pt:
+        fig_tau(pt)
 
 
 if __name__ == "__main__":
