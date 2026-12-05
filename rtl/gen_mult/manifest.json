@@ -44,7 +44,17 @@
    "n_vec": 65536,
    "vec_set": "every input code",
    "flops": 76,
-   "file": "rtl/gen_mult/cordic_sq_iter_f8_n6.v"
+   "file": "rtl/gen_mult/cordic_sq_iter_f8_n6.v",
+   "YB": 24,
+   "probe_only": false,
+   "model_module": "model.mult_units",
+   "model_fn": "cordic_sq_bus",
+   "model_kwargs": {
+    "n_frac": 6,
+    "k": 6,
+    "tie": "gt"
+   },
+   "model_call": "y = model.mult_units.cordic_sq_bus(n, c, fo, **model_kwargs)"
   },
   {
    "name": "cordic_sq_iter_f8_n8",
@@ -86,7 +96,17 @@
    "n_vec": 65536,
    "vec_set": "every input code",
    "flops": 79,
-   "file": "rtl/gen_mult/cordic_sq_iter_f8_n8.v"
+   "file": "rtl/gen_mult/cordic_sq_iter_f8_n8.v",
+   "YB": 24,
+   "probe_only": false,
+   "model_module": "model.mult_units",
+   "model_fn": "cordic_sq_bus",
+   "model_kwargs": {
+    "n_frac": 8,
+    "k": 6,
+    "tie": "gt"
+   },
+   "model_call": "y = model.mult_units.cordic_sq_bus(n, c, fo, **model_kwargs)"
   },
   {
    "name": "seq_sq_iter_f8",
@@ -125,7 +145,13 @@
    "n_vec": 65536,
    "vec_set": "every input code",
    "flops": 54,
-   "file": "rtl/gen_mult/seq_sq_iter_f8.v"
+   "file": "rtl/gen_mult/seq_sq_iter_f8.v",
+   "YB": 24,
+   "probe_only": false,
+   "model_module": "model.mult_units",
+   "model_fn": "seq_sq_bus",
+   "model_kwargs": {},
+   "model_call": "y = model.mult_units.seq_sq_bus(n, c, fo, **model_kwargs)"
   },
   {
    "name": "comb_sq_f8",
@@ -158,7 +184,13 @@
    "n_vec": 65536,
    "vec_set": "every input code",
    "flops": 42,
-   "file": "rtl/gen_mult/comb_sq_f8.v"
+   "file": "rtl/gen_mult/comb_sq_f8.v",
+   "YB": 24,
+   "probe_only": false,
+   "model_module": "model.mult_units",
+   "model_fn": "comb_sq_bus",
+   "model_kwargs": {},
+   "model_call": "y = model.mult_units.comb_sq_bus(n, c, fo, **model_kwargs)"
   },
   {
    "name": "cordic_sq_iter_f16_n8",
@@ -201,7 +233,17 @@
    "n_vec": 78561,
    "vec_set": "dense set: codes -4096 .. 4095, the 2048 lowest and 2048 highest codes, +-2^j and neighbours, integers and halves, 2 x 2000 points of the 2^-8 and 2^-12 grids with neighbours, the neuron's operand stream (4000 steps), 40000 uniform codes over the bus, 10000 over -90 <= v < 35",
    "flops": 96,
-   "file": "rtl/gen_mult/cordic_sq_iter_f16_n8.v"
+   "file": "rtl/gen_mult/cordic_sq_iter_f16_n8.v",
+   "YB": 32,
+   "probe_only": false,
+   "model_module": "model.mult_units",
+   "model_fn": "cordic_sq_bus",
+   "model_kwargs": {
+    "n_frac": 8,
+    "k": 6,
+    "tie": "gt"
+   },
+   "model_call": "y = model.mult_units.cordic_sq_bus(n, c, fo, **model_kwargs)"
   },
   {
    "name": "cordic_sq_iter_f16_n12",
@@ -244,7 +286,17 @@
    "n_vec": 78561,
    "vec_set": "dense set: codes -4096 .. 4095, the 2048 lowest and 2048 highest codes, +-2^j and neighbours, integers and halves, 2 x 2000 points of the 2^-8 and 2^-12 grids with neighbours, the neuron's operand stream (4000 steps), 40000 uniform codes over the bus, 10000 over -90 <= v < 35",
    "flops": 104,
-   "file": "rtl/gen_mult/cordic_sq_iter_f16_n12.v"
+   "file": "rtl/gen_mult/cordic_sq_iter_f16_n12.v",
+   "YB": 32,
+   "probe_only": false,
+   "model_module": "model.mult_units",
+   "model_fn": "cordic_sq_bus",
+   "model_kwargs": {
+    "n_frac": 12,
+    "k": 6,
+    "tie": "gt"
+   },
+   "model_call": "y = model.mult_units.cordic_sq_bus(n, c, fo, **model_kwargs)"
   },
   {
    "name": "seq_sq_iter_f16",
@@ -283,7 +335,13 @@
    "n_vec": 78561,
    "vec_set": "dense set: codes -4096 .. 4095, the 2048 lowest and 2048 highest codes, +-2^j and neighbours, integers and halves, 2 x 2000 points of the 2^-8 and 2^-12 grids with neighbours, the neuron's operand stream (4000 steps), 40000 uniform codes over the bus, 10000 over -90 <= v < 35",
    "flops": 79,
-   "file": "rtl/gen_mult/seq_sq_iter_f16.v"
+   "file": "rtl/gen_mult/seq_sq_iter_f16.v",
+   "YB": 32,
+   "probe_only": false,
+   "model_module": "model.mult_units",
+   "model_fn": "seq_sq_bus",
+   "model_kwargs": {},
+   "model_call": "y = model.mult_units.seq_sq_bus(n, c, fo, **model_kwargs)"
   },
   {
    "name": "comb_sq_f16",
@@ -316,7 +374,13 @@
    "n_vec": 78561,
    "vec_set": "dense set: codes -4096 .. 4095, the 2048 lowest and 2048 highest codes, +-2^j and neighbours, integers and halves, 2 x 2000 points of the 2^-8 and 2^-12 grids with neighbours, the neuron's operand stream (4000 steps), 40000 uniform codes over the bus, 10000 over -90 <= v < 35",
    "flops": 58,
-   "file": "rtl/gen_mult/comb_sq_f16.v"
+   "file": "rtl/gen_mult/comb_sq_f16.v",
+   "YB": 32,
+   "probe_only": false,
+   "model_module": "model.mult_units",
+   "model_fn": "comb_sq_bus",
+   "model_kwargs": {},
+   "model_call": "y = model.mult_units.comb_sq_bus(n, c, fo, **model_kwargs)"
   }
  ],
  "warnings": []

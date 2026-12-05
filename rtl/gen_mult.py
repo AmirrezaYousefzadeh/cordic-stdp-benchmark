@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""The squaring units of specs/mult_units.md: RTL generator, simulation runner and area probe (one tool, three steps).
+"""The squaring units of specs/mult_units.md: RTL generator and simulation runner (one tool, two steps).
 
   gen_mult.py           writes rtl/gen_mult/<module>.v (plain Verilog-2005, module name = file name),
                         tb/vec_mult/<module>.hex (vectors from the golden model model/mult_units.py) and
-                        rtl/gen_mult/manifest.json (the fields of rtl/gen/manifest.json plus out_width)
+                        rtl/gen_mult/manifest.json (the fields of rtl/gen2/manifest.json that the flow reads: YB,
+                        model_module, model_fn, model_kwargs, ...; plus out_width = YB)
   gen_mult.py --sim     simulates every module against its vectors (Icarus Verilog, tb/tb_iter_mult.v and
                         tb/tb_pipe_mult.v), lints it (Verilator), checks that each testbench can fail (one flipped
                         expected bit) and that the unchanged tb/tb_iter.v and tb/tb_pipe.v also pass; writes
                         results/rtl_mult/VERIFY.md and verify.json; exit status 1 on any failure
-  gen_mult.py --synth   Yosys synthesis-only area probe (indicative): results/rtl_mult/synth_probe.md and .json
+The Yosys area probe of these units is not built (dropped from this package on 2026-12-05).
 
 Every width in the RTL is checked by an integer shadow of the RTL's registers that runs on every input code (also
 for F = 16) and must equal the model. Vectors: every code for F = 8; a dense set for F = 16 (dense_codes below).
@@ -430,6 +431,14 @@ def generate():
         assert math.gcd(37, ent["n_vec"]) == 1, ent["name"]
         ent["flops"] = sum(ent["regs"].values())
         ent["file"] = os.path.relpath(os.path.join(GEN_DIR, ent["name"] + ".v"), ROOT)
+        # the fields the flow reads (flow/golden.py, tb/run_sims.py): the model is called on bus codes as
+        # fn(n, c, fo, **model_kwargs) and returns the YB-bit output bus code
+        ent.update(YB=WO, probe_only=False, model_module="model.mult_units",
+                   model_fn={"cordic_sq_iter": "cordic_sq_bus", "seq_sq_iter": "seq_sq_bus",
+                             "comb_sq": "comb_sq_bus"}[ent["unit"]], model_kwargs=dict(ent["params"]))
+        ent["model_call"] = "y = %s.%s(n, c, fo, **model_kwargs)" % (ent["model_module"], ent["model_fn"])
+        fn = getattr(M, ent["model_fn"])
+        assert np.array_equal(fn(nbus, ent["c"], f, **ent["model_kwargs"]), ybus), ent["name"]
         manifest.append(ent)
         print("%-24s %s %-13s F=%2d latency %2d, %3d flip-flops, %6d vectors, max |err| %d LSB"
               % (ent["name"], ent["method"], ent["form"], f, ent["latency"], ent["flops"], ent["n_vec"],
@@ -658,6 +667,6 @@ if __name__ == "__main__":
     if "--sim" in sys.argv[1:]:
         sim_all()
     elif "--synth" in sys.argv[1:]:
-        sys.exit("gen_mult.py --synth: the area probe is not implemented yet")
+        sys.exit("gen_mult.py --synth: the area probe of the squaring units is not built")
     else:
         generate()
