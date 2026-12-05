@@ -146,7 +146,7 @@ def table_units():
             return f"{float(w.split(' steps')[0]):.1f} steps ($\\le${w.split('average, ')[1].split(' at most')[0]})"
         if m.startswith("C3"):
             n = w.split(" constants")[0]
-            return f"{n} constants" + (f", {w.split('of ')[1].split(' term')[0]} terms" if " of " in w else "")
+            return f"{w.split('of ')[1].split(' term')[0]} terms each" if " of " in w else f"{n} constants"
         if m.startswith("B4"):
             return w.split(" entries")[0] + " entries"
         if m.startswith("B2"):

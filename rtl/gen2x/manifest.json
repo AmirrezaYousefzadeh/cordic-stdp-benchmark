@@ -1,0 +1,43 @@
+{
+ "set": "final-extra",
+ "model_sha256": "ac614a3e18e67bb46c66de060a812880637616658fd3f968d60c495aaa5df70c",
+ "sizing_sha256": "0a32eae21c8fa6fbc7be6f2eef749e0fe13bb089babf74ba14d648f223639fdb",
+ "trace_mul_sha256": "31e1e34a34945eb1e391d83996620148e22bd8adf240a13916c0ff53e9890849",
+ "csd_form": "terms",
+ "modules": [
+  {
+   "name": "lut_r3_fo12",
+   "unit": "lut",
+   "method": "B1",
+   "form": "single-cycle",
+   "protocol": "pipe",
+   "role": "r3",
+   "c": 0.000244140625,
+   "fo": 12,
+   "params": {},
+   "setting": "",
+   "setting_short": "-",
+   "NB": 15,
+   "latency": 1,
+   "regs": {
+    "out_valid": 1,
+    "y": 13
+   },
+   "n_domain": 32768,
+   "notes": "32768 non-zero ROM entries of 13 bits; hardened as an extra unit (tag v1x): the same RTL file and vectors as rtl/gen2 (there marked probe_only)",
+   "probe_only": false,
+   "vec": "tb/vec2/lut_r3_fo12.hex",
+   "n_vec": 32768,
+   "flops": 14,
+   "YB": 13,
+   "model_module": "model.exp_units",
+   "model_fn": "lut_exp",
+   "model_kwargs": {},
+   "model_call": "y = model.exp_units.lut_exp(n, c, fo, **model_kwargs)",
+   "max_err_domain": 0,
+   "file": "rtl/gen2/lut_r3_fo12.v"
+  }
+ ],
+ "warnings": [],
+ "source_manifest": "rtl/gen2/manifest.json"
+}
