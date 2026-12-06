@@ -19,6 +19,8 @@ The tables, figures and numbers of the paper are generated from the files below 
 | Post-layout area, timing and energy per operation in sky130 (LibreLane 3.0.16), one folder and one `summary.json` per unit with its 31 checklist rows | `hw/v1/` (exponential units and trace multiplier), `hw/v1x/` (the 15-bit table), `hw/m1/` (squaring units); the paper's table as one file: `hw/PAPER_TABLE.md` |
 | Which accuracy run used exactly the unit that was laid out | `hw/TESTED.md` |
 | Energy of the learning rule per training example, estimated from event counts and unit energies | `hw/SYSTEM.md` |
+| FPGA resources of every unit (Vivado 2026.1, 7-series part, after synthesis), each netlist checked by simulation against the unit's vectors | `fpga/FPGA.md`, `fpga/VERIFY.md` |
+| The squaring units with the same operands in random order (sensitivity of the energy) | `hw/m1s/` |
 | The Izhikevich neuron with the CORDIC square against exact squares | `neuron/RESULTS.md` |
 
 What the final results say, in short (the numbers are in the files above):

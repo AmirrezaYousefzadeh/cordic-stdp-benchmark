@@ -429,6 +429,20 @@ def numbers_ratios(mods, s):
     for k, v in rr.items():
         if v:
             NUM[f"x.sq.{k}.min"], NUM[f"x.sq.{k}.max"] = sig(min(v), 2), sig(max(v), 2)
+    # sensitivity run m1s: the squaring units at F = 8 with the same operands in random order (flow/stim.py SQ_SHUFFLE)
+    shuf = {}
+    for f in glob.glob(os.path.join(ROOT, "results", "hw", "m1s", "*", "summary.json")):
+        d = json.load(open(f))
+        if d.get("all_checks_pass"):
+            shuf[d["module"]] = d["energy"]["E_dyn_per_op_pJ"]
+    if "comb_sq_f8" in shuf and "comb_sq_f8" in mods:
+        NUM["x.sq.comb.f8.shuffle_pct"] = sig(100 * (shuf["comb_sq_f8"] / val(mods["comb_sq_f8"])["e"] - 1), 2)
+        for m in ("cordic_sq_iter_f8_n6", "cordic_sq_iter_f8_n8"):
+            if m in shuf:
+                NUM[f"x.sq.{m}.e_vs_comb_shuffled"] = sig(shuf[m] / shuf["comb_sq_f8"], 2)
+        others = [abs(shuf[m] / val(mods[m])["e"] - 1) for m in shuf if m != "comb_sq_f8" and m in mods]
+        if others:
+            NUM["x.sq.iter.shuffle_pct.max"] = sig(100 * max(others), 1)
     NUM["x.max_leak"] = str(int(math.ceil(max(val(d)["leak"] for d in mods.values()))))
     shares = [100 * r["leak"] / r["total"] for byfo in list(s["r1"].values()) + list(s["r2"].values())
               for r in byfo.values()]

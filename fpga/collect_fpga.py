@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Collect the FPGA resource counts written by fpga/run_fpga.sh (results/fpga/<module>.<mode>.{cells,util.rpt}).
+"""Collect the FPGA resource counts written by fpga/run_fpga.sh (results/fpga/<module>.<mode>.{cells,util.rpt}) and the
+results of their functional check (results/fpga/verify.json, fpga/verify_fpga.py).
 
 Usage: python -I fpga/collect_fpga.py   ->  results/fpga/FPGA.md and results/fpga/fpga.json
 
@@ -38,6 +39,8 @@ def util(path):
 
 
 def main():
+    fv = os.path.join(OUT, "verify.json")
+    ver = json.load(open(fv))["results"] if os.path.exists(fv) else {}
     res, missing = {}, []
     part = None
     log = os.path.join(OUT, "vivado.log")
@@ -54,7 +57,9 @@ def main():
                     missing.append(f"{e['name']} ({mode})")
                     continue
                 h, u = cells(fc), util(fu)
-                r[mode] = dict(lut=u["lut"], ff=u["ff"], carry=h.get("CARRY4", 0),
+                v = ver.get(f"{e['name']}.{mode}")
+                r[mode] = dict(verified=bool(v and v["passed"]), check=(v or {}).get("summary", "not simulated"),
+                               lut=u["lut"], ff=u["ff"], carry=h.get("CARRY4", 0),
                                f7f8=h.get("MUXF7", 0) + h.get("MUXF8", 0), dsp=h.get("DSP48E1", 0),
                                bram18=h.get("RAMB18E1", 0) + 2 * h.get("RAMB36E1", 0),
                                lut_primitives=sum(v for k, v in h.items() if re.fullmatch(r"LUT[1-6]", k)),
@@ -70,13 +75,16 @@ def main():
                 "`logic`: `-max_dsp 0 -max_bram 0`, so tables are LUT logic and multipliers are LUTs and carry "
                 "chains. `hard`: the tool's defaults; DSP blocks and block RAM appear where it infers them. "
                 "LUT and FF are the 'Slice LUTs' and 'Slice Registers' of `report_utilization`.\n\n"
-                "| module | role | Fo | logic: LUT | FF | CARRY4 | F7/F8 | hard: LUT | FF | DSP | BRAM (18 kb) |\n"
-                "|---|---|---|---|---|---|---|---|---|---|---|\n")
+                "Every netlist is simulated against the vectors of the module's RTL verification "
+                "(`fpga/verify_fpga.py`, `VERIFY.md`); 'ok' = passed. Only checked netlists enter the paper.\n\n"
+                "| module | role | Fo | logic: LUT | FF | CARRY4 | F7/F8 | check | hard: LUT | FF | DSP | BRAM (18 kb) | check |\n"
+                "|---|---|---|---|---|---|---|---|---|---|---|---|---|\n")
+        ck = lambda m: "ok" if m["verified"] else "FAIL" if m["check"] != "not simulated" else "-"  # noqa: E731
         for name, r in res.items():
             a, b = r.get("logic"), r.get("hard")
             f.write(f"| {name} | {r['role']} | {r['fo']} | "
-                    + (f"{a['lut']} | {a['ff']} | {a['carry']} | {a['f7f8']} | " if a else "- | - | - | - | ")
-                    + (f"{b['lut']} | {b['ff']} | {b['dsp']} | {b['bram18']} |\n" if b else "- | - | - | - |\n"))
+                    + (f"{a['lut']} | {a['ff']} | {a['carry']} | {a['f7f8']} | {ck(a)} | " if a else "- | - | - | - | - | ")
+                    + (f"{b['lut']} | {b['ff']} | {b['dsp']} | {b['bram18']} | {ck(b)} |\n" if b else "- | - | - | - | - |\n"))
         if missing:
             f.write("\nNot (yet) synthesized: %d runs" % len(missing)
                     + (" (" + ", ".join(missing) + ")" if len(missing) <= 10 else "") + ".\n")

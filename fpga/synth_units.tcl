@@ -1,3 +1,6 @@
+# SUPERSEDED (2026-12-06): do not use. Synthesizing many designs in one Vivado session gave netlists with registers
+# or logic missing for some designs (reports kept in results/fpga/old_session/). Use fpga/run_fpga.sh, which runs
+# fpga/synth_one.tcl in a fresh Vivado process per design and checks every netlist by simulation.
 # Out-of-context synthesis of the arithmetic units on a 7-series FPGA part (Vivado), one unit after the other.
 #   vivado -mode batch -nojournal -nolog -source fpga/synth_units.tcl -tclargs <unit list> <out dir> <part>
 # <unit list>: one line per unit, "<top module> <verilog file>". Every unit is synthesized twice:

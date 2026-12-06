@@ -423,3 +423,12 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
     energy in three of four cases (not for n = 8 in the 24-bit word, where the CORDIC square needs 16 cycles and
     the exact multiplier 25).
   - Next: review of version 1 by an independent agent, then version 2.
+- **2026-12-06 (night, later):** version 1 of the draft is frozen in a local review folder and an independent
+  reviewer agent is reading it. Meanwhile:
+  - **FPGA resources** of every unit (Vivado, Spartan-7 part, the fabric of the 7-series devices most surveyed works
+    use). The first batch ran all units in one Vivado session and gave some netlists with registers or logic
+    missing, silently; with one fresh process per unit the counts are consistent, and every netlist now passes a
+    simulation against the unit's own vectors before its numbers are used. Reported to the flow notes inbox.
+  - **Squaring units with shuffled operands:** the single-cycle multiplier needs 31 % more energy when the neuron's
+    membrane potentials arrive in random order; the iterative units do not change. The CORDIC square still needs
+    about 5 times the energy of the single-cycle multiplier.

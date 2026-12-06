@@ -1,5 +1,5 @@
 {
- "part": "xc7s50csga324-1",
+ "part": null,
  "tool": "Vivado 2026.1, synth_design -mode out_of_context",
  "units": {
   "lut_r1_fo4_ir": {
@@ -11,6 +11,8 @@
    },
    "manifest": "rtl/gen2r/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
     "lut": 11,
     "ff": 15,
     "carry": 0,
@@ -21,6 +23,8 @@
     "ff_primitives": 15
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
     "lut": 1,
     "ff": 2,
     "carry": 0,
@@ -40,6 +44,8 @@
    },
    "manifest": "rtl/gen2r/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
     "lut": 26,
     "ff": 19,
     "carry": 0,
@@ -50,6 +56,8 @@
     "ff_primitives": 19
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
     "lut": 1,
     "ff": 2,
     "carry": 0,
@@ -69,6 +77,8 @@
    },
    "manifest": "rtl/gen2r/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265",
     "lut": 45,
     "ff": 24,
     "carry": 0,
@@ -79,6 +89,8 @@
     "ff_primitives": 24
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265",
     "lut": 1,
     "ff": 2,
     "carry": 0,
@@ -98,6 +110,8 @@
    },
    "manifest": "rtl/gen2r/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=2 cycles=631",
     "lut": 7,
     "ff": 13,
     "carry": 0,
@@ -108,6 +122,8 @@
     "ff_primitives": 13
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=2 cycles=631",
     "lut": 1,
     "ff": 2,
     "carry": 0,
@@ -127,6 +143,8 @@
    },
    "manifest": "rtl/gen2r/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=2 cycles=631",
     "lut": 10,
     "ff": 15,
     "carry": 0,
@@ -137,6 +155,8 @@
     "ff_primitives": 15
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=2 cycles=631",
     "lut": 1,
     "ff": 2,
     "carry": 0,
@@ -156,6 +176,8 @@
    },
    "manifest": "rtl/gen2r/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=2 cycles=631",
     "lut": 29,
     "ff": 19,
     "carry": 0,
@@ -166,6 +188,8 @@
     "ff_primitives": 19
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=2 cycles=631",
     "lut": 1,
     "ff": 2,
     "carry": 0,
@@ -185,6 +209,8 @@
    },
    "manifest": "rtl/gen2r/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109",
     "lut": 98,
     "ff": 22,
     "carry": 0,
@@ -195,6 +221,8 @@
     "ff_primitives": 22
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109",
     "lut": 1,
     "ff": 2,
     "carry": 0,
@@ -212,6 +240,8 @@
    "params": {},
    "manifest": "rtl/gen2/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=1 cycles=628",
     "lut": 11,
     "ff": 6,
     "carry": 0,
@@ -222,6 +252,8 @@
     "ff_primitives": 6
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=1 cycles=628",
     "lut": 1,
     "ff": 1,
     "carry": 0,
@@ -244,6 +276,8 @@
    },
    "manifest": "rtl/gen2/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=6 cycles=3510",
     "lut": 66,
     "ff": 23,
     "carry": 4,
@@ -254,6 +288,8 @@
     "ff_primitives": 23
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=6 cycles=3510",
     "lut": 66,
     "ff": 23,
     "carry": 4,
@@ -276,6 +312,8 @@
    },
    "manifest": "rtl/gen2/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
     "lut": 95,
     "ff": 15,
     "carry": 10,
@@ -286,6 +324,8 @@
     "ff_primitives": 15
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
     "lut": 95,
     "ff": 15,
     "carry": 10,
@@ -309,6 +349,8 @@
    },
    "manifest": "rtl/gen2/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=steps+1 min=1 max=4 sum=884 cycles=1293",
     "lut": 120,
     "ff": 18,
     "carry": 5,
@@ -319,6 +361,8 @@
     "ff_primitives": 18
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=steps+1 min=1 max=4 sum=884 cycles=1293",
     "lut": 120,
     "ff": 18,
     "carry": 5,
@@ -343,6 +387,8 @@
    },
    "manifest": "rtl/gen2/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=9 cycles=4986",
     "lut": 35,
     "ff": 18,
     "carry": 4,
@@ -353,6 +399,8 @@
     "ff_primitives": 18
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=9 cycles=4986",
     "lut": 35,
     "ff": 18,
     "carry": 4,
@@ -377,6 +425,8 @@
    },
    "manifest": "rtl/gen2/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
     "lut": 7,
     "ff": 14,
     "carry": 0,
@@ -387,6 +437,8 @@
     "ff_primitives": 14
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
     "lut": 7,
     "ff": 14,
     "carry": 0,
@@ -411,6 +463,8 @@
    },
    "manifest": "rtl/gen2/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
     "lut": 10,
     "ff": 14,
     "carry": 0,
@@ -421,6 +475,8 @@
     "ff_primitives": 14
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
     "lut": 10,
     "ff": 14,
     "carry": 0,
@@ -443,6 +499,8 @@
    },
    "manifest": "rtl/gen2/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
     "lut": 64,
     "ff": 15,
     "carry": 36,
@@ -453,6 +511,8 @@
     "ff_primitives": 15
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
     "lut": 7,
     "ff": 7,
     "carry": 0,
@@ -475,6 +535,8 @@
    },
    "manifest": "rtl/gen2/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=394 results_checked=394 latency=1 cycles=394",
     "lut": 16,
     "ff": 15,
     "carry": 3,
@@ -485,6 +547,8 @@
     "ff_primitives": 15
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=394 results_checked=394 latency=1 cycles=394",
     "lut": 16,
     "ff": 15,
     "carry": 3,
@@ -502,6 +566,8 @@
    "params": {},
    "manifest": "rtl/gen2/manifest.json",
    "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=1 cycles=628",
     "lut": 26,
     "ff": 10,
     "carry": 0,
@@ -512,6 +578,8 @@
     "ff_primitives": 10
    },
    "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=1 cycles=628",
     "lut": 1,
     "ff": 1,
     "carry": 0,
@@ -520,6 +588,1704 @@
     "bram18": 1,
     "lut_primitives": 1,
     "ff_primitives": 1
+   }
+  },
+  "cordic_iter_r1_fo8_m7g2": {
+   "role": "r1",
+   "fo": 8,
+   "unit": "cordic_iter",
+   "params": {
+    "guard": 2,
+    "iters": 7,
+    "const_frac": 16,
+    "W": 10
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=8 cycles=4475",
+    "lut": 106,
+    "ff": 32,
+    "carry": 9,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 124,
+    "ff_primitives": 32
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=8 cycles=4475",
+    "lut": 106,
+    "ff": 32,
+    "carry": 9,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 124,
+    "ff_primitives": 32
+   }
+  },
+  "cordic_unrolled_r1_fo8_m7g2": {
+   "role": "r1",
+   "fo": 8,
+   "unit": "cordic_unrolled",
+   "params": {
+    "guard": 2,
+    "iters": 7,
+    "const_frac": 16,
+    "W": 10
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
+    "lut": 214,
+    "ff": 19,
+    "carry": 29,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 251,
+    "ff_primitives": 19
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
+    "lut": 214,
+    "ff": 19,
+    "carry": 29,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 251,
+    "ff_primitives": 19
+   }
+  },
+  "recode_iter_r1_fo8_g1s8": {
+   "role": "r1",
+   "fo": 8,
+   "unit": "recode_iter",
+   "params": {
+    "guard": 1,
+    "stop_bits": 8,
+    "max_iters": null,
+    "const_frac": 16,
+    "W": 9
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=steps+1 min=1 max=5 sum=1714 cycles=2104",
+    "lut": 208,
+    "ff": 27,
+    "carry": 28,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 260,
+    "ff_primitives": 27
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=steps+1 min=1 max=5 sum=1714 cycles=2104",
+    "lut": 122,
+    "ff": 27,
+    "carry": 8,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 141,
+    "ff_primitives": 27
+   }
+  },
+  "bitprod_iter_r1_fo8_g1": {
+   "role": "r1",
+   "fo": 8,
+   "unit": "bitprod_iter",
+   "params": {
+    "guard": 1,
+    "csd_terms": null,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 9,
+    "b": 8
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=9 cycles=4986",
+    "lut": 117,
+    "ff": 23,
+    "carry": 20,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 158,
+    "ff_primitives": 23
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=9 cycles=4986",
+    "lut": 30,
+    "ff": 23,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 35,
+    "ff_primitives": 23
+   }
+  },
+  "bitprod_unrolled_r1_fo8_g1": {
+   "role": "r1",
+   "fo": 8,
+   "unit": "bitprod_unrolled",
+   "params": {
+    "guard": 1,
+    "csd_terms": null,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 9,
+    "b": 8
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
+    "lut": 272,
+    "ff": 19,
+    "carry": 68,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 345,
+    "ff_primitives": 19
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
+    "lut": 95,
+    "ff": 19,
+    "carry": 3,
+    "f7f8": 0,
+    "dsp": 6,
+    "bram18": 0,
+    "lut_primitives": 104,
+    "ff_primitives": 19
+   }
+  },
+  "bitprod_unrolled_r1_fo8_g1_csd3": {
+   "role": "r1",
+   "fo": 8,
+   "unit": "bitprod_unrolled",
+   "params": {
+    "guard": 1,
+    "csd_terms": 3,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 9,
+    "b": 8
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
+    "lut": 178,
+    "ff": 19,
+    "carry": 23,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 203,
+    "ff_primitives": 19
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
+    "lut": 178,
+    "ff": 19,
+    "carry": 23,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 203,
+    "ff_primitives": 19
+   }
+  },
+  "pow2_r1_fo8_f6g0": {
+   "role": "r1",
+   "fo": 8,
+   "unit": "pow2",
+   "params": {
+    "guard": 0,
+    "frac_bits": 6,
+    "const_frac": 16,
+    "W": 8
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
+    "lut": 95,
+    "ff": 19,
+    "carry": 28,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 113,
+    "ff_primitives": 19
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=256 results_checked=512 latency=2 cycles=629",
+    "lut": 38,
+    "ff": 11,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 43,
+    "ff_primitives": 11
+   }
+  },
+  "shiftdecay_r1_fo8_k5g5_ceil": {
+   "role": "r1",
+   "fo": 8,
+   "unit": "shiftdecay",
+   "params": {
+    "k": 5,
+    "guard": 5,
+    "rounding": "ceil",
+    "W": 13
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=658 results_checked=658 latency=1 cycles=658",
+    "lut": 19,
+    "ff": 23,
+    "carry": 11,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 20,
+    "ff_primitives": 23
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=658 results_checked=658 latency=1 cycles=658",
+    "lut": 19,
+    "ff": 23,
+    "carry": 11,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 20,
+    "ff_primitives": 23
+   }
+  },
+  "lut_r1_fo12": {
+   "role": "r1",
+   "fo": 12,
+   "unit": "lut",
+   "params": {},
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=1 cycles=1264",
+    "lut": 45,
+    "ff": 14,
+    "carry": 0,
+    "f7f8": 13,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 48,
+    "ff_primitives": 14
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=1 cycles=1264",
+    "lut": 1,
+    "ff": 1,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 1,
+    "ff_primitives": 1
+   }
+  },
+  "cordic_iter_r1_fo12_m13g3": {
+   "role": "r1",
+   "fo": 12,
+   "unit": "cordic_iter",
+   "params": {
+    "guard": 3,
+    "iters": 13,
+    "const_frac": 16,
+    "W": 15
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=14 cycles=15161",
+    "lut": 195,
+    "ff": 43,
+    "carry": 16,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 233,
+    "ff_primitives": 43
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=14 cycles=15161",
+    "lut": 195,
+    "ff": 43,
+    "carry": 16,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 233,
+    "ff_primitives": 43
+   }
+  },
+  "cordic_unrolled_r1_fo12_m13g3": {
+   "role": "r1",
+   "fo": 12,
+   "unit": "cordic_unrolled",
+   "params": {
+    "guard": 3,
+    "iters": 13,
+    "const_frac": 16,
+    "W": 15
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265",
+    "lut": 468,
+    "ff": 24,
+    "carry": 82,
+    "f7f8": 9,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 501,
+    "ff_primitives": 24
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265",
+    "lut": 468,
+    "ff": 24,
+    "carry": 82,
+    "f7f8": 9,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 501,
+    "ff_primitives": 24
+   }
+  },
+  "recode_iter_r1_fo12_g1s12": {
+   "role": "r1",
+   "fo": 12,
+   "unit": "recode_iter",
+   "params": {
+    "guard": 1,
+    "stop_bits": 12,
+    "max_iters": null,
+    "const_frac": 16,
+    "W": 13
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=steps+1 min=1 max=7 sum=3536 cycles=4359",
+    "lut": 408,
+    "ff": 35,
+    "carry": 60,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 489,
+    "ff_primitives": 35
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=steps+1 min=1 max=7 sum=3536 cycles=4359",
+    "lut": 204,
+    "ff": 35,
+    "carry": 18,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 232,
+    "ff_primitives": 35
+   }
+  },
+  "bitprod_iter_r1_fo12_g1": {
+   "role": "r1",
+   "fo": 12,
+   "unit": "bitprod_iter",
+   "params": {
+    "guard": 1,
+    "csd_terms": null,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 13,
+    "b": 9
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=10 cycles=11011",
+    "lut": 232,
+    "ff": 29,
+    "carry": 46,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 294,
+    "ff_primitives": 29
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=10 cycles=11011",
+    "lut": 25,
+    "ff": 29,
+    "carry": 4,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 31,
+    "ff_primitives": 29
+   }
+  },
+  "bitprod_unrolled_r1_fo12_g1": {
+   "role": "r1",
+   "fo": 12,
+   "unit": "bitprod_unrolled",
+   "params": {
+    "guard": 1,
+    "csd_terms": null,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 13,
+    "b": 9
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265",
+    "lut": 695,
+    "ff": 25,
+    "carry": 215,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 883,
+    "ff_primitives": 25
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265",
+    "lut": 126,
+    "ff": 24,
+    "carry": 8,
+    "f7f8": 0,
+    "dsp": 7,
+    "bram18": 0,
+    "lut_primitives": 129,
+    "ff_primitives": 24
+   }
+  },
+  "bitprod_unrolled_r1_fo12_g1_csd5": {
+   "role": "r1",
+   "fo": 12,
+   "unit": "bitprod_unrolled",
+   "params": {
+    "guard": 1,
+    "csd_terms": 5,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 13,
+    "b": 9
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265",
+    "lut": 450,
+    "ff": 24,
+    "carry": 81,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 531,
+    "ff_primitives": 24
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265",
+    "lut": 450,
+    "ff": 24,
+    "carry": 81,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 531,
+    "ff_primitives": 24
+   }
+  },
+  "pow2_r1_fo12_f11g0": {
+   "role": "r1",
+   "fo": 12,
+   "unit": "pow2",
+   "params": {
+    "guard": 0,
+    "frac_bits": 11,
+    "const_frac": 16,
+    "W": 12
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265",
+    "lut": 238,
+    "ff": 24,
+    "carry": 44,
+    "f7f8": 48,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 274,
+    "ff_primitives": 24
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265",
+    "lut": 30,
+    "ff": 15,
+    "carry": 4,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 1,
+    "lut_primitives": 32,
+    "ff_primitives": 15
+   }
+  },
+  "shiftdecay_r1_fo12_k5g5_ceil": {
+   "role": "r1",
+   "fo": 12,
+   "unit": "shiftdecay",
+   "params": {
+    "k": 5,
+    "guard": 5,
+    "rounding": "ceil",
+    "W": 17
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=919 results_checked=919 latency=1 cycles=919",
+    "lut": 23,
+    "ff": 31,
+    "carry": 14,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 24,
+    "ff_primitives": 31
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=919 results_checked=919 latency=1 cycles=919",
+    "lut": 23,
+    "ff": 31,
+    "carry": 14,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 24,
+    "ff_primitives": 31
+   }
+  },
+  "lut_r2_fo2": {
+   "role": "r2",
+   "fo": 2,
+   "unit": "lut",
+   "params": {},
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=1 cycles=630",
+    "lut": 6,
+    "ff": 3,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 7,
+    "ff_primitives": 3
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=1 cycles=630",
+    "lut": 1,
+    "ff": 1,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 1,
+    "ff_primitives": 1
+   }
+  },
+  "lut_r2_fo4": {
+   "role": "r2",
+   "fo": 4,
+   "unit": "lut",
+   "params": {},
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=1 cycles=630",
+    "lut": 10,
+    "ff": 5,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 10,
+    "ff_primitives": 5
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=1 cycles=630",
+    "lut": 1,
+    "ff": 1,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 1,
+    "ff_primitives": 1
+   }
+  },
+  "cordic_iter_r2_fo4_m5g2": {
+   "role": "r2",
+   "fo": 4,
+   "unit": "cordic_iter",
+   "params": {
+    "guard": 2,
+    "iters": 5,
+    "const_frac": 16,
+    "W": 6
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=6 cycles=3523",
+    "lut": 44,
+    "ff": 19,
+    "carry": 4,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 52,
+    "ff_primitives": 19
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=6 cycles=3523",
+    "lut": 44,
+    "ff": 19,
+    "carry": 4,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 52,
+    "ff_primitives": 19
+   }
+  },
+  "recode_iter_r2_fo4_g1s4": {
+   "role": "r2",
+   "fo": 4,
+   "unit": "recode_iter",
+   "params": {
+    "guard": 1,
+    "stop_bits": 4,
+    "max_iters": null,
+    "const_frac": 16,
+    "W": 5
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=steps+1 min=1 max=3 sum=996 cycles=1413",
+    "lut": 49,
+    "ff": 13,
+    "carry": 5,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 56,
+    "ff_primitives": 13
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=steps+1 min=1 max=3 sum=996 cycles=1413",
+    "lut": 49,
+    "ff": 13,
+    "carry": 5,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 56,
+    "ff_primitives": 13
+   }
+  },
+  "bitprod_unrolled_r2_fo4_g0": {
+   "role": "r2",
+   "fo": 4,
+   "unit": "bitprod_unrolled",
+   "params": {
+    "guard": 0,
+    "csd_terms": null,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 4,
+    "b": 9
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=2 cycles=631",
+    "lut": 5,
+    "ff": 10,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 9,
+    "ff_primitives": 10
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=2 cycles=631",
+    "lut": 5,
+    "ff": 10,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 9,
+    "ff_primitives": 10
+   }
+  },
+  "lut_r2_fo8": {
+   "role": "r2",
+   "fo": 8,
+   "unit": "lut",
+   "params": {},
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=1 cycles=630",
+    "lut": 29,
+    "ff": 9,
+    "carry": 0,
+    "f7f8": 7,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 31,
+    "ff_primitives": 9
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=1 cycles=630",
+    "lut": 1,
+    "ff": 1,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 1,
+    "ff_primitives": 1
+   }
+  },
+  "cordic_iter_r2_fo8_m9g4": {
+   "role": "r2",
+   "fo": 8,
+   "unit": "cordic_iter",
+   "params": {
+    "guard": 4,
+    "iters": 9,
+    "const_frac": 16,
+    "W": 12
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=10 cycles=5544",
+    "lut": 75,
+    "ff": 32,
+    "carry": 8,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 92,
+    "ff_primitives": 32
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=10 cycles=5544",
+    "lut": 75,
+    "ff": 32,
+    "carry": 8,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 92,
+    "ff_primitives": 32
+   }
+  },
+  "recode_iter_r2_fo8_g1s8": {
+   "role": "r2",
+   "fo": 8,
+   "unit": "recode_iter",
+   "params": {
+    "guard": 1,
+    "stop_bits": 8,
+    "max_iters": null,
+    "const_frac": 16,
+    "W": 9
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=steps+1 min=1 max=5 sum=1698 cycles=2104",
+    "lut": 148,
+    "ff": 21,
+    "carry": 23,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 190,
+    "ff_primitives": 21
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=steps+1 min=1 max=5 sum=1698 cycles=2104",
+    "lut": 63,
+    "ff": 21,
+    "carry": 3,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 71,
+    "ff_primitives": 21
+   }
+  },
+  "bitprod_unrolled_r2_fo8_g1": {
+   "role": "r2",
+   "fo": 8,
+   "unit": "bitprod_unrolled",
+   "params": {
+    "guard": 1,
+    "csd_terms": null,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 9,
+    "b": 9
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=2 cycles=631",
+    "lut": 332,
+    "ff": 19,
+    "carry": 90,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 449,
+    "ff_primitives": 19
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=257 results_checked=514 latency=2 cycles=631",
+    "lut": 101,
+    "ff": 19,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 7,
+    "bram18": 0,
+    "lut_primitives": 111,
+    "ff_primitives": 19
+   }
+  },
+  "lut_r3_fo8": {
+   "role": "r3",
+   "fo": 8,
+   "unit": "lut",
+   "params": {},
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=1 cycles=5108",
+    "lut": 98,
+    "ff": 10,
+    "carry": 0,
+    "f7f8": 35,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 106,
+    "ff_primitives": 10
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=1 cycles=5108",
+    "lut": 1,
+    "ff": 1,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 1,
+    "ff_primitives": 1
+   }
+  },
+  "cordic_iter_r3_fo8_m9g4": {
+   "role": "r3",
+   "fo": 8,
+   "unit": "cordic_iter",
+   "params": {
+    "guard": 4,
+    "iters": 9,
+    "const_frac": 16,
+    "W": 12
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=10 cycles=43976",
+    "lut": 133,
+    "ff": 37,
+    "carry": 11,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 157,
+    "ff_primitives": 37
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=10 cycles=43976",
+    "lut": 133,
+    "ff": 37,
+    "carry": 11,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 157,
+    "ff_primitives": 37
+   }
+  },
+  "cordic_unrolled_r3_fo8_m9g4": {
+   "role": "r3",
+   "fo": 8,
+   "unit": "cordic_unrolled",
+   "params": {
+    "guard": 4,
+    "iters": 9,
+    "const_frac": 16,
+    "W": 12
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109",
+    "lut": 235,
+    "ff": 22,
+    "carry": 50,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 259,
+    "ff_primitives": 22
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109",
+    "lut": 235,
+    "ff": 22,
+    "carry": 50,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 259,
+    "ff_primitives": 22
+   }
+  },
+  "recode_iter_r3_fo8_g1s8": {
+   "role": "r3",
+   "fo": 8,
+   "unit": "recode_iter",
+   "params": {
+    "guard": 1,
+    "stop_bits": 8,
+    "max_iters": null,
+    "const_frac": 16,
+    "W": 9
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=steps+1 min=1 max=6 sum=13836 cycles=16986",
+    "lut": 214,
+    "ff": 27,
+    "carry": 28,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 268,
+    "ff_primitives": 27
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=steps+1 min=1 max=6 sum=13836 cycles=16986",
+    "lut": 128,
+    "ff": 27,
+    "carry": 8,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 149,
+    "ff_primitives": 27
+   }
+  },
+  "bitprod_iter_r3_fo8_g1": {
+   "role": "r3",
+   "fo": 8,
+   "unit": "bitprod_iter",
+   "params": {
+    "guard": 1,
+    "csd_terms": null,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 9,
+    "b": 11
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=12 cycles=52209",
+    "lut": 126,
+    "ff": 27,
+    "carry": 20,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 165,
+    "ff_primitives": 27
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=12 cycles=52209",
+    "lut": 33,
+    "ff": 27,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 40,
+    "ff_primitives": 27
+   }
+  },
+  "bitprod_unrolled_r3_fo8_g1_tail4": {
+   "role": "r3",
+   "fo": 8,
+   "unit": "bitprod_unrolled",
+   "params": {
+    "guard": 1,
+    "csd_terms": null,
+    "tail_bits": 4,
+    "const_frac": 16,
+    "W": 9,
+    "b": 11
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109",
+    "lut": 263,
+    "ff": 22,
+    "carry": 64,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 331,
+    "ff_primitives": 22
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109",
+    "lut": 85,
+    "ff": 18,
+    "carry": 6,
+    "f7f8": 0,
+    "dsp": 6,
+    "bram18": 0,
+    "lut_primitives": 98,
+    "ff_primitives": 18
+   }
+  },
+  "lut_r3_fo12": {
+   "role": "r3",
+   "fo": 12,
+   "unit": "lut",
+   "params": {},
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=32768 results_checked=65536 latency=1 cycles=81878",
+    "lut": 1319,
+    "ff": 14,
+    "carry": 0,
+    "f7f8": 514,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 1409,
+    "ff_primitives": 14
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=32768 results_checked=65536 latency=1 cycles=81878",
+    "lut": 1,
+    "ff": 1,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 26,
+    "lut_primitives": 1,
+    "ff_primitives": 1
+   }
+  },
+  "cordic_iter_r3_fo12_m13g5": {
+   "role": "r3",
+   "fo": 12,
+   "unit": "cordic_iter",
+   "params": {
+    "guard": 5,
+    "iters": 13,
+    "const_frac": 16,
+    "W": 17
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=32768 results_checked=65536 latency=14 cycles=966668",
+    "lut": 191,
+    "ff": 46,
+    "carry": 18,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 230,
+    "ff_primitives": 46
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=32768 results_checked=65536 latency=14 cycles=966668",
+    "lut": 191,
+    "ff": 46,
+    "carry": 18,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 230,
+    "ff_primitives": 46
+   }
+  },
+  "cordic_unrolled_r3_fo12_m13g5": {
+   "role": "r3",
+   "fo": 12,
+   "unit": "cordic_unrolled",
+   "params": {
+    "guard": 5,
+    "iters": 13,
+    "const_frac": 16,
+    "W": 17
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=32768 results_checked=65536 latency=2 cycles=81879",
+    "lut": 440,
+    "ff": 30,
+    "carry": 103,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 484,
+    "ff_primitives": 30
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=32768 results_checked=65536 latency=2 cycles=81879",
+    "lut": 440,
+    "ff": 30,
+    "carry": 103,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 484,
+    "ff_primitives": 30
+   }
+  },
+  "recode_iter_r3_fo12_g2s13": {
+   "role": "r3",
+   "fo": 12,
+   "unit": "recode_iter",
+   "params": {
+    "guard": 2,
+    "stop_bits": 13,
+    "max_iters": null,
+    "const_frac": 16,
+    "W": 14
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=32768 results_checked=65536 latency=steps+1 min=1 max=8 sum=353650 cycles=402736",
+    "lut": 485,
+    "ff": 36,
+    "carry": 62,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 544,
+    "ff_primitives": 36
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=32768 results_checked=65536 latency=steps+1 min=1 max=8 sum=353650 cycles=402736",
+    "lut": 215,
+    "ff": 35,
+    "carry": 20,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 241,
+    "ff_primitives": 35
+   }
+  },
+  "bitprod_iter_r3_fo12_g2": {
+   "role": "r3",
+   "fo": 12,
+   "unit": "bitprod_iter",
+   "params": {
+    "guard": 2,
+    "csd_terms": null,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 14,
+    "b": 15
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=32768 results_checked=65536 latency=16 cycles=1097800",
+    "lut": 295,
+    "ff": 36,
+    "carry": 52,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 336,
+    "ff_primitives": 36
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=32768 results_checked=65536 latency=16 cycles=1097800",
+    "lut": 30,
+    "ff": 36,
+    "carry": 4,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 39,
+    "ff_primitives": 36
+   }
+  },
+  "bitprod_unrolled_r3_fo12_g2_tail6": {
+   "role": "r3",
+   "fo": 12,
+   "unit": "bitprod_unrolled",
+   "params": {
+    "guard": 2,
+    "csd_terms": null,
+    "tail_bits": 6,
+    "const_frac": 16,
+    "W": 14,
+    "b": 15
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=32768 results_checked=65536 latency=2 cycles=81879",
+    "lut": 1140,
+    "ff": 31,
+    "carry": 311,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 1428,
+    "ff_primitives": 31
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=32768 results_checked=65536 latency=2 cycles=81879",
+    "lut": 137,
+    "ff": 24,
+    "carry": 8,
+    "f7f8": 0,
+    "dsp": 9,
+    "bram18": 0,
+    "lut_primitives": 145,
+    "ff_primitives": 24
+   }
+  },
+  "tracemul_mul_fo4": {
+   "role": "mul",
+   "fo": 4,
+   "unit": "tracemul",
+   "params": {
+    "int_bits": 5
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=8704 results_checked=17408 latency=2 cycles=21620",
+    "lut": 42,
+    "ff": 25,
+    "carry": 9,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 49,
+    "ff_primitives": 25
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=8704 results_checked=17408 latency=2 cycles=21620",
+    "lut": 42,
+    "ff": 25,
+    "carry": 9,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 49,
+    "ff_primitives": 25
+   }
+  },
+  "tracemul_mul_fo8": {
+   "role": "mul",
+   "fo": 8,
+   "unit": "tracemul",
+   "params": {
+    "int_bits": 5
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=76074 results_checked=152148 latency=2 cycles=190160",
+    "lut": 120,
+    "ff": 37,
+    "carry": 30,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 162,
+    "ff_primitives": 37
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=76074 results_checked=152148 latency=2 cycles=190160",
+    "lut": 1,
+    "ff": 2,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 2,
+    "ff_primitives": 2
+   }
+  },
+  "cordic_sq_iter_f8_n6": {
+   "role": "sq",
+   "fo": 8,
+   "unit": "cordic_sq_iter",
+   "params": {
+    "n_frac": 6,
+    "k": 6,
+    "tie": "gt"
+   },
+   "manifest": "rtl/gen_mult/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=65536 results_checked=131072 latency=14 cycles=1933048",
+    "lut": 57,
+    "ff": 76,
+    "carry": 10,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 78,
+    "ff_primitives": 76
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=65536 results_checked=131072 latency=14 cycles=1933048",
+    "lut": 57,
+    "ff": 76,
+    "carry": 10,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 78,
+    "ff_primitives": 76
+   }
+  },
+  "cordic_sq_iter_f8_n8": {
+   "role": "sq",
+   "fo": 8,
+   "unit": "cordic_sq_iter",
+   "params": {
+    "n_frac": 8,
+    "k": 6,
+    "tie": "gt"
+   },
+   "manifest": "rtl/gen_mult/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=65536 results_checked=131072 latency=16 cycles=2195429",
+    "lut": 59,
+    "ff": 79,
+    "carry": 10,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 82,
+    "ff_primitives": 79
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=65536 results_checked=131072 latency=16 cycles=2195429",
+    "lut": 59,
+    "ff": 79,
+    "carry": 10,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 82,
+    "ff_primitives": 79
+   }
+  },
+  "seq_sq_iter_f8": {
+   "role": "sq",
+   "fo": 8,
+   "unit": "seq_sq_iter",
+   "params": {},
+   "manifest": "rtl/gen_mult/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=65536 results_checked=131072 latency=17 cycles=2326591",
+    "lut": 33,
+    "ff": 54,
+    "carry": 5,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 43,
+    "ff_primitives": 54
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=65536 results_checked=131072 latency=17 cycles=2326591",
+    "lut": 33,
+    "ff": 54,
+    "carry": 5,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 43,
+    "ff_primitives": 54
+   }
+  },
+  "comb_sq_f8": {
+   "role": "sq",
+   "fo": 8,
+   "unit": "comb_sq",
+   "params": {},
+   "manifest": "rtl/gen_mult/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=65536 results_checked=131072 latency=2 cycles=163833",
+    "lut": 245,
+    "ff": 42,
+    "carry": 64,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 361,
+    "ff_primitives": 42
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=65536 results_checked=131072 latency=2 cycles=163833",
+    "lut": 1,
+    "ff": 2,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 2,
+    "ff_primitives": 2
+   }
+  },
+  "cordic_sq_iter_f16_n8": {
+   "role": "sq",
+   "fo": 16,
+   "unit": "cordic_sq_iter",
+   "params": {
+    "n_frac": 8,
+    "k": 6,
+    "tie": "gt"
+   },
+   "manifest": "rtl/gen_mult/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=78561 results_checked=157122 latency=16 cycles=2631856",
+    "lut": 74,
+    "ff": 96,
+    "carry": 12,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 101,
+    "ff_primitives": 96
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=78561 results_checked=157122 latency=16 cycles=2631856",
+    "lut": 74,
+    "ff": 96,
+    "carry": 12,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 101,
+    "ff_primitives": 96
+   }
+  },
+  "cordic_sq_iter_f16_n12": {
+   "role": "sq",
+   "fo": 16,
+   "unit": "cordic_sq_iter",
+   "params": {
+    "n_frac": 12,
+    "k": 6,
+    "tie": "gt"
+   },
+   "manifest": "rtl/gen_mult/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=78561 results_checked=157122 latency=20 cycles=3260598",
+    "lut": 77,
+    "ff": 104,
+    "carry": 13,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 108,
+    "ff_primitives": 104
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=78561 results_checked=157122 latency=20 cycles=3260598",
+    "lut": 77,
+    "ff": 104,
+    "carry": 13,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 108,
+    "ff_primitives": 104
+   }
+  },
+  "seq_sq_iter_f16": {
+   "role": "sq",
+   "fo": 16,
+   "unit": "seq_sq_iter",
+   "params": {},
+   "manifest": "rtl/gen_mult/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=78561 results_checked=157122 latency=25 cycles=4045720",
+    "lut": 43,
+    "ff": 79,
+    "carry": 7,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 60,
+    "ff_primitives": 79
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=78561 results_checked=157122 latency=25 cycles=4045720",
+    "lut": 43,
+    "ff": 79,
+    "carry": 7,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 60,
+    "ff_primitives": 79
+   }
+  },
+  "comb_sq_f16": {
+   "role": "sq",
+   "fo": 16,
+   "unit": "comb_sq",
+   "params": {},
+   "manifest": "rtl/gen_mult/manifest.json",
+   "logic": {
+    "verified": true,
+    "check": "PASS vectors=78561 results_checked=157122 latency=2 cycles=196334",
+    "lut": 603,
+    "ff": 58,
+    "carry": 143,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 848,
+    "ff_primitives": 58
+   },
+   "hard": {
+    "verified": true,
+    "check": "PASS vectors=78561 results_checked=157122 latency=2 cycles=196334",
+    "lut": 2,
+    "ff": 3,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 2,
+    "bram18": 0,
+    "lut_primitives": 3,
+    "ff_primitives": 3
    }
   }
  }

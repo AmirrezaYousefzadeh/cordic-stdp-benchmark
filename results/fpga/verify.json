@@ -1,0 +1,787 @@
+{
+ "date": "2026-12-06 04:41",
+ "icarus": "Icarus Verilog version 14.0 (devel) (s20260301-664-g9cfecc9c9-dirty)",
+ "unisims": "/media/hardware_design_tools/Xilinx/2026.1/Vivado/data/verilog/src/unisims",
+ "results": {
+  "lut_r1_fo4_ir.logic": {
+   "module": "lut_r1_fo4_ir",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "lut_r1_fo4_ir.hard": {
+   "module": "lut_r1_fo4_ir",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "lut_r1_fo8_ir.logic": {
+   "module": "lut_r1_fo8_ir",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "lut_r1_fo8_ir.hard": {
+   "module": "lut_r1_fo8_ir",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "lut_r1_fo12_ir.hard": {
+   "module": "lut_r1_fo12_ir",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265"
+  },
+  "lut_r2_fo2_ir.logic": {
+   "module": "lut_r2_fo2_ir",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=2 cycles=631"
+  },
+  "lut_r1_fo12_ir.logic": {
+   "module": "lut_r1_fo12_ir",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265"
+  },
+  "lut_r2_fo2_ir.hard": {
+   "module": "lut_r2_fo2_ir",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=2 cycles=631"
+  },
+  "lut_r2_fo4_ir.logic": {
+   "module": "lut_r2_fo4_ir",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=2 cycles=631"
+  },
+  "lut_r2_fo4_ir.hard": {
+   "module": "lut_r2_fo4_ir",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=2 cycles=631"
+  },
+  "lut_r2_fo8_ir.hard": {
+   "module": "lut_r2_fo8_ir",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=2 cycles=631"
+  },
+  "lut_r2_fo8_ir.logic": {
+   "module": "lut_r2_fo8_ir",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=2 cycles=631"
+  },
+  "lut_r1_fo4.logic": {
+   "module": "lut_r1_fo4",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=1 cycles=628"
+  },
+  "lut_r3_fo8_ir.hard": {
+   "module": "lut_r3_fo8_ir",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109"
+  },
+  "lut_r1_fo4.hard": {
+   "module": "lut_r1_fo4",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=1 cycles=628"
+  },
+  "cordic_iter_r1_fo4_m5g2.logic": {
+   "module": "cordic_iter_r1_fo4_m5g2",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=6 cycles=3510"
+  },
+  "cordic_iter_r1_fo4_m5g2.hard": {
+   "module": "cordic_iter_r1_fo4_m5g2",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=6 cycles=3510"
+  },
+  "lut_r3_fo8_ir.logic": {
+   "module": "lut_r3_fo8_ir",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109"
+  },
+  "recode_iter_r1_fo4_g1s4.logic": {
+   "module": "recode_iter_r1_fo4_g1s4",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=steps+1 min=1 max=4 sum=884 cycles=1293"
+  },
+  "cordic_unrolled_r1_fo4_m5g2.hard": {
+   "module": "cordic_unrolled_r1_fo4_m5g2",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "recode_iter_r1_fo4_g1s4.hard": {
+   "module": "recode_iter_r1_fo4_g1s4",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=steps+1 min=1 max=4 sum=884 cycles=1293"
+  },
+  "cordic_unrolled_r1_fo4_m5g2.logic": {
+   "module": "cordic_unrolled_r1_fo4_m5g2",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "bitprod_unrolled_r1_fo4_g0.logic": {
+   "module": "bitprod_unrolled_r1_fo4_g0",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "bitprod_unrolled_r1_fo4_g0.hard": {
+   "module": "bitprod_unrolled_r1_fo4_g0",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "bitprod_unrolled_r1_fo4_g0_csd2.logic": {
+   "module": "bitprod_unrolled_r1_fo4_g0_csd2",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "bitprod_unrolled_r1_fo4_g0_csd2.hard": {
+   "module": "bitprod_unrolled_r1_fo4_g0_csd2",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "bitprod_iter_r1_fo4_g0.logic": {
+   "module": "bitprod_iter_r1_fo4_g0",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=9 cycles=4986"
+  },
+  "bitprod_iter_r1_fo4_g0.hard": {
+   "module": "bitprod_iter_r1_fo4_g0",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=9 cycles=4986"
+  },
+  "pow2_r1_fo4_f3g0.hard": {
+   "module": "pow2_r1_fo4_f3g0",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "shiftdecay_r1_fo4_k5g5_ceil.logic": {
+   "module": "shiftdecay_r1_fo4_k5g5_ceil",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=394 results_checked=394 latency=1 cycles=394"
+  },
+  "pow2_r1_fo4_f3g0.logic": {
+   "module": "pow2_r1_fo4_f3g0",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "shiftdecay_r1_fo4_k5g5_ceil.hard": {
+   "module": "shiftdecay_r1_fo4_k5g5_ceil",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=394 results_checked=394 latency=1 cycles=394"
+  },
+  "lut_r1_fo8.logic": {
+   "module": "lut_r1_fo8",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=1 cycles=628"
+  },
+  "lut_r1_fo8.hard": {
+   "module": "lut_r1_fo8",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=1 cycles=628"
+  },
+  "cordic_iter_r1_fo8_m7g2.logic": {
+   "module": "cordic_iter_r1_fo8_m7g2",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=8 cycles=4475"
+  },
+  "cordic_iter_r1_fo8_m7g2.hard": {
+   "module": "cordic_iter_r1_fo8_m7g2",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=8 cycles=4475"
+  },
+  "recode_iter_r1_fo8_g1s8.logic": {
+   "module": "recode_iter_r1_fo8_g1s8",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=steps+1 min=1 max=5 sum=1714 cycles=2104"
+  },
+  "cordic_unrolled_r1_fo8_m7g2.logic": {
+   "module": "cordic_unrolled_r1_fo8_m7g2",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "recode_iter_r1_fo8_g1s8.hard": {
+   "module": "recode_iter_r1_fo8_g1s8",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=steps+1 min=1 max=5 sum=1714 cycles=2104"
+  },
+  "bitprod_iter_r1_fo8_g1.hard": {
+   "module": "bitprod_iter_r1_fo8_g1",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=9 cycles=4986"
+  },
+  "cordic_unrolled_r1_fo8_m7g2.hard": {
+   "module": "cordic_unrolled_r1_fo8_m7g2",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "bitprod_iter_r1_fo8_g1.logic": {
+   "module": "bitprod_iter_r1_fo8_g1",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=9 cycles=4986"
+  },
+  "bitprod_unrolled_r1_fo8_g1.hard": {
+   "module": "bitprod_unrolled_r1_fo8_g1",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "bitprod_unrolled_r1_fo8_g1_csd3.logic": {
+   "module": "bitprod_unrolled_r1_fo8_g1_csd3",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "bitprod_unrolled_r1_fo8_g1_csd3.hard": {
+   "module": "bitprod_unrolled_r1_fo8_g1_csd3",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "pow2_r1_fo8_f6g0.hard": {
+   "module": "pow2_r1_fo8_f6g0",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "shiftdecay_r1_fo8_k5g5_ceil.logic": {
+   "module": "shiftdecay_r1_fo8_k5g5_ceil",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=658 results_checked=658 latency=1 cycles=658"
+  },
+  "pow2_r1_fo8_f6g0.logic": {
+   "module": "pow2_r1_fo8_f6g0",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "shiftdecay_r1_fo8_k5g5_ceil.hard": {
+   "module": "shiftdecay_r1_fo8_k5g5_ceil",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=658 results_checked=658 latency=1 cycles=658"
+  },
+  "lut_r1_fo12.hard": {
+   "module": "lut_r1_fo12",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=1 cycles=1264"
+  },
+  "lut_r1_fo12.logic": {
+   "module": "lut_r1_fo12",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=1 cycles=1264"
+  },
+  "bitprod_unrolled_r1_fo8_g1.logic": {
+   "module": "bitprod_unrolled_r1_fo8_g1",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=256 results_checked=512 latency=2 cycles=629"
+  },
+  "cordic_iter_r1_fo12_m13g3.hard": {
+   "module": "cordic_iter_r1_fo12_m13g3",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=14 cycles=15161"
+  },
+  "cordic_iter_r1_fo12_m13g3.logic": {
+   "module": "cordic_iter_r1_fo12_m13g3",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=14 cycles=15161"
+  },
+  "recode_iter_r1_fo12_g1s12.logic": {
+   "module": "recode_iter_r1_fo12_g1s12",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=steps+1 min=1 max=7 sum=3536 cycles=4359"
+  },
+  "recode_iter_r1_fo12_g1s12.hard": {
+   "module": "recode_iter_r1_fo12_g1s12",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=steps+1 min=1 max=7 sum=3536 cycles=4359"
+  },
+  "bitprod_iter_r1_fo12_g1.logic": {
+   "module": "bitprod_iter_r1_fo12_g1",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=10 cycles=11011"
+  },
+  "bitprod_iter_r1_fo12_g1.hard": {
+   "module": "bitprod_iter_r1_fo12_g1",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=10 cycles=11011"
+  },
+  "cordic_unrolled_r1_fo12_m13g3.logic": {
+   "module": "cordic_unrolled_r1_fo12_m13g3",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265"
+  },
+  "bitprod_unrolled_r1_fo12_g1.hard": {
+   "module": "bitprod_unrolled_r1_fo12_g1",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265"
+  },
+  "cordic_unrolled_r1_fo12_m13g3.hard": {
+   "module": "cordic_unrolled_r1_fo12_m13g3",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265"
+  },
+  "bitprod_unrolled_r1_fo12_g1_csd5.logic": {
+   "module": "bitprod_unrolled_r1_fo12_g1_csd5",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265"
+  },
+  "pow2_r1_fo12_f11g0.logic": {
+   "module": "pow2_r1_fo12_f11g0",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265"
+  },
+  "pow2_r1_fo12_f11g0.hard": {
+   "module": "pow2_r1_fo12_f11g0",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265"
+  },
+  "shiftdecay_r1_fo12_k5g5_ceil.logic": {
+   "module": "shiftdecay_r1_fo12_k5g5_ceil",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=919 results_checked=919 latency=1 cycles=919"
+  },
+  "bitprod_unrolled_r1_fo12_g1_csd5.hard": {
+   "module": "bitprod_unrolled_r1_fo12_g1_csd5",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265"
+  },
+  "lut_r2_fo2.logic": {
+   "module": "lut_r2_fo2",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=1 cycles=630"
+  },
+  "shiftdecay_r1_fo12_k5g5_ceil.hard": {
+   "module": "shiftdecay_r1_fo12_k5g5_ceil",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=919 results_checked=919 latency=1 cycles=919"
+  },
+  "lut_r2_fo2.hard": {
+   "module": "lut_r2_fo2",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=1 cycles=630"
+  },
+  "lut_r2_fo4.logic": {
+   "module": "lut_r2_fo4",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=1 cycles=630"
+  },
+  "lut_r2_fo4.hard": {
+   "module": "lut_r2_fo4",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=1 cycles=630"
+  },
+  "cordic_iter_r2_fo4_m5g2.logic": {
+   "module": "cordic_iter_r2_fo4_m5g2",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=6 cycles=3523"
+  },
+  "cordic_iter_r2_fo4_m5g2.hard": {
+   "module": "cordic_iter_r2_fo4_m5g2",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=6 cycles=3523"
+  },
+  "recode_iter_r2_fo4_g1s4.logic": {
+   "module": "recode_iter_r2_fo4_g1s4",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=steps+1 min=1 max=3 sum=996 cycles=1413"
+  },
+  "recode_iter_r2_fo4_g1s4.hard": {
+   "module": "recode_iter_r2_fo4_g1s4",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=steps+1 min=1 max=3 sum=996 cycles=1413"
+  },
+  "bitprod_unrolled_r2_fo4_g0.logic": {
+   "module": "bitprod_unrolled_r2_fo4_g0",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=2 cycles=631"
+  },
+  "bitprod_unrolled_r2_fo4_g0.hard": {
+   "module": "bitprod_unrolled_r2_fo4_g0",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=2 cycles=631"
+  },
+  "lut_r2_fo8.logic": {
+   "module": "lut_r2_fo8",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=1 cycles=630"
+  },
+  "lut_r2_fo8.hard": {
+   "module": "lut_r2_fo8",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=1 cycles=630"
+  },
+  "cordic_iter_r2_fo8_m9g4.logic": {
+   "module": "cordic_iter_r2_fo8_m9g4",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=10 cycles=5544"
+  },
+  "cordic_iter_r2_fo8_m9g4.hard": {
+   "module": "cordic_iter_r2_fo8_m9g4",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=10 cycles=5544"
+  },
+  "recode_iter_r2_fo8_g1s8.hard": {
+   "module": "recode_iter_r2_fo8_g1s8",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=steps+1 min=1 max=5 sum=1698 cycles=2104"
+  },
+  "recode_iter_r2_fo8_g1s8.logic": {
+   "module": "recode_iter_r2_fo8_g1s8",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=steps+1 min=1 max=5 sum=1698 cycles=2104"
+  },
+  "bitprod_unrolled_r2_fo8_g1.hard": {
+   "module": "bitprod_unrolled_r2_fo8_g1",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=2 cycles=631"
+  },
+  "lut_r3_fo8.logic": {
+   "module": "lut_r3_fo8",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=1 cycles=5108"
+  },
+  "lut_r3_fo8.hard": {
+   "module": "lut_r3_fo8",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=1 cycles=5108"
+  },
+  "bitprod_unrolled_r1_fo12_g1.logic": {
+   "module": "bitprod_unrolled_r1_fo12_g1",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=512 results_checked=1024 latency=2 cycles=1265"
+  },
+  "bitprod_unrolled_r2_fo8_g1.logic": {
+   "module": "bitprod_unrolled_r2_fo8_g1",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=257 results_checked=514 latency=2 cycles=631"
+  },
+  "cordic_iter_r3_fo8_m9g4.logic": {
+   "module": "cordic_iter_r3_fo8_m9g4",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=10 cycles=43976"
+  },
+  "cordic_iter_r3_fo8_m9g4.hard": {
+   "module": "cordic_iter_r3_fo8_m9g4",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=10 cycles=43976"
+  },
+  "recode_iter_r3_fo8_g1s8.logic": {
+   "module": "recode_iter_r3_fo8_g1s8",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=steps+1 min=1 max=6 sum=13836 cycles=16986"
+  },
+  "recode_iter_r3_fo8_g1s8.hard": {
+   "module": "recode_iter_r3_fo8_g1s8",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=steps+1 min=1 max=6 sum=13836 cycles=16986"
+  },
+  "cordic_unrolled_r3_fo8_m9g4.logic": {
+   "module": "cordic_unrolled_r3_fo8_m9g4",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109"
+  },
+  "cordic_unrolled_r3_fo8_m9g4.hard": {
+   "module": "cordic_unrolled_r3_fo8_m9g4",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109"
+  },
+  "bitprod_iter_r3_fo8_g1.hard": {
+   "module": "bitprod_iter_r3_fo8_g1",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=12 cycles=52209"
+  },
+  "bitprod_unrolled_r3_fo8_g1_tail4.hard": {
+   "module": "bitprod_unrolled_r3_fo8_g1_tail4",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109"
+  },
+  "bitprod_iter_r3_fo8_g1.logic": {
+   "module": "bitprod_iter_r3_fo8_g1",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=12 cycles=52209"
+  },
+  "bitprod_unrolled_r3_fo8_g1_tail4.logic": {
+   "module": "bitprod_unrolled_r3_fo8_g1_tail4",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109"
+  },
+  "lut_r3_fo12.hard": {
+   "module": "lut_r3_fo12",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=32768 results_checked=65536 latency=1 cycles=81878"
+  },
+  "lut_r3_fo12.logic": {
+   "module": "lut_r3_fo12",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=32768 results_checked=65536 latency=1 cycles=81878"
+  },
+  "cordic_iter_r3_fo12_m13g5.logic": {
+   "module": "cordic_iter_r3_fo12_m13g5",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=32768 results_checked=65536 latency=14 cycles=966668"
+  },
+  "cordic_iter_r3_fo12_m13g5.hard": {
+   "module": "cordic_iter_r3_fo12_m13g5",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=32768 results_checked=65536 latency=14 cycles=966668"
+  },
+  "recode_iter_r3_fo12_g2s13.logic": {
+   "module": "recode_iter_r3_fo12_g2s13",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=32768 results_checked=65536 latency=steps+1 min=1 max=8 sum=353650 cycles=402736"
+  },
+  "recode_iter_r3_fo12_g2s13.hard": {
+   "module": "recode_iter_r3_fo12_g2s13",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=32768 results_checked=65536 latency=steps+1 min=1 max=8 sum=353650 cycles=402736"
+  },
+  "cordic_unrolled_r3_fo12_m13g5.logic": {
+   "module": "cordic_unrolled_r3_fo12_m13g5",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=32768 results_checked=65536 latency=2 cycles=81879"
+  },
+  "bitprod_iter_r3_fo12_g2.hard": {
+   "module": "bitprod_iter_r3_fo12_g2",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=32768 results_checked=65536 latency=16 cycles=1097800"
+  },
+  "cordic_unrolled_r3_fo12_m13g5.hard": {
+   "module": "cordic_unrolled_r3_fo12_m13g5",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=32768 results_checked=65536 latency=2 cycles=81879"
+  },
+  "bitprod_unrolled_r3_fo12_g2_tail6.hard": {
+   "module": "bitprod_unrolled_r3_fo12_g2_tail6",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=32768 results_checked=65536 latency=2 cycles=81879"
+  },
+  "tracemul_mul_fo4.logic": {
+   "module": "tracemul_mul_fo4",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=8704 results_checked=17408 latency=2 cycles=21620"
+  },
+  "tracemul_mul_fo4.hard": {
+   "module": "tracemul_mul_fo4",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=8704 results_checked=17408 latency=2 cycles=21620"
+  },
+  "tracemul_mul_fo8.logic": {
+   "module": "tracemul_mul_fo8",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=76074 results_checked=152148 latency=2 cycles=190160"
+  },
+  "tracemul_mul_fo8.hard": {
+   "module": "tracemul_mul_fo8",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=76074 results_checked=152148 latency=2 cycles=190160"
+  },
+  "cordic_sq_iter_f8_n6.logic": {
+   "module": "cordic_sq_iter_f8_n6",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=65536 results_checked=131072 latency=14 cycles=1933048"
+  },
+  "bitprod_iter_r3_fo12_g2.logic": {
+   "module": "bitprod_iter_r3_fo12_g2",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=32768 results_checked=65536 latency=16 cycles=1097800"
+  },
+  "cordic_sq_iter_f8_n8.logic": {
+   "module": "cordic_sq_iter_f8_n8",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=65536 results_checked=131072 latency=16 cycles=2195429"
+  },
+  "cordic_sq_iter_f8_n6.hard": {
+   "module": "cordic_sq_iter_f8_n6",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=65536 results_checked=131072 latency=14 cycles=1933048"
+  },
+  "seq_sq_iter_f8.logic": {
+   "module": "seq_sq_iter_f8",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=65536 results_checked=131072 latency=17 cycles=2326591"
+  },
+  "cordic_sq_iter_f8_n8.hard": {
+   "module": "cordic_sq_iter_f8_n8",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=65536 results_checked=131072 latency=16 cycles=2195429"
+  },
+  "comb_sq_f8.logic": {
+   "module": "comb_sq_f8",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=65536 results_checked=131072 latency=2 cycles=163833"
+  },
+  "comb_sq_f8.hard": {
+   "module": "comb_sq_f8",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=65536 results_checked=131072 latency=2 cycles=163833"
+  },
+  "seq_sq_iter_f8.hard": {
+   "module": "seq_sq_iter_f8",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=65536 results_checked=131072 latency=17 cycles=2326591"
+  },
+  "bitprod_unrolled_r3_fo12_g2_tail6.logic": {
+   "module": "bitprod_unrolled_r3_fo12_g2_tail6",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=32768 results_checked=65536 latency=2 cycles=81879"
+  },
+  "cordic_sq_iter_f16_n8.logic": {
+   "module": "cordic_sq_iter_f16_n8",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=78561 results_checked=157122 latency=16 cycles=2631856"
+  },
+  "cordic_sq_iter_f16_n8.hard": {
+   "module": "cordic_sq_iter_f16_n8",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=78561 results_checked=157122 latency=16 cycles=2631856"
+  },
+  "seq_sq_iter_f16.logic": {
+   "module": "seq_sq_iter_f16",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=78561 results_checked=157122 latency=25 cycles=4045720"
+  },
+  "cordic_sq_iter_f16_n12.hard": {
+   "module": "cordic_sq_iter_f16_n12",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=78561 results_checked=157122 latency=20 cycles=3260598"
+  },
+  "cordic_sq_iter_f16_n12.logic": {
+   "module": "cordic_sq_iter_f16_n12",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=78561 results_checked=157122 latency=20 cycles=3260598"
+  },
+  "comb_sq_f16.hard": {
+   "module": "comb_sq_f16",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=78561 results_checked=157122 latency=2 cycles=196334"
+  },
+  "comb_sq_f16.logic": {
+   "module": "comb_sq_f16",
+   "mode": "logic",
+   "passed": true,
+   "summary": "PASS vectors=78561 results_checked=157122 latency=2 cycles=196334"
+  },
+  "seq_sq_iter_f16.hard": {
+   "module": "seq_sq_iter_f16",
+   "mode": "hard",
+   "passed": true,
+   "summary": "PASS vectors=78561 results_checked=157122 latency=25 cycles=4045720"
+  }
+ }
+}

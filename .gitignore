@@ -28,3 +28,6 @@ review/
 # tool logs of the FPGA runs
 results/fpga/vivado.log
 results/fpga/.Xil/
+results/fpga/*.log
+results/fpga/*.funcsim.v
+results/fpga/old_session/vivado.log
