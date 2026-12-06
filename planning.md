@@ -267,9 +267,10 @@ CORDIC/
   claude_toughts.md      my reasoning, reading notes, log
   references/            the PDFs (read-only)
   paper/                 Overleaf git clone (pushes only after Amir's OK; Edris sees every push); not in this repo.
-                         Text is edited in main.tex and sections/. numbers*.tex, tables/, figs/ and refs.bib are
-                         generated (figures/*.py, build_paper.sh) and overwritten at every build, so a hand edit
-                         there is lost; new references go to survey/refs.bib
+                         Text is edited in main.tex and sections/. numbers*.tex, tables/ and figs/ are written by
+                         figures/*.py and overwritten when these run again; build_paper.sh rewrites refs.bib from
+                         survey/refs.bib at every build. A hand edit in these files is lost; new references go to
+                         survey/refs.bib
   specs/                 one spec per method + testbed spec
   model/                 bit-accurate Python models (integer only)
   tests/                 independent tests of the models
