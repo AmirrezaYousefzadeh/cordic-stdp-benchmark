@@ -452,3 +452,10 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
     effectively unpaired; a loss of about 1.5 points is the smallest that 10 seeds detect with the Bonferroni
     correction of the accuracy table. The margin of 0.5 points, set in November, is now tested with a one-sided bound
     on 40 seeds.
+  - **What the 40 seeds at 4 bits found (E12):** the two conventional CORDICs (smallest and default setting) and Base2,
+    the 3 units with a bias of about +0.1 LSB, lose about 0.5 points (p = 0.002, 0.004, 0.008); the table, Recode,
+    Const and Shift show no significant loss (the table's one-sided bound is -0.49, just inside the 0.5 margin). So the
+    bias effect is visible at the recommended precision too, and "4 bits suffice" holds only for units without a
+    positive mean error.
+  - The two units that never finished routing (the 15-bit table, the 12-bit Base2 of role R1) were cancelled after
+    about 5 hours; the paper uses their post-synthesis areas (`results/hw/extra/`).
