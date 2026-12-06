@@ -1,0 +1,30 @@
+Warning: unit_timing.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: _22_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: y[0] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     0.286    0.286   clock network delay (propagated)
+            0.031    0.000    0.286 ^ _22_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.008    0.086    0.346    0.632 ^ _22_/Q (sky130_fd_sc_hd__dfxtp_1)
+            0.086    0.000    0.632 ^ _25_/A (sky130_fd_sc_hd__buf_2)
+   0.035    0.173    0.226    0.858 ^ _25_/X (sky130_fd_sc_hd__buf_2)
+            0.173    0.001    0.858 ^ y[0] (out)
+                              0.858   data arrival time
+
+                   100.000  100.000   clock clk (rise edge)
+                     0.000  100.000   clock network delay (propagated)
+                    -0.250   99.750   clock uncertainty
+                     0.000   99.750   clock reconvergence pessimism
+                     0.000   99.750   output external delay
+                             99.750   data required time
+---------------------------------------------------------------------------
+                             99.750   data required time
+                             -0.858   data arrival time
+---------------------------------------------------------------------------
+                             98.892   slack (MET)
+
+

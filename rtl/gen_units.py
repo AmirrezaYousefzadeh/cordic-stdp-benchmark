@@ -570,47 +570,60 @@ def c1_const_lines(k):
 # unit generators; each returns (verilog text, manifest entry)
 # ----------------------------------------------------------------------------------------------------------------
 
-def gen_lut(role, fo):
+def gen_lut(role, fo, inreg=False):
+    """inreg: the table with an input register in front of it (latency 2), the same register boundary as the
+    unrolled units; the default is the table with an output register only (latency 1)."""
     c = role_c(role, fo)
     n, NB, nmax = input_set(role, fo)
-    name = "lut_%s_fo%d" % (role, fo)
+    name = "lut_%s_fo%d" % (role, fo) + ("_ir" if inreg else "")
     table = M.lut_exp(n, c, fo)
     nz = int(np.count_nonzero(table))
     nzero = int(np.argmax(table == 0)) if (table == 0).any() else len(table)
     v = V()
-    header(v, name, "B1 lookup table (logic ROM)",
+    header(v, name, "B1 lookup table (logic ROM)" + (", with input register" if inreg else ""),
            ["Unit B1: y(n) = ref(n) = floor(2^Fo e^(-n c) + 1/2), a ROM indexed by n.",
             "Golden model: lut_exp(n, c, fo=%d)" % fo,
             "Role %s: %s" % (role.upper(), role_text(role, fo)),
             "Fo = %d; input n: %d bits; %d non-zero entries (n < %d), the rest is 0 (default branch)."
             % (fo, NB, nz, nzero), scope_line(role, n, nmax)],
-           ["Interface (single-cycle form): in_valid, n -> out_valid, y; registered output, no input register.",
-            "Latency 1: inputs presented in cycle t give out_valid = 1 and y in cycle t + 1.",
-            "y holds its value while out_valid = 0."],
+           (["Interface (unrolled form): in_valid, n -> out_valid, y; input register and output register.",
+             "Latency 2: inputs presented in cycle t give out_valid = 1 and y in cycle t + 2.",
+             "y holds its value while out_valid = 0."] if inreg else
+            ["Interface (single-cycle form): in_valid, n -> out_valid, y; registered output, no input register.",
+             "Latency 1: inputs presented in cycle t give out_valid = 1 and y in cycle t + 1.",
+             "y holds its value while out_valid = 0."]),
            ["Table: lut_exp over n = 0 .. %d." % int(n.max())])
     ports_pipe(v, name, NB, fo)
-    v("  reg [%d:0] rom_y;" % fo)
+    if inreg:
+        input_stage(v, NB)
+    v("  reg [%d:0] %s;" % (fo, "y_c" if inreg else "rom_y"))
     v("  always @(*) begin")
-    v("    case (n)")
+    v("    case (%s)" % ("n_r" if inreg else "n"))
     for i, t in enumerate(table):
         if t != 0:
-            v("      %s: rom_y = %s;" % (lit(NB, i), lit(fo + 1, t)))
-    v("      default: rom_y = %s;" % lit(fo + 1, 0))
+            v("      %s: %s = %s;" % (lit(NB, i), "y_c" if inreg else "rom_y", lit(fo + 1, t)))
+    v("      default: %s = %s;" % ("y_c" if inreg else "rom_y", lit(fo + 1, 0)))
     v("    endcase")
     v("  end")
     v("")
-    v("  always @(posedge clk) begin")
-    v("    if (!rst_n) out_valid <= 1'b0;")
-    v("    else        out_valid <= in_valid;")
-    v("  end")
-    v("  always @(posedge clk) begin")
-    v("    if (in_valid) y <= rom_y;")
-    v("  end")
+    if inreg:
+        output_reg(v, fo)
+    else:
+        v("  always @(posedge clk) begin")
+        v("    if (!rst_n) out_valid <= 1'b0;")
+        v("    else        out_valid <= in_valid;")
+        v("  end")
+        v("  always @(posedge clk) begin")
+        v("    if (in_valid) y <= rom_y;")
+        v("  end")
     v("endmodule")
-    ent = dict(name=name, unit="lut", method="B1", form="single-cycle", protocol="pipe", role=role, c=c, fo=fo,
-               params=dict(), setting="", setting_short="-", NB=NB, latency=1, regs=dict(out_valid=1, y=fo + 1),
+    regs = dict(v_r=1, n_r=NB, out_valid=1, y=fo + 1) if inreg else dict(out_valid=1, y=fo + 1)
+    ent = dict(name=name, unit="lut", method="B1", form="unrolled" if inreg else "single-cycle", protocol="pipe",
+               role=role, c=c, fo=fo, params=dict(inreg=True) if inreg else dict(), setting="",
+               setting_short="input register" if inreg else "-", NB=NB, latency=2 if inreg else 1, regs=regs,
                y=[int(t) for t in table], n_domain=nmax + 1,
-               notes="%d non-zero ROM entries of %d bits" % (nz, fo + 1))
+               notes="%d non-zero ROM entries of %d bits" % (nz, fo + 1)
+                     + ("; input register and output register" if inreg else ""))
     return v.text(), ent
 
 
@@ -1556,6 +1569,15 @@ def final_jobs():
     return jobs
 
 
+def extra_jobs():
+    """Extra units of the final set (--set final --extra, into rtl/gen2r): the tables with an input register, so
+    that they have the same register boundary as the unrolled units (input and output register, latency 2)."""
+    jobs = [gen_lut("r1", fo, inreg=True) for fo in (4, 8, 12)]
+    jobs += [gen_lut("r2", fo, inreg=True) for fo in (2, 4, 8)]
+    jobs.append(gen_lut("r3", 8, inreg=True))
+    return jobs
+
+
 def add_model_call(ent):
     """Final set: how another tool calls the golden model for any input of this module, checked on the vectors."""
     ent["YB"] = ent.get("YB", ent["fo"] + 1)
@@ -1597,12 +1619,19 @@ def main():
                     help="batch1 (default): rtl/gen, tb/vec as before; final: the paper's unit set, rtl/gen2, tb/vec2")
     ap.add_argument("--gen-dir", help="output directory of the modules and manifest.json")
     ap.add_argument("--vec-dir", help="output directory of the vectors")
+    ap.add_argument("--extra", action="store_true",
+                    help="with --set final: generate only the extra units (tables with an input register) into "
+                         "rtl/gen2r and tb/vec2r; rtl/gen2 is not touched")
     ap.add_argument("--csd-form", choices=("terms", "mul"), default="terms",
                     help="shift-and-add constants as shifted additions (default) or as Y * K (for comparison only)")
     args = ap.parse_args()
     SET, CSD_FORM = args.set, args.csd_form
+    if args.extra and SET != "final":
+        sys.exit("--extra needs --set final")
     if SET == "final":
         GEN_DIR, VEC_DIR = os.path.join(ROOT, "rtl", "gen2"), os.path.join(ROOT, "tb", "vec2")
+    if args.extra:
+        GEN_DIR, VEC_DIR = os.path.join(ROOT, "rtl", "gen2r"), os.path.join(ROOT, "tb", "vec2r")
     GEN_DIR = os.path.abspath(args.gen_dir) if args.gen_dir else GEN_DIR
     VEC_DIR = os.path.abspath(args.vec_dir) if args.vec_dir else VEC_DIR
     batch1_dirs = (os.path.join(ROOT, "rtl", "gen"), os.path.join(ROOT, "tb", "vec"))
@@ -1646,7 +1675,7 @@ def main():
     for fo in (FOS if SET == "batch1" else ()):
         jobs.append(gen_shiftdecay(fo))
     if SET == "final":
-        jobs = final_jobs()
+        jobs = extra_jobs() if args.extra else final_jobs()
         assert len({ent["name"] for _, ent in jobs}) == len(jobs)
     manifest = []
     for text, ent in jobs:
@@ -1667,7 +1696,7 @@ def main():
         manifest.append(ent)
     top = dict(model_sha256=MODEL_SHA, modules=manifest, warnings=warnings)
     if SET == "final":
-        top = dict(set="final", model_sha256=MODEL_SHA,
+        top = dict(set="final-extra" if args.extra else "final", model_sha256=MODEL_SHA,
                    sizing_sha256=sha_of(os.path.join(ROOT, "model", "sizing.py")),
                    trace_mul_sha256=sha_of(os.path.join(ROOT, "model", "trace_mul.py")),
                    csd_form=CSD_FORM, modules=manifest, warnings=warnings)

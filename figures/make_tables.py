@@ -27,9 +27,18 @@ def cell(e, bonf):
     return f"\\textbf{{{s}}}" if e["p"] < bonf else s
 
 
+N_TESTS = [0]     # number of paired comparisons over all campaigns of the paper (set in main)
+
+
+def pm(x):
+    """A difference in points with its sign, for the text: +0.2, -0.3, 0.0."""
+    t = f"{x:+.1f}"
+    return "0.0" if t in ("+0.0", "-0.0") else t.replace("-", "$-$").replace("+", "$+$")
+
+
 def table_accuracy(pj):
     """Accuracy difference to floating point for every trace unit and precision, both rules."""
-    n_tests = sum(1 for e in pj.values() if "diff" in e)
+    n_tests = N_TESTS[0]
     bonf = 0.05 / max(n_tests, 1)
     NUM["ntests"] = str(n_tests)
     rows = [("lut", "\\Tab"), ("c1min", "\\Cc, smallest"), ("c1def", "\\Cc, default"), ("c2min", "\\Ar"),
@@ -63,7 +72,7 @@ def table_accuracy(pj):
 
 
 def table_shift(pj):
-    n_tests = sum(1 for e in pj.values() if "diff" in e)
+    n_tests = N_TESTS[0]
     bonf = 0.05 / max(n_tests, 1)
     with open(os.path.join(TAB, "shift.tex"), "w") as f:
         f.write("\\begin{tabular}{@{}l rrrr c r@{}}\n\\toprule\n"
@@ -76,12 +85,14 @@ def table_shift(pj):
         f.write("\\bottomrule\n\\end{tabular}\n")
 
 
-def table_ablation(pj, pw):
-    n_tests = sum(1 for e in pj.values() if "diff" in e)
+def table_ablation(pj, pw, ph=None):
+    """ph: campaign E11 (the weight-dependence units exactly as laid out, and pairs of units)."""
+    n_tests = N_TESTS[0]
     bonf = 0.05 / max(n_tests, 1)
+    ph = ph or {}
 
     def line(lab, key, src=None):
-        e = (src or pj).get(key)
+        e = (pj if src is None else src).get(key)
         if not e:
             return ""
         d = cell(e, bonf) if "diff" in e else "--"
@@ -97,20 +108,28 @@ def table_ablation(pj, pw):
         f.write(line("\\quad $2^{\\lfloor x\\rfloor}$, shifts only", "E_pow2stair_fo8"))
         f.write(line("\\quad \\Bt{} with linear fraction, $8$ bits", "E_b4lin_fo8"))
         f.write("\\multicolumn{3}{@{}l}{\\emph{Weight dependence (role R2)}}\\\\\n")
-        f.write(line("\\quad \\Tab{}, $2$ bits", "E_wlut_fo2"))
-        f.write(line("\\quad \\Tab{}, $8$ bits", "E_wlut_fo8"))
-        f.write(line("\\quad \\Cc{}, $6$ bits", "E_wc1_fo6"))
-        f.write(line("\\quad \\Cc{}, $8$ bits", "E_wc1_fo8"))
-        f.write(line("\\quad \\Ar{}, $6$ bits", "E_wc2_fo6"))
-        f.write(line("\\quad \\Ar{}, $8$ bits", "E_wc2_fo8"))
-        f.write(line("\\quad \\Cp{}, 2-term constants, $8$ bits", "E_wc3t2_fo8"))
+        for fo in (2, 4, 8):
+            f.write(line(f"\\quad \\Tab{{}}, ${fo}$ bits", f"E_wlut_fo{fo}"))
+        for key, lab in (("wc1min", "\\Cc{}"), ("wc2min", "\\Ar{}"), ("wc3full", "\\Cp{}")):
+            for fo in (4, 8):
+                f.write(line(f"\\quad {lab}, ${fo}$ bits", f"E_{key}_fo{fo}", ph))
         f.write(line("\\quad $2^{x}$ in place of $e^{x}$, $8$ bits", "E_wpow2sub_fo8"))
         f.write(line("\\quad No weight dependence ($\\beta=0$)", "E_beta0"))
-        f.write("\\multicolumn{3}{@{}l}{\\emph{Both units reduced}}\\\\\n")
+        f.write("\\multicolumn{3}{@{}l}{\\emph{Both units}}\\\\\n")
         f.write(line("\\quad \\Tab{} $4$ bits and \\Tab{} $2$ bits", "E_lut4_wlut2"))
+        f.write(line("\\quad \\Tab{} $8$ bits and \\Tab{} $8$ bits", "E_lut8_wlut8", ph))
+        for key, lab in (("c1min{fo}_wc1min{fo}", "\\Cc{}"), ("c2min{fo}_wc2min{fo}", "\\Ar{}")):
+            for fo in (4, 8):
+                f.write(line(f"\\quad {lab} and {lab}, ${fo}$ bits", "E_" + key.format(fo=fo), ph))
         f.write(line("\\quad \\Sd{} $8$ bits and \\Tab{} $2$ bits", "E_b2ceil_w8_wlut2"))
         f.write(line("\\quad \\Tab{} $4$ bits and $\\beta=0$", "E_lut4_beta0"))
         f.write("\\bottomrule\n\\end{tabular}\n")
+    for k, name in (("E_c1min4_wc1min4", "bothCcA"), ("E_c1min8_wc1min8", "bothCcB"), ("E_c2min4_wc2min4", "bothArA"),
+                    ("E_c2min8_wc2min8", "bothArB")):
+        if k in ph:
+            NUM[name] = pm(ph[k]["diff"])
+    if "E_lut4_wlut2" in pj:
+        NUM["bothTab"] = pm(pj["E_lut4_wlut2"]["diff"])
     # Wu's leak-free counter trace: best learning rate over E6 and E8
     best = None
     for src in (pj, pw):
@@ -191,22 +210,28 @@ def table_neuron():
         f.write("\\bottomrule\n\\end{tabular}\n")
 
 
+def thin(x):
+    """An integer for the text, with thin spaces between groups of three digits from five digits on."""
+    t = f"{x:,.0f}"
+    return t.replace(",", "\\,") if len(t.replace(",", "")) >= 5 else t.replace(",", "")
+
+
 def numbers_events(pj):
     e = pj.get("E_float")
     if e:
         ev = e["events_per_example"]
-        NUM["evPre"] = f"{ev['pre_eval']:.0f}"
-        NUM["evPreLive"] = f"{ev['pre_eval_live']:.0f}"
+        NUM["evPre"] = thin(ev["pre_eval"])
+        NUM["evPreLive"] = thin(ev["pre_eval_live"])
         NUM["evPost"] = f"{ev['post_learn']:.1f}"
-        NUM["evRead"] = f"{ev['post_read']:.0f}"
-        NUM["evReadLive"] = f"{ev['post_read_live']:.0f}"
-        NUM["evSteps"] = f"{ev['steps']:.0f}"
-        NUM["evWeval"] = f"{ev['w_eval']:.0f}"
+        NUM["evRead"] = thin(ev["post_read"])
+        NUM["evReadLive"] = thin(ev["post_read_live"])
+        NUM["evSteps"] = thin(ev["steps"])
+        NUM["evWeval"] = thin(ev["w_eval"])
         NUM["xmax"] = f"{e['xmax']:.1f}"
     s = pj.get("E_b2ceil_w8")
     if s:
-        NUM["evDecayNz"] = f"{s['events_per_example']['decay_nz']:.0f}"
-        NUM["evDecayDense"] = f"{784 * s['events_per_example']['steps']:.0f}"
+        NUM["evDecayNz"] = thin(s["events_per_example"]["decay_nz"])
+        NUM["evDecayDense"] = thin(784 * s["events_per_example"]["steps"])
 
 
 def write_numbers():
@@ -230,10 +255,16 @@ def main():
         NUM["refEbig"] = f"{p4['E_float']['mean']:.1f}"
         NUM["refPbig"] = f"{p4['P_float']['mean']:.1f}"
         NUM["nseedsbig"] = str(p4["E_float"]["n"])
+    ps, ph = paired("e10_shiftw"), paired("e11_hwunits")
+    N_TESTS[0] = sum(1 for src in (pj, ps, ph) for e in src.values() if "diff" in e)
+    for w, name in ((9, "shiftWa"), (13, "shiftWb")):      # the register widths of the laid-out shift-decay units
+        e = ps.get(f"E_b2ceil_w{w}")
+        if e:
+            NUM[name] = pm(e["diff"])
     if pj:
         table_accuracy(pj)
         table_shift(pj)
-        table_ablation(pj, pw)
+        table_ablation(pj, pw, ph)
         numbers_events(pj)
     table_units()
     table_neuron()

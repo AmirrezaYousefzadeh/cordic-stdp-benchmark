@@ -1,0 +1,586 @@
+{
+ "module": "cordic_iter_r2_fo8_m9g4",
+ "tag": "v1",
+ "manifest": "rtl/gen2/manifest.json",
+ "manifest_sha256": "2e8f96207ead84c9a27fdfb399a23b17a219f68b79678766e1b16f8032d2b03a",
+ "manifest_set": "final",
+ "rtl_file": "rtl/gen2/cordic_iter_r2_fo8_m9g4.v",
+ "rtl_sha256": "35fd062ce3496c5dae2a3141f6bfc7967bcdb74a0e8c95627e500d18e07bd391",
+ "notes": [],
+ "unit": "cordic_iter",
+ "method": "C1",
+ "form": "iterative",
+ "protocol": "iter",
+ "role": "r2",
+ "fo": 8,
+ "c": 0.0009765625,
+ "params": {
+  "guard": 4,
+  "iters": 9,
+  "const_frac": 16,
+  "W": 12
+ },
+ "setting": "smallest (iterations, guard) with max error <= 1 LSB (model/sizing.py min_cordic)",
+ "NB": 9,
+ "latency_cycles": 10,
+ "versions": {
+  "librelane": "LibreLane v3.0.16",
+  "librelane_path": "/media/hardware_design_tools/librelane-3.0.16",
+  "opensta": "2.7.0",
+  "openroad": "dcf36133a369abc8f3c5e5738cd4d82e4903c0e0",
+  "yosys_librelane": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+  "icarus": "Icarus Verilog version 14.0 (devel) (s20260301-664-g9cfecc9c9-dirty)",
+  "pdk": "open_pdks 8afc8346a57fe1ab7934ba5a6056ea8b43078e71",
+  "python": "Python 3.12.3",
+  "numpy": "1.26.4",
+  "flow_notes_commit_tools_copied_from": "012a62023ae7af4cef248bb05a1a9723c8c05cab",
+  "flow_notes_commit_at_run": "012a62023ae7af4cef248bb05a1a9723c8c05cab",
+  "flow_notes_unchanged_since_copy": true
+ },
+ "flow_notes_commit": "012a62023ae7af4cef248bb05a1a9723c8c05cab",
+ "hardening": {
+  "clock_period_ns": 100,
+  "utilisation_pct": 50,
+  "density_pct": 60,
+  "hold_margin_ns": 0.1,
+  "hold_uncertainty_ns": 0.25,
+  "attempts": [
+   {
+    "utilisation_pct": 50,
+    "density_pct": 60,
+    "tag": "u50",
+    "hold_margin_ns": 0.1,
+    "minutes": 1,
+    "verdict": "pass"
+   }
+  ],
+  "pythonhashseed": "0",
+  "seconds": 78,
+  "librelane_peak_rss_gb": 0.505,
+  "settings": {
+   "CLOCK_PERIOD": 100,
+   "FP_CORE_UTIL": 50,
+   "PL_TARGET_DENSITY_PCT": 60,
+   "PL_RESIZER_HOLD_SLACK_MARGIN": 0.1,
+   "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.05,
+   "PL_RESIZER_SETUP_SLACK_MARGIN": 0.05,
+   "OUTPUT_CAP_LOAD": 33.442,
+   "CLOCK_UNCERTAINTY_CONSTRAINT": 0.25,
+   "CLOCK_TRANSITION_CONSTRAINT": 0.15,
+   "TIME_DERATING_CONSTRAINT": 5,
+   "IO_DELAY_CONSTRAINT": 20,
+   "MAX_TRANSITION_CONSTRAINT": 0.75,
+   "MAX_FANOUT_CONSTRAINT": 10,
+   "MAX_CAPACITANCE_CONSTRAINT": 0.2,
+   "SYNTH_DRIVING_CELL": "sky130_fd_sc_hd__inv_2/Y",
+   "SYNTH_STRATEGY": "AREA 0",
+   "SYNTH_EXCLUDED_CELL_FILE": "/media/amir/CORDIC/flow/tools/sky130_hd_no_synth_drive1.cells",
+   "PNR_EXCLUDED_CELL_FILE": "/media/pdk/sky130_8afc834/sky130A/libs.tech/openlane/sky130_fd_sc_hd/drc_exclude.cells",
+   "EXTRA_EXCLUDED_CELLS": [
+    "sky130_fd_sc_hd__clkdlybuf4s*"
+   ],
+   "DECAP_CELLS": [],
+   "FILL_CELLS": [
+    "sky130_fd_sc_hd__fill_2",
+    "sky130_fd_sc_hd__fill_1"
+   ],
+   "ENDCAP_CELL": "sky130_fd_sc_hd__decap_3",
+   "WELLTAP_CELL": "sky130_fd_sc_hd__tapvpwrvgnd_1",
+   "CTS_ROOT_BUFFER": "sky130_fd_sc_hd__clkbuf_16",
+   "CTS_CLK_BUFFERS": [
+    "sky130_fd_sc_hd__clkbuf_8",
+    "sky130_fd_sc_hd__clkbuf_4",
+    "sky130_fd_sc_hd__clkbuf_2"
+   ],
+   "CTS_APPLY_NDR": "half",
+   "DIODE_ON_PORTS": "none",
+   "DESIGN_REPAIR_BUFFER_INPUT_PORTS": false,
+   "DESIGN_REPAIR_BUFFER_OUTPUT_PORTS": false,
+   "RUN_ANTENNA_REPAIR": false,
+   "DRT_ANTENNA_REPAIR_ITERS": 0,
+   "RUN_HEURISTIC_DIODE_INSERTION": false,
+   "GRT_ALLOW_CONGESTION": true,
+   "RUN_POST_GRT_RESIZER_TIMING": false,
+   "RUN_POST_GRT_DESIGN_REPAIR": true,
+   "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 30,
+   "DESIGN_REPAIR_MAX_SLEW_PCT": 20,
+   "PL_TIMING_DRIVEN": false,
+   "STA_CORNERS": [
+    "nom_tt_025C_1v80",
+    "nom_ss_100C_1v60",
+    "nom_ff_n40C_1v95",
+    "min_tt_025C_1v80",
+    "min_ss_100C_1v60",
+    "min_ff_n40C_1v95",
+    "max_tt_025C_1v80",
+    "max_ss_100C_1v60",
+    "max_ff_n40C_1v95"
+   ],
+   "DEFAULT_CORNER": "nom_tt_025C_1v80",
+   "PNR_SDC_FILE": "/media/amir/CORDIC/flow/sdc/unit.sdc",
+   "SIGNOFF_SDC_FILE": "/media/amir/CORDIC/flow/sdc/unit.sdc",
+   "FP_ASPECT_RATIO": 1,
+   "PDN_VPITCH": 153.6,
+   "PDN_HPITCH": 153.18,
+   "PDN_VOFFSET": 16.32,
+   "PDN_HOFFSET": 16.65,
+   "PDN_MULTILAYER": true,
+   "RT_MAX_LAYER": "met5",
+   "GPL_CELL_PADDING": 0,
+   "DPL_CELL_PADDING": 0
+  },
+  "stamp": "3a5bc2e5e5b6ae75 entry=16fe520cdb7ea851 manifest=2e8f96207ead84c9 util=50 40 30 20 threads=2 seed=0"
+ },
+ "area": {
+  "die_area_um2": 8386.58,
+  "core_area_um2": 5506.53,
+  "cell_area_um2": 3550.9056,
+  "cells": 460,
+  "flip_flops": 32,
+  "flip_flops_declared_in_rtl": 32,
+  "flow_inserted_cells": 90,
+  "clock_buffers": 5,
+  "hold_buffers": 20,
+  "repair_buffers": 65,
+  "cells_resized_by_the_flow": 13,
+  "note": "cell area and count: every standard cell of the routed netlist except fill, tap, decap (endcap) and diode cells; areas from the liberty",
+  "by_class": {
+   "clock_buffers": {
+    "instances": 5,
+    "area_um2": 125.12
+   },
+   "decap_endcap": {
+    "instances": 54,
+    "area_um2": 202.6944
+   },
+   "flip_flops": {
+    "instances": 32,
+    "area_um2": 640.6144
+   },
+   "hold_buffers": {
+    "instances": 20,
+    "area_um2": 200.192
+   },
+   "logic": {
+    "instances": 338,
+    "area_um2": 2277.184
+   },
+   "physical_other": {
+    "instances": 815,
+    "area_um2": 0.0
+   },
+   "repair_buffers": {
+    "instances": 65,
+    "area_um2": 307.7952
+   }
+  },
+  "physical_only": {
+   "decap_endcap": 54,
+   "physical_other": 815
+  },
+  "after_synthesis": {
+   "cells": 370,
+   "flip_flops": 32,
+   "latches": 0,
+   "area_um2": 2837.7216,
+   "escaped_hierarchical_names": 0
+  },
+  "librelane_stdcell_area_um2_with_taps_and_endcaps": 3640.99,
+  "wire_length_um": 7898
+ },
+ "timing": {
+  "signoff_corners": {
+   "nom_tt_025C_1v80": {
+    "setup_ws_ns": 77.15556193943485,
+    "hold_ws_ns": 0.2962347034340951
+   },
+   "min_tt_025C_1v80": {
+    "setup_ws_ns": 77.18993089156356,
+    "hold_ws_ns": 0.29332625217648456
+   },
+   "max_tt_025C_1v80": {
+    "setup_ws_ns": 77.1133557009307,
+    "hold_ws_ns": 0.29919239308284773
+   },
+   "nom_ss_100C_1v60": {
+    "setup_ws_ns": 74.76911889625626,
+    "hold_ws_ns": 0.8644752136355294
+   },
+   "min_ss_100C_1v60": {
+    "setup_ws_ns": 74.82564967631333,
+    "hold_ws_ns": 0.8608330714920953
+   },
+   "max_ss_100C_1v60": {
+    "setup_ws_ns": 74.69529350601078,
+    "hold_ws_ns": 0.8695898445765238
+   },
+   "nom_ff_n40C_1v95": {
+    "setup_ws_ns": 78.06425372791637,
+    "hold_ws_ns": 0.08940009843527719
+   },
+   "min_ff_n40C_1v95": {
+    "setup_ws_ns": 78.08803559328226,
+    "hold_ws_ns": 0.08743272772449018
+   },
+   "max_ff_n40C_1v95": {
+    "setup_ws_ns": 78.03514989745963,
+    "hold_ws_ns": 0.09154993430016134
+   }
+  },
+  "worst_setup_ns": 74.69529350601078,
+  "worst_hold_ns": 0.08743272772449018,
+  "min_period_tt_ns": 6.239544600339286,
+  "fmax_tt_MHz": 160.26810673740889,
+  "min_period_ss_max_ns": 12.58537335170331,
+  "min_period_reg2reg_tt_ns": 6.24,
+  "critical_path_tt": {
+   "from": "_680_",
+   "to": "_695_"
+  },
+  "min_period_definition": "tt_025C_1v80 with nominal parasitics: clock period at which the worst setup slack of this layout is zero when the ports have no external delay (unit's own slowest path, with the sign-off's 0.25 ns clock uncertainty and 5 % derating)"
+ },
+ "energy": {
+  "operating_point": "tt_025C_1v80, clock 100 ns",
+  "M_operations": 2000,
+  "T_cycles": 20000,
+  "cycles_per_op": 10.0,
+  "P_active_uW": {
+   "internal": 54.53719,
+   "switching": 40.620329999999996,
+   "leakage": 0.0016311759999999998,
+   "total": 95.15916
+  },
+  "E_dyn_per_op_pJ": 95.15752,
+  "E_dyn_per_cycle_active_pJ": 9.515752,
+  "P_idle_dyn_uW": 26.541855,
+  "P_idle_uW": {
+   "internal": 21.54376,
+   "switching": 4.998095,
+   "leakage": 0.001543781,
+   "total": 26.543400000000002
+  },
+  "E_idle_dyn_per_cycle_pJ": 2.6541855,
+  "E_dyn_per_op_above_idle_pJ": 68.615665,
+  "P_leak_nW": 1.5437809999999998,
+  "P_leak_active_window_nW": 1.631176,
+  "P_leak_decap_endcaps_nW": 0.17496000000000023,
+  "P_leak_without_decaps_nW": 1.3688209999999998,
+  "E_leak_per_op_pJ": 0.001631176,
+  "combinational_share_of_dynamic_active": 0.6473287660292114,
+  "output_load_fF_of_the_sdc": 33.442,
+  "E_output_load_per_op_pJ": 2.6220119839200002,
+  "output_port_transitions_per_op": 48.398,
+  "by_class_active_uW": {
+   "clock_buffers": {
+    "dynamic": 13.77066,
+    "leakage_nW": 0.061614999999999996,
+    "instances": 5
+   },
+   "decap_endcap": {
+    "dynamic": 0.0,
+    "leakage_nW": 0.17496000000000023,
+    "instances": 54
+   },
+   "flip_flops": {
+    "dynamic": 19.7887599,
+    "leakage_nW": 0.2690694,
+    "instances": 32
+   },
+   "hold_buffers": {
+    "dynamic": 2.6518740000000003,
+    "leakage_nW": 0.0837092,
+    "instances": 20
+   },
+   "logic": {
+    "dynamic": 49.00894553999999,
+    "leakage_nW": 0.8846646500000003,
+    "instances": 338
+   },
+   "physical_other": {
+    "dynamic": 0.0,
+    "leakage_nW": 0.0,
+    "instances": 815
+   },
+   "repair_buffers": {
+    "dynamic": 9.9374252,
+    "leakage_nW": 0.15715249999999997,
+    "instances": 65
+   }
+  },
+  "by_class_idle_dyn_uW": {
+   "clock_buffers": 13.77066,
+   "decap_endcap": 0.0,
+   "flip_flops": 12.771319999999994,
+   "hold_buffers": 0.0,
+   "logic": 0.0,
+   "physical_other": 0.0,
+   "repair_buffers": 0.0
+  },
+  "latency_cycles_measured": {
+   "min": 10,
+   "max": 10,
+   "mean": 10.0
+  }
+ },
+ "stimulus": {
+  "seed": 20261204,
+  "golden_model_call": "model.exp_units.cordic_exp(n, c=0.0009765625, fo=8, const_frac=16, guard=4, iters=9)",
+  "model_sha256": "ac614a3e18e67bb46c66de060a812880637616658fd3f968d60c495aaa5df70c",
+  "model_sha256_of_the_rtl_generation": "ac614a3e18e67bb46c66de060a812880637616658fd3f968d60c495aaa5df70c",
+  "vectors_reproduced_by_the_model": 257,
+  "operands": {
+   "distribution": "flow/operands/r2_wcode_hist.json, codes 0 .. 256",
+   "source": "sum over 10 runs of results/e6_paper/E_float_s*.json (training phase; rule with exponential weight dependence, floating-point units, N = 100, backward Euler, trace time constant 32 steps)",
+   "share_of_all_evaluations": 1.0,
+   "function": "operands_r2",
+   "seed": 20261204,
+   "count": 2024,
+   "window_latency": {
+    "min": 10,
+    "max": 10,
+    "mean": 10.0
+   },
+   "window_mean": 128.389,
+   "window_min": 0,
+   "window_max": 256,
+   "window_distinct": 165
+  }
+ },
+ "checklist": [
+  {
+   "item": "ANNOUNCEMENTS.md read; tool and PDK versions as pinned",
+   "expect": "LibreLane 3.0.16, open_pdks 8afc834, OpenSTA 2.7.0, Icarus s20260301-664; flow_notes unchanged since the tools were copied",
+   "value": "LibreLane v3.0.16; open_pdks 8afc8346a57fe1ab7934ba5a6056ea8b43078e71; OpenSTA 2.7.0; Icarus Verilog version 14.0 (devel) (s20260301-664-g9cfecc9c9-dirty); flow_notes 012a620 (at run: 012a620)",
+   "pass": true
+  },
+  {
+   "item": "the job ran through the job queue with a realistic --mem and a --time",
+   "expect": "yes",
+   "value": "jobq job cordic_hw_v1_001103_l3 (2 threads, 4.0 GB, 2.0833333333333335 h declared)",
+   "pass": true
+  },
+  {
+   "item": "escaped names with . or / in the synthesis netlist",
+   "expect": "0, or renaming planned",
+   "value": "0 (tools/legal_names.py is applied in every case)",
+   "pass": true
+  },
+  {
+   "item": "SDF ERROR / Unable to match ModPath lines in the simulator logs",
+   "expect": "0, and the run fails otherwise",
+   "value": {
+    "verify": 0,
+    "active": 0,
+    "idle": 0
+   },
+   "pass": true
+  },
+  {
+   "item": "spef ... not found in every OpenSTA log (sign-off and power)",
+   "expect": "0",
+   "value": "0 in 13 logs",
+   "pass": true
+  },
+  {
+   "item": "Creating black box in the OpenSTA logs",
+   "expect": "physical cells only (tap, fill, decap, diode)",
+   "value": [
+    "sky130_fd_sc_hd__fill_1",
+    "sky130_fd_sc_hd__fill_2",
+    "sky130_fd_sc_hd__tapvpwrvgnd_1"
+   ],
+   "pass": true
+  },
+  {
+   "item": "every macro liberty read, at the analysed corner",
+   "expect": "yes",
+   "value": "no macros",
+   "pass": true
+  },
+  {
+   "item": "standard-cell leakage in the liberty",
+   "expect": "non-zero",
+   "value": "1.5438 nW",
+   "pass": true
+  },
+  {
+   "item": "decap cells in the fill",
+   "expect": "none, or their leakage reported separately",
+   "value": "DECAP_CELLS []; 54 endcap decap_3 cells, 0.1750 nW of the 1.5438 nW leakage, reported apart",
+   "pass": true
+  },
+  {
+   "item": "cells the flow inserted (hold and port buffers, diodes)",
+   "expect": "counted and stated",
+   "value": "90: 5 clock buffers, 20 hold buffers, 65 other buffers; port buffers off, no diodes; 13 cells resized",
+   "pass": true
+  },
+  {
+   "item": "the synthesis cell list (SYNTH_EXCLUDED_CELL_FILE)",
+   "expect": "tools/sky130_hd_no_synth_drive1.cells (remedy A)",
+   "value": "flow/tools/sky130_hd_no_synth_drive1.cells; EXTRA_EXCLUDED_CELLS ['sky130_fd_sc_hd__clkdlybuf4s*'] (remedy B)",
+   "pass": true
+  },
+  {
+   "item": "derating of the SDC divides by 100.0",
+   "expect": "early 0.95, late 1.05 in the written SDC",
+   "value": "early 0.9500, late 1.0500",
+   "pass": true
+  },
+  {
+   "item": "every SDC exception matched at least one object",
+   "expect": "yes",
+   "value": "the SDC has 0 exceptions",
+   "pass": true
+  },
+  {
+   "item": "latches and flip-flops after synthesis",
+   "expect": "the numbers the RTL declares (32 flip-flops, 0 latches)",
+   "value": "32 flip-flops, 0 latches after synthesis; 32 and 0 in the routed netlist",
+   "pass": true
+  },
+  {
+   "item": "routing DRC errors, power-grid violations",
+   "expect": "0, 0",
+   "value": "0, 0",
+   "pass": true
+  },
+  {
+   "item": "clock gates without a clock input after CTS",
+   "expect": "0",
+   "value": "check_clock_gates: 0 clock gates, 0 without a clock input",
+   "pass": true
+  },
+  {
+   "item": "post-route slew violations at nominal tt",
+   "expect": "no jump against the previous flow (first flow of these units: 0 expected)",
+   "value": "0 at nominal tt (66 at the worst corner; capacitance 0, fan-out 0)",
+   "pass": true
+  },
+  {
+   "item": "setup and hold at the sign-off corners, with every net's parasitics",
+   "expect": "met at all 9 corners (own sign-off)",
+   "value": "worst setup 74.695 ns, worst hold 0.087 ns over 9 corners; LibreLane's own slacks agree within 1 ps",
+   "pass": true
+  },
+  {
+   "item": "unclocked register/latch pins (announcement of 2026-12-01)",
+   "expect": "0",
+   "value": {
+    "tt_025C_1v80": 0,
+    "ss_100C_1v60": 0
+   },
+   "pass": true
+  },
+  {
+   "item": "gate-level outputs against the golden model (and the RTL run of the same sequences)",
+   "expect": "bit-exact over the whole window and over the exhaustive vectors, from two complementary initial states of the flip-flops",
+   "value": {
+    "verify": "514 results, 5507 cycles",
+    "active": "2024 results, 20247 cycles",
+    "idle": "16 results, 1171 cycles",
+    "verify_second_initial_state": "514 results"
+   },
+   "pass": true
+  },
+  {
+   "item": "testbench stimulus",
+   "expect": "non-empty, every operation accounted for",
+   "value": "2000 operations in the active window of 20000 cycles; model reproduces the 257 vectors of the unit's file",
+   "pass": true
+  },
+  {
+   "item": "measured activities lost (check_annotation.py)",
+   "expect": "0, and the run fails otherwise",
+   "value": {
+    "active": 0,
+    "idle": 0
+   },
+   "pass": true
+  },
+  {
+   "item": "pin activities annotated",
+   "expect": "more than 0",
+   "value": {
+    "active": 1551,
+    "idle": 1551
+   },
+   "pass": true
+  },
+  {
+   "item": "clocks in the power script",
+   "expect": "one, propagated, with the simulated period, created before the activities",
+   "value": "tools/power_sta.tcl, period 100.0 ns = the testbench's 100 ns",
+   "pass": true
+  },
+  {
+   "item": "unannotated inputs",
+   "expect": "set_power_activity -input -activity 0 -duty 0",
+   "value": "in tools/power_sta.tcl",
+   "pass": true
+  },
+  {
+   "item": "SRAM22 power",
+   "expect": "from the _pwr.lib liberties",
+   "value": "no macros",
+   "pass": true
+  },
+  {
+   "item": "pin and net activities of the same net",
+   "expect": "consistent (net written last)",
+   "value": {
+    "active": {
+     "pin_constant_net_toggles": 0,
+     "net_constant_pin_toggles": 0
+    },
+    "idle": {
+     "pin_constant_net_toggles": 0,
+     "net_constant_pin_toggles": 0
+    }
+   },
+   "pass": true
+  },
+  {
+   "item": "clock duty used for the root-clock correction",
+   "expect": "the measured one",
+   "value": "measured {'active': 1.0, 'idle': 1.0}: the clock runs in every cycle, so no correction is applied",
+   "pass": true
+  },
+  {
+   "item": "set_clock_sense -stop_propagation in the power script",
+   "expect": "absent",
+   "value": "absent",
+   "pass": true
+  },
+  {
+   "item": "combinational group of the power report",
+   "expect": "a plausible share of the dynamic power; no active logic cells at 0 W",
+   "value": "64.7 % of the active window's dynamic power; 0 active cells at 0 W",
+   "pass": true
+  },
+  {
+   "item": "a reference design hardened and measured twice",
+   "expect": "the same number to the last digit",
+   "value": "not done for this tag (flow/repro.sh)",
+   "pass": null
+  }
+ ],
+ "checklist_failed": [],
+ "checklist_open": [
+  "a reference design hardened and measured twice"
+ ],
+ "all_checks_pass": true,
+ "run": {
+  "job": {
+   "jobq_id": "1796512263466455573_cordic_hw_v1_001103_l3",
+   "threads": 2,
+   "tag": "v1",
+   "jobq_name": "cordic_hw_v1_001103_l3",
+   "mem_gb": 4.0,
+   "time_h": 2.0833333333333335
+  },
+  "harden_seconds": 78,
+  "measure_seconds": 13,
+  "gls_seconds": 10
+ }
+}

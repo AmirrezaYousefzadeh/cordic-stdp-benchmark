@@ -268,3 +268,22 @@ e10 = {"E_float": BASE6 + E6}
 for w in (9, 13):
     e10[f"E_b2ceil_w{w}"] = BASE6 + E6 + ["--shift-k", "5", "--shift-rnd", "ceil", "--pre-fo", str(w)]
 CAMPAIGNS["e10_shiftw"] = e10
+
+# E11 (2026-12-06): the weight-dependence units exactly as they were laid out (role R2 modules of rtl/gen2: the
+# smallest settings of model/sizing.py; E6 had run the default settings in this role), and CORDIC or angle-recoding
+# units in both roles at once. figures/check_units_tested.py verifies that the tables of these runs are bit-identical
+# to the golden models of the hardware modules. E_float is repeated as the paired reference.
+C1R2 = {4: "cordic:guard=2,iters=5", 8: "cordic:guard=4,iters=9"}          # cordic_iter_r2_fo4_m5g2, _fo8_m9g4
+C2R2 = {4: "recode:guard=1,stop_bits=4", 8: "recode:guard=1,stop_bits=8"}  # recode_iter_r2_fo4_g1s4, _fo8_g1s8
+C3R2 = {4: "bitprod:guard=0", 8: "bitprod:guard=1"}                        # bitprod_unrolled_r2_fo4_g0, _fo8_g1
+e11 = {"E_float": BASE6 + E6}
+for fo in (4, 8):
+    e11[f"E_wc1min_fo{fo}"] = BASE6 + E6 + ["--w-unit", C1R2[fo], "--w-fo", str(fo)]
+    e11[f"E_wc2min_fo{fo}"] = BASE6 + E6 + ["--w-unit", C2R2[fo], "--w-fo", str(fo)]
+    e11[f"E_wc3full_fo{fo}"] = BASE6 + E6 + ["--w-unit", C3R2[fo], "--w-fo", str(fo)]
+    e11[f"E_c1min{fo}_wc1min{fo}"] = (BASE6 + E6 + _pre(min_cordic(C_R1, fo), fo)
+                                      + ["--w-unit", C1R2[fo], "--w-fo", str(fo)])
+    e11[f"E_c2min{fo}_wc2min{fo}"] = (BASE6 + E6 + _pre(min_recode(C_R1, fo), fo)
+                                      + ["--w-unit", C2R2[fo], "--w-fo", str(fo)])
+e11["E_lut8_wlut8"] = BASE6 + E6 + _pre("lut", 8) + ["--w-unit", "lut", "--w-fo", "8"]
+CAMPAIGNS["e11_hwunits"] = e11

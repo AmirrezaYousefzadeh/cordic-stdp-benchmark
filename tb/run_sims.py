@@ -172,7 +172,7 @@ def main():
                              summary=summary, lint=("clean (%d)" % lnotes) if lok else "FAIL (%d)" % len(lmsgs),
                              n_vec=ent["n_vec"], n_domain=ent["n_domain"], latency=ent["latency"],
                              max_err=ent["max_err_domain"], protocol=ent["protocol"]))
-            if man.get("set") == "final":
+            if str(man.get("set", "")).startswith("final"):
                 rows[-1].update(latency_text=latency_text(ent), probe_only=ent["probe_only"], tb=tb_of(ent),
                                 notes=ent.get("notes", ""))
                 if ent.get("variable_latency"):       # the latencies the testbench saw: phases A and B together
@@ -203,7 +203,7 @@ def main():
     if args.only:
         print("%d modules, %d failures (subset: no report written)" % (len(rows), fails))
         sys.exit(1 if fails else 0)
-    if man.get("set") == "final":
+    if str(man.get("set", "")).startswith("final"):
         write_report_final(man, rows, mut, versions, fails, args.out, os.path.relpath(args.manifest, ROOT))
     else:
         write_report(man, rows, mut, versions, fails, args.out)

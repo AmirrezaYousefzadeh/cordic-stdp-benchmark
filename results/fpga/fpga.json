@@ -1,0 +1,526 @@
+{
+ "part": "xc7s50csga324-1",
+ "tool": "Vivado 2026.1, synth_design -mode out_of_context",
+ "units": {
+  "lut_r1_fo4_ir": {
+   "role": "r1",
+   "fo": 4,
+   "unit": "lut",
+   "params": {
+    "inreg": true
+   },
+   "manifest": "rtl/gen2r/manifest.json",
+   "logic": {
+    "lut": 11,
+    "ff": 15,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 14,
+    "ff_primitives": 15
+   },
+   "hard": {
+    "lut": 1,
+    "ff": 2,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 2,
+    "ff_primitives": 2
+   }
+  },
+  "lut_r1_fo8_ir": {
+   "role": "r1",
+   "fo": 8,
+   "unit": "lut",
+   "params": {
+    "inreg": true
+   },
+   "manifest": "rtl/gen2r/manifest.json",
+   "logic": {
+    "lut": 26,
+    "ff": 19,
+    "carry": 0,
+    "f7f8": 6,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 28,
+    "ff_primitives": 19
+   },
+   "hard": {
+    "lut": 1,
+    "ff": 2,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 2,
+    "ff_primitives": 2
+   }
+  },
+  "lut_r1_fo12_ir": {
+   "role": "r1",
+   "fo": 12,
+   "unit": "lut",
+   "params": {
+    "inreg": true
+   },
+   "manifest": "rtl/gen2r/manifest.json",
+   "logic": {
+    "lut": 45,
+    "ff": 24,
+    "carry": 0,
+    "f7f8": 13,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 49,
+    "ff_primitives": 24
+   },
+   "hard": {
+    "lut": 1,
+    "ff": 2,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 2,
+    "ff_primitives": 2
+   }
+  },
+  "lut_r2_fo2_ir": {
+   "role": "r2",
+   "fo": 2,
+   "unit": "lut",
+   "params": {
+    "inreg": true
+   },
+   "manifest": "rtl/gen2r/manifest.json",
+   "logic": {
+    "lut": 7,
+    "ff": 13,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 8,
+    "ff_primitives": 13
+   },
+   "hard": {
+    "lut": 1,
+    "ff": 2,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 2,
+    "ff_primitives": 2
+   }
+  },
+  "lut_r2_fo4_ir": {
+   "role": "r2",
+   "fo": 4,
+   "unit": "lut",
+   "params": {
+    "inreg": true
+   },
+   "manifest": "rtl/gen2r/manifest.json",
+   "logic": {
+    "lut": 10,
+    "ff": 15,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 11,
+    "ff_primitives": 15
+   },
+   "hard": {
+    "lut": 1,
+    "ff": 2,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 2,
+    "ff_primitives": 2
+   }
+  },
+  "lut_r2_fo8_ir": {
+   "role": "r2",
+   "fo": 8,
+   "unit": "lut",
+   "params": {
+    "inreg": true
+   },
+   "manifest": "rtl/gen2r/manifest.json",
+   "logic": {
+    "lut": 29,
+    "ff": 19,
+    "carry": 0,
+    "f7f8": 7,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 32,
+    "ff_primitives": 19
+   },
+   "hard": {
+    "lut": 1,
+    "ff": 2,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 2,
+    "ff_primitives": 2
+   }
+  },
+  "lut_r3_fo8_ir": {
+   "role": "r3",
+   "fo": 8,
+   "unit": "lut",
+   "params": {
+    "inreg": true
+   },
+   "manifest": "rtl/gen2r/manifest.json",
+   "logic": {
+    "lut": 98,
+    "ff": 22,
+    "carry": 0,
+    "f7f8": 35,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 107,
+    "ff_primitives": 22
+   },
+   "hard": {
+    "lut": 1,
+    "ff": 2,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 2,
+    "ff_primitives": 2
+   }
+  },
+  "lut_r1_fo4": {
+   "role": "r1",
+   "fo": 4,
+   "unit": "lut",
+   "params": {},
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "lut": 11,
+    "ff": 6,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 13,
+    "ff_primitives": 6
+   },
+   "hard": {
+    "lut": 1,
+    "ff": 1,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 1,
+    "ff_primitives": 1
+   }
+  },
+  "cordic_iter_r1_fo4_m5g2": {
+   "role": "r1",
+   "fo": 4,
+   "unit": "cordic_iter",
+   "params": {
+    "guard": 2,
+    "iters": 5,
+    "const_frac": 16,
+    "W": 6
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "lut": 66,
+    "ff": 23,
+    "carry": 4,
+    "f7f8": 3,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 75,
+    "ff_primitives": 23
+   },
+   "hard": {
+    "lut": 66,
+    "ff": 23,
+    "carry": 4,
+    "f7f8": 3,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 75,
+    "ff_primitives": 23
+   }
+  },
+  "cordic_unrolled_r1_fo4_m5g2": {
+   "role": "r1",
+   "fo": 4,
+   "unit": "cordic_unrolled",
+   "params": {
+    "guard": 2,
+    "iters": 5,
+    "const_frac": 16,
+    "W": 6
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "lut": 95,
+    "ff": 15,
+    "carry": 10,
+    "f7f8": 1,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 111,
+    "ff_primitives": 15
+   },
+   "hard": {
+    "lut": 95,
+    "ff": 15,
+    "carry": 10,
+    "f7f8": 1,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 111,
+    "ff_primitives": 15
+   }
+  },
+  "recode_iter_r1_fo4_g1s4": {
+   "role": "r1",
+   "fo": 4,
+   "unit": "recode_iter",
+   "params": {
+    "guard": 1,
+    "stop_bits": 4,
+    "max_iters": null,
+    "const_frac": 16,
+    "W": 5
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "lut": 120,
+    "ff": 18,
+    "carry": 5,
+    "f7f8": 4,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 139,
+    "ff_primitives": 18
+   },
+   "hard": {
+    "lut": 120,
+    "ff": 18,
+    "carry": 5,
+    "f7f8": 4,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 139,
+    "ff_primitives": 18
+   }
+  },
+  "bitprod_iter_r1_fo4_g0": {
+   "role": "r1",
+   "fo": 4,
+   "unit": "bitprod_iter",
+   "params": {
+    "guard": 0,
+    "csd_terms": null,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 4,
+    "b": 8
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "lut": 35,
+    "ff": 18,
+    "carry": 4,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 46,
+    "ff_primitives": 18
+   },
+   "hard": {
+    "lut": 35,
+    "ff": 18,
+    "carry": 4,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 46,
+    "ff_primitives": 18
+   }
+  },
+  "bitprod_unrolled_r1_fo4_g0": {
+   "role": "r1",
+   "fo": 4,
+   "unit": "bitprod_unrolled",
+   "params": {
+    "guard": 0,
+    "csd_terms": null,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 4,
+    "b": 8
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "lut": 7,
+    "ff": 14,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 8,
+    "ff_primitives": 14
+   },
+   "hard": {
+    "lut": 7,
+    "ff": 14,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 8,
+    "ff_primitives": 14
+   }
+  },
+  "bitprod_unrolled_r1_fo4_g0_csd2": {
+   "role": "r1",
+   "fo": 4,
+   "unit": "bitprod_unrolled",
+   "params": {
+    "guard": 0,
+    "csd_terms": 2,
+    "tail_bits": 0,
+    "const_frac": 16,
+    "W": 4,
+    "b": 8
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "lut": 10,
+    "ff": 14,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 12,
+    "ff_primitives": 14
+   },
+   "hard": {
+    "lut": 10,
+    "ff": 14,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 12,
+    "ff_primitives": 14
+   }
+  },
+  "pow2_r1_fo4_f3g0": {
+   "role": "r1",
+   "fo": 4,
+   "unit": "pow2",
+   "params": {
+    "guard": 0,
+    "frac_bits": 3,
+    "const_frac": 16,
+    "W": 4
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "lut": 64,
+    "ff": 15,
+    "carry": 36,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 92,
+    "ff_primitives": 15
+   },
+   "hard": {
+    "lut": 7,
+    "ff": 7,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 1,
+    "bram18": 0,
+    "lut_primitives": 8,
+    "ff_primitives": 7
+   }
+  },
+  "shiftdecay_r1_fo4_k5g5_ceil": {
+   "role": "r1",
+   "fo": 4,
+   "unit": "shiftdecay",
+   "params": {
+    "k": 5,
+    "guard": 5,
+    "rounding": "ceil",
+    "W": 9
+   },
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "lut": 16,
+    "ff": 15,
+    "carry": 3,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 19,
+    "ff_primitives": 15
+   },
+   "hard": {
+    "lut": 16,
+    "ff": 15,
+    "carry": 3,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 19,
+    "ff_primitives": 15
+   }
+  },
+  "lut_r1_fo8": {
+   "role": "r1",
+   "fo": 8,
+   "unit": "lut",
+   "params": {},
+   "manifest": "rtl/gen2/manifest.json",
+   "logic": {
+    "lut": 26,
+    "ff": 10,
+    "carry": 0,
+    "f7f8": 6,
+    "dsp": 0,
+    "bram18": 0,
+    "lut_primitives": 27,
+    "ff_primitives": 10
+   },
+   "hard": {
+    "lut": 1,
+    "ff": 1,
+    "carry": 0,
+    "f7f8": 0,
+    "dsp": 0,
+    "bram18": 1,
+    "lut_primitives": 1,
+    "ff_primitives": 1
+   }
+  }
+ }
+}

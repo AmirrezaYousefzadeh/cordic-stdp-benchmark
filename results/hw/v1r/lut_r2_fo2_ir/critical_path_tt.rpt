@@ -1,0 +1,37 @@
+Warning: unit_timing.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: _52_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _42_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     0.307    0.307   clock network delay (propagated)
+            0.041    0.000    0.307 ^ _52_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.006    0.040    0.318    0.625 v _52_/Q (sky130_fd_sc_hd__dfxtp_1)
+            0.040    0.000    0.625 v hold7/A (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.007    0.074    0.603    1.228 v hold7/X (sky130_fd_sc_hd__dlygate4sd3_1)
+            0.074    0.000    1.229 v _28_/A1 (sky130_fd_sc_hd__o21ai_1)
+   0.008    0.188    0.214    1.443 ^ _28_/Y (sky130_fd_sc_hd__o21ai_1)
+            0.188    0.000    1.443 ^ _29_/B2 (sky130_fd_sc_hd__o22ai_1)
+   0.002    0.057    0.087    1.530 v _29_/Y (sky130_fd_sc_hd__o22ai_1)
+            0.057    0.000    1.530 v hold5/A (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.002    0.050    0.575    2.105 v hold5/X (sky130_fd_sc_hd__dlygate4sd3_1)
+            0.050    0.000    2.105 v _42_/D (sky130_fd_sc_hd__dfxtp_1)
+                              2.105   data arrival time
+
+                   100.000  100.000   clock clk (rise edge)
+                     0.278  100.278   clock network delay (propagated)
+                    -0.250  100.028   clock uncertainty
+                     0.029  100.057   clock reconvergence pessimism
+                            100.057 ^ _42_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                    -0.114   99.943   library setup time
+                             99.943   data required time
+---------------------------------------------------------------------------
+                             99.943   data required time
+                             -2.105   data arrival time
+---------------------------------------------------------------------------
+                             97.838   slack (MET)
+
+

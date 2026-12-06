@@ -1,0 +1,55 @@
+Warning: unit_timing.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: _828_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _816_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     0.374    0.374   clock network delay (propagated)
+            0.040    0.000    0.374 ^ _828_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.012    0.064    0.341    0.715 v _828_/Q (sky130_fd_sc_hd__dfxtp_1)
+            0.064    0.001    0.715 v fanout57/A (sky130_fd_sc_hd__buf_1)
+   0.010    0.065    0.136    0.851 v fanout57/X (sky130_fd_sc_hd__buf_1)
+            0.065    0.000    0.851 v fanout56/A (sky130_fd_sc_hd__buf_1)
+   0.023    0.135    0.192    1.043 v fanout56/X (sky130_fd_sc_hd__buf_1)
+            0.135    0.001    1.044 v fanout55/A (sky130_fd_sc_hd__buf_1)
+   0.024    0.144    0.231    1.274 v fanout55/X (sky130_fd_sc_hd__buf_1)
+            0.144    0.001    1.275 v fanout54/A (sky130_fd_sc_hd__clkbuf_1)
+   0.031    0.182    0.263    1.538 v fanout54/X (sky130_fd_sc_hd__clkbuf_1)
+            0.182    0.001    1.539 v _471_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.024    0.508    0.486    2.025 ^ _471_/Y (sky130_fd_sc_hd__a21oi_1)
+            0.508    0.001    2.026 ^ fanout9/A (sky130_fd_sc_hd__clkbuf_1)
+   0.048    0.559    0.523    2.549 ^ fanout9/X (sky130_fd_sc_hd__clkbuf_1)
+            0.559    0.003    2.552 ^ _473_/B1 (sky130_fd_sc_hd__o21ai_1)
+   0.008    0.159    0.205    2.757 v _473_/Y (sky130_fd_sc_hd__o21ai_1)
+            0.159    0.000    2.757 v _479_/A1 (sky130_fd_sc_hd__a31oi_1)
+   0.019    0.451    0.415    3.172 ^ _479_/Y (sky130_fd_sc_hd__a31oi_1)
+            0.451    0.001    3.173 ^ _520_/A (sky130_fd_sc_hd__xnor2_1)
+   0.007    0.189    0.209    3.381 ^ _520_/Y (sky130_fd_sc_hd__xnor2_1)
+            0.189    0.000    3.381 ^ _527_/A2 (sky130_fd_sc_hd__o2111ai_1)
+   0.006    0.163    0.160    3.542 v _527_/Y (sky130_fd_sc_hd__o2111ai_1)
+            0.163    0.000    3.542 v _553_/A2 (sky130_fd_sc_hd__a31oi_1)
+   0.008    0.228    0.298    3.840 ^ _553_/Y (sky130_fd_sc_hd__a31oi_1)
+            0.228    0.000    3.840 ^ _607_/A2 (sky130_fd_sc_hd__a221oi_1)
+   0.005    0.130    0.147    3.987 v _607_/Y (sky130_fd_sc_hd__a221oi_1)
+            0.130    0.000    3.988 v _622_/A1 (sky130_fd_sc_hd__o32a_1)
+   0.002    0.049    0.381    4.368 v _622_/X (sky130_fd_sc_hd__o32a_1)
+            0.049    0.000    4.368 v _816_/D (sky130_fd_sc_hd__dfxtp_1)
+                              4.368   data arrival time
+
+                   100.000  100.000   clock clk (rise edge)
+                     0.339  100.339   clock network delay (propagated)
+                    -0.250  100.089   clock uncertainty
+                     0.023  100.111   clock reconvergence pessimism
+                            100.111 ^ _816_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                    -0.113   99.998   library setup time
+                             99.998   data required time
+---------------------------------------------------------------------------
+                             99.998   data required time
+                             -4.368   data arrival time
+---------------------------------------------------------------------------
+                             95.630   slack (MET)
+
+

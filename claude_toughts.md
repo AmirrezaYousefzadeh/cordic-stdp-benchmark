@@ -389,3 +389,35 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
     sections 4 and 5 of this file, which is public.
   - Campaign E6 is complete with 10 seeds, E7 (N = 400) and E8 too.
   - From now on at most two agents run at a time, and I write the survey section myself.
+- **2026-12-06:** the hardware measurement is done and the first full draft of the paper exists (local, not on
+  Overleaf).
+  - **Flow:** the flow agent's pipeline (`flow/`) hardens every unit with one configuration, verifies the routed
+    netlist against the model and measures the energy per operation; I accepted its settings for all units
+    (`planning.md` C11). One lane was blocked by a unit whose routing does not converge at 50 % utilisation
+    (`pow2_r1_fo12_f11g0`); I cancelled that lane and ran its other units separately.
+  - **What the layouts say** (`results/hw/PAPER_TABLE.md`): for the 8-bit inputs of the learning rule the two
+    cheapest exponential units are the table (synthesized into logic, not a memory) and the unrolled product of
+    stored constants: the table at 8 and 12 output bits, the product of constants at 4 bits. Iterative units are
+    not smaller than unrolled ones below 12 bits and spend about a third of their energy in the clock network;
+    angle recoding saves energy against the iterative CORDIC but needs a multiplier.
+  - **A like-for-like correction:** the first table units had only an output register, the unrolled units an
+    input and an output register. At these sizes the 9 extra flip-flops decide the order, so I added tables with an
+    input register (`rtl/gen2r`, tag `v1r`); these are the "Table" rows of the paper. With equal registers the
+    4-bit table is no longer the smallest unit (the unrolled product of constants is 15 % smaller).
+  - **A surprise:** the table of the general exponential with 11 input bits (2048 entries) is still smaller than
+    every CORDIC, with about 500 cells, because the function is smooth and logic minimization compresses it. So I also hardened
+    the 15-bit table (`planning.md` C12): after synthesis it has 3468 cells, three times the area of the iterative
+    CORDIC of that size. The crossover between table and CORDIC lies between 11 and 15 input bits for this function.
+  - **Advisor review before writing** (a second model that reads the whole session) found three things that I
+    fixed: (1) the weight-dependence units of the accuracy campaign had default settings while the laid-out units
+    have the smallest settings, so campaign E11 repeats them with identical units, and
+    `figures/check_units_tested.py` now checks bit-identity for every laid-out unit of up to 8 bits; (2) the
+    shift-decay counts must come from the register widths that were laid out (campaign E10); (3) two sentences
+    about Loihi and SpiNNaker were not backed by a source that I had read, so one was removed and the other reduced
+    to what Michaelis et al. 2022 state.
+  - **Energy of learning** is an estimate (`results/hw/SYSTEM.md`): event counts times unit energies. An
+    event-driven trace with a table and a multiplier needs several times less arithmetic energy than a clock-driven
+    shift-decay trace with gated clocks; with an iterative CORDIC the advantage almost disappears. The units are
+    idle in more than 99 % of the clock cycles, so without clock gating the clock network dominates everything.
+  - **The CORDIC square** (`results/hw/m1/`): larger and more energy than an exact sequential multiplier.
+  - Next: review of version 1 by an independent agent, then version 2.

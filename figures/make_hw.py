@@ -1,6 +1,8 @@
 """Hardware tables, numbers and figures of the paper from the measurement summaries of the sky130 flow
 (results/hw/<tag>/<module>/summary.json, written by flow/). Usage: python -I figures/make_hw.py [tag ...]
-Default tags: v1 (the exponential units of rtl/gen2) and m1 (the squaring units of rtl/gen_mult).
+Default tags: v1 (the exponential units of rtl/gen2), v1r (the tables with an input register of rtl/gen2r: the
+"Table" rows of the paper, with the same register boundary as the other single-cycle units), v1x (the 15-bit table of
+rtl/gen2x, the same RTL file that rtl/gen2 marks probe_only) and m1 (the squaring units of rtl/gen_mult).
 Only units whose checklist passed enter the tables; the others are listed on the terminal and in PAPER_TABLE.md.
 
 Writes paper/tables/hw_{r1,r2,r3,sq,system}.tex, paper/numbers_hw.tex (every number that the text quotes, as
@@ -26,7 +28,8 @@ import matplotlib.pyplot as plt  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAB = os.path.join(ROOT, "paper", "tables")
 FIG = [os.path.join(ROOT, "paper", "figs"), os.path.join(ROOT, "figures", "out")]
-TAGS = sys.argv[1:] or ["v1", "m1"]
+TAGS = sys.argv[1:] or ["v1", "v1r", "v1x", "m1"]
+HIDE = {"tab_or"}                # rows kept out of the paper tables (they are in PAPER_TABLE.md)
 DT_MS = 0.5                     # time step of the learning benchmark
 N_IN = 784
 COL = {"lut": "#555555", "cordic_iter": "#1f77b4", "cordic_unrolled": "#1f77b4", "recode_iter": "#ff7f0e",
@@ -53,7 +56,9 @@ def variant(d):
     """Row of a module inside its role's table: (order, key, LaTeX label, plain label)."""
     u, p = d["unit"], d.get("params") or {}
     if u == "lut":
-        return 0, "tab", "\\Tab", "Table"
+        if p.get("inreg"):                       # input and output register, as every other single-cycle unit
+            return 0, "tab", "\\Tab", "Table"
+        return 0.5, "tab_or", "\\Tab, output register only", "Table, output register only"
     if u == "cordic_iter":
         return 1, "cc_it", "\\Cc, iterative", "Cordic, iterative"
     if u == "cordic_unrolled":
@@ -91,9 +96,14 @@ def val(d):
                 tmin=t["min_period_tt_ns"], util=d["hardening"]["utilisation_pct"])
 
 
+def thin(t):
+    """Thin spaces between groups of three digits, for numbers of five or more digits (IEEE style)."""
+    return t.replace(",", "\\,") if len(t.replace(",", "").split(".")[0]) >= 5 else t.replace(",", "")
+
+
 def fmt(x, nd=1):
     if x >= 1000:
-        return f"{x:,.0f}".replace(",", "\\,")
+        return thin(f"{x:,.0f}")
     return f"{x:.{nd}f}"
 
 
@@ -104,7 +114,7 @@ def sig(x, n=2):
     d = n - 1 - int(math.floor(math.log10(abs(x))))
     r = round(x, d)
     if d <= 0:
-        return f"{r:,.0f}".replace(",", "\\,")
+        return thin(f"{r:,.0f}")
     return f"{r:.{d}f}"
 
 
@@ -145,6 +155,8 @@ def table(mods, roles, fos, name, head, cols=("area", "cyc", "e", "tmin")):
         f.write("Unit & " + " & & ".join([" & ".join(COLS[c][0] for c in cols)] * len(fos)) + "\\\\\n")
         f.write(" & " + " & & ".join([" & ".join(COLS[c][1] for c in cols)] * len(fos)) + "\\\\\n\\midrule\n")
         for k in sorted(rows, key=lambda q: lab[q][0]):
+            if k in HIDE:
+                continue
             cells = []
             for fo in fos:
                 v = rows[k].get(fo)
@@ -196,6 +208,8 @@ def system(mods):
     mulv = {fo: v for fo, (m, v) in mul.get("mul", {}).items()}
     out = {"r1": {}, "sd": {}, "r2": {}, "ev": ev, "t_ex": t_ex}
     for k, byfo in r1.items():
+        if k in HIDE:
+            continue
         for fo, (m, v) in byfo.items():
             if k == "sd":
                 if fo not in ev["sd"]:
@@ -215,6 +229,8 @@ def system(mods):
                     # the same unit when its clock is not gated: one idle cycle energy per clock cycle of the example
                     ungated=(v["eidle"] + mulv[fo]["eidle"]) * t_ex / 100e-9 * 1e-3)
     for k, byfo in r2.items():
+        if k in HIDE:
+            continue
         for fo, (m, v) in byfo.items():
             out["r2"].setdefault(k, {})[fo] = dict(module=m, dyn=ev["n_r2"] * v["e"] * 1e-3, leak=v["leak"] * t_ex,
                                                    total=ev["n_r2"] * v["e"] * 1e-3 + v["leak"] * t_ex)
@@ -275,10 +291,10 @@ def table_system(s):
 
 def numbers_system(s):
     ev = s["ev"]
-    NUM["sys.n_r1"] = f"{ev['n_r1']:.0f}"
-    NUM["sys.n_r2"] = f"{ev['n_r2']:.0f}"
+    NUM["sys.n_r1"] = thin(f"{ev['n_r1']:,.0f}")
+    NUM["sys.n_r2"] = thin(f"{ev['n_r2']:,.0f}")
     for fo, r in s["sd"].items():
-        NUM[f"sys.sd.fo{fo}.n_nz"] = f"{r['n_nz']:.0f}"
+        NUM[f"sys.sd.fo{fo}.n_nz"] = thin(f"{r['n_nz']:,.0f}")
         NUM[f"sys.sd.fo{fo}.nzshare"] = sig(100 * r["n_nz"] / r["n_dense"], 2)
         NUM[f"sys.sd.fo{fo}.w"] = str(r["w"])
     NUM["sys.t_ex"] = f"{s['t_ex']:.2f}"
@@ -358,7 +374,7 @@ def numbers_ratios(mods, s):
             "ar8_ar8": tot("ar_it", 8, "ar_it", 8), "tab8_tab8": tot("tab", 8, "tab", 8)}
     for k, v in cfgs.items():
         if v:
-            NUM[f"sys.cfg.{k}"] = sig(v, 3) if v < 1000 else sig(v / 1000, 2)     # nJ below 1000, else microjoule
+            NUM[f"sys.cfg.{k}"] = sig(v, 3)                                       # nJ
             if cfgs["tab4_tab2"] and k != "tab4_tab2":
                 NUM[f"x.sys.cfg.{k}_vs_tab4_tab2"] = sig(v / cfgs["tab4_tab2"], 2)
     for fo in (4, 8):
@@ -374,13 +390,34 @@ def numbers_ratios(mods, s):
                 ratio(f"x.sys.sd_vs.{k}.fo{fo}", s["sd"][fo]["gated"], s["r1"][k][fo]["total"])
                 ratio(f"x.sys.{k}_vs_tab.fo{fo}", s["r1"][k][fo]["total"],
                       s["r1"].get("tab", {}).get(fo, {}).get("total"))
-    for f_ in (8, 16):
+    for f_ in (8, 16):                                   # every pair of squaring units: x.sq.<a>.f<F>.<q>_vs_<b>
         for k in sq:
-            for q in ("e", "area"):
-                ratio(f"x.sq.{k}.f{f_}.{q}_vs_seq", g(sq, k, f_, q), g(sq, "sq_seq", f_, q))
-                ratio(f"x.sq.{k}.f{f_}.{q}_vs_comb", g(sq, k, f_, q), g(sq, "sq_comb", f_, q))
+            for k2 in sq:
+                if k != k2:
+                    for q in ("e", "area"):
+                        ratio(f"x.sq.{k}.f{f_}.{q}_vs_{k2}", g(sq, k, f_, q), g(sq, k2, f_, q))
+    # the 15-bit table: post-synthesis area as a lower bound while (or if) it has no routed result
+    fs = os.path.join(ROOT, "results", "hw", "extra", "lut_r3_fo12_synthesis.json")
+    if os.path.exists(fs):
+        sy = json.load(open(fs))
+        NUM["lut_r3_fo12.synth_area"] = fmt(sy["area_um2"], 0)
+        NUM["lut_r3_fo12.synth_cells"] = fmt(sy["cells"], 0)
+        for k in r3:
+            ratio(f"x.r3.tab_synth_vs_{k}.fo12", sy["area_um2"], g(r3, k, 12, "area"))
+    for q in ("area", "e"):                              # 15 input bits: unrolled Const against the iterative Cordic
+        ratio(f"x.r3.cp_un.fo12.{q}_vs_cc_it", g(r3, "cp_un", 12, q), g(r3, "cc_it", 12, q))
+        ratio(f"x.r3.cc_it.fo12.{q}_vs_cp_un", g(r3, "cc_it", 12, q), g(r3, "cp_un", 12, q))
+    for role, rows, fo in (("r1", r1, 4), ("r2", r2, 4), ("r3", r3, 8)):
+        for q in ("area", "e"):                          # how far the unrolled Const is below the table, in per cent
+            a, b = g(rows, "cp_un", fo, q), g(rows, "tab", fo, q)
+            if a and b:
+                NUM[f"x.{role}.cp_un.fo{fo}.{q}_below_tab_pct"] = sig(100 * (1 - a / b), 2)
     NUM["x.max_leak"] = str(int(math.ceil(max(val(d)["leak"] for d in mods.values()))))
-    NUM["x.n_units"] = str(len(mods))
+    shares = [100 * r["leak"] / r["total"] for byfo in list(s["r1"].values()) + list(s["r2"].values())
+              for r in byfo.values()]
+    NUM["x.sys.leakshare.max"] = str(int(math.ceil(max(shares)))) if shares else "?"
+    NUM["x.n_units"] = str(sum(1 for d in mods.values() if variant(d)[1] not in HIDE))   # the units of the paper's tables
+    NUM["x.n_units_all"] = str(len(mods))
     # clock share of an iterative unit: idle clock energy of its cycles against its energy per operation
     for m, d in mods.items():
         v = val(d)
@@ -414,6 +451,8 @@ def figure_r1(mods):
     mark = {"tab": "o", "cc_it": "s", "cc_un": "o", "ar_it": "s", "cp_it": "s", "cp_un": "o", "cp_un_sa": "D",
             "bt": "o", "sd": "^"}
     for k in sorted(rows, key=lambda q: lab[q][0]):
+        if k in HIDE:
+            continue
         pts = sorted((fo, v["area"], v["e"]) for fo, (m, v) in rows[k].items())
         ls = "--" if k in ("cc_it", "cp_it", "ar_it") else "-"
         ax.plot([p[1] for p in pts], [p[2] for p in pts], ls, color=UCOL[k], lw=1.0, zorder=2)
@@ -426,7 +465,7 @@ def figure_r1(mods):
     ax.set_xlabel("Cell area (µm²)")
     ax.set_ylabel("Energy per evaluation (pJ)")
     ax.grid(True, which="major", lw=0.3, color="#cccccc")
-    ax.legend(frameon=False, loc="upper left", ncol=1, handlelength=1.6, borderaxespad=0.2, fontsize=6.5)
+    ax.legend(frameon=False, loc="lower right", ncol=1, handlelength=1.6, borderaxespad=0.2, fontsize=6.5)
     save(fig, "hw_r1_energy_area")
 
 

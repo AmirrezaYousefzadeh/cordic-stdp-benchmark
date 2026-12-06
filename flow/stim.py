@@ -20,6 +20,7 @@ Operands of the power window, sampled i.i.d. with a fixed seed (one function per
   r2     the weight code from flow/operands/r2_wcode_hist.json (0 .. 256);
   mul    the trace multiplier's packed operands n = {X, e}: e from a dt drawn as for r1, X uniform in [1, 3) x 2^Fo;
   sq     the squaring units: the recorded neuron stream results/neuron/operands_v_F<Fo>.json, in order (not random);
+         with SQ_SHUFFLE=1 in the environment the same values in random order (a sensitivity run, tag m1s)
   other  (r3, ...) uniform over the whole input bus.
 All units of one role get the same operand stream. Trace units (protocol trace) are driven with trajectories: set,
 then decay step by step until a decay no longer changes the stored value, repeatedly, M decays in total.
@@ -105,9 +106,15 @@ def operands_sq(ent, rng, count):
     d = json.load(open(path))
     if d.get("NB") != ent["NB"]:
         sys.exit("stim.py: %s is for a %s-bit bus, %s has %d bits" % (path, d.get("NB"), ent["name"], ent["NB"]))
-    return np.resize(np.asarray(d["bus"], dtype=np.int64), count), {
-        "distribution": "results/neuron/operands_v_F%d.json, the first %d of its %d consecutive steps%s"
-                        % (ent["fo"], min(count, len(d["bus"])), len(d["bus"]), ", cycled" if count > len(d["bus"]) else ""),
+    stream = np.resize(np.asarray(d["bus"], dtype=np.int64), count)
+    shuffled = os.environ.get("SQ_SHUFFLE") == "1"       # sensitivity run: the same values in random order
+    if shuffled:
+        stream = rng.permutation(stream)
+    return stream, {
+        "distribution": "results/neuron/operands_v_F%d.json, the first %d of its %d consecutive steps%s%s"
+                        % (ent["fo"], min(count, len(d["bus"])), len(d["bus"]),
+                           ", cycled" if count > len(d["bus"]) else "",
+                           "; in random order (SQ_SHUFFLE=1)" if shuffled else ""),
         "source": d.get("source")}
 
 

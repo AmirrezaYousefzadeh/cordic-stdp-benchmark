@@ -26,6 +26,26 @@ delegation (Amir and Edris can overrule any of them):
 | C9 | **Seeds:** 5 per configuration for the first version, 10 for the second | speed first, then the planned 10 |
 | C10 | **Overleaf:** the draft is written in the local clone `paper/` and is not pushed until Amir says so; it is not put in the public repository either | Edris owns the Overleaf project, and the draft has not been read by Amir |
 
+## Update of 2026-12-06: hardware measured, first full draft
+
+Decisions taken by Claude under the delegation of 2026-12-04 (Amir and Edris can overrule any of them):
+
+| # | decision | reason |
+|---|---|---|
+| C11 | **Flow settings: one configuration for every unit**, including `RUN_POST_GRT_DESIGN_REPAIR` with a slew margin of 30 % (`flow/README.md`, decision 5). A unit that fails a checklist row at 50 % utilisation is hardened again at the next step of the ladder (40, 30, 20 %); `lut_r3_fo8` needed 40 % for one net 2 % over the slew limit | like-for-like: no per-unit tuning other than the ladder that every unit has |
+| C12 | **The 15-bit table (`lut_r3_fo12`) is hardened as an extra unit** (tag `v1x`, manifest `rtl/gen2x`, the same RTL file that `rtl/gen2` marks `probe_only`); until it is routed, the paper quotes its post-synthesis area as a lower bound (`results/hw/extra/lut_r3_fo12_synthesis.json`) | the claim "a CORDIC is smaller only for a wide input" needs a measured table at that width |
+| C13 | **E10:** the shift-decay trace at the register widths of the laid-out units (9 and 13 fraction bits), for the decay-step counts of the energy estimate | the estimate must use the counts of the unit that was measured |
+| C14 | **E11:** the weight-dependence units exactly as laid out (smallest settings; E6 had the default settings in this role), and CORDIC or angle recoding in both roles. `figures/check_units_tested.py` checks that every laid-out unit of up to 8 bits has an accuracy run with a bit-identical table (`results/hw/TESTED.md`) | the accuracy numbers and the hardware numbers must belong to the same unit |
+| C15 | **Energy of learning = estimate:** event counts of the testbed times the measured energy per operation (plus leakage for the duration of an example); memories and control are excluded and the paper says so (`results/hw/SYSTEM.md`) | C7: units only |
+| C17 | **The "Table" rows of the paper are tables with an input and an output register** (`rtl/gen2r`, tag `v1r`), the same register boundary as the unrolled units. The first table units (`rtl/gen2`, output register only) stay in `results/hw/PAPER_TABLE.md` but not in the paper's tables | at 4 bits the 9 flip-flops of an input register are a third of the unit; without the same boundary the comparison is not like for like. With it, the unrolled product of constants is smaller than the table at 4 bits |
+| C18 | **FPGA resources:** every unit is also synthesized with Vivado on a 7-series part (`fpga/`, `results/fpga/`), once with logic only and once with the tool's defaults (DSP blocks, block RAM) | all surveyed learning works but one are FPGA designs; the standard-cell results do not transfer number by number |
+| C16 | **Unverified statements removed:** the sentence on SpiNNaker's lookup tables (the source could not be read) and the claim that Loihi needs no exponential unit; the Loihi sentence now states only what Michaelis et al. 2022 describe | every statement about a named work must be checked against its source |
+
+State: the units are laid out and measured (`results/hw/PAPER_TABLE.md` lists every unit with its checklist
+result), the campaigns E6 to E11 are defined and run from frozen code copies, and the paper draft is in `paper/`
+(local branch `draft-local`, not pushed to Overleaf). Next: review of version 1 by an independent agent, then
+version 2.
+
 ## Progress (2026-11-13, afternoon)
 
 | phase | state |

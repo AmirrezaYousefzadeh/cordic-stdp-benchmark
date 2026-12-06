@@ -1,0 +1,19 @@
+git commit 80881c876110d3c6836e0f8d58abeefe6fcacb4c
+uncommitted diff of model/ and testbed/ below (912 chars)
+diff --git a/testbed/campaigns.py b/testbed/campaigns.py
+index bfe9b6b..e583c62 100644
+--- a/testbed/campaigns.py
++++ b/testbed/campaigns.py
+@@ -259,3 +259,12 @@ for tau in ("8", "12", "14", "16", "18", "20", "24", "32"):
+     e9[f"E_tau{tau}"] = b + E6
+     e9[f"P_tau{tau}"] = b + P6
+ CAMPAIGNS["e9_tau"] = e9
++
++# E10 (2026-12-06): the shift-decay trace at the register widths of the hardware units that were laid out
++# (shiftdecay_r1_fo4_k5g5_ceil: 9 fraction bits; shiftdecay_r1_fo8_k5g5_ceil: 13), rounded up. Gives their accuracy
++# and the number of decay steps on non-zero traces for the energy estimate of the paper. E_float is repeated as the
++# paired reference (it must reproduce the E_float runs of E6 exactly).
++e10 = {"E_float": BASE6 + E6}
++for w in (9, 13):
++    e10[f"E_b2ceil_w{w}"] = BASE6 + E6 + ["--shift-k", "5", "--shift-rnd", "ceil", "--pre-fo", str(w)]
++CAMPAIGNS["e10_shiftw"] = e10

@@ -1,0 +1,19 @@
+{
+ "config": "/media/amir/CORDIC/flow/runs/v1/shiftdecay_r1_fo8_k5g5_ceil/harden/config.yaml",
+ "accepted_utilisation_pct": 50,
+ "accepted_hold_margin_ns": 0.1,
+ "accepted_tag": "u50",
+ "attempts": [
+  {
+   "utilisation_pct": 50,
+   "density_pct": 60,
+   "tag": "u50",
+   "hold_margin_ns": 0.1,
+   "minutes": 0,
+   "verdict": "pass"
+  }
+ ],
+ "librelane": "/media/hardware_design_tools/librelane-3.0.16",
+ "pdk": "open_pdks 8afc8346a57fe1ab7934ba5a6056ea8b43078e71",
+ "pythonhashseed": "0"
+}

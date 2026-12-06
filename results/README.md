@@ -1,7 +1,47 @@
-# Results so far (2026-11-13, updated in the afternoon with E4 and E5)
+# Results
 
-For Amir and Edris. Plan: `planning.md`. Reasoning and log: `claude_toughts.md`. Every number below comes from a
-script in this repository (private GitHub `AmirrezaYousefzadeh/cordic-stdp-benchmark`) and can be rerun.
+For Amir and Edris. Plan and decisions: `planning.md`. Reasoning and log: `claude_toughts.md`. Every number comes
+from a script in this repository and can be rerun.
+
+## State of 2026-12-06: the final campaigns and the hardware measurement
+
+The tables, figures and numbers of the paper are generated from the files below by `figures/make_tables.py`,
+`figures/make_hw.py` and `figures/make_figures.py`; no number is typed by hand.
+
+| what | where |
+|---|---|
+| The 21 works read in full (one record per work, with page references), the database search and its log, the verified bibliography | `survey/` |
+| Unit-level numbers printed in the papers, recomputed | `repro/REPRO.md` |
+| Settings, maximum error and bias of every unit (bit-accurate models) | `units/UNITS.md` |
+| Learning accuracy, N = 100, 10 seeds, paired with the floating-point reference: 94 configurations | `e6_paper/PAIRED.md` |
+| The same for N = 400 (3 seeds); the leak-free counter trace of Wu et al. at more learning rates; the trace time constant; the shift-decay trace at the register widths of the laid-out units; the weight-dependence units exactly as laid out and CORDIC in both roles | `e7_n400/`, `e8_wu/`, `e9_tau/`, `e10_shiftw/`, `e11_hwunits/` (each with `PAIRED.md`) |
+| RTL of the units, verified bit-exact against the models | `rtl2/VERIFY.md` (exponential units, trace multiplier), `rtl_mult/VERIFY.md` (squaring units) |
+| Post-layout area, timing and energy per operation in sky130 (LibreLane 3.0.16), one folder and one `summary.json` per unit with its 31 checklist rows | `hw/v1/` (exponential units and trace multiplier), `hw/v1x/` (the 15-bit table), `hw/m1/` (squaring units); the paper's table as one file: `hw/PAPER_TABLE.md` |
+| Which accuracy run used exactly the unit that was laid out | `hw/TESTED.md` |
+| Energy of the learning rule per training example, estimated from event counts and unit energies | `hw/SYSTEM.md` |
+| The Izhikevich neuron with the CORDIC square against exact squares | `neuron/RESULTS.md` |
+
+What the final results say, in short (the numbers are in the files above):
+
+- **The learning rule needs about 4 output bits** in the trace unit, and the sign of a unit's mean error matters
+  more than its maximum error: a unit that reads too high lengthens the time constant, and the accuracy falls
+  quickly above the nominal time constant (`e9_tau`).
+- **The weight-dependence exponential needs 2 bits** (one comparison) or can be left out at a cost below one point.
+- **For the 8-bit inputs of the learning rule, the two cheapest exponential units are a table synthesized into
+  logic and the unrolled product of stored constants** (the unit of Heidarpur 2019 and Bahrami 2024): the table is
+  the smallest and lowest-energy unit at 8 and 12 output bits, the product of constants at 4 bits (all single-cycle
+  units compared with the same input and output registers). The conventional and the angle-recoding CORDIC need
+  more area and at least twice the energy. With a 15-bit input the table is the largest unit and the iterative
+  CORDIC the smallest.
+- **An event-driven trace with a table and a multiplier spends several times less arithmetic energy per training
+  example than a clock-driven shift-decay trace**; with an iterative CORDIC the advantage almost disappears.
+- **The CORDIC square of the Izhikevich neuron is a shift-and-add multiplier with digits ±1**; an exact sequential
+  multiplier is smaller and uses less energy.
+
+The sections below are the screening results of November 2026 (3 seeds, forward Euler, time constant 20 ms, unit
+constant 1/40). They are kept as a record; the final campaigns above supersede them.
+
+## November 2026 screening
 
 **Caveat:** these are **screening results with 3 seeds** at N = 100 excitatory neurons. Differences under about
 1.5 pp are within the seed spread. The final figures will use 10 seeds (planning.md D4).

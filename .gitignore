@@ -21,3 +21,9 @@ references/
 
 # local paper build products (the paper itself is the Overleaf clone in paper/)
 paper_build/
+
+# reviews of the unpublished paper draft (local only)
+review/
+
+# tool logs of the FPGA runs
+results/fpga/vivado.log
