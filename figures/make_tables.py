@@ -28,6 +28,11 @@ def cell(e, bonf):
 
 
 N_TESTS = [0]     # number of paired comparisons over all campaigns of the paper (set in main)
+FAMILY = {}       # Bonferroni family per table: name -> list of configuration keys (set in main)
+
+
+def bonf_of(name):
+    return 0.05 / max(len(FAMILY.get(name, [])), 1)
 
 
 def pm(x):
@@ -36,11 +41,19 @@ def pm(x):
     return "0.0" if t in ("+0.0", "-0.0") else t.replace("-", "$-$").replace("+", "$+$")
 
 
+def accuracy_keys(pj):
+    keys = []
+    for key in ("lut", "c1min", "c1def", "c2min", "c3full", "c3t2", "c3t3", "b4min"):
+        keys += [f"E_{key}_fo{fo}" for fo in (2, 3, 4, 6, 8)] + [f"P_{key}_fo{fo}" for fo in (3, 4, 6)]
+    for bias in ("+0.25", "-0.25"):
+        keys += [f"E_lutbias{bias}_fo3", f"E_lutbias{bias}_fo4", f"P_lutbias{bias}_fo3"]
+    return [k for k in keys if k in pj and "diff" in pj[k]]
+
+
 def table_accuracy(pj):
     """Accuracy difference to floating point for every trace unit and precision, both rules."""
-    n_tests = N_TESTS[0]
-    bonf = 0.05 / max(n_tests, 1)
-    NUM["ntests"] = str(n_tests)
+    bonf = bonf_of("accuracy")
+    NUM["ntests"] = str(len(FAMILY["accuracy"]))
     rows = [("lut", "\\Tab"), ("c1min", "\\Cc, smallest"), ("c1def", "\\Cc, default"), ("c2min", "\\Ar"),
             ("c3full", "\\Cp, full constants"), ("c3t2", "\\Cp, 2-term constants"),
             ("c3t3", "\\Cp, 3-term constants"), ("b4min", "\\Bt")]
@@ -72,8 +85,7 @@ def table_accuracy(pj):
 
 
 def table_shift(pj):
-    n_tests = N_TESTS[0]
-    bonf = 0.05 / max(n_tests, 1)
+    bonf = bonf_of("shift")
     with open(os.path.join(TAB, "shift.tex"), "w") as f:
         f.write("\\begin{tabular}{@{}l rrrr c r@{}}\n\\toprule\n"
                 " & \\multicolumn{4}{c}{Rule \\eqref{eq:expw}, fraction bits} & & Rule \\eqref{eq:power}\\\\\n"
@@ -87,8 +99,7 @@ def table_shift(pj):
 
 def table_ablation(pj, pw, ph=None):
     """ph: campaign E11 (the weight-dependence units exactly as laid out, and pairs of units)."""
-    n_tests = N_TESTS[0]
-    bonf = 0.05 / max(n_tests, 1)
+    bonf = bonf_of("ablation")
     ph = ph or {}
 
     def line(lab, key, src=None):
@@ -198,7 +209,7 @@ def table_neuron():
     pats = ["RS", "IB", "CH", "FS", "LTS"]
 
     def ms(v):
-        return "0" if abs(v) < 1e-9 else (("$+$" if v > 0 else "$-$") + f"{abs(v):.2f}".rstrip("0").rstrip("."))
+        return "0" if abs(v) < 1e-9 else (("$+$" if v > 0 else "$-$") + f"{abs(v):.3f}")
 
     with open(os.path.join(TAB, "neuron.tex"), "w") as f:
         f.write("\\begin{tabular}{@{}l rrrrr@{}}\n\\toprule\nSquare & RS & IB & CH & FS & LTS\\\\\n\\midrule\n")
@@ -234,6 +245,89 @@ def numbers_events(pj):
         NUM["evDecayDense"] = thin(784 * s["events_per_example"]["steps"])
 
 
+def noninferiority(pj, ps, p12):
+    """Units of role R1 at 4 output bits with rule (7), seeds of E6 (or E10) and E12 pooled, paired with the pooled
+    floating-point reference. One-sided 95 % lower bound of the mean difference against the margin of -0.5 points."""
+    import numpy as np
+    from scipy import stats
+    if not p12 or "E_float" not in p12:
+        return
+    def seeds(src, k):
+        e = src.get(k)
+        return dict(zip(e["seeds"], e["acc"])) if e else {}
+    ref = {**seeds(pj, "E_float"), **seeds(p12, "E_float")}
+    rows = [("E_lut_fo4", "\\Tab", pj, "\\Tab{}"), ("E_c1min_fo4", "\\Cc, smallest", pj, "the smallest \\Cc{}"),
+            ("E_c1def_fo4", "\\Cc, default", pj, "the default \\Cc{}"), ("E_c2min_fo4", "\\Ar", pj, "\\Ar{}"),
+            ("E_c3full_fo4", "\\Cp", pj, "\\Cp{}"), ("E_b4min_fo4", "\\Bt", pj, "\\Bt{}"),
+            ("E_b2ceil_w9", "\\Sd, $9$ fraction bits", ps, "\\Sd{}")]
+    passed, failed, ns = [], [], []
+    with open(os.path.join(TAB, "noninf.tex"), "w") as f:
+        f.write("\\begin{tabular}{@{}l r r c r@{}}\n\\toprule\n"
+                "Trace unit & $n$ & Diff. & $95$\\,\\% interval & Bound\\\\\n\\midrule\n")
+        for k, lab, src, txt in rows:
+            acc = {**seeds(src, k), **seeds(p12, k)}
+            common = sorted(set(acc) & set(ref))
+            d = np.array([acc[i] - ref[i] for i in common])
+            n = len(d)
+            if n < 2:
+                continue
+            se = d.std(ddof=1) / np.sqrt(n)
+            m = d.mean()
+            lo, hi = m - stats.t.ppf(0.975, n - 1) * se, m + stats.t.ppf(0.975, n - 1) * se
+            lb = m - stats.t.ppf(0.95, n - 1) * se
+            ns.append(n)
+            (passed if lb > -0.5 else failed).append(txt)
+            f.write(f"{lab} & {n} & {pm(m)} & [{pm(lo)}, {pm(hi)}] & {pm(lb)}"
+                    + ("" if lb > -0.5 else "$^\\ast$") + "\\\\\n")
+        f.write("\\bottomrule\n\\end{tabular}\n")
+    NUM["nseedsfour"] = str(min(ns)) if ns else "?"
+    def join(xs):
+        return "none" if not xs else xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
+    NUM["noninfPass"] = join(passed)
+    NUM["noninfFail"] = join(failed)
+    NUM["noninfNpass"] = str(len(passed))
+    NUM["noninfNfail"] = str(len(failed))
+    NUM["noninfNtot"] = str(len(passed) + len(failed))
+
+
+def detectable(pj):
+    """Smallest loss that the Bonferroni test of the accuracy table can detect with 10 seeds (median SD of the paired
+    differences), and the correlation of the paired accuracies."""
+    import numpy as np
+    from scipy import stats
+    ref = {r: np.array(pj[f"{r}_float"]["acc"]) for r in ("E", "P")}
+    sds, cors = [], []
+    for k in FAMILY["accuracy"]:
+        a = np.array(pj[k]["acc"])
+        r = ref["P" if k.startswith("P_") else "E"]
+        if len(a) == len(r) and abs(pj[k]["diff"]) < 3:
+            sds.append(np.std(a - r, ddof=1))
+            cors.append(np.corrcoef(a, r)[0, 1])
+    m = len(FAMILY["accuracy"])
+    t = stats.t.ppf(1 - 0.05 / m / 2, 9)
+    NUM["sdpaired"] = f"{np.median(sds):.1f}"
+    NUM["detect"] = f"{t * np.median(sds) / np.sqrt(10):.1f}"
+    NUM["paircorr"] = f"{np.median(cors):+.2f}".replace("-", "$-$").replace("+", "$+$")
+
+
+def n400(p4):
+    import numpy as np
+    keys = [k for k in p4 if "diff" in p4[k] and k.startswith("E_")]
+    if not keys:
+        return
+    d = [p4[k]["diff"] for k in keys]
+    hw = [(p4[k]["ci"][1] - p4[k]["ci"][0]) / 2 for k in keys]
+    NUM["bigdiffmin"], NUM["bigdiffmax"] = pm(min(d)), pm(max(d))
+    NUM["bigcihalf"] = f"{max(hw):.1f}"
+
+
+def lossmax4(pj):
+    """Largest loss of a unit of the accuracy table from 4 output bits on (both rules), excluding the biased tables."""
+    ls = [pj[k]["diff"] for k in FAMILY["accuracy"] if "bias" not in k
+          and int(k.rsplit("fo", 1)[1]) >= 4]
+    NUM["lossmaxfour"] = f"{-min(ls):.1f}"
+
+
 def write_numbers():
     with open(os.path.join(ROOT, "paper", "numbers.tex"), "w") as f:
         f.write("% generated by figures/make_tables.py; do not edit\n")
@@ -255,13 +349,22 @@ def main():
         NUM["refEbig"] = f"{p4['E_float']['mean']:.1f}"
         NUM["refPbig"] = f"{p4['P_float']['mean']:.1f}"
         NUM["nseedsbig"] = str(p4["E_float"]["n"])
-    ps, ph = paired("e10_shiftw"), paired("e11_hwunits")
+        n400(p4)
+    ps, ph, p12 = paired("e10_shiftw"), paired("e11_hwunits"), paired("e12_fo4seeds")
     N_TESTS[0] = sum(1 for src in (pj, ps, ph) for e in src.values() if "diff" in e)
+    FAMILY["accuracy"] = accuracy_keys(pj)
+    FAMILY["shift"] = [k for k in pj if k.startswith(("E_b2", "P_b2")) and "wlut" not in k and "diff" in pj[k]]
+    abl = ["E_rect", "E_pow2sub_fo8", "E_pow2stair_fo8", "E_b4lin_fo8", "E_wlut_fo2", "E_wlut_fo4", "E_wlut_fo8",
+           "E_wpow2sub_fo8", "E_beta0", "E_lut4_wlut2", "E_b2ceil_w8_wlut2", "E_lut4_beta0"]
+    FAMILY["ablation"] = [k for k in abl if k in pj] + [k for k in ph if k != "E_float" and "diff" in ph[k]]
     for w, name in ((9, "shiftWa"), (13, "shiftWb")):      # the register widths of the laid-out shift-decay units
         e = ps.get(f"E_b2ceil_w{w}")
         if e:
             NUM[name] = pm(e["diff"])
     if pj:
+        detectable(pj)
+        lossmax4(pj)
+        noninferiority(pj, ps, p12)
         table_accuracy(pj)
         table_shift(pj)
         table_ablation(pj, pw, ph)

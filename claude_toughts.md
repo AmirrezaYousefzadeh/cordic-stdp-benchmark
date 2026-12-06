@@ -378,7 +378,9 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
     of the constants e^(±atanh 2^-i); so C2 and C3 are the same kind of unit with different constant sets.
   - **Wu's Table I** (average iterations of the fast CORDIC): our greedy recoding needs 2.3 / 2.9 / 5.6 / 8.1 steps
     at 6 / 8 / 16 / 24 bits with the nearest-angle rule and 2.9 / 3.9 / 7.9 / 12.0 without overshoot; Wu reports
-    2.27 / 4.18 / 7.88 / 10.48. The selection rule is not given in the paper.
+    2.27 / 4.18 / 7.88 / 10.48. (Corrected 2026-12-06: the paper does state the rule, the closest micro-rotation
+    angle, p. 5; its selection circuit is in its ref. [21], which we did not consult. The closest-angle rule matches
+    at 6 bits only.)
   - **Campaign E6** (96 configurations, final settings) is running.
   - The session scratchpad was cleared by the system since November, so the recovery bundle of the old git history
     (before the public rewrite) no longer exists.
@@ -417,7 +419,9 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
     to what Michaelis et al. 2022 state.
   - **Energy of learning** is an estimate (`results/hw/SYSTEM.md`): event counts times unit energies. An
     event-driven trace with a table and a multiplier needs several times less arithmetic energy than a clock-driven
-    shift-decay trace with gated clocks; with an iterative CORDIC the advantage almost disappears. The units are
+    shift-decay trace with gated clocks; with an iterative CORDIC the advantage almost disappears (corrected after the
+    review: under other register sizings and clock accountings the ratio is 0.46 to 2.1, so neither design is
+    clearly cheaper with an iterative CORDIC). The units are
     idle in more than 99 % of the clock cycles, so without clock gating the clock network dominates everything.
   - **The CORDIC square** (`results/hw/m1/`): larger than an exact sequential multiplier in every case and more
     energy in three of four cases (not for n = 8 in the 24-bit word, where the CORDIC square needs 16 cycles and
@@ -432,3 +436,19 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
   - **Squaring units with shuffled operands:** the single-cycle multiplier needs 31 % more energy when the neuron's
     membrane potentials arrive in random order; the iterative units do not change. The CORDIC square still needs
     about 5 times the energy of the single-cycle multiplier.
+- **2026-12-06 (morning): review of version 1 and work on version 2.**
+  - The reviewer agent's verdict: major revision, with 13 major and 29 minor issues. The most serious: statements
+    about named works that the records contradict (above all the two angle-recoding papers: Wu 2021 does state its
+    selection rule, the closest angle; the loop counter is in their rotation step, not in the scale correction), a
+    survey count that mixed versions of the same work, statistics that could not support "4 bits suffice", and
+    hardware comparisons whose margins were inside the flow overhead.
+  - I checked the angle-recoding statements on the PDFs myself (Wu p. 5, Wang p. 6) before changing anything, and
+    corrected the paper, `specs/exp_units_batch2.md` and this file.
+  - Extra runs for version 2: the close-call units at 45 and 35 % utilization (the area changes by at most 2.7 %, the
+    energy by at most 4.8 %, no ranking changes); base-2 units for the wide input (a range-reduced table; the
+    iterative CORDIC is still the smallest at 15 input bits); a 10-bit shift-decay unit for a fairer clock-driven
+    estimate; 30 more seeds for the 4-bit trace units (E12); the weight-dependence units exactly as laid out (E11).
+  - Pairing by seed brings no correlation between a unit and the reference (median about 0), so the paired test is
+    effectively unpaired; a loss of about 1.5 points is the smallest that 10 seeds detect with the Bonferroni
+    correction of the accuracy table. The margin of 0.5 points, set in November, is now tested with a one-sided bound
+    on 40 seeds.

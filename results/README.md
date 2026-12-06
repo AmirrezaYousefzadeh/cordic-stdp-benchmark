@@ -14,9 +14,9 @@ The tables, figures and numbers of the paper are generated from the files below 
 | Unit-level numbers printed in the papers, recomputed | `repro/REPRO.md` |
 | Settings, maximum error and bias of every unit (bit-accurate models) | `units/UNITS.md` |
 | Learning accuracy, N = 100, 10 seeds, paired with the floating-point reference: 94 configurations | `e6_paper/PAIRED.md` |
-| The same for N = 400 (3 seeds); the leak-free counter trace of Wu et al. at more learning rates; the trace time constant; the shift-decay trace at the register widths of the laid-out units; the weight-dependence units exactly as laid out and CORDIC in both roles | `e7_n400/`, `e8_wu/`, `e9_tau/`, `e10_shiftw/`, `e11_hwunits/` (each with `PAIRED.md`) |
+| The same for N = 400 (3 seeds); the leak-free counter trace of Wu et al. at more learning rates; the trace time constant; the shift-decay trace at the register widths of the laid-out units; the weight-dependence units exactly as laid out and CORDIC in both roles; 30 more seeds for every trace unit at 4 output bits | `e7_n400/`, `e8_wu/`, `e9_tau/`, `e10_shiftw/`, `e11_hwunits/`, `e12_fo4seeds/` (each with `PAIRED.md`) |
 | RTL of the units, verified bit-exact against the models | `rtl2/VERIFY.md` (exponential units, trace multiplier), `rtl_mult/VERIFY.md` (squaring units) |
-| Post-layout area, timing and energy per operation in sky130 (LibreLane 3.0.16), one folder and one `summary.json` per unit with its 31 checklist rows | `hw/v1/` (exponential units and trace multiplier), `hw/v1x/` (the 15-bit table), `hw/m1/` (squaring units); the paper's table as one file: `hw/PAPER_TABLE.md` |
+| Post-layout area, timing and energy per operation in sky130 (LibreLane 3.0.16), one folder and one `summary.json` per unit with its 31 checklist rows | `hw/v1/` (exponential units and trace multiplier), `hw/v1r/` (tables with an input register: the "Table" rows of the paper), `hw/v1b/` (base-2 units of the wide-input role, a 10-bit shift-decay unit), `hw/v1x/` (the 15-bit table), `hw/m1/` (squaring units), `hw/u45`, `hw/u35`, `hw/ru45`, `hw/ru35` (close-call units at 45 and 35 % utilization), `hw/extra/` (post-synthesis areas of units that did not finish routing); the paper's table as one file: `hw/PAPER_TABLE.md` |
 | Which accuracy run used exactly the unit that was laid out | `hw/TESTED.md` |
 | Energy of the learning rule per training example, estimated from event counts and unit energies | `hw/SYSTEM.md` |
 | FPGA resources of every unit (Vivado 2026.1, 7-series part, after synthesis), each netlist checked by simulation against the unit's vectors | `fpga/FPGA.md`, `fpga/VERIFY.md` |
@@ -25,18 +25,24 @@ The tables, figures and numbers of the paper are generated from the files below 
 
 What the final results say, in short (the numbers are in the files above):
 
-- **The learning rule needs about 4 output bits** in the trace unit, and the sign of a unit's mean error matters
-  more than its maximum error: a unit that reads too high lengthens the time constant, and the accuracy falls
-  quickly above the nominal time constant (`e9_tau`).
+- **The learning rule needs little precision.** From 4 output bits on, no trace unit lost accuracy significantly
+  (with 10 seeds and a Bonferroni correction over the accuracy table, a loss of about 1.5 points is detectable).
+  With 40 seeds at 4 bits (`e12_fo4seeds`), the one-sided 95 % bound shows which units stay within the margin of
+  0.5 points set before the experiments; the paper's non-inferiority table lists them.
+- **At 3 output bits, the sign of a unit's mean error matters more than its maximum error**: a unit that reads too
+  high lengthens the time constant, and the accuracy falls quickly above the nominal time constant (`e9_tau`).
 - **The weight-dependence exponential needs 2 bits** (one comparison) or can be left out at a cost below one point.
-- **For the 8-bit inputs of the learning rule, the two cheapest exponential units are a table synthesized into
-  logic and the unrolled product of stored constants** (the unit of Heidarpur 2019 and Bahrami 2024): the table is
-  the smallest and lowest-energy unit at 8 and 12 output bits, the product of constants at 4 bits (all single-cycle
-  units compared with the same input and output registers). The conventional and the angle-recoding CORDIC need
-  more area and at least twice the energy. With a 15-bit input the table is the largest unit and the iterative
-  CORDIC the smallest.
-- **An event-driven trace with a table and a multiplier spends several times less arithmetic energy per training
-  example than a clock-driven shift-decay trace**; with an iterative CORDIC the advantage almost disappears.
+- **For the 8- and 9-bit inputs of the learning rule, the two cheapest exponential units are a table synthesized
+  into logic and the unrolled product of stored constants** (the kind of unit of Heidarpur 2019 and Bahrami 2024;
+  only Bahrami's is unrolled): the table is the smallest and lowest-energy unit at 8 and 12 output bits, the
+  product of constants at 4 bits (all single-cycle units compared with the same input and output registers; the
+  rankings hold over layouts at 50, 45 and 35 % utilization). The conventional and the angle-recoding CORDIC need
+  more area and about 2 times the energy or more. With a 15-bit input the iterative CORDIC is the smallest unit,
+  also against a range-reduced table (compared after synthesis). The FPGA resource counts give the same order.
+- **Energy of learning (estimate):** with a table, an event-driven trace spends 3.7 to 12 times less arithmetic
+  energy per training example than a clock-driven shift-decay trace, over 9 combinations of register sizing and
+  clock accounting; with an iterative CORDIC the ratio is 0.46 to 2.1, so neither design is clearly cheaper. Memory
+  accesses, not included, favour the event-driven trace.
 - **The CORDIC square of the Izhikevich neuron is a shift-and-add multiplier with digits ±1**; an exact sequential
   multiplier is smaller in every case and uses less energy in three of the four cases (it needs 3 to 9 more clock
   cycles); a single-cycle multiplier uses 3 to 7 times less energy on 2 to 3 times the area.

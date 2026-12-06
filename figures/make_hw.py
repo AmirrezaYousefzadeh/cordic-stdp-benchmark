@@ -28,7 +28,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAB = os.path.join(ROOT, "paper", "tables")
 FIG = [os.path.join(ROOT, "paper", "figs"), os.path.join(ROOT, "figures", "out")]
-TAGS = sys.argv[1:] or ["v1", "v1r", "v1x", "m1"]
+TAGS = sys.argv[1:] or ["v1", "v1r", "v1x", "v1b", "m1"]
 HIDE = {"tab_or"}                # rows kept out of the paper tables (they are in PAPER_TABLE.md)
 DT_MS = 0.5                     # time step of the learning benchmark
 N_IN = 784
@@ -91,9 +91,14 @@ def variant(d):
 
 def val(d):
     e, a, t = d["energy"], d["area"], d["timing"]
+    clk_uw = e.get("by_class_active_uW", {}).get("clock_buffers", {}).get("dynamic", 0.0)
+    e_clk = clk_uw * 1e-6 * e["T_cycles"] * 100e-9 / e["M_operations"] * 1e12      # pJ per operation
     return dict(area=a["cell_area_um2"], cells=a["cells"], ff=a["flip_flops"], cyc=e["cycles_per_op"],
                 e=e["E_dyn_per_op_pJ"], eidle=e["E_idle_dyn_per_cycle_pJ"], leak=e["P_leak_nW"],
-                tmin=t["min_period_tt_ns"], util=d["hardening"]["utilisation_pct"])
+                tmin=t["min_period_tt_ns"], util=d["hardening"]["utilisation_pct"],
+                e_noclk=e["E_dyn_per_op_pJ"] - e_clk, e_above=e["E_dyn_per_op_above_idle_pJ"],
+                area_logic=a.get("by_class", {}).get("logic", {}).get("area_um2"),
+                area_synth=a.get("after_synthesis", {}).get("area_um2"))
 
 
 def thin(t):
@@ -187,6 +192,9 @@ def events():
     ev = pj["E_float"]["events_per_example"]
     out = dict(n_r1=ev["pre_eval_live"] + ev["post_read_live"], n_r2=ev["w_eval"], steps=ev["steps"],
                n_pre=ev["pre_eval"], n_post=ev["post_learn"], sd={})
+    e6w6 = pj.get("E_b2ceil_w6", {}).get("events_per_example")
+    if e6w6:
+        out["sd6"] = dict(n_nz=e6w6["decay_nz"], steps=e6w6["steps"], w=6, source="results/e6_paper (E_b2ceil_w6)")
     f10 = os.path.join(ROOT, "results", "e10_shiftw", "paired.json")
     p10 = json.load(open(f10)) if os.path.exists(f10) else {}
     for fo, w in SD_WIDTH.items():
@@ -235,6 +243,27 @@ def system(mods):
             out["r2"].setdefault(k, {})[fo] = dict(module=m, dyn=ev["n_r2"] * v["e"] * 1e-3, leak=v["leak"] * t_ex,
                                                    total=ev["n_r2"] * v["e"] * 1e-3 + v["leak"] * t_ex)
     out["lab1"], out["lab2"] = lab1, lab2
+    # robustness of the comparison event-driven (unit + multiplier) against clock-driven (Shift), Fo = 4:
+    # three accountings of the dynamic energy x three sizings of the Shift register (fraction bits, count, unit)
+    sdu = {}                                             # shift-decay units by register width W
+    for m, d in mods.items():
+        if d["unit"] == "shiftdecay" and d.get("all_checks_pass"):
+            sdu[d["params"]["W"]] = (m, val(d))
+    var = {}
+    acc = {"total": "e", "noclk": "e_noclk", "above": "e_above"}
+    sizings = [("w9_u9", ev["sd"].get(4), 9), ("w6_u10", ev.get("sd6"), 10), ("w9_u13", ev["sd"].get(4), 13)]
+    for an, q in acc.items():
+        for sn, cnt, wu in sizings:
+            if cnt is None or wu not in sdu:
+                continue
+            sh = cnt["n_nz"] * sdu[wu][1][q] * 1e-3
+            for k in ("tab", "cc_it", "cc_un", "ar_it", "cp_un"):
+                v = r1.get(k, {}).get(4)
+                if v and 4 in mulv:
+                    evd = ev["n_r1"] * (v[1][q] + mulv[4][q]) * 1e-3
+                    var[(an, sn, k)] = sh / evd
+    out["var"] = var
+    out["sdu"] = {w: (m, v["e"]) for w, (m, v) in sdu.items()}
     return out
 
 
@@ -311,6 +340,53 @@ def numbers_system(s):
     for k, byfo in s["r2"].items():
         for fo, r in byfo.items():
             NUM[f"sys.r2.{k}.fo{fo}"] = sig(r["total"], 3)
+
+
+def numbers_variants(s):
+    var = s.get("var", {})
+    for k in ("tab", "cc_it", "cc_un", "ar_it", "cp_un"):
+        vals = [v for (an, sn, kk), v in var.items() if kk == k]
+        if vals:
+            NUM[f"x.sys.var.{k}.min"] = sig(min(vals), 2)
+            NUM[f"x.sys.var.{k}.max"] = sig(max(vals), 2)
+        for an in ("total", "noclk", "above"):
+            for sn in ("w9_u9", "w6_u10", "w9_u13"):
+                if (an, sn, k) in var:
+                    NUM[f"x.sys.var.{k}.{an}.{sn}"] = sig(var[(an, sn, k)], 2)
+    for w, (m, e) in s.get("sdu", {}).items():
+        NUM[f"sd.w{w}.e"] = sig(e, 3)
+    if "sd6" in s["ev"]:
+        NUM["sys.sd6.n_nz"] = thin(f"{s['ev']['sd6']['n_nz']:,.0f}")
+    # memory accesses per example (reads and writes of traces and time stamps), for the text
+    ev = s["ev"]
+    NUM["sys.mem.event"] = thin(f"{2 * ev['n_pre'] + N_IN * ev['n_post']:,.0f}")
+    if 4 in s["sd"]:
+        NUM["sys.mem.clock"] = thin(f"{2 * s['sd'][4]['n_nz']:,.0f}")
+        NUM["x.sys.mem.clock_vs_event"] = sig(2 * s["sd"][4]["n_nz"] / (2 * ev["n_pre"] + N_IN * ev["n_post"]), 2)
+
+
+def numbers_spread():
+    """Spread of area and energy over the layouts at 50 (or the accepted rung), 45 and 35 % utilization."""
+    by = {}
+    for f in glob.glob(os.path.join(ROOT, "results", "hw", "*", "*", "summary.json")):
+        d = json.load(open(f))
+        if d.get("tag") in ("v1", "v1r", "u45", "u35", "ru45", "ru35") and d.get("all_checks_pass"):
+            by.setdefault(d["module"], []).append(val(d))
+    da, de, n = [], [], 0
+    for m, vs in by.items():
+        if len(vs) < 2:
+            continue
+        n += 1
+        a = [v["area"] for v in vs]
+        e = [v["e"] for v in vs]
+        da.append(100 * (max(a) - min(a)) / min(a))
+        de.append(100 * (max(e) - min(e)) / min(e))
+        NUM[f"spread.{m}.e.min"], NUM[f"spread.{m}.e.max"] = sig(min(e), 3), sig(max(e), 3)
+        NUM[f"spread.{m}.area.min"], NUM[f"spread.{m}.area.max"] = fmt(min(a), 0), fmt(max(a), 0)
+    if n:
+        NUM["spread.n_units"] = str(n)
+        NUM["spread.area.max_pct"] = sig(max(da), 2)
+        NUM["spread.e.max_pct"] = sig(max(de), 2)
 
 
 def ratio(name, a, b, n=2):
@@ -396,6 +472,25 @@ def numbers_ratios(mods, s):
                 if k != k2:
                     for q in ("e", "area"):
                         ratio(f"x.sq.{k}.f{f_}.{q}_vs_{k2}", g(sq, k, f_, q), g(sq, k2, f_, q))
+    for m in ("lut_r1_fo4_ir", "bitprod_unrolled_r1_fo4_g0", "lut_r2_fo4_ir", "bitprod_unrolled_r2_fo4_g0",
+              "lut_r3_fo8_ir", "bitprod_unrolled_r3_fo8_g1_tail4"):
+        if m in mods:
+            v = val(mods[m])
+            NUM[f"{m}.area_logic"] = fmt(v["area_logic"], 0)
+            NUM[f"{m}.logic_pct"] = sig(100 * v["area_logic"] / v["area"], 2)
+            NUM[f"{m}.e_above"] = sig(v["e_above"], 3)
+    # units that did not finish routing: their post-synthesis area (results/hw/extra/<module>_synthesis.json)
+    for fx in glob.glob(os.path.join(ROOT, "results", "hw", "extra", "*_synthesis.json")):
+        sx = json.load(open(fx))
+        NUM[f"{sx['module']}.synth_area"] = fmt(sx["area_um2"], 0)
+        NUM[f"{sx['module']}.synth_cells"] = fmt(sx["cells"], 0)
+    fb = os.path.join(ROOT, "results", "hw", "extra", "pow2_r3_fo12_f11g0_synthesis.json")
+    if os.path.exists(fb) and g(r3, "cc_it", 12, "area_synth"):
+        sb = json.load(open(fb))
+        ratio("x.r3.bt_synth_vs_cc_it.fo12.synth", sb["area_um2"], g(r3, "cc_it", 12, "area_synth"))
+        fl = os.path.join(ROOT, "results", "hw", "extra", "lut_r3_fo12_synthesis.json")
+        if os.path.exists(fl):
+            ratio("x.r3.tab_synth_vs_bt_synth.fo12", json.load(open(fl))["area_um2"], sb["area_um2"])
     # the 15-bit table: post-synthesis area as a lower bound while (or if) it has no routed result
     fs = os.path.join(ROOT, "results", "hw", "extra", "lut_r3_fo12_synthesis.json")
     if os.path.exists(fs):
@@ -404,9 +499,26 @@ def numbers_ratios(mods, s):
         NUM["lut_r3_fo12.synth_cells"] = fmt(sy["cells"], 0)
         for k in r3:
             ratio(f"x.r3.tab_synth_vs_{k}.fo12", sy["area_um2"], g(r3, k, 12, "area"))
+            ratio(f"x.r3.tab_synth_vs_{k}.fo12.synth", sy["area_um2"], g(r3, k, 12, "area_synth"))
+            if g(r3, k, 12, "area_synth"):
+                NUM[f"r3.{k}.fo12.area_synth"] = fmt(g(r3, k, 12, "area_synth"), 0)
     for q in ("area", "e"):                              # 15 input bits: unrolled Const against the iterative Cordic
         ratio(f"x.r3.cp_un.fo12.{q}_vs_cc_it", g(r3, "cp_un", 12, q), g(r3, "cc_it", 12, q))
         ratio(f"x.r3.cc_it.fo12.{q}_vs_cp_un", g(r3, "cc_it", 12, q), g(r3, "cp_un", 12, q))
+    for q in ("area", "e"):                              # table against the better of the two conventional CORDICs
+        vals = []
+        for fo in (4, 8, 12):
+            c = [x for x in (g(r1, "cc_it", fo, q), g(r1, "cc_un", fo, q)) if x is not None]
+            t = g(r1, "tab", fo, q)
+            if c and t:
+                vals.append(min(c) / t)
+        if vals:
+            NUM[f"x.r1.ccbest.{q}_vs_tab.min"] = sig(min(vals), 2)
+            NUM[f"x.r1.ccbest.{q}_vs_tab.max"] = sig(max(vals), 2)
+    for q in ("area", "e"):                              # Recode against the iterative Cordic at 4 bits, in per cent
+        a, b = g(r1, "ar_it", 4, q), g(r1, "cc_it", 4, q)
+        if a and b:
+            NUM[f"x.r1.ar_it.fo4.{q}_below_cc_it_pct"] = sig(100 * (1 - a / b), 2)
     for role, rows, fo in (("r1", r1, 4), ("r2", r2, 4), ("r3", r3, 8)):
         for q in ("area", "e"):                          # how far the unrolled Const is below the table, in per cent
             a, b = g(rows, "cp_un", fo, q), g(rows, "tab", fo, q)
@@ -478,7 +590,7 @@ def figure_r1(mods):
     rows, lab = by_role(mods, "r1")
     if not rows:
         return
-    fig, ax = plt.subplots(figsize=(3.45, 3.0))
+    fig, ax = plt.subplots(figsize=(3.45, 2.6))
     mark = {"tab": "o", "cc_it": "s", "cc_un": "o", "ar_it": "s", "cp_it": "s", "cp_un": "o", "cp_un_sa": "D",
             "bt": "o", "sd": "^"}
     for k in sorted(rows, key=lambda q: lab[q][0]):
@@ -496,15 +608,16 @@ def figure_r1(mods):
     ax.set_xlabel("Cell area (µm²)")
     ax.set_ylabel("Energy per evaluation (pJ)")
     ax.grid(True, which="major", lw=0.3, color="#cccccc")
-    ax.legend(frameon=False, loc="lower right", ncol=1, handlelength=1.6, borderaxespad=0.2, fontsize=6.5)
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.45, -0.2), ncol=3, handlelength=1.6,
+              columnspacing=0.8, fontsize=6.3)
     save(fig, "hw_r1_energy_area")
 
 
 NAME = {"tab": "Table", "cc_it": "Cordic, iterative", "cc_un": "Cordic, unrolled", "ar_it": "Recode",
         "cp_it": "Const, iterative", "cp_un": "Const, unrolled", "cp_un_sa": "Const, shift-and-add",
         "bt": "Base2", "sd": "Shift"}
-UCOL = {"tab": "#555555", "cc_it": "#1f77b4", "cc_un": "#1f77b4", "ar_it": "#ff7f0e", "cp_it": "#2ca02c",
-        "cp_un": "#2ca02c", "cp_un_sa": "#2ca02c", "bt": "#8c564b", "sd": "#9467bd"}
+UCOL = {"tab": "#555555", "cc_it": "#1f4e9c", "cc_un": "#6baed6", "ar_it": "#ff7f0e", "cp_it": "#1b7a3a",
+        "cp_un": "#74c476", "cp_un_sa": "#bcbd22", "bt": "#8c564b", "sd": "#9467bd"}
 
 
 def figure_system(s):
@@ -517,13 +630,12 @@ def figure_system(s):
     bot = []
     for k in s["r2"]:
         for f_ in sorted(s["r2"][k]):
-            if f_ <= 4:
-                bot.append((f"{NAME[k]}, {f_} bits", s["r2"][k][f_]["total"], UCOL[k]))
+            bot.append((f"{NAME[k]}, {f_} bits", s["r2"][k][f_]["total"], UCOL[k]))
     if not top or not bot:
         return
     top.sort(key=lambda b: b[1])
     bot.sort(key=lambda b: b[1])
-    fig, axs = plt.subplots(2, 1, figsize=(3.45, 3.6), sharex=True,
+    fig, axs = plt.subplots(2, 1, figsize=(3.45, 4.3), sharex=True,
                             gridspec_kw={"height_ratios": [len(top), len(bot)], "hspace": 0.28})
     hi = max(b[1] for b in top + bot)
     for ax, bars, title in ((axs[0], top, "Trace (role R1), 4 output bits"),
@@ -534,7 +646,7 @@ def figure_system(s):
         ax.set_yticklabels([b[0] for b in bars])
         ax.set_xscale("log")
         for yy, b in zip(y, bars):
-            ax.text(b[1] * 1.1, yy, sig(b[1], 2).replace("\\,", " "), va="center", fontsize=6.5)
+            ax.text(b[1] * 1.1, yy, sig(b[1], 3).replace("\\,", " "), va="center", fontsize=6.3)
         ax.set_title(title, fontsize=7.5, loc="left", pad=3)
         ax.set_xlim(8, hi * 4)
         ax.tick_params(axis="y", length=0)
@@ -554,6 +666,8 @@ def main():
     s = system(mods)
     table_system(s)
     numbers_system(s)
+    numbers_variants(s)
+    numbers_spread()
     numbers_ratios(mods, s)
     write_numbers()
     figure_r1(mods)

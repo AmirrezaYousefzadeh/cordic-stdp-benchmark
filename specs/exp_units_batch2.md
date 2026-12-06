@@ -45,10 +45,17 @@ number of steps therefore depends on the input.
   (1 ± 2^−i) = e^(±atanh 2^−i)·√(1 − 2^−2i). We merge them into one constant.
 - The papers compute cosh and sinh on two datapaths and add them. With x = y the two datapaths are equal, so we keep
   one (as in C1).
-- Wu's Algorithm 2 applies the scale factor of the last index only, and uses the loop counter where the selected
-  index is meant. We apply the correct factor in every step.
-- The papers do not define how the index is selected. We use the nearest power of two, which needs a leading-one
-  detector and one more bit.
+- Wu's Algorithm 2 scales x and y by `ListScale[AngleIndex]` in every step, but uses the loop counter i in the
+  micro-rotation (the shift 2^−i and `ListAngle[i]`) where the selected index is meant. Wang 2026's Algorithm 2 also
+  updates z with `ListAngle[i]`, and its result keeps only the scale factor of the last step. We use the selected
+  index in the micro-rotation and apply its factor in every step. (Corrected 2026-12-06 after the review of the paper
+  draft: an earlier version of this paragraph attributed Wang's last-factor-only scaling to Wu and placed the loop
+  counter in the scale correction.)
+- Wu states the selection rule: "selecting the closest micro-rotation angle to the target angle" (p. 5). The
+  selection circuit, the angle set and the scale table come from its ref. [21] (C. Wang, J. Luo, J. Zhou,
+  Microelectronics Journal 76, 2018), which we did not consult. Wang 2026 only says "the most appropriate angle".
+  We use the nearest power of two, which approximates the closest angle with a leading-one detector and one more
+  bit.
 
 ## C3 `bitprod_exp(n, c, fo, guard=3, csd_terms=None, tail_bits=0, const_frac=16)`
 

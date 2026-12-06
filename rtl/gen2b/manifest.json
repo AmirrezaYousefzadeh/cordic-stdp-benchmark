@@ -1,0 +1,153 @@
+{
+ "set": "final-extra2",
+ "model_sha256": "ac614a3e18e67bb46c66de060a812880637616658fd3f968d60c495aaa5df70c",
+ "sizing_sha256": "0a32eae21c8fa6fbc7be6f2eef749e0fe13bb089babf74ba14d648f223639fdb",
+ "trace_mul_sha256": "31e1e34a34945eb1e391d83996620148e22bd8adf240a13916c0ff53e9890849",
+ "csd_form": "terms",
+ "modules": [
+  {
+   "name": "pow2_r3_fo8_f7g0",
+   "unit": "pow2",
+   "method": "B4",
+   "form": "unrolled",
+   "protocol": "pipe",
+   "role": "r3",
+   "c": 0.00390625,
+   "fo": 8,
+   "params": {
+    "guard": 0,
+    "frac_bits": 7,
+    "const_frac": 16,
+    "W": 8
+   },
+   "setting": "frac_bits = 7, guard = 0",
+   "setting_short": "F = 7, g = 0",
+   "NB": 11,
+   "latency": 2,
+   "regs": {
+    "v_r": 1,
+    "n_r": 11,
+    "out_valid": 1,
+    "y": 9
+   },
+   "n_domain": 2048,
+   "widths": {
+    "U": 11,
+    "prod": 27,
+    "T": 9,
+    "q": 4
+   },
+   "notes": "table 128 x 9 bit; q <= 11; clamp not needed",
+   "vec": "tb/vec2b/pow2_r3_fo8_f7g0.hex",
+   "n_vec": 2048,
+   "flops": 22,
+   "YB": 9,
+   "probe_only": false,
+   "model_module": "model.exp_units",
+   "model_fn": "pow2_exp",
+   "model_kwargs": {
+    "guard": 0,
+    "frac_bits": 7,
+    "const_frac": 16,
+    "mode": "table"
+   },
+   "model_call": "y = model.exp_units.pow2_exp(n, c, fo, **model_kwargs)",
+   "max_err_domain": 1,
+   "file": "rtl/gen2b/pow2_r3_fo8_f7g0.v"
+  },
+  {
+   "name": "pow2_r3_fo12_f11g0",
+   "unit": "pow2",
+   "method": "B4",
+   "form": "unrolled",
+   "protocol": "pipe",
+   "role": "r3",
+   "c": 0.000244140625,
+   "fo": 12,
+   "params": {
+    "guard": 0,
+    "frac_bits": 11,
+    "const_frac": 16,
+    "W": 12
+   },
+   "setting": "frac_bits = 11, guard = 0",
+   "setting_short": "F = 11, g = 0",
+   "NB": 15,
+   "latency": 2,
+   "regs": {
+    "v_r": 1,
+    "n_r": 15,
+    "out_valid": 1,
+    "y": 13
+   },
+   "n_domain": 32768,
+   "widths": {
+    "U": 15,
+    "prod": 31,
+    "T": 13,
+    "q": 4
+   },
+   "notes": "table 2048 x 13 bit; q <= 11; clamp not needed",
+   "vec": "tb/vec2b/pow2_r3_fo12_f11g0.hex",
+   "n_vec": 32768,
+   "flops": 30,
+   "YB": 13,
+   "probe_only": false,
+   "model_module": "model.exp_units",
+   "model_fn": "pow2_exp",
+   "model_kwargs": {
+    "guard": 0,
+    "frac_bits": 11,
+    "const_frac": 16,
+    "mode": "table"
+   },
+   "model_call": "y = model.exp_units.pow2_exp(n, c, fo, **model_kwargs)",
+   "max_err_domain": 1,
+   "file": "rtl/gen2b/pow2_r3_fo12_f11g0.v"
+  },
+  {
+   "name": "shiftdecay_r1_fo5_k5g5_ceil",
+   "unit": "shiftdecay",
+   "method": "B2",
+   "form": "trace update",
+   "protocol": "trace",
+   "role": "r1",
+   "c": 0.0317486983145803,
+   "fo": 5,
+   "params": {
+    "k": 5,
+    "guard": 5,
+    "rounding": "ceil",
+    "W": 10
+   },
+   "setting": "k = 5, guard = 5, ceil",
+   "setting_short": "k = 5, g = 5, ceil",
+   "NB": 0,
+   "W": 10,
+   "latency": 1,
+   "regs": {
+    "y_new": 11,
+    "y_out": 6
+   },
+   "n_domain": 154,
+   "stuck": 128,
+   "S": 153,
+   "notes": "trajectory t = 0 .. 153 (spec-like domain 0 .. 153; fixed point from t = 128) plus 306 random set/decay/hold cycles",
+   "vec": "tb/vec2b/shiftdecay_r1_fo5_k5g5_ceil.hex",
+   "n_vec": 460,
+   "flops": 17,
+   "YB": 6,
+   "probe_only": false,
+   "model_module": "model.exp_units",
+   "model_fn": "shift_decay_step",
+   "model_kwargs": {
+    "k": 5,
+    "rounding": "ceil"
+   },
+   "model_call": "y_new = set ? 2^W : decay ? shift_decay_step(y_old, k, rounding) : y_old; y_out = (y_old + 2^(guard-1)) >> guard; W = fo + guard (the manifest's W)",
+   "max_err_domain": 1,
+   "file": "rtl/gen2b/shiftdecay_r1_fo5_k5g5_ceil.v"
+  }
+ ],
+ "warnings": []
+}

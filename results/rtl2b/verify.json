@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-06 04:45",
+ "tools": {
+  "icarus": "Icarus Verilog version 14.0 (devel) (s20260301-664-g9cfecc9c9-dirty)",
+  "verilator": "Verilator 5.053 devel rev v5.052-567-g0041d207c (mod)"
+ },
+ "model_sha256": "ac614a3e18e67bb46c66de060a812880637616658fd3f968d60c495aaa5df70c",
+ "manifest": "rtl/gen2b/manifest.json",
+ "modules": [
+  {
+   "name": "pow2_r3_fo8_f7g0",
+   "method": "B4",
+   "form": "unrolled",
+   "role": "r3",
+   "fo": 8,
+   "params": "F=7, g=0, W=8",
+   "setting": "F = 7, g = 0",
+   "sim": "pass",
+   "summary": "PASS vectors=2048 results_checked=4096 latency=2 cycles=5109",
+   "lint": "clean (3)",
+   "n_vec": 2048,
+   "n_domain": 2048,
+   "latency": 2,
+   "max_err": 1,
+   "protocol": "pipe",
+   "latency_text": "2",
+   "probe_only": false,
+   "tb": "tb_pipe",
+   "notes": "table 128 x 9 bit; q <= 11; clamp not needed"
+  },
+  {
+   "name": "pow2_r3_fo12_f11g0",
+   "method": "B4",
+   "form": "unrolled",
+   "role": "r3",
+   "fo": 12,
+   "params": "F=11, g=0, W=12",
+   "setting": "F = 11, g = 0",
+   "sim": "pass",
+   "summary": "PASS vectors=32768 results_checked=65536 latency=2 cycles=81879",
+   "lint": "clean (3)",
+   "n_vec": 32768,
+   "n_domain": 32768,
+   "latency": 2,
+   "max_err": 1,
+   "protocol": "pipe",
+   "latency_text": "2",
+   "probe_only": false,
+   "tb": "tb_pipe",
+   "notes": "table 2048 x 13 bit; q <= 11; clamp not needed"
+  },
+  {
+   "name": "shiftdecay_r1_fo5_k5g5_ceil",
+   "method": "B2",
+   "form": "trace update",
+   "role": "r1",
+   "fo": 5,
+   "params": "k=5, g=5, W=10, ceil",
+   "setting": "k = 5, g = 5, ceil",
+   "sim": "pass",
+   "summary": "PASS vectors=460 results_checked=460 latency=1 cycles=460",
+   "lint": "clean (2)",
+   "n_vec": 460,
+   "n_domain": 154,
+   "latency": 1,
+   "max_err": 1,
+   "protocol": "trace",
+   "latency_text": "1",
+   "probe_only": false,
+   "tb": "tb_trace",
+   "notes": "trajectory t = 0 .. 153 (spec-like domain 0 .. 153; fixed point from t = 128) plus 306 random set/decay/hold cycles"
+  }
+ ],
+ "self_test": [
+  {
+   "tb": "tb_pipe",
+   "module": "pow2_r3_fo8_f7g0",
+   "caught": true,
+   "summary": "FAIL errors=2 results_checked=4096 (expected 4096)"
+  },
+  {
+   "tb": "tb_trace",
+   "module": "shiftdecay_r1_fo5_k5g5_ceil",
+   "caught": true,
+   "summary": "FAIL errors=1 results_checked=460 (expected 460)"
+  }
+ ],
+ "failures": 0
+}

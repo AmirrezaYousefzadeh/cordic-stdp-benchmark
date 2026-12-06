@@ -1,5 +1,5 @@
 {
- "part": null,
+ "part": "xc7s50csga324-1",
  "tool": "Vivado 2026.1, synth_design -mode out_of_context",
  "units": {
   "lut_r1_fo4_ir": {

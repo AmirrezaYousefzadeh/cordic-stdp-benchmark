@@ -10,6 +10,7 @@ Per unit and mode ("logic": no DSP block, no block RAM; "hard": Vivado's default
   carry  CARRY4 cells;  f7f8: MUXF7 + MUXF8 cells;  dsp: DSP48E1 cells;  bram: RAMB18E1 + 2 x RAMB36E1 (in 18 kb units)
 The module list and the role, precision and kind of every unit come from the hardware manifests.
 """
+import glob
 import json
 import os
 import re
@@ -43,10 +44,11 @@ def main():
     ver = json.load(open(fv))["results"] if os.path.exists(fv) else {}
     res, missing = {}, []
     part = None
-    log = os.path.join(OUT, "vivado.log")
-    if os.path.exists(log):
-        m = re.search(r"Command: synth_design .*? -part (\S+)", open(log, errors="replace").read())
-        part = m.group(1) if m else None
+    for fr in sorted(glob.glob(os.path.join(OUT, "*.util.rpt"))):
+        m = re.search(r"\|\s*Device\s*:\s*(\S+)", open(fr, errors="replace").read())
+        if m:
+            part = m.group(1)
+            break
     for man in MANIFESTS:
         for e in json.load(open(os.path.join(ROOT, man)))["modules"]:
             r = dict(role=e["role"], fo=e["fo"], unit=e["unit"], params=e.get("params") or {}, manifest=man)

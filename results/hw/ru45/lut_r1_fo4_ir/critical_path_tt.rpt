@@ -1,0 +1,41 @@
+Warning: unit_timing.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: _128_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _120_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     0.319    0.319   clock network delay (propagated)
+            0.045    0.000    0.319 ^ _128_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.002    0.023    0.301    0.620 v _128_/Q (sky130_fd_sc_hd__dfxtp_1)
+            0.023    0.000    0.620 v hold5/A (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.004    0.058    0.575    1.195 v hold5/X (sky130_fd_sc_hd__dlygate4sd3_1)
+            0.058    0.000    1.195 v _084_/A_N (sky130_fd_sc_hd__nand2b_1)
+   0.010    0.088    0.194    1.389 v _084_/Y (sky130_fd_sc_hd__nand2b_1)
+            0.088    0.000    1.389 v _096_/B (sky130_fd_sc_hd__nor2_1)
+   0.009    0.182    0.187    1.576 ^ _096_/Y (sky130_fd_sc_hd__nor2_1)
+            0.182    0.000    1.576 ^ _102_/A (sky130_fd_sc_hd__nand2_1)
+   0.002    0.052    0.072    1.648 v _102_/Y (sky130_fd_sc_hd__nand2_1)
+            0.052    0.000    1.648 v _103_/B1 (sky130_fd_sc_hd__o21ai_1)
+   0.002    0.093    0.072    1.720 ^ _103_/Y (sky130_fd_sc_hd__o21ai_1)
+            0.093    0.000    1.720 ^ hold7/A (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.002    0.047    0.570    2.289 ^ hold7/X (sky130_fd_sc_hd__dlygate4sd3_1)
+            0.047    0.000    2.289 ^ _120_/D (sky130_fd_sc_hd__dfxtp_1)
+                              2.289   data arrival time
+
+                   100.000  100.000   clock clk (rise edge)
+                     0.287  100.287   clock network delay (propagated)
+                    -0.250  100.037   clock uncertainty
+                     0.018  100.054   clock reconvergence pessimism
+                            100.054 ^ _120_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                    -0.055   99.999   library setup time
+                             99.999   data required time
+---------------------------------------------------------------------------
+                             99.999   data required time
+                             -2.289   data arrival time
+---------------------------------------------------------------------------
+                             97.710   slack (MET)
+
+

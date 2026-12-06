@@ -47,6 +47,27 @@ result), the campaigns E6 to E11 are defined and run from frozen code copies, an
 (local branch `draft-local`, not pushed to Overleaf). Next: review of version 1 by an independent agent, then
 version 2.
 
+## Review of version 1 (2026-12-06): work list for version 2
+
+An independent reviewer agent read the frozen version 1 (`review/v1/`, local only) and wrote `review/REVIEW_v1.md`
+(local only, like the draft). Verdict: major revision. Items and how version 2 handles them:
+
+| # | finding | action for version 2 |
+|---|---|---|
+| M1 | statements about the angle-recoding papers (Wu 2021, Wang 2026) are wrong: Wu states the selection rule (closest angle); the loop counter appears in the rotation step, not the scale correction; Wu's unit comes from its ref. [21] (`wang2018cordic`, not consulted); "bracket most" is 2 of 4 | check both PDFs myself, correct the paper, `specs/exp_units_batch2.md` and these notes; say that [21] was not consulted |
+| M2 | statistics: pairing by seed brings no correlation; Bonferroni over 107 mixed tests; the 0.5-point margin was applied to point estimates; N = 400 seeds and training length not stated | recompute from `paired.json`; non-inferiority against the 0.5 margin (set before the experiments); a smaller family for the main grid, not called pre-specified; 30 more seeds for the 4-bit trace units (E12); state n and training length per N |
+| M3 | survey count: 52 publications include versions of the same works, works that only reject CORDIC, a unit without a neuron model and a record without abstract; the first search step (the collection of 21 works) is not documented | report publications and distinct works separately; describe the collection as it happened; add the limits of the database search |
+| M4 | Table III "Compared with" misses baselines that the records list; the baseline paragraph is wrong in two statements | correct every cell from `survey/works/*.json`; rewrite the paragraph with counts |
+| M5 | flow overhead dominates the small units; no unit hardened twice | report logic area and energy above idle; harden the close-call units at 40 % and 30 % utilisation (tags `u40`, `u30`) and report the spread |
+| M6 | energy of learning: clock-driven trace sizing, clock accounting, one-sided memory caveat, one decay trace | 10-bit Shift unit for the 6-fraction-bit count; factors under several accountings; state what favours which side |
+| M7 | Recode uses a general multiplier for the merged constant, against method rule 3 | keep it, state the exception in rule 3, and stop presenting the multiplier as a property of angle recoding |
+| M8 | wide input compared with a table without range reduction | Base2 in role R3 at F = 8 and 12; compare synthesis with synthesis |
+| M9 | abstract and conclusion claim more than the results | reword the five headline claims everywhere |
+| M10, M11 | further statements about named works contradicted by the records | correct each |
+| M12 | deviations of the learning benchmark not all listed | list them from `specs/testbed.md` |
+| M13 | related work (chips with on-chip STDP, STDP circuits, table methods, CORDIC surveys) | short subsection, only sourced statements |
+| FPGA | the planned FPGA table | post-synthesis resource counts only (checked netlists); timing and power on the FPGA under limitations |
+
 ## Progress (2026-11-13, afternoon)
 
 | phase | state |

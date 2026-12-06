@@ -1,0 +1,41 @@
+Warning: unit_timing.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: _097_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _091_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     0.313    0.313   clock network delay (propagated)
+            0.042    0.000    0.313 ^ _097_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.031    0.288    0.501    0.814 ^ _097_/Q (sky130_fd_sc_hd__dfxtp_1)
+            0.288    0.000    0.815 ^ _055_/C (sky130_fd_sc_hd__or3_1)
+   0.005    0.059    0.175    0.990 ^ _055_/X (sky130_fd_sc_hd__or3_1)
+            0.059    0.000    0.990 ^ _056_/C (sky130_fd_sc_hd__nand3_1)
+   0.011    0.122    0.135    1.125 v _056_/Y (sky130_fd_sc_hd__nand3_1)
+            0.122    0.000    1.125 v _057_/A2 (sky130_fd_sc_hd__a21o_1)
+   0.006    0.047    0.229    1.354 v _057_/X (sky130_fd_sc_hd__a21o_1)
+            0.047    0.000    1.354 v _069_/B2 (sky130_fd_sc_hd__a22o_1)
+   0.006    0.056    0.223    1.576 v _069_/X (sky130_fd_sc_hd__a22o_1)
+            0.056    0.000    1.577 v _072_/A2 (sky130_fd_sc_hd__a311o_1)
+   0.004    0.059    0.331    1.908 v _072_/X (sky130_fd_sc_hd__a311o_1)
+            0.059    0.000    1.908 v _075_/A2 (sky130_fd_sc_hd__a32o_1)
+   0.002    0.038    0.250    2.158 v _075_/X (sky130_fd_sc_hd__a32o_1)
+            0.038    0.000    2.158 v _091_/D (sky130_fd_sc_hd__dfxtp_1)
+                              2.158   data arrival time
+
+                   100.000  100.000   clock clk (rise edge)
+                     0.283  100.283   clock network delay (propagated)
+                    -0.250  100.033   clock uncertainty
+                     0.017  100.051   clock reconvergence pessimism
+                            100.051 ^ _091_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                    -0.108   99.943   library setup time
+                             99.943   data required time
+---------------------------------------------------------------------------
+                             99.943   data required time
+                             -2.158   data arrival time
+---------------------------------------------------------------------------
+                             97.784   slack (MET)
+
+

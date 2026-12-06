@@ -1,0 +1,20 @@
+git commit 55b5c516c4a3dffc4087e8070ac466a67e4e513d
+uncommitted diff of model/ and testbed/ below (1193 chars)
+diff --git a/testbed/campaigns.py b/testbed/campaigns.py
+index 8a08bb9..078358e 100644
+--- a/testbed/campaigns.py
++++ b/testbed/campaigns.py
+@@ -287,3 +287,13 @@ for fo in (4, 8):
+                                       + ["--w-unit", C2R2[fo], "--w-fo", str(fo)])
+ e11["E_lut8_wlut8"] = BASE6 + E6 + _pre("lut", 8) + ["--w-unit", "lut", "--w-fo", "8"]
+ CAMPAIGNS["e11_hwunits"] = e11
++
++# E12 (2026-12-06, after the review of version 1): 30 more seeds (10 to 39) for the floating-point reference and every
++# trace unit at 4 output bits with rule (7), the precision that the paper recommends, so that the confidence intervals
++# of these differences are narrow enough for the non-inferiority margin of 0.5 points. The set is fixed by this rule
++# (every unit of the accuracy table at Fo = 4, plus the shift-decay trace of the 4-bit hardware unit), not by which
++# rows looked borderline. The arguments are those of E6 and E10, so seeds 0 to 9 are the E6/E10 runs.
++e12 = {k: e6[k] for k in ("E_float", "E_lut_fo4", "E_c1min_fo4", "E_c1def_fo4", "E_c2min_fo4", "E_c3full_fo4",
++                          "E_b4min_fo4")}
++e12["E_b2ceil_w9"] = e10["E_b2ceil_w9"]
++CAMPAIGNS["e12_fo4seeds"] = e12

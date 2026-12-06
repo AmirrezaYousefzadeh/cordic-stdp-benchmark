@@ -228,3 +228,16 @@ Exclusion reasons of the records that were read:
 | `raw/abstracts/` | abstracts taken from publisher pages |
 | `evidence/*.json`, `evidence/other/` | Crossref record of every DOI used; PubMed, Open Library and project-page evidence |
 
+
+## 8. Counting for the paper (version 2, 2026-12-06)
+
+- The paper keeps 30 of the 31 publications of section 5: `vakil2022hyperbolic` (a CORDIC unit without a neuron model,
+  flagged "borderline" above) falls under the exclusion rule "an arithmetic unit without a neuron model".
+- 21 + 30 = 51 publications. 5 of them are conference versions of other works in the list (`heidarpur2020cordic` of
+  `heidarpur2019cordic`, `khoyratee2018realtime` of `khoyratee2019optimized`, `seyedbarhagh2021calcium` of
+  `seyedbarhagh2023deep`, `li2021adex` of `shen2026adex`, `peng2021izhikevich` of `wang2022izhikevich`), so the list
+  describes 46 distinct works. In 2 of them CORDIC is only a baseline (`zhang2020lowcost`, `majidifar2026rulkov`);
+  in the other 44, CORDIC computes a term of a neuron, a synapse or a learning rule.
+- `wang2027anesthesia` is counted, classified from its title (no abstract available); it is marked in the paper.
+- The 21 works read in full were collected by one of the authors at the start of the project, for a first comparison
+  table (not by a logged database search); the database search of this log confirmed 16 of them.

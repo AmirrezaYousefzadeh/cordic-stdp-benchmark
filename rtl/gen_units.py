@@ -1578,6 +1578,19 @@ def extra_jobs():
     return jobs
 
 
+def extra2_jobs():
+    """Second extra set (--set final --extra2, into rtl/gen2b), added for version 2 after the review:
+    the base-2 unit (a range-reduced table) in role R3 at F = 8 and 12, the smallest settings of model/sizing.py, so
+    that the wide-input CORDIC is compared with a table that has the same range reduction; and a shift-decay unit
+    with a register of 10 fraction bits (W = 10), the width of a trace with 6 fraction and 4 integer bits."""
+    jobs = []
+    for fo in (8, 12):
+        kw = S.min_pow2("r3", fo)
+        jobs.append(gen_pow2("r3", fo, g=kw["guard"], F=kw["frac_bits"]))
+    jobs.append(gen_shiftdecay(5, k=5, g=5, rounding="ceil"))
+    return jobs
+
+
 def add_model_call(ent):
     """Final set: how another tool calls the golden model for any input of this module, checked on the vectors."""
     ent["YB"] = ent.get("YB", ent["fo"] + 1)
@@ -1619,6 +1632,9 @@ def main():
                     help="batch1 (default): rtl/gen, tb/vec as before; final: the paper's unit set, rtl/gen2, tb/vec2")
     ap.add_argument("--gen-dir", help="output directory of the modules and manifest.json")
     ap.add_argument("--vec-dir", help="output directory of the vectors")
+    ap.add_argument("--extra2", action="store_true",
+                    help="with --set final: generate only the second extra set (base-2 units of role R3, a 10-bit "
+                         "shift-decay unit) into rtl/gen2b and tb/vec2b")
     ap.add_argument("--extra", action="store_true",
                     help="with --set final: generate only the extra units (tables with an input register) into "
                          "rtl/gen2r and tb/vec2r; rtl/gen2 is not touched")
@@ -1626,12 +1642,14 @@ def main():
                     help="shift-and-add constants as shifted additions (default) or as Y * K (for comparison only)")
     args = ap.parse_args()
     SET, CSD_FORM = args.set, args.csd_form
-    if args.extra and SET != "final":
-        sys.exit("--extra needs --set final")
+    if (args.extra or args.extra2) and SET != "final":
+        sys.exit("--extra and --extra2 need --set final")
     if SET == "final":
         GEN_DIR, VEC_DIR = os.path.join(ROOT, "rtl", "gen2"), os.path.join(ROOT, "tb", "vec2")
     if args.extra:
         GEN_DIR, VEC_DIR = os.path.join(ROOT, "rtl", "gen2r"), os.path.join(ROOT, "tb", "vec2r")
+    if args.extra2:
+        GEN_DIR, VEC_DIR = os.path.join(ROOT, "rtl", "gen2b"), os.path.join(ROOT, "tb", "vec2b")
     GEN_DIR = os.path.abspath(args.gen_dir) if args.gen_dir else GEN_DIR
     VEC_DIR = os.path.abspath(args.vec_dir) if args.vec_dir else VEC_DIR
     batch1_dirs = (os.path.join(ROOT, "rtl", "gen"), os.path.join(ROOT, "tb", "vec"))
@@ -1675,7 +1693,7 @@ def main():
     for fo in (FOS if SET == "batch1" else ()):
         jobs.append(gen_shiftdecay(fo))
     if SET == "final":
-        jobs = extra_jobs() if args.extra else final_jobs()
+        jobs = extra2_jobs() if args.extra2 else extra_jobs() if args.extra else final_jobs()
         assert len({ent["name"] for _, ent in jobs}) == len(jobs)
     manifest = []
     for text, ent in jobs:
@@ -1696,7 +1714,8 @@ def main():
         manifest.append(ent)
     top = dict(model_sha256=MODEL_SHA, modules=manifest, warnings=warnings)
     if SET == "final":
-        top = dict(set="final-extra" if args.extra else "final", model_sha256=MODEL_SHA,
+        top = dict(set="final-extra2" if args.extra2 else "final-extra" if args.extra else "final",
+                   model_sha256=MODEL_SHA,
                    sizing_sha256=sha_of(os.path.join(ROOT, "model", "sizing.py")),
                    trace_mul_sha256=sha_of(os.path.join(ROOT, "model", "trace_mul.py")),
                    csd_form=CSD_FORM, modules=manifest, warnings=warnings)

@@ -1,0 +1,41 @@
+Warning: unit_timing.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: _80_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _74_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     0.315    0.315   clock network delay (propagated)
+            0.043    0.000    0.315 ^ _80_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.012    0.064    0.343    0.658 v _80_/Q (sky130_fd_sc_hd__dfxtp_1)
+            0.064    0.000    0.658 v _39_/A (sky130_fd_sc_hd__nor2_1)
+   0.009    0.185    0.195    0.853 ^ _39_/Y (sky130_fd_sc_hd__nor2_1)
+            0.185    0.000    0.853 ^ _40_/D_N (sky130_fd_sc_hd__or4b_1)
+   0.011    0.131    0.547    1.400 v _40_/X (sky130_fd_sc_hd__or4b_1)
+            0.131    0.000    1.400 v _42_/A2 (sky130_fd_sc_hd__a211o_1)
+   0.007    0.066    0.358    1.758 v _42_/X (sky130_fd_sc_hd__a211o_1)
+            0.066    0.000    1.758 v _44_/B (sky130_fd_sc_hd__nand2b_1)
+   0.006    0.075    0.099    1.857 ^ _44_/Y (sky130_fd_sc_hd__nand2b_1)
+            0.075    0.000    1.857 ^ _59_/B1 (sky130_fd_sc_hd__o22ai_1)
+   0.002    0.060    0.079    1.936 v _59_/Y (sky130_fd_sc_hd__o22ai_1)
+            0.060    0.000    1.936 v hold8/A (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.002    0.050    0.577    2.513 v hold8/X (sky130_fd_sc_hd__dlygate4sd3_1)
+            0.050    0.000    2.513 v _74_/D (sky130_fd_sc_hd__dfxtp_1)
+                              2.513   data arrival time
+
+                   100.000  100.000   clock clk (rise edge)
+                     0.285  100.285   clock network delay (propagated)
+                    -0.250  100.035   clock uncertainty
+                     0.030  100.065   clock reconvergence pessimism
+                            100.065 ^ _74_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                    -0.113   99.952   library setup time
+                             99.952   data required time
+---------------------------------------------------------------------------
+                             99.952   data required time
+                             -2.513   data arrival time
+---------------------------------------------------------------------------
+                             97.438   slack (MET)
+
+

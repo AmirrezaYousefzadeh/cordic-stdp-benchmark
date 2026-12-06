@@ -1,0 +1,9 @@
+{
+ "module": "pow2_r1_fo12_f11g0",
+ "what": "post-synthesis statistics (LibreLane step Yosys.Synthesis of the hardening run of tag v1); before placement, clock tree and routing, so a lower bound of the routed cell area; the unit did not finish routing at 50 % utilisation when the paper was written",
+ "cells": 1703,
+ "area_um2": 10565.13,
+ "synth_strategy": "AREA 0",
+ "source": "flow/runs/v1/pow2_r1_fo12_f11g0/harden/runs/u50/06-yosys-synthesis/reports/stat.json",
+ "date": "2026-12-06"
+}
