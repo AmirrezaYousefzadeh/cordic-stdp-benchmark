@@ -36,7 +36,8 @@ What the final results say, in short (the numbers are in the files above):
 - **An event-driven trace with a table and a multiplier spends several times less arithmetic energy per training
   example than a clock-driven shift-decay trace**; with an iterative CORDIC the advantage almost disappears.
 - **The CORDIC square of the Izhikevich neuron is a shift-and-add multiplier with digits ±1**; an exact sequential
-  multiplier is smaller and uses less energy.
+  multiplier is smaller in every case and uses less energy in three of the four cases (it needs 3 to 9 more clock
+  cycles); a single-cycle multiplier uses 3 to 7 times less energy on 2 to 3 times the area.
 
 The sections below are the screening results of November 2026 (3 seeds, forward Euler, time constant 20 ms, unit
 constant 1/40). They are kept as a record; the final campaigns above supersede them.

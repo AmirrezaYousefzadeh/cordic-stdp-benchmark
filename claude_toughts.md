@@ -419,5 +419,7 @@ If the LUT does not win at 8 bits, I will look for the reason before trusting th
     event-driven trace with a table and a multiplier needs several times less arithmetic energy than a clock-driven
     shift-decay trace with gated clocks; with an iterative CORDIC the advantage almost disappears. The units are
     idle in more than 99 % of the clock cycles, so without clock gating the clock network dominates everything.
-  - **The CORDIC square** (`results/hw/m1/`): larger and more energy than an exact sequential multiplier.
+  - **The CORDIC square** (`results/hw/m1/`): larger than an exact sequential multiplier in every case and more
+    energy in three of four cases (not for n = 8 in the 24-bit word, where the CORDIC square needs 16 cycles and
+    the exact multiplier 25).
   - Next: review of version 1 by an independent agent, then version 2.

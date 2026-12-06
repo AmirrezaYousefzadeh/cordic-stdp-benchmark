@@ -412,6 +412,23 @@ def numbers_ratios(mods, s):
             a, b = g(rows, "cp_un", fo, q), g(rows, "tab", fo, q)
             if a and b:
                 NUM[f"x.{role}.cp_un.fo{fo}.{q}_below_tab_pct"] = sig(100 * (1 - a / b), 2)
+    # ranges over the CORDIC squares (all n, both word lengths) against the two exact multipliers
+    rr = {"cc_vs_comb.e": [], "comb_vs_cc.area": [], "cc_vs_seq.area": [], "cc_vs_seq.e": []}
+    for k in sq:
+        if not k.startswith("sq_cc"):
+            continue
+        for f_ in (8, 16):
+            if g(sq, k, f_, "e") is None:
+                continue
+            if g(sq, "sq_comb", f_, "e"):
+                rr["cc_vs_comb.e"].append(g(sq, k, f_, "e") / g(sq, "sq_comb", f_, "e"))
+                rr["comb_vs_cc.area"].append(g(sq, "sq_comb", f_, "area") / g(sq, k, f_, "area"))
+            if g(sq, "sq_seq", f_, "e"):
+                rr["cc_vs_seq.area"].append(g(sq, k, f_, "area") / g(sq, "sq_seq", f_, "area"))
+                rr["cc_vs_seq.e"].append(g(sq, k, f_, "e") / g(sq, "sq_seq", f_, "e"))
+    for k, v in rr.items():
+        if v:
+            NUM[f"x.sq.{k}.min"], NUM[f"x.sq.{k}.max"] = sig(min(v), 2), sig(max(v), 2)
     NUM["x.max_leak"] = str(int(math.ceil(max(val(d)["leak"] for d in mods.values()))))
     shares = [100 * r["leak"] / r["total"] for byfo in list(s["r1"].values()) + list(s["r2"].values())
               for r in byfo.values()]
