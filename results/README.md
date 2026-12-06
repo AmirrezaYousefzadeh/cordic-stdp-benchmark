@@ -25,12 +25,15 @@ The tables, figures and numbers of the paper are generated from the files below 
 
 What the final results say, in short (the numbers are in the files above):
 
-- **The learning rule needs little precision.** From 4 output bits on, no trace unit lost accuracy significantly
-  (with 10 seeds and a Bonferroni correction over the accuracy table, a loss of about 1.5 points is detectable).
-  With 40 seeds at 4 bits (`e12_fo4seeds`), the one-sided 95 % bound shows which units stay within the margin of
-  0.5 points set before the experiments; the paper's non-inferiority table lists them.
-- **At 3 output bits, the sign of a unit's mean error matters more than its maximum error**: a unit that reads too
-  high lengthens the time constant, and the accuracy falls quickly above the nominal time constant (`e9_tau`).
+- **The learning rule needs about 4 output bits, if the unit has no positive mean error.** With 40 seeds at 4 bits
+  (`e6_paper` seeds 0-9 + `e12_fo4seeds` seeds 10-39), the table, the angle-recoding CORDIC, the product of constants
+  and the shift-decay trace stay within the margin of 0.5 points set before the experiments (one-sided 95 % bound);
+  the conventional CORDIC (smallest and default settings) and Base2, the units with a positive bias, lose about
+  0.5 points (significant for the two CORDICs after correction over the 7 units). With 10 seeds and a Bonferroni
+  correction over the accuracy table, no unit with 4 or more bits loses significantly (detectable: about 1.5 points).
+- **The sign of a unit's mean error matters more than its maximum error** (2 points at 3 bits, 0.5 points at 4 bits):
+  a unit that reads too high lengthens the time constant, and the accuracy falls quickly above the nominal time
+  constant (`e9_tau`).
 - **The weight-dependence exponential needs 2 bits** (one comparison) or can be left out at a cost below one point.
 - **For the 8- and 9-bit inputs of the learning rule, the two cheapest exponential units are a table synthesized
   into logic and the unrolled product of stored constants** (the kind of unit of Heidarpur 2019 and Bahrami 2024;

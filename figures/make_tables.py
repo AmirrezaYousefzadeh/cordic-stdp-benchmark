@@ -260,26 +260,38 @@ def noninferiority(pj, ps, p12):
             ("E_c1def_fo4", "\\Cc, default", pj, "the default \\Cc{}"), ("E_c2min_fo4", "\\Ar", pj, "\\Ar{}"),
             ("E_c3full_fo4", "\\Cp", pj, "\\Cp{}"), ("E_b4min_fo4", "\\Bt", pj, "\\Bt{}"),
             ("E_b2ceil_w9", "\\Sd, $9$ fraction bits", ps, "\\Sd{}")]
-    passed, failed, ns = [], [], []
+    passed, failed, sig, ns = [], [], [], []
+    def p2(x):
+        t = f"{x:+.2f}"
+        return "0.00" if t in ("+0.00", "-0.00") else t.replace("-", "$-$").replace("+", "$+$")
+    res = []
+    for k, lab, src, txt in rows:
+        acc = {**seeds(src, k), **seeds(p12, k)}
+        common = sorted(set(acc) & set(ref))
+        d = np.array([acc[i] - ref[i] for i in common])
+        if len(d) >= 2:
+            res.append((k, lab, txt, d))
+    level = 0.05 / max(len(res), 1)                      # Bonferroni over the rows of this table
     with open(os.path.join(TAB, "noninf.tex"), "w") as f:
-        f.write("\\begin{tabular}{@{}l r r c r@{}}\n\\toprule\n"
-                "Trace unit & $n$ & Diff. & $95$\\,\\% interval & Bound\\\\\n\\midrule\n")
-        for k, lab, src, txt in rows:
-            acc = {**seeds(src, k), **seeds(p12, k)}
-            common = sorted(set(acc) & set(ref))
-            d = np.array([acc[i] - ref[i] for i in common])
+        f.write("\\begin{tabular}{@{}l r r c r r@{}}\n\\toprule\n"
+                "Trace unit & $n$ & Diff. & $95$\\,\\% interval & $p$ & Bound\\\\\n\\midrule\n")
+        for k, lab, txt, d in res:
             n = len(d)
-            if n < 2:
-                continue
             se = d.std(ddof=1) / np.sqrt(n)
             m = d.mean()
             lo, hi = m - stats.t.ppf(0.975, n - 1) * se, m + stats.t.ppf(0.975, n - 1) * se
             lb = m - stats.t.ppf(0.95, n - 1) * se
+            pv = float(stats.ttest_1samp(d, 0).pvalue)
             ns.append(n)
             (passed if lb > -0.5 else failed).append(txt)
-            f.write(f"{lab} & {n} & {pm(m)} & [{pm(lo)}, {pm(hi)}] & {pm(lb)}"
+            if pv < level:
+                sig.append(txt)
+            dm = f"\\textbf{{{p2(m)}}}" if pv < level else p2(m)
+            f.write(f"{lab} & {n} & {dm} & [{p2(lo)}, {p2(hi)}] & {pv:.3f} & {p2(lb)}"
                     + ("" if lb > -0.5 else "$^\\ast$") + "\\\\\n")
         f.write("\\bottomrule\n\\end{tabular}\n")
+    NUM["noninfSig"] = ("none" if not sig else sig[0] if len(sig) == 1 else ", ".join(sig[:-1]) + " and " + sig[-1])
+    NUM["noninfNrows"] = str(len(res))
     NUM["nseedsfour"] = str(min(ns)) if ns else "?"
     def join(xs):
         return "none" if not xs else xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
