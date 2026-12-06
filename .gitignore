@@ -27,3 +27,4 @@ review/
 
 # tool logs of the FPGA runs
 results/fpga/vivado.log
+results/fpga/.Xil/
