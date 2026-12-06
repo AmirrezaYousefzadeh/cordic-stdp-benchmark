@@ -24,7 +24,7 @@ delegation (Amir and Edris can overrule any of them):
 | C7 | **Hardware scope: units only (Level 1)** in three roles: r1 timing kernel, r2 weight dependence, r3 general e^-x with a wide input. Energy per training example is estimated from the unit energies and the event counts of the testbed. The full learning engine (Level 2, `specs/engine.md`) is future work | fastest route to a complete first version; r3 shows where a table stops being cheap |
 | C8 | **Hardware operating point:** one 10 MHz clock for every unit (the engine needs about 2 MHz), tt 1.8 V 25 °C, energy per operation from gate-level activity with operands drawn from the testbed's histograms; the minimum clock period is reported separately | "slowest real-time clock" rule of Amir's other projects |
 | C9 | **Seeds:** 5 per configuration for the first version, 10 for the second | speed first, then the planned 10 |
-| C10 | **Overleaf:** the draft is written in the local clone `paper/` and is not pushed until Amir says so; it is not put in the public repository either | Edris owns the Overleaf project, and the draft has not been read by Amir |
+| C10 | **Overleaf:** the draft is written in the local clone `paper/` and is not pushed until Amir says so; it is not put in the public repository either. **2026-12-06: Amir approved the push of version 2, and it is now on Overleaf.** Every later push needs his OK again. Overleaf is now the shared copy, so `paper/` is pulled before every edit | Edris owns the Overleaf project, and the draft has not been read by Amir |
 
 ## Update of 2026-12-06: hardware measured, first full draft
 
@@ -44,8 +44,8 @@ Decisions taken by Claude under the delegation of 2026-12-04 (Amir and Edris can
 
 State: the units are laid out and measured (`results/hw/PAPER_TABLE.md` lists every unit with its checklist
 result), the campaigns E6 to E11 are defined and run from frozen code copies, and the paper draft is in `paper/`
-(local branch `draft-local`, not pushed to Overleaf). Next: review of version 1 by an independent agent, then
-version 2.
+(local branch `draft-local`, not pushed to Overleaf at that time). Next: review of version 1 by an independent
+agent, then version 2. Version 2 was pushed to Overleaf later on 2026-12-06, with Amir's OK (see C10).
 
 ## Review of version 1 (2026-12-06): work list for version 2
 
@@ -266,7 +266,10 @@ CORDIC/
   planning.md            this file
   claude_toughts.md      my reasoning, reading notes, log
   references/            the PDFs (read-only)
-  paper/                 Overleaf git clone (pushes only after Amir's OK; Edris sees every push); not in this repo
+  paper/                 Overleaf git clone (pushes only after Amir's OK; Edris sees every push); not in this repo.
+                         Text is edited in main.tex and sections/. numbers*.tex, tables/, figs/ and refs.bib are
+                         generated (figures/*.py, build_paper.sh) and overwritten at every build, so a hand edit
+                         there is lost; new references go to survey/refs.bib
   specs/                 one spec per method + testbed spec
   model/                 bit-accurate Python models (integer only)
   tests/                 independent tests of the models
